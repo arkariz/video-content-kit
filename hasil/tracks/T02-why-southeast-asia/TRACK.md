@@ -158,3 +158,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-28: Kreator menyetujui cara hitung V2 untuk video yang tayang lebih awal (tabel Keputusan). Jadwal yang sudah ada dibiarkan.
 - 2026-11-28: Kreator memasukkan "Why Singapore Buys Water From Malaysia" ke backlog sebagai kandidat teratas di luar V2, dari cek permintaan subjek (hasil/review/permintaan-subjek-2026-11-28.md). Jadwal dan paket V2 tidak berubah.
 - 2026-11-28: Atas permintaan kreator, ringkasan Studio 001 long-form dijadikan aturan uji di learnings.md (90 detik pertama, komentar pertanyaan). instruksi/ dan skills/ tidak diubah.
+- 2026-11-28: Kreator memilih maskot enggang (mengubah keputusan 11-27 tanpa maskot). Lembar karakter dan contoh kostum dibuat (channel/maskot/). Menunggu persetujuan; makna budaya enggang belum diriset.

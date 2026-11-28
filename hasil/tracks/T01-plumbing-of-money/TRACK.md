@@ -169,3 +169,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-28: Kreator menghapus enam video lama 002; dipastikan hilang lewat API (YouTube dan Facebook). Catatan unggah dan checklist lama di 06-rilis.json dihapus, persetujuan batal. Kunci unggah masih terpasang, menunggu kreator membuka, menyetujui, dan mengirim dari dashboard (jadwal 2-4 Des). Belum ada yang dikirim.
 - 2026-11-28: Dibuat 3 pasangan judul dan thumbnail A/B master 005 gaya baru (siklus/005-qris-one-sticker/thumbnail-v2/opsi.md). Menunggu persetujuan kreator; platform dan 06-rilis.json tidak diubah.
 - 2026-11-28: Kreator menyetujui pasangan A/B/C thumbnail dan judul master 005. Pemasangan di YouTube oleh kreator, belum dilakukan.
+- 2026-11-28: Kreator memilih maskot pelikan (Peli). Lembar karakter dan contoh kostum dibuat (channel/maskot/). Menunggu persetujuan; belum dipakai di video atau platform.
