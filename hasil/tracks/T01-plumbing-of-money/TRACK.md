@@ -171,3 +171,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-28: Kreator menyetujui pasangan A/B/C thumbnail dan judul master 005. Pemasangan di YouTube oleh kreator, belum dilakukan.
 - 2026-11-28: Kreator memilih maskot pelikan (Peli). Lembar karakter dan contoh kostum dibuat (channel/maskot/). Menunggu persetujuan; belum dipakai di video atau platform.
 - 2026-11-28: Atas permintaan kreator, lembar Peli diterima dan maskot dipasang di mesin video (r3/cast/Peli.tsx, @r3/cast/T01, cast "peli"; STYLE.md). Contoh thumbnail Thumbnail-Peli.png (005) menunggu penilaian. Gerak belum diuji di video.
+- 2026-11-28: Kreator menerima contoh thumbnail Peli. Paket A/B/C 005 tetap; platform tidak diubah.

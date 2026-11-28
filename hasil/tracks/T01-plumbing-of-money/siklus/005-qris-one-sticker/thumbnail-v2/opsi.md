@@ -40,4 +40,4 @@ Di YouTube Studio, pakai "Test & compare" pada video master bila tersedia, lalu 
 - [ ] Ketiga pasangan dipasang di Test & compare (YouTube)
 
 ## Contoh thumbnail dengan maskot (2026-11-28)
-`Thumbnail-Peli.png` (`node .../thumbnail-v2/render.mjs tP`): gambar paket A dengan Peli. Contoh saja, menunggu penilaian kreator; paket A/B/C yang disetujui tidak diubah.
+`Thumbnail-Peli.png` (`node .../thumbnail-v2/render.mjs tP`): gambar paket A dengan Peli. Contoh diterima kreator 2026-11-28; belum dipilih sebagai pengganti. Paket A/B/C yang disetujui tidak diubah.
