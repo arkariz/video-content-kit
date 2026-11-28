@@ -38,3 +38,6 @@ Dicek pada lebar 240 px: teks ketiga thumbnail terbaca. Penilaian oleh agent.
 Di YouTube Studio, pakai "Test & compare" pada video master bila tersedia, lalu masukkan ketiga pasangan. Fitur ini tidak berlaku untuk Facebook; di sana pakai paket A.
 
 - [ ] Ketiga pasangan dipasang di Test & compare (YouTube)
+
+## Contoh thumbnail dengan maskot (2026-11-28)
+`Thumbnail-Peli.png` (`node .../thumbnail-v2/render.mjs tP`): gambar paket A dengan Peli. Contoh saja, menunggu penilaian kreator; paket A/B/C yang disetujui tidak diubah.

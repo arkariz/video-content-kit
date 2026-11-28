@@ -7,6 +7,7 @@ import { Cloud, FarCity, Shade, Tree, rr } from "@r3/art";
 import { BananaLeaf, Bowl, Gate, Palm, Pot, Shop, Steam } from "../parts/warung";
 import { BLUE, CORAL, CREAM, DARK, GOLD, GREEN, Glow2, LR, Owner, P, Phone, QrGrid, ScanFrame, Sticker, Tick, WOOD, You, line, circ } from "../parts/kit";
 import { Coin, Cross, PURPLE, Tourist } from "../parts/benda";
+import { Peli } from "@r3/cast/T01";
 
 const Back: React.FC<{ id: string; stops: string[] }> = ({ id, stops }) => (
   <g><defs><linearGradient id={id} x1="0" y1="0" x2="0" y2="1">{stops.map((c, i) => <stop key={i} offset={i / (stops.length - 1)} stopColor={c} />)}</linearGradient></defs><rect x={-600} y={-700} width={3200} height={2600} fill={`url(#${id})`} /></g>
@@ -102,5 +103,24 @@ const ThumbC: React.FC = () => {
   );
 };
 
-export default defineShots({ tA: [ThumbA], tB: [ThumbB], tC: [ThumbC] });
+/** Contoh thumbnail dengan maskot Peli: kaget memindai stiker (varian gambar paket A, bukan pengganti yang disetujui). */
+const ThumbPeli: React.FC = () => (
+  <Frame vignette={0.45}>
+    <Back id="a5p" stops={["#170a52", "#4a1890", "#b0289a", "#ff5a62", "#ffb347"]} />
+    <Rays cx={620} cy={860} /><Dots n={40} seed={8} h={520} />
+    <Cloud x={1050} y={560} s={1} seed={5} base="#8a2c9c" lit="#ff9a68" shadow="#5a1c84" />
+    <FarCity x0={-300} x1={2200} base={880} seed={9} fill="#7a2690" hi="#d8508c" t={2} lights={0.08} />
+    {[[80, 300], [940, 240], [1880, 380]].map(([x, h], i) => <Palm key={i} x={x} base={920} h={h} t={1} seed={i * 3} c="#4c1c74" />)}
+    <path d="M-100 900Q600 840 1200 910Q1600 950 2020 880V1200H-100Z" fill="#35146a" />
+    <Glow2 x={560} y={860} r={520} c="#ffd04a" o={0.85} /><Glow2 x={1580} y={640} r={640} c="#8ff0ff" o={0.5} />
+    <Sticker x={520} y={1035} s={0.92} glow={0.7} />
+    <ScanFrame x={520} y={822} w={230} p={1} />
+    {line("M690 850C820 830 960 800 1180 830", "#241060", 34)}{line("M690 850C820 830 960 800 1180 830", "#ffd23f", 15)}
+    <Peli x={1590} y={1025} s={1.52} t={3} flip expr="shock" hat="warung" prop="ponsel" />
+    <Sparks at={[[260, 720, 34], [850, 680, 46], [1850, 250, 58], [1130, 600, 28]]} />
+    <BananaLeaf x={-80} y={1220} rot={32} s={0.75} t={1} /><BananaLeaf x={2050} y={1200} rot={-16} s={0.7} t={1} />
+  </Frame>
+);
+
+export default defineShots({ tA: [ThumbA], tB: [ThumbB], tC: [ThumbC], tP: [ThumbPeli] });
 export const _unused = { Steam, Shop, Tree, DARK, CREAM, WOOD, PURPLE, You, circ };

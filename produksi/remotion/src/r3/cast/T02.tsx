@@ -458,3 +458,6 @@ export const Kelapa: React.FC<{ x: number; y: number; s?: number; t: number; dim
     </g>
   );
 };
+
+/* Maskot T02 (2026-11-28) */
+export { Enggang, EnggangFront } from "./Enggang";

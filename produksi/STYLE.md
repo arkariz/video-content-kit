@@ -238,6 +238,9 @@ Digambar dengan `produksi/remotion/src/r3/soft/kit.tsx` di `04-shots.tsx` siklus
 | yourapp | aplikasi pembayaran pembeli | menara tinggi berbentuk ponsel, fasad layar bercahaya, jarum ukur saldo di atap, pintu tirai toko (005) |
 | tourist | turis dari negara mitra | badan kapsul biru muda, topi pantai lebar krem, tas selempang, ponsel kuning (005) |
 | centralbank | bank sentral | gedung krem berkubah bertiang, pintu tinggi berbentuk pelat stopkontak, tanpa lambang lembaga nyata (005) |
+| peli | **maskot channel**: pemandu yang muncul berulang di video dan thumbnail | pelikan: badan krem, sayap lavender, jambul satu lengkung, paruh panjang berkantong jingga, kelopak setengah turun saat santai; berkostum sesuai topik (disetujui 2026-11-28) |
+
+**Maskot (kedua track).** Kode: `r3/cast/Peli.tsx` dan `r3/cast/Enggang.tsx`, diimpor dari `@r3/cast/T01` atau `@r3/cast/T02`. Properti: `t` (gerak), `expr` (nama ekspresi mesin, plus `confused` dan `idea`), `pose` (`idle`, `cheer`, `walk`), `talk` 0..1, `flip`, `hat`, `prop`. Ciri badan tidak diubah per topik; kostum baru ditambahkan sebagai nilai `hat` atau `prop`. Lembar: `hasil/tracks/<ID>/channel/maskot/`.
 
 ### 9.3 Pemeran T02
 | Tokoh | Peran | Status |
@@ -246,6 +249,7 @@ Digambar dengan `produksi/remotion/src/r3/soft/kit.tsx` di `04-shots.tsx` siklus
 | Sepuh | kereta eks-Tokyo yang menua: tampak depan, livery KRL, kumis dan alis putih, karat, tongkat | usulan |
 | Pak Aturan | aturan dan pemerintah: selembar dokumen resmi, dasi kupu-kupu, stempel | usulan |
 | Cicak | pengamat kecil yang menempel di mana saja | usulan |
+| Enggang | **maskot channel** (disetujui 2026-11-28; nama belum ditentukan) | balung merah di atas paruh kuning, badan indigo, dada krem, ekor putih berpita gelap, lingkar mata koral; berkostum sesuai topik. Makna budaya enggang belum diriset: cek sebelum dipakai publik |
 
 Kode: 2D di `produksi/remotion/src/r3/cast/T02.tsx` (Komo, Sepuh, Pak Aturan, Cicak, figuran `Warga`, benda T02 seperti `Gerbong`); 3D di `r3/three/cast/T02.tsx`. Lembar karakter: `produksi/remotion/src/experiment/castIndex.tsx`, hasil di `produksi/render/_eksperimen/T02-pemeran-lembar.png`.
 

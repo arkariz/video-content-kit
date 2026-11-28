@@ -106,3 +106,4 @@ Tahap: `usulan` → `validasi` → `aktif` ⇄ `jeda` → `drop`. Lihat `instruk
 - 2026-11-27: QA anti-slop dipindah ke sebelum render penuh (gate di run.mjs, qa-gate.mjs). Gerak, irama, dan campuran musik dicek manual oleh kreator.
 - 2026-11-27: T02-004 dicatat LULUS QA anti-slop atas keputusan kreator tanpa pemeriksaan; status siap-publish.
 - 2026-11-27: Alat rilis dilengkapi pengaman unggah ganda, sinkron status TRACK.md, arsip sekaligus, dan analitik membaca 06-rilis.json; instruksi 06 dan 07 diperbarui atas permintaan kreator.
+- 2026-11-28: Maskot Peli (T01) dan Enggang (T02) ditambahkan ke mesin bersama (pemeran baru, aditif) atas permintaan kreator, di sesi thumbnail dan maskot. Still contoh P01b identik dengan sebelum perubahan.

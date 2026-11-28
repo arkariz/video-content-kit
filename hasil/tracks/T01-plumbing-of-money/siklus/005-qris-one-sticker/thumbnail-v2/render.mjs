@@ -10,6 +10,7 @@ const jobs = {
   tA: ["Thumbnail-A", L("EVERY", 190, W, "APP?!", 225, Y)],
   tB: ["Thumbnail-B", L("ZERO", 210, Y, "FEE?!", 225, W)],
   tC: ["Thumbnail-C", L("NO US", 170, W, "DOLLARS", 170, Y)],
+  tP: ["Thumbnail-Peli", L("EVERY", 180, W, "APP?!", 215, Y)],
 };
 const ids = process.argv[2] ? process.argv[2].split(",") : Object.keys(jobs);
 const tmp = path.join(os.tmpdir(), "t01-005-thumbv2.json");
