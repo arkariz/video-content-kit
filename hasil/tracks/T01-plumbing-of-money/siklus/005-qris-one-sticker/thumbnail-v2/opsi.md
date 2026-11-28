@@ -1,6 +1,6 @@
 # Opsi A/B judul dan thumbnail master: T01 siklus 005 (QRIS)
 
-Dibuat 2026-11-28 atas permintaan kreator: 3 pasangan untuk A/B test, gaya baru (acuan `produksi/acuan-visual/`, teknik saja). **Menunggu persetujuan kreator; belum ada yang diubah di platform atau di `06-rilis.json`.**
+Dibuat 2026-11-28 atas permintaan kreator: 3 pasangan untuk A/B test, gaya baru (acuan `produksi/acuan-visual/`, teknik saja). **Disetujui kreator 2026-11-28: A, B, dan C untuk A/B test. Pemasangan di YouTube dilakukan kreator; belum ada yang diubah di platform atau di `06-rilis.json` saat catatan ini ditulis.**
 
 Gambar: `produksi/render/T01/005/thumbnail-v2/`. Render ulang: `node hasil/tracks/T01-plumbing-of-money/siklus/005-qris-one-sticker/thumbnail-v2/render.mjs`.
 
@@ -36,3 +36,5 @@ Dicek pada lebar 240 px: teks ketiga thumbnail terbaca. Penilaian oleh agent.
 
 ## Memakai A/B test
 Di YouTube Studio, pakai "Test & compare" pada video master bila tersedia, lalu masukkan ketiga pasangan. Fitur ini tidak berlaku untuk Facebook; di sana pakai paket A.
+
+- [ ] Ketiga pasangan dipasang di Test & compare (YouTube)
