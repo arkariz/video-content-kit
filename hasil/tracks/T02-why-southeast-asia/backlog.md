@@ -39,3 +39,14 @@ Skor = permintaan (1-5) + kekuatan bukti milik kreator (1-5) + kesegaran (1-5). 
 | 12 | Indonesia Moved 9 Million People Off Java. Java Grew by 95 Million | 2 | Geography By Geoff 1,99 jt; INVOICE INDONESIA 726K (sisi Kalimantan) | Data Kementrans; perubahan program 2026 | [riset siklus 002](siklus/003-why-half-lives-on-one-island/01-riset-viral.md) | sebagian dipakai siklus 003 (babak tengah); kandidat Shorts B1 |
 | 11 | How Dutch Engineers Designed Bandung to Stay Cool | 3 | Javanese Stories 604K (15x, 2 minggu) | Footage Bandung; arsip kolonial | [riset siklus 002](siklus/003-why-half-lives-on-one-island/01-riset-viral.md) | baru (riset siklus 002) |
 | 11 | Why One Island Speaks 11 Languages | 3 | Jaya Pedia 72K (3,9x, 4 hari) | Penutur asli | [riset siklus 002](siklus/003-why-half-lives-on-one-island/01-riset-viral.md) | baru (riset siklus 002), kandidat Shorts C |
+
+## Saringan topik (uji, disetujui kreator 2026-11-29)
+
+Ide memenuhi saringan bila ketiganya ada: pintu masuk berupa nama yang sudah dikenal penonton global (negara, kota, tempat), hal yang tampak bertentangan dengan dugaan penonton, dan jawaban berupa mekanisme bersumber. Asal: [bedah Basically Primitive](../../00-riset-niche/2026-11-29-basically-primitive/analisis.md) (korelasi dari satu channel luar, belum terbukti di track ini). Skor di tabel atas tidak diubah.
+
+| Ide | Paradoks | Catatan |
+| --- | --- | --- |
+| Why Singapore Buys Water From Malaysia | Negara kaya bergantung pada tetangga | kandidat teratas di luar V2 |
+| Why Thailand Was Never Colonised | Tetangganya dijajah | permintaan belum dicek; premis dicek di riset siklus |
+| Why Indonesia Drives on the Left When the Dutch Drove on the Right | Beda arah dengan penjajahnya | ada di paket V2 (variasi C), paket tidak diubah |
+| Why Malaysia and Indonesia Speak Almost the Same Language | Beda negara, bahasa hampir sama | permintaan belum dicek |

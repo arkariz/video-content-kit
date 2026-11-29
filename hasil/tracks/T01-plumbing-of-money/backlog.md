@@ -40,3 +40,15 @@ Skor = permintaan (1-5) + kekuatan bukti milik kreator (1-5) + kesegaran (1-5). 
 | 10 | Your QRIS History Could Become Your Credit Score | 3 | `belum terverifikasi` | data transaksi dan penilaian kredit (C36 riset 005) | riset 005 | baru |
 | 11 | Fake QRIS Stickers: How the Scam Works and What Your App Actually Checks | 1 | Hanif Produktif 1,54 jt (14,8x, 90 hari) | apa yang dibaca aplikasi dari kode (C32 riset 005) | outlier API 2026-11-27 | baru |
 | 11 | India Wants to Charge for UPI. Who Pays for 'Free' QR Payments? | 3 | berita biaya UPI Sep 2026: 0,8 sampai 5,4 jt view | MDR QRIS 0% sebagai pembanding (005) | outlier API 2026-11-27 | baru (cek fakta kebijakan UPI dulu) |
+| 9 | Why Does a Refund Take Days When Paying Takes Seconds? | 1 | `belum terverifikasi` | alur refund dan reversal dari sisi aplikasi pembayaran | bedah channel 2026-11-29 | baru (perlu riset viral) |
+
+## Saringan topik (uji, disetujui kreator 2026-11-29)
+
+Ide memenuhi saringan bila ketiganya ada: pintu masuk berupa perbuatan penonton dengan uang, hal yang tampak bertentangan dengan dugaan penonton, dan jawaban berupa mekanisme bersumber. Asal: [bedah Basically Primitive](../../00-riset-niche/2026-11-29-basically-primitive/analisis.md) (korelasi dari satu channel luar, belum terbukti di track ini). Skor di tabel atas tidak diubah.
+
+| Ide | Paradoks | Catatan |
+| --- | --- | --- |
+| Why a Bank Transfer Can Still Take a Day | Aplikasinya instan, uangnya belum tentu | permintaan belum terbukti |
+| Why ATMs Keep Your Card (and How the First ATM Worked in 1967) | Mesin menahan kartu milikmu | Simple Things 225K |
+| Why Your PIN Has 4 Digits (and Who Decided) | Kunci uang yang sangat pendek | cek fakta di riset siklus |
+| Why Does a Refund Take Days When Paying Takes Seconds? | Arah balik jauh lebih lambat | ide baru, premis dicek di riset siklus |
