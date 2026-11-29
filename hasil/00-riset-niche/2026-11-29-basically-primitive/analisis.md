@@ -108,3 +108,25 @@ Hanya bila kreator rela menjeda T01 atau T02. Perlu V1 riset dulu, sudut yang be
 ## Yang tidak diketahui
 
 CTR, retensi, sumber trafik, pendapatan, biaya dan alat produksi, jumlah orang di balik channel, serta video yang mungkin pernah dihapus.
+
+## Lanjutan: seberapa besar pengaruh topik
+
+Setiap video 2026-07-05 s.d. 11-22 diberi tag manual: judulnya bertanya tentang sifat tubuh, pikiran, atau perilaku yang masih ada pada manusia sekarang ("diri") atau tidak. Daftar tag: `tag-topik-diri.txt`.
+
+| Kelompok | Video | Median view | ≥100 ribu |
+| --- | --- | --- | --- |
+| Diri | 29 | 45 ribu | 12 (41%) |
+| Lain | 49 | 12 ribu | 5 (10%) |
+| Diri, tanpa judul "Evolution" | 12 | 21 ribu | 3 (25%) |
+| Lain, tanpa judul "Evolution" | 48 | 12 ribu | 5 (10%) |
+| Diri, judul "Evolution" | 17 | 133 ribu | 9 (53%) |
+
+Bacaan: topik berkaitan kuat dengan view, dan bingkai paradoks menambahnya. Batasnya: tag dibuat satu penilai setelah melihat hasil, video berjudul "Evolution" terbit belakangan saat channel sudah lebih besar, kelompoknya kecil, CTR tidak diketahui, dan sebaran di dalam kelompok lebar (ADHD 1,30 juta vs bipolar 22 ribu). "Evolve In Africa" (1,24 juta) hit besar di luar kelompok diri. Ini korelasi, bukan bukti sebab.
+
+## Hipotesis penerapan (belum disetujui masuk backlog atau learnings)
+
+Syarat topik: (1) pintu masuk yang sudah dikenal penonton, (2) hal yang tampak bertentangan dengan dugaan mereka, (3) jawaban berupa mekanisme bersumber.
+
+- T01: pintu masuknya perbuatan penonton dengan uang (tap kartu, transfer tertunda, refund, ATM, PIN).
+- T02: pintu masuknya nama yang sudah dikenal penonton global (Singapura, Tokyo, Bali), baru paradoksnya.
+- Paket V2 dan ambang yang terkunci tidak diubah.
