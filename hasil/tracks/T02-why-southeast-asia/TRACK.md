@@ -71,7 +71,7 @@ Catatan: 002 tayang sebelum jendela V2 (2026-12-07) dan menggantikan judul Jawa;
 | --- | --- | --- | --- | --- |
 | 001-jakarta-refused-tokyo-trains | Jakarta Just Refused Tokyo's Old Trains. Here's Why | tayang | 2026-11-26 | uji-V2, variasi A; tayang di semua platform (YouTube, Facebook, TikTok: master + 2 Shorts; Instagram: 2 Shorts), unggah manual; tanpa QA anti-slop manual |
 | 002-gta6-download-9-hours | GTA 6: Singapore Is Already Playing. Indonesia Has 8 Hours Left. | tayang | 2026-11-27 | uji-V2, variasi B; master 8:47 + 2 Shorts + thumbnail dirender 2026-11-26; QA otomatis lulus, QA manual belum; master dan 2 Shorts tayang di YouTube (01.00, 03.00, 06.30 WIB), dicatat dari platform; platform lain belum tercatat; 05-qa.md tidak ada |
-| 003-why-half-lives-on-one-island | Why Half of Indonesia Lives on One Island | siap-publish | 2026-11-29 | uji-V2, variasi B; master 8:12 + 2 Shorts + thumbnail dirender 2026-11-26; QA manual belum; master dan 2 Shorts terjadwal di YouTube 28 Nov 01.00, 03.00, 06.30 WIB (dicatat dari platform); 05-qa.md tidak ada |
+| 003-why-half-lives-on-one-island | Why Half of Indonesia Lives on One Island | tayang | 2026-11-29 | uji-V2, variasi B; master 8:12 + 2 Shorts + thumbnail dirender 2026-11-26; QA manual belum; master dan 2 Shorts terjadwal di YouTube 28 Nov 01.00, 03.00, 06.30 WIB (dicatat dari platform); 05-qa.md tidak ada |
 | 004-karhutla-who-lit-the-match | Indonesia Is Burning. Who Lit the Match? | siap-publish | 2026-12-02 | di luar V2; permintaan kreator; topik sensitif, wajib cek fakta sebelum publish; 05-qa.md LULUS atas keputusan kreator 2026-11-27 tanpa pemeriksaan |
 
 Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, `dianalisis`.
@@ -161,3 +161,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-28: Kreator memilih maskot enggang (mengubah keputusan 11-27 tanpa maskot). Lembar karakter dan contoh kostum dibuat (channel/maskot/). Menunggu persetujuan; makna budaya enggang belum diriset.
 - 2026-11-28: Maskot Enggang dipasang di mesin video (r3/cast/Enggang.tsx, @r3/cast/T02, cast "enggang"). Gerak belum diuji di video; makna budaya belum diriset.
 - 2026-11-29: Atas persetujuan kreator, saringan topik dari bedah channel Basically Primitive masuk backlog.md dan learnings.md sebagai aturan uji. Paket V2, jadwal, dan ambang tidak berubah.
+- 2026-11-29: Status 003 disamakan dengan hasil di dashboard rilis: tayang (2026-11-29).

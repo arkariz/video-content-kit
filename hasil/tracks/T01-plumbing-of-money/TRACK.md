@@ -56,7 +56,7 @@ Skor niche 81, tertinggi di riset non-tech. Video mekanisme pembayaran mendapat 
 | 002-fee-split | Variasi B: You Pay $100. Here's Who Takes a Cut. (LF + 2 Shorts) | siap-publish | 2026-12-02 | uji-V2; naskah R3 disetujui 2026-11-26; master 8:07 + 2 Shorts + thumbnail dirender; klip tangan diganti ilustrasi; QA manual belum; master dan 2 Shorts terjadwal di YouTube dan Facebook (unggah manual): 28 Nov 10.00, 12.00, 15.00 WIB di YouTube |
 | 003-origin-myths | Variasi C: Diners Club PR myth + ATM radioactive cheques (2 Shorts) | riset | 2026-12-21 | uji-V2; pakai riset 001; brief dan folder siklus belum dibuat |
 | 004-gta6-who-got-paid | Di luar V2: Fans Spent $3.79 Billion on GTA 6. Here's Who Actually Got It. (LF + 2 Shorts) | tayang | 2026-11-27 | di-luar-V2 (tidak dinilai 2027-01-03); hype rilis GTA VI 19 Nov; master dan 2 Shorts tayang di YouTube (01.00, 03.00, 06.30 WIB) dan Facebook, dicatat dari platform; 05-qa.md LULUS atas keputusan kreator tanpa pemeriksaan, QA otomatis GAGAL |
-| 005-qris-one-sticker | Di luar V2: One Sticker, 72 Million People: How Indonesia Built a Payment Network Visa Doesn't Run (LF + 2 Shorts) | siap-publish | 2026-11-29 | di-luar-V2 (permintaan kreator 2026-11-27); naskah R3 48 scene + 03-visual.json v2 disetujui 2026-11-27 |
+| 005-qris-one-sticker | Di luar V2: One Sticker, 72 Million People: How Indonesia Built a Payment Network Visa Doesn't Run (LF + 2 Shorts) | tayang | 2026-11-29 | di-luar-V2 (permintaan kreator 2026-11-27); naskah R3 48 scene + 03-visual.json v2 disetujui 2026-11-27 |
 
 Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, `dianalisis`.
 
@@ -173,3 +173,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-28: Atas permintaan kreator, lembar Peli diterima dan maskot dipasang di mesin video (r3/cast/Peli.tsx, @r3/cast/T01, cast "peli"; STYLE.md). Contoh thumbnail Thumbnail-Peli.png (005) menunggu penilaian. Gerak belum diuji di video.
 - 2026-11-28: Kreator menerima contoh thumbnail Peli. Paket A/B/C 005 tetap; platform tidak diubah.
 - 2026-11-29: Atas persetujuan kreator, saringan topik dari bedah channel Basically Primitive masuk backlog.md dan learnings.md sebagai aturan uji. Paket V2, jadwal, dan ambang tidak berubah.
+- 2026-11-29: Status 005 disamakan dengan hasil di dashboard rilis: tayang (2026-11-29).

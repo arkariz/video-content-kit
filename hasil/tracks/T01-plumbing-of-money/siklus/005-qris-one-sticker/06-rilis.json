@@ -59,7 +59,7 @@
     },
     {
       "nama": "S1-qris-isnt-an-app",
-      "jadwal": "2026-11-30T12:00",
+      "jadwal": "2026-11-29T17:05",
       "subtitle": [
         {
           "bahasa": "en",
@@ -132,8 +132,8 @@
     }
   ],
   "persetujuan": {
-    "sidik": "2372ae855de16c6a18f8a4763bc4be44b5750951b70867814d7970e54260381a",
-    "waktu": "2026-11-27T11:17:19.560Z",
+    "sidik": "4f482fbeeaa7a9b10e8a3fd6cd89315ae4d0b7c2822556ffeeaf4e625fd2e2b8",
+    "waktu": "2026-11-29T09:55:52.332Z",
     "via": "dashboard",
     "qa_manual": "belum ada 05-qa.md"
   },
@@ -143,7 +143,7 @@
         "sumber": "alat",
         "videoId": "WKlJKda_rUI",
         "url": "https://www.youtube.com/watch?v=WKlJKda_rUI",
-        "privasi": "private",
+        "privasi": "public",
         "publishAt": "2026-11-29T03:00:00.000Z",
         "diunggah": "2026-11-27T11:18:42.199Z",
         "selesai": {
@@ -156,6 +156,12 @@
         "dilihat": {
           "judul": "Indonesia's QRIS: One Sticker, 72 Million Users",
           "deskripsi": "After watching, you know what happens in the two seconds after you scan one QRIS sticker, why a small shop pays almost nothing for it, and how the same sticker now takes money from other countries without dollars.\n\nQRIS is Indonesia's national QR code payment standard, used by shops across Indonesia.\n\n0:00 The scan\n0:30 Before the sticker\n1:28 Two seconds\n2:34 Who pays\n3:57 Seventy-two million\n5:14 Crossing borders\n7:35 Back at the stall\n\nNarration, music and sound effects are AI-generated. Visuals are original animation. Not affiliated with Bank Indonesia or any payment company.\n\nSources:\nhttps://www.bi.go.id/en/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/qris/default.aspx\nhttps://www.cnnindonesia.com/ekonomi/20261118171615-78-1428647/pengguna-qris-tembus-719-juta-transaksi-naik-709-persen-per-oktober\nhttps://katadata.co.id/finansial/keuangan/6a02a2838bbd3/thailand-makin-ramah-untuk-pembayaran-dengan-qris\nhttps://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/SP_216219.aspx\nhttps://developers.bri.co.id/en/product/qris\nhttps://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/infrastruktur/default.aspx\nhttps://mvallim.github.io/emv-qrcode/docs/EMVCo-Merchant-Presented-QR-Specification-v1-1.pdf\nhttps://www.antaranews.com/berita/5697901/bi-perluas-kebijakan-mdr-qris-0-persen-untuk-pelaku-umkm\nhttps://finansial.bisnis.com/read/20240430/11/1761523/biaya-qris-usaha-mikro-03-bi-tegaskan-merchant-tak-tarik-tarif-ke-konsumen\nhttps://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/qris/default.aspx\nhttps://katadata.co.id/finansial/makro/6adf27d2abe9d/bi-ingin-transaksi-qris-jadi-acuan-penilaian-kredit-umkm\nhttps://kabar24.bisnis.com/read/20260505/15/1971460/sensus-bps-jumlah-penduduk-ri-capai-28467-juta-jiwa-2025-tumbuh-melambat\nhttps://bali.antaranews.com/berita/411917/qris-dipakai-6577-juta-pengguna-dan-diterima-4486-juta-gerai\nhttps://www.thejakartapost.com/opinion/2025/05/03/analysis-us-cites-qris-as-trade-barrier-but-us-payment-model-unfit-for-indonesia.html\nhttps://www.thejakartapost.com/business/2025/04/22/bi-takes-diplomatic-route-on-us-gripe-over-qris.html\nhttps://theconversation.com/us-labels-qris-a-trade-barrier-whats-next-for-indonesias-digital-payment-system-257616\nhttps://en.antaranews.com/news/431576/bi-eyes-qris-expansion-to-saudi-arabia-india-vietnam-and-australia\nhttps://www.bi.go.id/en/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/QRIS-Antarnegara/default.aspx\nhttps://katadata.co.id/finansial/keuangan/6ab45ea47d41e/turis-asing-dominasi-transaksi-qris-antarnegara-catat-17-8-juta-transaksi\nhttps://www.cnbcindonesia.com/market/20260619104014-17-743982/transaksi-qris-turis-asing-capai-rp43-t-malaysia-singapura-terbanyak\nhttps://www.thestar.com.my/business/business-news/2025/08/21/qris-launches-in-japan-as-trial-begins-for-expansion-to-china\nhttps://www.arabnews.com/node/2652151/amp\nhttps://www.bis.org/project/nexus\n\n#QRIS #Indonesia #Fintech"
+        },
+        "komentar": {
+          "id": "Ugy8u8edRaguboj69LJ4AaABAg",
+          "url": "https://www.youtube.com/watch?v=WKlJKda_rUI&lc=Ugy8u8edRaguboj69LJ4AaABAg",
+          "sudahAda": false,
+          "waktu": "2026-11-29T03:03:50.892Z"
         }
       },
       "facebook": {
@@ -169,7 +175,13 @@
         "url": "https://www.facebook.com/reel/29759213497101112/",
         "publishAt": "2026-11-29T03:00:00.000Z",
         "diunggah": "2026-11-27T11:24:35.146Z",
-        "galat": []
+        "galat": [],
+        "komentar": {
+          "id": "29759213497101112_2341203276673712",
+          "url": "https://www.facebook.com/reel/29759213497101112/",
+          "sudahAda": false,
+          "waktu": "2026-11-29T03:03:54.817Z"
+        }
       }
     },
     "S1-qris-isnt-an-app": {
@@ -177,8 +189,8 @@
         "sumber": "alat",
         "videoId": "08BzRS5Q5G4",
         "url": "https://www.youtube.com/watch?v=08BzRS5Q5G4",
-        "privasi": "private",
-        "publishAt": "2026-11-30T05:00:00Z",
+        "privasi": "public",
+        "publishAt": "2026-11-29T10:05:00.000Z",
         "diunggah": "2026-11-27T11:18:56.975Z",
         "selesai": {
           "subtitle-en": "2026-11-27T11:18:59.333Z",
@@ -189,6 +201,12 @@
         "dilihat": {
           "judul": "QRIS isn't an app. It's a rulebook.",
           "deskripsi": "QRIS isn't something you download. It's the rulebook for how Indonesia's payment code is written and how providers connect.\n\nFull video on the channel.\nNarration and animation made with AI tools.\n\n#QRIS #Indonesia #Fintech #Shorts"
+        },
+        "komentar": {
+          "id": "UgxElLTEDfwmjln6-9J4AaABAg",
+          "url": "https://www.youtube.com/watch?v=08BzRS5Q5G4&lc=UgxElLTEDfwmjln6-9J4AaABAg",
+          "sudahAda": false,
+          "waktu": "2026-11-29T10:10:17.212Z"
         }
       },
       "facebook": {
@@ -200,9 +218,20 @@
           "sampul": "2026-11-27T11:24:55.253Z"
         },
         "url": "https://www.facebook.com/reel/1939389584136409/",
-        "publishAt": "2026-11-30T05:00:00.000Z",
+        "publishAt": "2026-11-29T09:59:37.535Z",
         "diunggah": "2026-11-27T11:24:49.416Z",
-        "galat": []
+        "galat": [],
+        "komentar": {
+          "id": "1939389584136409_1829573844913408",
+          "url": "https://www.facebook.com/reel/1939389584136409/",
+          "sudahAda": false,
+          "waktu": "2026-11-29T10:05:01.629Z"
+        }
+      },
+      "instagram": {
+        "sumber": "manual",
+        "url": "https://www.instagram.com/reel/DgUmYD_ChHU/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "dicatat": "2026-11-29T10:21:21.453Z"
       }
     },
     "S2-no-dollars-in-between": {
@@ -240,7 +269,17 @@
     }
   },
   "checklist": {
-    "master:yt-endscreen": "2026-11-27T11:23:34.823Z"
+    "master:yt-endscreen": "2026-11-27T11:23:34.823Z",
+    "master:yt-pin": "2026-11-29T03:06:22.997Z",
+    "master:yt-cards": "2026-11-29T03:06:24.049Z",
+    "master:yt-ab": "2026-11-29T03:06:31.599Z",
+    "master:yt-midroll": "2026-11-29T03:06:32.198Z",
+    "master:fb-komentar": "2026-11-29T03:06:54.129Z",
+    "S1-qris-isnt-an-app:yt-terkait": "2026-11-29T10:09:30.515Z",
+    "S1-qris-isnt-an-app:fb-komentar": "2026-11-29T10:09:40.071Z",
+    "S1-qris-isnt-an-app:yt-pin": "2026-11-29T10:10:39.596Z",
+    "S1-qris-isnt-an-app:ig-komentar": "2026-11-29T10:22:13.773Z",
+    "S1-qris-isnt-an-app:ig-story": "2026-11-29T10:22:56.656Z"
   },
   "facebook": {
     "aktif": true
