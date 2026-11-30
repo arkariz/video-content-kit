@@ -89,6 +89,8 @@ Dicek 2026-11-30. `terverifikasi` pada klaim perusahaan atau pejabat berarti **p
 | C39 | KAI Commuter (23 Jul 2026): temuan sudah ditanggapi dan ditindaklanjuti PT KAI sesuai rekomendasi BPK | URL inews | "sudah diberikan tanggapan dan ditindaklanjuti" | disederhanakan | pernyataan perusahaan; tanggapan INKA tidak ditemukan |
 | C40 | Auditor juga menilai pengadaan 11 rangkaian impor baru (USD181 juta) tidak dapat diyakini kewajarannya | URL Monitor Indonesia (C36) | "tidak dapat diyakini kewajarannya" | disederhanakan | satu sumber |
 | C41 | Perkara terpisah: mantan direktur utama INKA (2018-2020) divonis dalam kasus dana talangan proyek di Kongo | https://surabaya.kompas.com/read/2026/06/24/222603478/tak-mampu-bayar-uang-pengganti-rp-185-miliar-rumah-dan-tanah-terpidana ; https://lintasperkoro.com/baca-9765-direktur-utama-pt-inka-divonis-10-tahun-karena-korupsi | Kompas memuat vonis terdakwa lain (inkrah); vonis direktur dari satu media | belum | **tidak dipakai**: tidak ada kaitan dengan kontrak KRL; status banding direktur tidak diketahui |
+| C42 | 24 Agu: Direktur KAI Commuter menyatakan ada kontrak, dan denda serta penalti akan dikenakan bila tidak dipenuhi; nilai tidak disebut | https://investortrust.id/business/114004/krl-baru-dari-inka-molor-kai-commuter-ungkap-ada-denda-dan-penalti | "Komplain pasti, denda pasti, penalti pastilah" (dibuka 30 Nov) | terverifikasi | pernyataan pejabat perusahaan; penerapan dan nilainya belum diketahui |
+| C43 | 10 Nov: kontrak 23 rangkaian tambahan direncanakan Desember 2026; sisa kontrak 16: satu pada Desember, satu awal Januari 2027, tujuh April-Juli 2027 | https://finance.detik.com/berita-ekonomi-bisnis/d-8746056/impor-krl-bekas-jepang-batal-kci-pesan-kereta-inka-hingga-2028 | "akan berkontrak dengan INKA untuk 23 trainset baru ... di bulan Desember 2026" (dibuka 30 Nov) | terverifikasi (rencana) | belum diteken per tanggal artikel; awal kirim berselisih (C33) |
 
 **Subjek yang akan digambar** (dirinci di `03-visual.json` setelah brief disetujui):
 - KRL INKA CLI-225 12 kereta (C05): bentuk badan, pintu, jendela, bogie **belum diriset visual**.
@@ -107,6 +109,13 @@ Dicek 2026-11-30. `terverifikasi` pada klaim perusahaan atau pejabat berarti **p
 - MTBF/MDBF, ketersediaan armada, perbandingan keandalan dan TCO (C21).
 - Korupsi, kickback, motif politik (C22). Perkara lain mantan direktur INKA (C41).
 - C11, C13, C18, C20, C32, C33, C35, C41.
+
+## Cek sumber 2026-11-30 sebelum naskah
+
+- **Rp193 miliar:** sumber kedua yang bisa dibuka belum ada. Beritajatim menolak akses otomatis (hanya muncul di hasil pencarian); Monitor Indonesia dibuka ulang dan **tidak memuat** angka itu. LHP BPK asli belum dibuka. Angka **tidak dipakai** di naskah, judul, thumbnail, dan Short.
+- **TS 8:** per 30 Nov belum ada laporan rangkaian ke-8 sudah beroperasi (hasil pencarian). Cek ulang 1 Des sebelum narasi dikunci (s27).
+- **Tanggapan INKA atas temuan BPK:** tidak ditemukan.
+- **C27 dan C28:** sumber primer belum didapat; tetap satu sumber, dipakai dengan atribusi.
 
 ## Sumber
 

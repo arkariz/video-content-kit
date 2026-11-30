@@ -25,6 +25,8 @@ Permintaan kreator (2026-11-30): perkuat ke sudut korupsi, kickback, dan motif p
 
 Dasar: C27, C37. **Hanya boleh dipakai setelah LHP BPK atau sumber kedua untuk angka Rp193 miliar didapat.** Hook cadangan tanpa angka: "...The state auditor found the purchase didn't follow procurement rules." (C36)
 
+**Dipakai di naskah (2026-11-30): hook tanpa angka.** Sumber kedua untuk Rp193 miliar tidak didapat, sehingga angka itu tidak muncul di narasi, judul, thumbnail, maupun Short S1.
+
 ## Alur pengungkapan
 
 | Waktu | Babak | Isi | Klaim |
