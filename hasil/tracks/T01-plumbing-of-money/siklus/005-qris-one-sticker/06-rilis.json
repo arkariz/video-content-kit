@@ -95,7 +95,7 @@
     },
     {
       "nama": "S2-no-dollars-in-between",
-      "jadwal": "2026-12-01T16:00",
+      "jadwal": "2026-11-30T18:53",
       "subtitle": [
         {
           "bahasa": "en",
@@ -132,7 +132,7 @@
     }
   ],
   "persetujuan": {
-    "sidik": "4f482fbeeaa7a9b10e8a3fd6cd89315ae4d0b7c2822556ffeeaf4e625fd2e2b8",
+    "sidik": "09af7918910e3e0d01c10f2574f55d023a095b7de905c37e252c972f8ba71ce6",
     "waktu": "2026-11-29T09:55:52.332Z",
     "via": "dashboard",
     "qa_manual": "belum ada 05-qa.md"
@@ -239,8 +239,8 @@
         "sumber": "alat",
         "videoId": "_fO908Zt-Iw",
         "url": "https://www.youtube.com/watch?v=_fO908Zt-Iw",
-        "privasi": "private",
-        "publishAt": "2026-12-01T09:00:00Z",
+        "privasi": "public",
+        "publishAt": "2026-11-30T11:53:18Z",
         "diunggah": "2026-11-27T11:19:05.883Z",
         "selesai": {
           "subtitle-en": "2026-11-27T11:19:08.116Z",
@@ -251,6 +251,12 @@
         "dilihat": {
           "judul": "A Thai tourist pays a Bali stall. No dollars involved.",
           "deskripsi": "A Thai tourist scans an Indonesian QRIS code in Bali. The money goes from baht to rupiah without being turned into US dollars.\n\nFull video on the channel.\nNarration and animation made with AI tools.\n\n#QRIS #Bali #Thailand #Shorts"
+        },
+        "komentar": {
+          "id": "UgxaESMyOr3vLR9ZaR14AaABAg",
+          "url": "https://www.youtube.com/watch?v=_fO908Zt-Iw&lc=UgxaESMyOr3vLR9ZaR14AaABAg",
+          "sudahAda": false,
+          "waktu": "2026-11-30T11:58:39.104Z"
         }
       },
       "facebook": {
@@ -279,10 +285,16 @@
     "S1-qris-isnt-an-app:fb-komentar": "2026-11-29T10:09:40.071Z",
     "S1-qris-isnt-an-app:yt-pin": "2026-11-29T10:10:39.596Z",
     "S1-qris-isnt-an-app:ig-komentar": "2026-11-29T10:22:13.773Z",
-    "S1-qris-isnt-an-app:ig-story": "2026-11-29T10:22:56.656Z"
+    "S1-qris-isnt-an-app:ig-story": "2026-11-29T10:22:56.656Z",
+    "S1-qris-isnt-an-app:tt-unggah": "2026-11-30T12:01:55.139Z",
+    "S2-no-dollars-in-between:yt-pin": "2026-11-30T12:02:19.947Z",
+    "S2-no-dollars-in-between:yt-terkait": "2026-11-30T12:02:31.540Z",
+    "S2-no-dollars-in-between:ig-unggah": "2026-11-30T12:02:32.339Z",
+    "S2-no-dollars-in-between:tt-unggah": "2026-11-30T12:02:33.122Z"
   },
   "facebook": {
     "aktif": true
   },
-  "teks_sidik": "7b4f373d3a413c999bd16343934ba9d603d5d7bbcd3a36dec79d4a0c51676f77"
+  "teks_sidik": "7b4f373d3a413c999bd16343934ba9d603d5d7bbcd3a36dec79d4a0c51676f77",
+  "arsip": "2026-11-30T12:02:39.721Z"
 }

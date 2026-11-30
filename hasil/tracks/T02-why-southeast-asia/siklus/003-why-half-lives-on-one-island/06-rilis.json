@@ -87,7 +87,7 @@
     },
     {
       "nama": "B2-island-the-size-of-england",
-      "jadwal": "2026-12-01T16:00",
+      "jadwal": "2026-11-30T18:54",
       "subtitle": [
         {
           "bahasa": "en",
@@ -121,7 +121,7 @@
     }
   ],
   "persetujuan": {
-    "sidik": "f4522f1ac263086a9abf6aa3c8b4b9787f922c5d5a6bd8854ce1edab3017c062",
+    "sidik": "68a1e476c329b9a36ba562c83ed23d79cb1136a47926fdbe41ec1ddce56b2c78",
     "waktu": "2026-11-29T09:52:36.472Z",
     "via": "dashboard",
     "qa_manual": "belum ada 05-qa.md"
@@ -177,13 +177,19 @@
         "sumber": "manual",
         "url": "https://www.youtube.com/watch?v=GR_Nde1kEt0",
         "videoId": "GR_Nde1kEt0",
-        "publishAt": "2026-12-01T09:00:00Z",
-        "privasi": "private",
+        "publishAt": "2026-11-30T11:54:33Z",
+        "privasi": "public",
         "dicatat": "2026-11-27T09:07:08.105Z",
         "galat": [],
         "dilihat": {
           "judul": "158 Million People on an Island the Size of England",
           "deskripsi": "#java #indinesia #population"
+        },
+        "komentar": {
+          "id": "UgyfMYcdvlhd-NMPivV4AaABAg",
+          "url": "https://www.youtube.com/watch?v=GR_Nde1kEt0&lc=UgyfMYcdvlhd-NMPivV4AaABAg",
+          "sudahAda": false,
+          "waktu": "2026-11-30T11:58:40.358Z"
         }
       },
       "facebook": {
@@ -257,7 +263,12 @@
     "B1-moved-9-million-grew-95:fb-komentar": "2026-11-29T10:08:21.124Z",
     "B1-moved-9-million-grew-95:yt-terkait": "2026-11-29T10:08:36.857Z",
     "B1-moved-9-million-grew-95:ig-komentar": "2026-11-29T10:23:37.739Z",
-    "B1-moved-9-million-grew-95:ig-story": "2026-11-29T10:23:38.430Z"
+    "B1-moved-9-million-grew-95:ig-story": "2026-11-29T10:23:38.430Z",
+    "B2-island-the-size-of-england:yt-pin": "2026-11-30T12:00:43.617Z",
+    "B2-island-the-size-of-england:yt-terkait": "2026-11-30T12:01:05.329Z",
+    "B2-island-the-size-of-england:ig-unggah": "2026-11-30T12:01:19.194Z",
+    "B1-moved-9-million-grew-95:tt-unggah": "2026-11-30T12:01:20.065Z",
+    "B2-island-the-size-of-england:tt-unggah": "2026-11-30T12:01:20.930Z"
   },
   "teks_sidik": "596a64c9061701a1c46c6a579f708b88c2ed17581c63cc04f6926b5420025e06",
   "kunci_dibuka": {
@@ -266,5 +277,6 @@
   },
   "facebook": {
     "aktif": true
-  }
+  },
+  "arsip": "2026-11-30T12:01:26.272Z"
 }
