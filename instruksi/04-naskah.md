@@ -20,6 +20,7 @@ Tulis `02-brief.md` (template `brief.md`):
 - **Janji video** dalam satu kalimat ("Setelah menonton, kamu bisa ...").
 - **Penonton**: siapa, level, dan apa yang sudah mereka tahu.
 - **Format**: durasi master, jumlah Shorts yang akan dipotong, versi Indonesia.
+- **Arah visual awal (pra-visual)** mengikuti `gaya-visual.md` bagian 2a.
 - **3 varian judul** dan **2 varian teks thumbnail** (maksimal 4 kata).
 - **Thumbnail tiap Short** (wajib, 1080x1920): isi `shorts_cuts[].thumbnail`, maksimal 5 kata (kontrak di `produksi/CONTRACT.md`).
 - **Learnings yang diterapkan** dari `hasil/tracks/<ID>/learnings.md`.
@@ -42,7 +43,7 @@ Aturan menulis untuk telinga:
 
 ## 2b'. Arah visual per scene
 
-Tulis `03-visual.json` (bentuk di `produksi/CONTRACT.md`, skema `$defs.visual` di `instruksi/templates/script.schema.json`): satu entri per scene dengan bidang A sampai I dari `gaya-visual.md` bagian 3. Subjek dan perilaku faktual merujuk id klaim. Tandai setiap subjek `literal`, `simplified`, atau `metaphor`. Pilih pola komposisi (`P01`–`P14`) dan perlakuan `2d`/`2.5d`/`3d`.
+Tulis `03-visual.json` (bentuk di `produksi/CONTRACT.md`, skema `$defs.visual` di `instruksi/templates/script.schema.json`): satu entri per scene dengan bidang A sampai I dari `gaya-visual.md` bagian 3. Subjek dan perilaku faktual merujuk id klaim. Tandai setiap subjek `literal`, `simplified`, atau `metaphor`. Pilih pola komposisi (`P01`–`P14`) dan perlakuan `2d`/`2.5d`/`3d`. Jalankan proses pra-visual dan visual di `gaya-visual.md` bagian 2a (wajib).
 
 ## 2c. Versi Bahasa Indonesia
 

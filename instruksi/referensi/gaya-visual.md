@@ -42,6 +42,27 @@ Dasar pengamatan: Kurzgesagt "Dying Is Complicated", dianalisa per kalimat dan p
 
 `03-visual.json` wajib untuk siklus yang menulis `"visual_spec": "03-visual.json"` di `03-script.json`. Mulai siklus baru setelah dokumen ini disetujui, setiap siklus menulisnya. Narasi tidak disalin ke `03-visual.json`; ia diambil dari `03-script.json` lewat id scene. Bentuk datanya di `produksi/CONTRACT.md`.
 
+## 2a. Proses pra-visual dan visual (wajib tiap siklus)
+
+Ditetapkan kreator 2026-11-30, dari teknik di video proses "How to Make a Kurzgesagt Video in 1200 Hours" (youtube.com/watch?v=uFk0mgljtns). Yang ditiru hanya cara kerjanya. Berlaku saat menyusun arah visual di brief (pra-visual) dan saat menulis `03-visual.json` (visual). Memakai bidang yang sudah ada; tidak ada file aturan baru.
+
+**Pra-visual (setelah naskah, sebelum `03-visual.json`):**
+1. **Fakta sebelum gambar.** Bentuk, warna, bagian, lingkungan, dan urutan proses subjek diriset dan diberi id klaim di bagian "Riset fakta". Yang belum diriset ditulis sebagai token bergaya (`metaphor`) dan disebut di bagian "Riset visual". Warna dan bentuk nyata mengalahkan palet track; selisihnya dilaporkan ke kreator.
+2. **Sketsa dulu:** untuk tiap scene tentukan metafora yang dipakai, **jembatan gagasan** ke scene berikutnya (benda yang dibawa), dan tingkat perhatian. Scene yang paling menentukan pemahaman ditandai **hero**.
+3. **Gambar yang tepat untuk kata-katanya, sekaligus menarik dilihat:** tiap shot menjelaskan isi kalimatnya, lalu diberi hal kecil yang layak ditonton (kejadian lingkungan, sesekali kejutan kecil). Kejutan tidak boleh menambah fakta atau sindiran.
+
+**Visual (`03-visual.json`):**
+| Hal | Ditulis di |
+| --- | --- |
+| Jembatan gagasan | `animation.transition` (`<jenis> \| jembatan gagasan: …`) |
+| Hero atau standar | `assets`: `PRIORITAS: …`. Hero dibuat still-nya lebih dulu, minimal dua putaran kritik |
+| Benda dipecah per bagian bergerak, lapisan terpisah | `assets`: `RIG: …` |
+| Isyarat musik dan efek untuk momen penting | `assets`: `SUARA: …` |
+| Kepadatan | per scene: latar depan, tengah, dan jauh yang berbeda dari scene lain; benda pendukung bersiluet beragam, **masing-masing dengan posisi di bingkai** (`composition.placement`) |
+| Pustaka dan gambar khusus | aset berulang memakai satu komponen; subjek utama tiap topik digambar khusus, bukan hanya rakitan pustaka |
+
+**Revisi:** still dinilai berdampingan dengan satu still acuan di `produksi/acuan-visual/`, dikritik, diperbaiki, dan diulang (`produksi/PIPELINE.md`, "Mesin R3"). Spec yang kaya di teks belum berarti kaya di gambar; kekurangan yang terlihat di still dikembalikan ke `03-visual.json`.
+
 ## 3. Template scene (A sampai I)
 
 Setiap scene di `03-visual.json` mengisi bidang di bawah. Tidak semua bidang wajib untuk semua scene, tetapi **tidak boleh ada detail visual penting yang ambigu**.
@@ -354,3 +375,4 @@ Yang dibuat gagal oleh gate pada contoh ini: menggambar bakteri *S. aureus* di s
   - [ ] Setiap scene lulus gate kesiapan visual (bagian 7).
   - [ ] Tanpa papan teks; bubble jarang dan bukan pengulang narasi.
   - [ ] Orang awam bisa menjelaskan ulang prosesnya hanya dari gambar.
+  - [ ] Proses bagian 2a dijalankan: riset bentuk berklaim, jembatan gagasan, prioritas hero, `RIG`, `SUARA`, dan posisi tiap benda pendukung.
