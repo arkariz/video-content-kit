@@ -29,6 +29,8 @@ Dasar: C27, C37. **Hanya boleh dipakai setelah LHP BPK atau sumber kedua untuk a
 
 **Revisi 1 naskah (2026-11-30, arahan kreator):** hook memuat temuan audit, keterlambatan, dan penarikan; tambahan jembatan industri (s37); analogi rumah hanya di s05; urutan gangguan s23, s24, s25, s27, s26. Tabel alur di bawah adalah rencana awal.
 
+**Revisi 2 (2026-11-30):** syarat sumber kedua untuk Rp193 miliar terpenuhi (C44); angka dipakai di s38 dengan atribusi, tidak di hook, judul, thumbnail, maupun Short.
+
 ## Alur pengungkapan
 
 | Waktu | Babak | Isi | Klaim |

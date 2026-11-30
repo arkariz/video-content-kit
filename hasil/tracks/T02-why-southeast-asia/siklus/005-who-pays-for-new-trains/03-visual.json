@@ -1624,13 +1624,226 @@
     "palang: satu komponen dipakai ulang di semua scene",
     "slot: satu komponen dipakai ulang di semua scene",
     "koin: satu komponen dipakai ulang di semua scene",
-    "CATATAN EDITOR: Tidak menaruh angka pada palang untuk 16 rangkaian; laporan tidak memberikannya."
+    "CATATAN EDITOR: Angka perkiraan baru muncul di s38; palang di s07 tanpa angka."
+   ]
+  },
+  "s38": {
+   "purpose": "Memberi angka pada temuan untuk 16 rangkaian: perkiraan yang dinilai lemah datanya dan potensi pemborosan, tanpa menjadikannya kerugian.",
+   "emphasis": [
+    "reliable",
+    "billion",
+    "proven"
+   ],
+   "pattern": [
+    "P11",
+    "P07"
+   ],
+   "dimension": "2d",
+   "light": {
+    "key": "jendela dari kiri atas",
+    "key_color": "#ffd9a0",
+    "shadow_color": "#3b1f5e",
+    "fill": "pantulan langit; nilai terendah tidak di bawah warna bayangan",
+    "rim": {
+     "color": "#ffd9a0",
+     "side": "sisi palang yang menghadap sumber cahaya, sebagian saja (T19)"
+    },
+    "sources": [
+     "jendela dari kiri atas",
+     "lampu meja lengkung teal"
+    ],
+    "contact_shadows": [
+     "palang pada alasnya",
+     "blok pada alasnya",
+     "slot pada alasnya",
+     "timbangan pada alasnya"
+    ]
+   },
+   "art_refs": [
+    {
+     "ref": "T1",
+     "want": "benda di meja memakai nada datar dengan bayangan sabit"
+    },
+    {
+     "ref": "T19",
+     "want": "rim sebagian dari arah jendela"
+    },
+    {
+     "ref": "T20",
+     "want": "dinding tenang, jingga hanya pada pita temuan"
+    }
+   ],
+   "subjects": [
+    {
+     "id": "palang",
+     "name": "palang perkiraan harga pembeli",
+     "treatment": "simplified",
+     "detail_level": "L1",
+     "anatomy": "balok mendatar tebal teal di atas dua tiang pendek berkaki lebar, garis putih putus di sisi atas, bayangan kontak di bawah tiap kaki; posisinya menandai tinggi perkiraan harga",
+     "scale_ref": "lebar 520 px logis, tinggi tiang mengikuti nilai pada diagram batang",
+     "silhouette": "huruf H yang rendah dan lebar; satu-satunya bidang teal terang di bingkai",
+     "material": {
+      "type": "metal",
+      "highlight": "pita terang memanjang di sisi atas"
+     },
+     "proportions": "balok 1 banding 12; tiang berupa tumpukan lembar data setebal seperempat balok",
+     "details": [
+      "balok teal",
+      "garis putus sisi atas",
+      "kaki tiang",
+      "bayangan kontak"
+     ],
+     "must_not": [
+      "tanda seru",
+      "merah vonis",
+      "pecah atau patah"
+     ],
+     "claims": [
+      "C44"
+     ]
+    },
+    {
+     "id": "blok",
+     "name": "balok potensi pemborosan bergaris putus",
+     "treatment": "simplified",
+     "detail_level": "L2",
+     "anatomy": "balok jingga persegi bersudut bulat bergaris putus, isi tembus pandang, berlabel potensi dan angkanya, berdiri sendiri di samping map kontrak",
+     "scale_ref": "tinggi 200 px, tidak berskala terhadap balok palang",
+     "silhouette": "persegi bergaris putus",
+     "material": {
+      "type": "glass"
+     }
+    },
+    {
+     "id": "slot",
+     "name": "slot rangkaian (satuan yang dihitung)",
+     "treatment": "simplified",
+     "detail_level": "L1",
+     "anatomy": "siluet miring satu rangkaian pendek di tempat parkirnya; keadaan penuh berwarna livery dengan lampu menyala, keadaan belum diterima berupa garis putus teal redup dengan rel kosong terlihat menembusnya",
+     "scale_ref": "semua slot sama besar, selebar 190 px, agar jumlah bisa dihitung mata",
+     "silhouette": "deretan pil bersudut miring; penuh lawan garis putus terbaca dalam skala abu-abu",
+     "material": {
+      "type": "matte",
+      "notes": "beda isi penuh lawan garis putus, bukan hanya warna"
+     },
+     "proportions": "lebar 3 banding tinggi 1",
+     "details": [
+      "isi penuh = sudah diterima",
+      "garis putus = belum",
+      "nomor urut kecil di bawah bila disebut"
+     ],
+     "claims": [
+      "C37"
+     ],
+     "must_not": [
+      "slot dengan ukuran berbeda"
+     ]
+    },
+    {
+     "id": "timbangan",
+     "name": "timbangan putusan yang kosong",
+     "treatment": "metaphor",
+     "detail_level": "L2",
+     "anatomy": "timbangan dua piring kosong pada tiang pendek yang diam dan tidak miring ke sisi mana pun sepanjang scene",
+     "scale_ref": "tinggi 220 px",
+     "silhouette": "huruf T dengan dua piring",
+     "material": {
+      "type": "metal"
+     }
+    }
+   ],
+   "environment": {
+    "setting": "meja kerja lebar kayu hangat dengan jendela besar menghadap halaman depo",
+    "landmark": "lampu meja lengkung teal",
+    "types": [
+     "rak map bertingkat",
+     "jendela berkisi",
+     "lampu meja",
+     "cangkir"
+    ],
+    "life": [
+     "bayangan kereta lewat di jendela",
+     "uap cangkir",
+     "jarum jam dinding bergerak"
+    ],
+    "layers": {
+     "bg": "dinding krem senja",
+     "far": "depo di balik jendela, dua nada",
+     "mid": "rak dan lampu",
+     "subject": "palang, blok, slot, timbangan",
+     "fg": "tepi meja",
+     "atmos": "debu cahaya tipis searah cahaya kunci, tidak menutupi label"
+    },
+    "palette": "T02: krem, senja, malam, teal; merah-kuning hanya kereta; emas hanya uang; jingga hanya temuan",
+    "lighting": "jendela dari kiri atas"
+   },
+   "behavior": [
+    {
+     "subject": "palang",
+     "action": "tiang lembar data berubah menjadi garis putus berongga",
+     "trigger": "kata \"reliable\"",
+     "result": "perkiraan dinilai tidak didukung data andal",
+     "treatment": "simplified",
+     "claims": [
+      "C44"
+     ]
+    },
+    {
+     "subject": "blok",
+     "action": "balok bergaris putus turun berlabel POTENTIAL 193B dan slot menyala",
+     "trigger": "kata \"billion\"",
+     "result": "angka potensi terikat pada 16 rangkaian",
+     "treatment": "simplified",
+     "claims": [
+      "C37",
+      "C44"
+     ]
+    },
+    {
+     "subject": "timbangan",
+     "action": "timbangan tetap datar dan garis balok tetap putus",
+     "trigger": "kata \"proven\"",
+     "result": "bukan kerugian terbukti",
+     "treatment": "metaphor",
+     "claims": [
+      "C37",
+      "C44"
+     ]
+    }
+   ],
+   "composition": {
+    "camera": "depan, sedikit dari atas",
+    "placement": "16:9: palang x 640 y 420 dengan label angka di balok; balok potensi x 1320 y 560; enam belas slot 8x2 y 700-820; timbangan x 1660 pada shot 3. 9:16: palang atas, balok potensi tengah, slot 4x4 bawah.",
+    "focal": "palang perkiraan harga pembeli: paling jenuh dan paling kontras",
+    "negative_space": "bagian atas untuk label"
+   },
+   "animation": {
+    "initial": "palang dengan tiang data utuh",
+    "sequence": [
+     "[reliable] tiang lembar data berubah menjadi garis putus berongga → perkiraan dinilai tidak didukung data andal",
+     "[billion] balok bergaris putus turun berlabel POTENTIAL 193B dan slot menyala → angka potensi terikat pada 16 rangkaian",
+     "[proven] timbangan tetap datar dan garis balok tetap putus → bukan kerugian terbukti"
+    ],
+    "camera_move": "push dari palang ke balok potensi, lalu diam",
+    "secondary": "bayangan kereta lewat di jendela; uap cangkir; jarum jam dinding bergerak",
+    "transition": "hold",
+    "final": "palang bertiang putus, balok potensi putus, timbangan datar"
+   },
+   "simplifications": [
+    "Rp193,8 M diucapkan sekitar Rp193 miliar.",
+    "Balok potensi tidak berskala."
+   ],
+   "assets": [
+    "palang: satu komponen dipakai ulang di semua scene",
+    "blok: satu komponen dipakai ulang di semua scene",
+    "slot: satu komponen dipakai ulang di semua scene",
+    "timbangan: satu komponen dipakai ulang di semua scene",
+    "CATATAN EDITOR: Dilarang menggambar 3.83T dikurangi 3.63T sebagai asal angka 193B; sumber tidak menjelaskan susunannya. Balok potensi selalu bergaris putus."
    ]
   },
   "s08": {
-   "purpose": "Perbandingan berangka yang jujur untuk pekerjaan peremajaan, setelah menyatakan angka perkiraan kereta baru tidak tersedia.",
+   "purpose": "Perbandingan berangka yang jujur untuk pekerjaan peremajaan, terpisah dari kereta baru.",
    "emphasis": [
-    "figure",
     "estimate",
     "bid",
     "acceptable"
@@ -1786,16 +1999,6 @@
    "behavior": [
     {
      "subject": "batang",
-     "action": "bidang angka garis putus berkedip, belum ada batang",
-     "trigger": "kata \"figure\"",
-     "result": "ketiadaan angka terlihat",
-     "treatment": "simplified",
-     "claims": [
-      "C38"
-     ]
-    },
-    {
-     "subject": "batang",
      "action": "batang perkiraan tumbuh dari nol sampai 480 px, label 2.24T",
      "trigger": "kata \"estimate\"",
      "result": "acuan terpasang",
@@ -1828,14 +2031,13 @@
    ],
    "composition": {
     "camera": "depan lurus tanpa perspektif pada batang",
-    "placement": "16:9: shot 1: palang x 960 tanpa skala, bidang angka putus di atasnya. shot 2-3: garis nol y 820, batang perkiraan x 760, batang penawaran x 1020, label angka di atas tiap puncak; kereta lama di hanggar belakang x 1500. 9:16: dua batang di tengah, kereta di atas belakang.",
+    "placement": "16:9: garis nol y 820, batang perkiraan x 760, batang penawaran x 1020, label angka di atas tiap puncak; kereta lama di hanggar belakang x 1500. 9:16: dua batang di tengah, kereta di atas belakang.",
     "focal": "dua batang harga peremajaan: perkiraan dan penawaran: paling jenuh dan paling kontras",
     "negative_space": "bagian atas untuk label"
    },
    "animation": {
-    "initial": "palang tanpa angka di halaman depo",
+    "initial": "garis nol tanpa batang di halaman depo",
     "sequence": [
-     "[figure] bidang angka garis putus berkedip, belum ada batang → ketiadaan angka terlihat",
      "[estimate] batang perkiraan tumbuh dari nol sampai 480 px, label 2.24T → acuan terpasang",
      "[bid] batang penawaran tumbuh dari nol sampai 504 px, label 2.35T → selisih tipis di puncak terlihat",
      "[acceptable] gerbang di belakang batang penawaran terbuka → dinilai sesuai oleh tim pengadaan"
@@ -4370,7 +4572,7 @@
    "assets": [
     "garis-waktu: satu komponen dipakai ulang di semua scene",
     "penumpang: satu komponen dipakai ulang di semua scene",
-    "CATATAN EDITOR: Judul kecil diagram: 'rencana mulai beroperasi, diberitakan 10 Nov'. Cek status 1 Des sebelum kunci; bila sudah beroperasi, narasi dan isian kereta diperbarui."
+    "CATATAN EDITOR: Judul kecil diagram: 'rencana mulai beroperasi, diberitakan 10 Nov'. Keputusan kreator 30 Nov: tetap digambar sebagai rencana (garis putus)."
    ]
   },
   "s23": {
@@ -6401,7 +6603,7 @@
     "final": "23 slot putus, stempel kosong"
    },
    "simplifications": [
-    "Status per berita 10 dan 23 November; cek ulang sebelum kunci."
+    "Status per berita 10 dan 23 November."
    ],
    "assets": [
     "slot: satu komponen dipakai ulang di semua scene",

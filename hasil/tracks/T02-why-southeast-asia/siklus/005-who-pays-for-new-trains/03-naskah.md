@@ -1,12 +1,12 @@
 # Naskah: siklus 005 (T02)
 
-Status: **revisi 1 (2026-11-30), menunggu persetujuan kreator**. Dibuat dari `03-script.json`; arah visual di `03-visual.json`.
+Status: **revisi 2 (2026-11-30), menunggu persetujuan kreator**. Dibuat dari `03-script.json`; arah visual di `03-visual.json`.
 
 - Judul kerja: Indonesia's Auditor Flagged Its New Train Deal. Who Pays?
-- 37 scene, 81 shot, 1351 kata EN, 1136 kata ID. Durasi baru pasti setelah TTS.
+- 38 scene, 83 shot, 1397 kata EN, 1166 kata ID. Durasi baru pasti setelah TTS.
 - Anti-slop teks (dinilai sendiri oleh agent): EN 40/50, ID 38/50. Lulus ambang 35.
-- **Cek ulang 1 Des sebelum dikunci:** status rangkaian ke-8 (s22) dan kontrak 23 rangkaian (s32).
-- **Rp193 miliar tidak dipakai:** sumber kedua yang bisa dibuka belum ada.
+- Keputusan kreator: s22 dan s32 tetap ditulis sebagai rencana.
+- **Rp193 miliar dipakai di s38** (inews dan Monitor Indonesia; C37, C44). LHP asli belum dibuka. Kaitan eksplisit ke 16 rangkaian hanya di inews.
 
 ## Checklist cerita (`gaya-cerita.md`)
 
@@ -24,7 +24,7 @@ Konsep baru (7): trainset, price estimate, bid, state capital, state auditor, wo
 
 ## Gate kesiapan visual
 
-37 scene punya entri versi 2 yang ditulis per scene (posisi 16:9 dan 9:16, urutan gerak terikat kata, larangan gambar, catatan editor), tanpa `needs`. Bentuk KRL, rangka bawah, bengkel, dan pabrik tetap token generik karena belum diriset.
+38 scene punya entri versi 2 yang ditulis per scene (posisi 16:9 dan 9:16, urutan gerak terikat kata, larangan gambar, catatan editor), tanpa `needs`. Bentuk KRL, rangka bawah, bengkel, dan pabrik tetap token generik karena belum diriset.
 
 ## Narasi
 
@@ -76,13 +76,21 @@ EN: According to iNews, which reported the audit, INKA's bid came in above the b
 
 ID: Menurut iNews yang memberitakan hasil audit itu, penawaran INKA melampaui perkiraan harga pembeli, tetap lolos evaluasi, dan kontraknya diteken di atasnya. Kontrak itu mencakup enam belas rangkaian, masing-masing dua belas kereta, senilai hampir Rp3,83 triliun, dan pada Juli tujuh di antaranya sudah beroperasi.
 
-> Catatan editor: Tidak menaruh angka pada palang untuk 16 rangkaian; laporan tidak memberikannya.
+> Catatan editor: Angka perkiraan baru muncul di s38; palang di s07 tanpa angka.
+
+**s38** (C37, C44)
+
+EN: As Monitor Indonesia reported it, the auditor found that the estimate for those new trains, about three point six three trillion rupiah, wasn't supported by reliable data. Monitor Indonesia and iNews both report potential waste of about one hundred and ninety-three billion rupiah, which iNews ties to those sixteen trains. Potential waste is still short of a proven loss.
+
+ID: Menurut Monitor Indonesia, auditor menilai perkiraan harga kereta baru itu, sekitar Rp3,63 triliun, tidak didukung data yang andal. Monitor Indonesia dan iNews sama-sama memberitakan potensi pemborosan sekitar Rp193 miliar, yang oleh iNews dikaitkan dengan enam belas rangkaian tersebut. Berpotensi pemborosan belum berarti kerugian yang terbukti.
+
+> Catatan editor: Dilarang menggambar 3.83T dikurangi 3.63T sebagai asal angka 193B; sumber tidak menjelaskan susunannya. Balok potensi selalu bergaris putus.
 
 **s08** (C37, C38)
 
-EN: For those new trains, the report used here gives no estimate figure. It does give both numbers for a second job, rebuilding older trains: an estimate of about two point two four trillion rupiah, and a bid of about two point three five trillion. It says the procurement team judged that bid acceptable.
+EN: For a second job, rebuilding older trains, iNews gives both numbers: an estimate of about two point two four trillion rupiah, and a bid of about two point three five trillion. It says the procurement team judged that bid acceptable.
 
-ID: Untuk kereta baru itu, laporan yang dipakai di sini tidak mencantumkan angka perkiraan harga. Laporan itu mencantumkan kedua angka untuk pekerjaan lain, yaitu peremajaan kereta lama: perkiraan harga sekitar Rp2,24 triliun dan penawaran sekitar Rp2,35 triliun. Menurut laporan itu, tim pengadaan menyatakan penawaran tersebut sesuai.
+ID: Untuk pekerjaan lain, yaitu peremajaan kereta lama, iNews mencantumkan kedua angkanya: perkiraan harga sekitar Rp2,24 triliun dan penawaran sekitar Rp2,35 triliun. Menurut laporan itu, tim pengadaan menyatakan penawaran tersebut sesuai.
 
 > Catatan editor: Overlay diagram: dua batang dari nol, satuan 'triliun rupiah' kecil di bawah, keterangan 'peremajaan kereta lama' agar tidak dikira 16 rangkaian baru.
 
@@ -188,7 +196,7 @@ EN: The schedule reported on November tenth had one more train starting service 
 
 ID: Jadwal yang diberitakan 10 November: satu rangkaian lagi mulai beroperasi pada Desember, satu pada awal Januari, dan tujuh terakhir antara April dan Juli 2027. Rangkaian kedelapan ditargetkan beroperasi 1 Desember, dengan pengujian akhir dijadwalkan 11 November. Semua itu rencana, dan hanya operasi di rel yang bisa membuktikannya.
 
-> Catatan editor: Judul kecil diagram: 'rencana mulai beroperasi, diberitakan 10 Nov'. Cek status 1 Des sebelum kunci; bila sudah beroperasi, narasi dan isian kereta diperbarui.
+> Catatan editor: Judul kecil diagram: 'rencana mulai beroperasi, diberitakan 10 Nov'. Keputusan kreator 30 Nov: tetap digambar sebagai rencana (garis putus).
 
 ### When trains had problems
 

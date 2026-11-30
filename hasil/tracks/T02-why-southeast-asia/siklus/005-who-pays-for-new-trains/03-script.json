@@ -447,32 +447,78 @@
    ]
   },
   {
-   "id": "s08",
+   "id": "s38",
    "role": "body",
    "narration": {
-    "en": "For those new trains, the report used here gives no estimate figure. It does give both numbers for a second job, rebuilding older trains: an estimate of about two point two four trillion rupiah, and a bid of about two point three five trillion. It says the procurement team judged that bid acceptable.",
-    "id": "Untuk kereta baru itu, laporan yang dipakai di sini tidak mencantumkan angka perkiraan harga. Laporan itu mencantumkan kedua angka untuk pekerjaan lain, yaitu peremajaan kereta lama: perkiraan harga sekitar Rp2,24 triliun dan penawaran sekitar Rp2,35 triliun. Menurut laporan itu, tim pengadaan menyatakan penawaran tersebut sesuai."
+    "en": "As Monitor Indonesia reported it, the auditor found that the estimate for those new trains, about three point six three trillion rupiah, wasn't supported by reliable data. Monitor Indonesia and iNews both report potential waste of about one hundred and ninety-three billion rupiah, which iNews ties to those sixteen trains. Potential waste is still short of a proven loss.",
+    "id": "Menurut Monitor Indonesia, auditor menilai perkiraan harga kereta baru itu, sekitar Rp3,63 triliun, tidak didukung data yang andal. Monitor Indonesia dan iNews sama-sama memberitakan potensi pemborosan sekitar Rp193 miliar, yang oleh iNews dikaitkan dengan enam belas rangkaian tersebut. Berpotensi pemborosan belum berarti kerugian yang terbukti."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "palang perkiraan di samping enam belas rangkaian tanpa skala angka; tempat angkanya berupa bidang kosong bergaris putus",
+     "show": "palang perkiraan di samping enam belas rangkaian dengan angka perkiraan, dua tiang penyangganya berupa tumpukan lembar data yang sebagian berongga",
      "scale": "object",
-     "motion": "bidang kosong berkedip, tidak ada batang yang tumbuh",
+     "motion": "angka muncul di balok, lalu tiang data berubah garis putus di kata reliable",
      "transition": "wipe",
      "labels": [
       {
-       "text": "NO FIGURE",
-       "word": "figure"
+       "text": "ESTIMATE 3.63T",
+       "word": "estimate"
+      },
+      {
+       "text": "WEAK DATA",
+       "word": "reliable"
       }
      ]
     },
     {
      "sentence": 2,
+     "show": "satu balok jingga terpisah bergaris putus di samping kontrak, berlabel potensi, di dekat enam belas slot rangkaian",
+     "scale": "object",
+     "motion": "balok turun di kata billion, garis putusnya berdenyut, enam belas slot menyala",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "POTENTIAL 193B",
+       "word": "billion"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "balok jingga tetap bergaris putus di samping timbangan kosong yang datar",
+     "scale": "object",
+     "motion": "garis putus tidak menjadi isian penuh, timbangan diam",
+     "transition": "hold"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://madiun.inews.id/read/705009/bpk-temukan-potensi-pemborosan-rp193-m-di-pengadaan-16-trainset-kai-ke-inka-inikah-sebab-integrasi",
+     "claim": "Penawaran INKA diloloskan walau melampaui HPS dan kontrak diteken di atas HPS; Rp193 miliar disebut berpotensi pemborosan / berpotensi merugikan KCI",
+     "id": "C37"
+    },
+    {
+     "url": "https://monitorindonesia.com/hukum/read/2026/05/625354/terseret-skandal-pengadaan-krl-rp-6-t-kci-rugikan-negara-rp-1938-m",
+     "claim": "Monitor Indonesia: BPK menyimpulkan HPS 16 rangkaian baru Rp3,63 T (dan pengadaan 11 impor USD181 juta) tidak didukung data andal, serta potensi pemborosan Rp193,8 M",
+     "id": "C44"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "role": "body",
+   "narration": {
+    "en": "For a second job, rebuilding older trains, iNews gives both numbers: an estimate of about two point two four trillion rupiah, and a bid of about two point three five trillion. It says the procurement team judged that bid acceptable.",
+    "id": "Untuk pekerjaan lain, yaitu peremajaan kereta lama, iNews mencantumkan kedua angkanya: perkiraan harga sekitar Rp2,24 triliun dan penawaran sekitar Rp2,35 triliun. Menurut laporan itu, tim pengadaan menyatakan penawaran tersebut sesuai."
+   },
+   "shots": [
+    {
+     "sentence": 1,
      "show": "dua batang berdampingan di depan kereta lama yang dikerjakan di bengkel, keduanya mulai dari alas nol; batang perkiraan berhenti di palang teal, batang penawaran sedikit lebih tinggi",
      "scale": "object",
      "motion": "batang perkiraan tumbuh lebih dulu di kata estimate, batang penawaran menyusul di kata bid dan melewati palang",
-     "transition": "cut",
+     "transition": "wipe",
      "labels": [
       {
        "text": "ESTIMATE 2.24T",
@@ -489,7 +535,7 @@
      }
     },
     {
-     "sentence": 3,
+     "sentence": 2,
      "show": "batang penawaran meluncur melewati gerbang evaluasi yang terbuka",
      "scale": "object",
      "motion": "gerbang terangkat, batang lewat",
@@ -2201,6 +2247,16 @@
    "scene": "s07",
    "url": "https://www.kai.id/publikasi/siaran-pers/investasi-sarana-kai-group-bersama-inka-capai-lebih-dari-rp146-triliun",
    "claim": "27 Juli: 7 rangkaian beroperasi, 9 masih produksi, uji, sertifikasi, persiapan"
+  },
+  {
+   "scene": "s38",
+   "url": "https://madiun.inews.id/read/705009/bpk-temukan-potensi-pemborosan-rp193-m-di-pengadaan-16-trainset-kai-ke-inka-inikah-sebab-integrasi",
+   "claim": "Penawaran INKA diloloskan walau melampaui HPS dan kontrak diteken di atas HPS; Rp193 miliar disebut berpotensi pemborosan / berpotensi merugikan KCI"
+  },
+  {
+   "scene": "s38",
+   "url": "https://monitorindonesia.com/hukum/read/2026/05/625354/terseret-skandal-pengadaan-krl-rp-6-t-kci-rugikan-negara-rp-1938-m",
+   "claim": "Monitor Indonesia: BPK menyimpulkan HPS 16 rangkaian baru Rp3,63 T (dan pengadaan 11 impor USD181 juta) tidak didukung data andal, serta potensi pemborosan Rp193,8 M"
   },
   {
    "scene": "s08",
