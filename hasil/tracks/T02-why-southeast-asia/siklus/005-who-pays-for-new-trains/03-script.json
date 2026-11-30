@@ -51,8 +51,8 @@
    "id": "s01",
    "role": "hook",
    "narration": {
-    "en": "You're waiting on a Jakarta platform for a new train that public money helped buy. The state auditor says the way new trains were bought did not follow procurement guidelines.",
-    "id": "Kamu menunggu di peron Jakarta, menanti kereta baru yang ikut dibeli dengan uang negara. Auditor negara menyatakan pengadaan kereta baru itu tidak sesuai pedoman pengadaan barang dan jasa."
+    "en": "You're waiting on a Jakarta platform for a new train that public money helped buy. The state auditor has questioned how new trains were bought, and by late September, nine of sixteen ordered from the Indonesian maker INKA still hadn't arrived.",
+    "id": "Kamu menunggu di peron Jakarta, menanti kereta baru yang ikut dibeli dengan uang negara. Auditor negara mempersoalkan cara kereta baru dibeli, dan per akhir September, sembilan dari enam belas rangkaian yang dipesan dari INKA, pabrik kereta Indonesia, belum juga diterima."
    },
    "shots": [
     {
@@ -74,16 +74,24 @@
     },
     {
      "sentence": 2,
-     "show": "kereta berhenti, sebuah map laporan audit tebal dengan pita penanda jingga turun di depan badan kereta, jalur pembelian di bawahnya menyimpang dari garis pedoman yang lurus",
-     "scale": "object",
-     "motion": "map terbuka, pita penanda menempel, garis jalur pembelian membelok keluar dari rel pedoman",
-     "transition": "cut",
+     "show": "kereta yang ditunggu tidak jadi merapat; di atas rel muncul map audit berbendera jingga, lalu deretan enam belas siluet rangkaian dengan sembilan di antaranya kosong bergaris putus",
+     "scale": "place",
+     "motion": "map turun di kata auditor, sembilan siluet padam satu per satu di kata nine, lampu kereta di kejauhan meredup",
+     "transition": "push",
      "labels": [
       {
-       "text": "AUDIT FINDING",
+       "text": "AUDIT QUESTION",
        "word": "auditor"
+      },
+      {
+       "text": "9 OF 16",
+       "word": "nine"
       }
      ],
+     "count": {
+      "value": 9,
+      "as": "items"
+     },
      "faces": {
       "enggang": "shock"
      },
@@ -105,6 +113,11 @@
      "url": "https://madiun.inews.id/read/705009/bpk-temukan-potensi-pemborosan-rp193-m-di-pengadaan-16-trainset-kai-ke-inka-inikah-sebab-integrasi",
      "claim": "LHP BPK (kepatuhan PT KAI 2024, 24 Sep 2025): perencanaan dan pengadaan KRL baru tidak sesuai pedoman pengadaan",
      "id": "C36"
+    },
+    {
+     "url": "https://nasional.kompas.com/read/2026/09/23/19251311/kai-ungkap-9-dari-16-krl-yang-dipesan-dari-inka-molor-setahun",
+     "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)",
+     "id": "C34"
     }
    ]
   },
@@ -112,60 +125,62 @@
    "id": "s02",
    "role": "body",
    "narration": {
-    "en": "In July, sixteen new trains were on order from the Indonesian maker INKA, and seven were running. Each of those trains is a trainset, twelve cars that travel as one unit.",
-    "id": "Pada Juli, enam belas rangkaian kereta baru dipesan dari INKA, pabrik kereta Indonesia, dan tujuh sudah beroperasi. Satu rangkaian berarti dua belas kereta yang berjalan sebagai satu kesatuan."
+    "en": "In September, some that were already running were pulled for repairs. So what happens when public money is already committed, but the trains aren't arriving or performing as expected?",
+    "id": "Pada September, sebagian yang sudah beroperasi juga ditarik untuk diperbaiki. Lalu apa yang terjadi ketika uang negara sudah disalurkan, tetapi keretanya belum datang atau belum bekerja seperti yang diharapkan?"
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "enam belas siluet rangkaian berjajar di depo, tujuh menyala berwarna penuh dan berjalan keluar, sembilan masih berupa garis redup",
+     "show": "rangkaian yang sedang melaju dibelokkan masuk pintu bengkel, peron di belakangnya tetap penuh",
      "scale": "place",
-     "motion": "rangkaian dihitung satu per satu, tujuh menyala lalu bergerak ke rel",
-     "transition": "cut",
+     "motion": "kereta berbelok ke bengkel, pintu bengkel menutup, antrean penumpang memanjang",
+     "transition": "wipe",
      "labels": [
       {
-       "text": "16 ORDERED",
-       "word": "sixteen"
-      },
-      {
-       "text": "7 RUNNING",
-       "word": "seven"
+       "text": "PULLED",
+       "word": "pulled"
       }
      ],
-     "count": {
-      "value": 16,
-      "as": "items"
+     "faces": {
+      "enggang": "tired"
      },
-     "mood": "day"
+     "mood": "faded"
     },
     {
      "sentence": 2,
-     "show": "satu rangkaian ditarik ke depan, dua belas kereta tersambung dihitung dari ujung ke ujung",
+     "show": "tiga benda dari pembuka berjajar di satu rel: koin negara yang sudah masuk celah, slot kereta kosong, dan pintu bengkel tertutup; jalur menuju meja pembelian terbuka di belakangnya",
      "scale": "object",
-     "motion": "kereta menyala bergantian dari satu sampai dua belas lalu seluruh rangkaian bergerak serempak",
+     "motion": "koin jatuh ke celah di kata committed, slot kosong berkedip di kata arriving, kamera menyusuri rel mundur ke meja pembelian",
      "transition": "push",
      "labels": [
       {
-       "text": "12 CARS",
-       "word": "twelve"
+       "text": "COMMITTED",
+       "word": "committed"
       }
      ],
-     "count": {
-      "value": 12,
-      "as": "items"
-     }
+     "mood": "dusk"
     }
    ],
    "sources": [
     {
-     "url": "https://www.kai.id/publikasi/siaran-pers/investasi-sarana-kai-group-bersama-inka-capai-lebih-dari-rp146-triliun",
-     "claim": "Kontrak KRL baru INKA: 16 rangkaian (192 kereta), hampir Rp3,83 triliun",
-     "id": "C01"
+     "url": "https://www.kai.id/publikasi/siaran-pers/6-trainset-krl-ie305-kembali-beroperasi-kai-dan-inka-tuntaskan-perawatan-satu-trainset-terakhir",
+     "claim": "5 Okt: dari 7 rangkaian dalam perawatan, 6 sudah kembali",
+     "id": "C05"
     },
     {
-     "url": "https://www.kai.id/publikasi/siaran-pers/investasi-sarana-kai-group-bersama-inka-capai-lebih-dari-rp146-triliun",
-     "claim": "27 Juli: 7 rangkaian beroperasi, 9 masih produksi, uji, sertifikasi, persiapan",
-     "id": "C04"
+     "url": "https://www.cnbcindonesia.com/news/20261028104207-4-780119/disemprot-kemenhub-soal-krl-cli-225-sering-gangguan-inka-buka-suara",
+     "claim": "September: 7 rangkaian ditarik setelah masalah komponen rangka bawah pada satu rangkaian",
+     "id": "C24"
+    },
+    {
+     "url": "https://www.antaranews.com/berita/5598856/kai-percepat-regenerasi-armada-krl-jabodetabek-lewat-pmn",
+     "claim": "PMN 2024 Rp2 T terserap; PMN 2025 Rp1,8 T diteruskan ke KCI 20 Mei 2026, Rp744,46 miliar dibayarkan ke INKA, sisa mengikuti progres 9 rangkaian; PMN 2026 Rp1,5 T proyeksi",
+     "id": "C28"
+    },
+    {
+     "url": "https://nasional.kompas.com/read/2026/09/23/19251311/kai-ungkap-9-dari-16-krl-yang-dipesan-dari-inka-molor-setahun",
+     "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)",
+     "id": "C34"
     }
    ]
   },
@@ -173,8 +188,8 @@
    "id": "s03",
    "role": "body",
    "narration": {
-    "en": "A finding like this is a flag raised on a process. It is neither a court ruling nor a final figure for money lost, so the useful question is what exactly got flagged.",
-    "id": "Temuan seperti ini adalah tanda yang diangkat atas sebuah proses. Ia bukan putusan pengadilan dan bukan angka akhir uang yang hilang, jadi pertanyaan yang berguna: apa persisnya yang dipersoalkan?"
+    "en": "The story starts with an audit finding, which is a flag raised on a process. It is neither a court ruling nor a final figure for money lost, so the useful question is what exactly got flagged.",
+    "id": "Ceritanya berawal dari temuan audit, yaitu tanda yang diangkat atas sebuah proses. Ia bukan putusan pengadilan dan bukan angka akhir uang yang hilang, jadi pertanyaan yang berguna: apa persisnya yang dipersoalkan?"
    },
    "shots": [
     {
@@ -308,8 +323,8 @@
    "id": "s06",
    "role": "rehook",
    "narration": {
-    "en": "A buyer here also draws that line first, as its own estimate of a fair price. The operator is KAI Commuter, which runs Jakarta's commuter trains.",
-    "id": "Pembeli di sini juga menarik garis itu lebih dulu, berupa perkiraan harga wajar menurut hitungannya sendiri. Pembelinya KAI Commuter, operator KRL Jabodetabek."
+    "en": "A buyer here draws that line first: its own estimate of a fair price. The supplier then names its price, called the bid. The buyer is KAI Commuter, which runs Jakarta's commuter trains.",
+    "id": "Pembeli di sini menarik garis itu lebih dulu: perkiraan harga wajar menurut hitungannya sendiri. Pemasok lalu mengajukan harganya, yang disebut penawaran. Pembelinya KAI Commuter, operator KRL Jabodetabek."
    },
    "shots": [
     {
@@ -327,6 +342,19 @@
     },
     {
      "sentence": 2,
+     "show": "dari arah pabrik, sebuah batang penawaran berdiri di samping palang perkiraan sehingga keduanya bisa dibandingkan tingginya",
+     "scale": "object",
+     "motion": "batang tumbuh dari alas yang sama dengan palang",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "BID",
+       "word": "bid"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
      "show": "peta rel Jabodetabek sederhana tanpa nama stasiun, depo operator tersorot, kereta berjalan di jalur",
      "scale": "map",
      "motion": "garis rel menyala dari depo ke luar, kereta kecil bergerak",
@@ -356,8 +384,8 @@
    "id": "s07",
    "role": "body",
    "narration": {
-    "en": "According to iNews, which reported the audit, INKA's bid came in above the buyer's own price estimate, passed evaluation anyway, and the contract was signed above it too. The contract covered sixteen trains for almost three point eight three trillion rupiah.",
-    "id": "Menurut iNews yang memberitakan hasil audit itu, penawaran INKA melampaui perkiraan harga pembeli, tetap lolos evaluasi, dan kontraknya diteken di atasnya. Kontraknya mencakup enam belas rangkaian dengan nilai hampir Rp3,83 triliun."
+    "en": "According to iNews, which reported the audit, INKA's bid came in above the buyer's own price estimate, passed evaluation anyway, and the contract was signed above it too. That contract covered sixteen trainsets, each a unit of twelve cars, for almost three point eight three trillion rupiah, and in July seven of them were running.",
+    "id": "Menurut iNews yang memberitakan hasil audit itu, penawaran INKA melampaui perkiraan harga pembeli, tetap lolos evaluasi, dan kontraknya diteken di atasnya. Kontrak itu mencakup enam belas rangkaian, masing-masing dua belas kereta, senilai hampir Rp3,83 triliun, dan pada Juli tujuh di antaranya sudah beroperasi."
    },
    "shots": [
     {
@@ -380,11 +408,15 @@
     },
     {
      "sentence": 2,
-     "show": "kontrak terbuka menjadi enam belas rangkaian kecil di samping tumpukan koin besar",
+     "show": "kontrak terbuka menjadi enam belas rangkaian; satu rangkaian membesar dan dua belas keretanya terhitung, lalu tujuh rangkaian menyala penuh",
      "scale": "object",
-     "motion": "rangkaian muncul satu per satu, tumpukan koin naik sampai angka",
+     "motion": "rangkaian muncul satu per satu, dua belas ruas menyala, tujuh berubah berwarna dan bergerak",
      "transition": "push",
      "labels": [
+      {
+       "text": "12 CARS",
+       "word": "twelve"
+      },
       {
        "text": "RP3.83 TRILLION",
        "word": "trillion"
@@ -406,6 +438,11 @@
      "url": "https://www.kai.id/publikasi/siaran-pers/investasi-sarana-kai-group-bersama-inka-capai-lebih-dari-rp146-triliun",
      "claim": "Kontrak KRL baru INKA: 16 rangkaian (192 kereta), hampir Rp3,83 triliun",
      "id": "C01"
+    },
+    {
+     "url": "https://www.kai.id/publikasi/siaran-pers/investasi-sarana-kai-group-bersama-inka-capai-lebih-dari-rp146-triliun",
+     "claim": "27 Juli: 7 rangkaian beroperasi, 9 masih produksi, uji, sertifikasi, persiapan",
+     "id": "C04"
     }
    ]
   },
@@ -413,24 +450,37 @@
    "id": "s08",
    "role": "body",
    "narration": {
-    "en": "The same report describes a second job, rebuilding older trains, where the bid was about two point three five trillion rupiah against an estimate of about two point two four. It says that bid passed as well.",
-    "id": "Laporan yang sama juga menyebut pekerjaan kedua, peremajaan kereta lama: penawarannya sekitar Rp2,35 triliun, sedangkan perkiraan harganya sekitar Rp2,24 triliun. Menurut laporan itu, penawaran tersebut juga diloloskan."
+    "en": "For those new trains, the report used here gives no estimate figure. It does give both numbers for a second job, rebuilding older trains: an estimate of about two point two four trillion rupiah, and a bid of about two point three five trillion. It says the procurement team judged that bid acceptable.",
+    "id": "Untuk kereta baru itu, laporan yang dipakai di sini tidak mencantumkan angka perkiraan harga. Laporan itu mencantumkan kedua angka untuk pekerjaan lain, yaitu peremajaan kereta lama: perkiraan harga sekitar Rp2,24 triliun dan penawaran sekitar Rp2,35 triliun. Menurut laporan itu, tim pengadaan menyatakan penawaran tersebut sesuai."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "dua batang berdampingan di depan kereta lama yang dikerjakan di bengkel: batang perkiraan berhenti di palang, batang penawaran sedikit lebih tinggi melewatinya",
+     "show": "palang perkiraan di samping enam belas rangkaian tanpa skala angka; tempat angkanya berupa bidang kosong bergaris putus",
      "scale": "object",
-     "motion": "batang tumbuh, selisih tipis di atas palang menyala, kereta lama berganti cat di belakang",
+     "motion": "bidang kosong berkedip, tidak ada batang yang tumbuh",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "NO FIGURE",
+       "word": "figure"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "dua batang berdampingan di depan kereta lama yang dikerjakan di bengkel, keduanya mulai dari alas nol; batang perkiraan berhenti di palang teal, batang penawaran sedikit lebih tinggi",
+     "scale": "object",
+     "motion": "batang perkiraan tumbuh lebih dulu di kata estimate, batang penawaran menyusul di kata bid dan melewati palang",
      "transition": "cut",
      "labels": [
       {
-       "text": "BID: 2.35T",
-       "word": "bid"
+       "text": "ESTIMATE 2.24T",
+       "word": "estimate"
       },
       {
-       "text": "ESTIMATE: 2.24T",
-       "word": "estimate"
+       "text": "BID 2.35T",
+       "word": "bid"
       }
      ],
      "count": {
@@ -439,7 +489,7 @@
      }
     },
     {
-     "sentence": 2,
+     "sentence": 3,
      "show": "batang penawaran meluncur melewati gerbang evaluasi yang terbuka",
      "scale": "object",
      "motion": "gerbang terangkat, batang lewat",
@@ -451,6 +501,11 @@
      "url": "https://madiun.inews.id/read/705009/bpk-temukan-potensi-pemborosan-rp193-m-di-pengadaan-16-trainset-kai-ke-inka-inikah-sebab-integrasi",
      "claim": "Penawaran INKA diloloskan walau melampaui HPS dan kontrak diteken di atas HPS; Rp193 miliar disebut berpotensi pemborosan / berpotensi merugikan KCI",
      "id": "C37"
+    },
+    {
+     "url": null,
+     "claim": "Retrofit: penawaran Rp2,347 triliun di atas HPS Rp2,235 triliun (selisih Rp111,85 miliar)",
+     "id": "C38"
     }
    ]
   },
@@ -458,16 +513,22 @@
    "id": "s09",
    "role": "body",
    "narration": {
-    "en": "That gap is a difference between two numbers on paper. On its own, it is not a proven loss.",
-    "id": "Selisih itu adalah jarak antara dua angka di atas kertas. Dengan sendirinya, itu belum kerugian yang terbukti."
+    "en": "The gap is about one hundred and ten billion rupiah. It is a difference between a bid and an estimate, and on its own it is neither a proven loss nor proof of overpricing.",
+    "id": "Selisihnya sekitar Rp110 miliar. Itu jarak antara penawaran dan perkiraan, dan dengan sendirinya bukan kerugian yang terbukti maupun bukti kemahalan."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "dua batang penawaran dan perkiraan dari dekat, jarak tipis di antaranya dijepit dua penanda",
+     "show": "bagian batang penawaran di atas palang dipisahkan sebagai satu irisan tipis dan dijepit dua penanda",
      "scale": "object",
-     "motion": "penanda merapat menjepit selisih",
-     "transition": "push"
+     "motion": "irisan terangkat sedikit, penanda merapat",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "GAP ≈110B",
+       "word": "billion"
+      }
+     ]
     },
     {
      "sentence": 2,
@@ -477,14 +538,20 @@
      "transition": "hold"
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "url": null,
+     "claim": "Retrofit: penawaran Rp2,347 triliun di atas HPS Rp2,235 triliun (selisih Rp111,85 miliar)",
+     "id": "C38"
+    }
+   ]
   },
   {
    "id": "s10",
    "role": "rehook",
    "narration": {
-    "en": "So whose money is waiting on the other side of that line? The wider train program was put at about nine point one eight trillion rupiah, as KAI's chief told parliament in June.",
-    "id": "Lalu uang siapa yang menunggu di balik garis itu? Program kereta yang lebih luas disebut bernilai sekitar Rp9,18 triliun, seperti disampaikan Dirut KAI di DPR pada Juni."
+    "en": "So whose money is waiting on the other side of that line? That money passes through several institutions before it becomes a train you can board. The wider train program was put at about nine point one eight trillion rupiah, as KAI's chief told parliament in June.",
+    "id": "Lalu uang siapa yang menunggu di balik garis itu? Uang itu melewati beberapa lembaga sebelum menjadi kereta yang bisa kamu naiki. Program kereta yang lebih luas disebut bernilai sekitar Rp9,18 triliun, seperti disampaikan Dirut KAI di DPR pada Juni."
    },
    "shots": [
     {
@@ -497,6 +564,13 @@
     },
     {
      "sentence": 2,
+     "show": "seluruh jalur uang terlihat dari tiga sumber sampai peron, perhentiannya menyala satu per satu",
+     "scale": "map",
+     "motion": "satu garis cahaya berjalan dari sumber ke peron, berhenti sebentar di tiap lembaga",
+     "transition": "hold"
+    },
+    {
+     "sentence": 3,
      "show": "tiga aliran menyatu menjadi satu kolam besar di depan gedung parlemen yang digambar sebagai atap saja",
      "scale": "map",
      "motion": "tiga aliran mengisi kolam sampai penuh",
@@ -521,8 +595,8 @@
    "id": "s11",
    "role": "body",
    "narration": {
-    "en": "About fifty-eight percent of it was state capital, money the government puts into its own company. Another three point six nine trillion was bank loans, and about one hundred ninety billion came from the operator's own cash.",
-    "id": "Sekitar 58 persen berupa penyertaan modal negara, yaitu uang yang ditanam pemerintah ke perusahaan miliknya sendiri. Sekitar Rp3,69 triliun berupa pinjaman bank, dan sekitar Rp190 miliar dari kas operator sendiri."
+    "en": "The biggest share, about fifty-eight percent, was state capital, money the government puts into its own company. Another three point six nine trillion was bank loans, and about one hundred ninety billion came from the operator's own cash.",
+    "id": "Porsi terbesar, sekitar 58 persen, berupa penyertaan modal negara, yaitu uang yang ditanam pemerintah ke perusahaan miliknya sendiri. Sekitar Rp3,69 triliun berupa pinjaman bank, dan sekitar Rp190 miliar dari kas operator sendiri."
    },
    "shots": [
     {
@@ -576,8 +650,8 @@
    "id": "s12",
    "role": "body",
    "narration": {
-    "en": "Money like this moves in steps. State capital from twenty twenty-five, one point eight trillion rupiah, reached KAI Commuter in May, and about seven hundred forty-four billion had been paid to INKA. The rest follows progress on nine trains still being delivered, like paying for the walls as they rise.",
-    "id": "Uang seperti ini bergerak bertahap. Modal negara tahun 2025 sebesar Rp1,8 triliun sampai ke KAI Commuter pada Mei, dan sekitar Rp744 miliar sudah dibayarkan ke INKA. Sisanya mengikuti kemajuan sembilan rangkaian yang masih dikirim, seperti membayar tembok seiring ia berdiri."
+    "en": "Then the money moves in steps. State capital from twenty twenty-five, one point eight trillion rupiah, reached KAI Commuter in May, and from there about seven hundred forty-four billion had been paid to INKA. The rest follows progress on nine trains still being delivered, so the next payments wait for the work.",
+    "id": "Lalu uang itu bergerak bertahap. Modal negara tahun 2025 sebesar Rp1,8 triliun sampai ke KAI Commuter pada Mei, dan dari sana sekitar Rp744 miliar sudah dibayarkan ke INKA. Sisanya mengikuti kemajuan sembilan rangkaian yang masih dikirim, jadi pembayaran berikutnya menunggu pekerjaannya."
    },
    "shots": [
     {
@@ -606,9 +680,9 @@
     },
     {
      "sentence": 3,
-     "show": "sembilan rangkaian setengah jadi di lantai pabrik, tiap kali satu kereta tersambung satu koin turun, rumah dari analogi tampak kecil di sudut",
+     "show": "sembilan rangkaian setengah jadi di lantai pabrik, tiap kali satu kereta tersambung satu koin turun dari antrean pembayaran",
      "scale": "place",
-     "motion": "kereta tersambung bertahap, koin turun mengikuti tiap sambungan",
+     "motion": "kereta tersambung bertahap, koin turun hanya setelah sambungan selesai",
      "transition": "wipe",
      "labels": [
       {
@@ -634,8 +708,8 @@
    "id": "s13",
    "role": "rehook",
    "narration": {
-    "en": "Follow one coin along the route. It can leave the state or a bank, reach the operator, move on to the factory, and become parts for a train that later pulls into your station. Each stop is a fair place to ask how much, and when.",
-    "id": "Ikuti satu keping uang di sepanjang jalurnya. Uang itu berangkat dari negara atau bank, sampai ke operator, lanjut ke pabrik, menjadi komponen, lalu menjadi kereta yang kelak masuk stasiunmu. Di tiap perhentian, wajar bertanya: berapa, dan kapan."
+    "en": "Follow one coin along the route. It leaves the state or a bank, reaches the operator, moves on to the factory, becomes parts, and finally becomes a train pulling into your station. Each handover is a fair place to ask how much, and when.",
+    "id": "Ikuti satu keping uang di sepanjang jalurnya. Ia berangkat dari negara atau bank, sampai ke operator, lanjut ke pabrik, menjadi komponen, dan akhirnya menjadi kereta yang masuk ke stasiunmu. Di setiap perpindahan tangan, wajar bertanya: berapa, dan kapan."
    },
    "shots": [
     {
@@ -851,7 +925,7 @@
    "shots": [
     {
      "sentence": 1,
-     "show": "kalender dua belas bulan di atas lantai pabrik, delapan cetakan rangkaian menunggu terisi",
+     "show": "papan kapasitas: kalender dua belas bulan di atas lantai pabrik dengan delapan cetakan rangkaian berderet, baris ini diberi tempat tetap di bagian atas bingkai",
      "scale": "place",
      "motion": "delapan cetakan menyala satu per satu mengikuti kalender",
      "transition": "cut",
@@ -869,7 +943,7 @@
     },
     {
      "sentence": 2,
-     "show": "dari delapan cetakan, dua terisi penuh, satu setengah terisi, lima tetap kosong",
+     "show": "baris kedua di bawah baris delapan cetakan: dua terisi penuh, yang ketiga setengah, sisanya kosong, sehingga proyeksi dan realisasi terbaca atas-bawah",
      "scale": "place",
      "motion": "dua terisi, yang ketiga berhenti di tengah, lima sisanya meredup",
      "transition": "hold",
@@ -946,32 +1020,32 @@
    "id": "s20",
    "role": "body",
    "narration": {
-    "en": "Ordered, delivered, and running are three different steps. On November twenty-third, INKA said trains nine through sixteen had not yet been delivered, and that the operator wants them in commercial service by July twenty twenty-seven.",
-    "id": "Dipesan, dikirim, dan beroperasi adalah tiga tahap berbeda. Pada 23 November, INKA menyatakan rangkaian ke-9 sampai ke-16 belum dikirim, dan operator ingin semuanya beroperasi komersial pada Juli 2027."
+    "en": "A train passes several milestones: contract signed, built, delivered to the operator, tested, and only then carrying riders. On November twenty-third, INKA said trains nine through sixteen had not yet been delivered, and that the operator wants them in commercial service by July twenty twenty-seven.",
+    "id": "Sebuah kereta melewati beberapa tahap: kontrak diteken, dibuat, dikirim ke operator, diuji, baru kemudian mengangkut penumpang. Pada 23 November, INKA menyatakan rangkaian ke-9 sampai ke-16 belum dikirim, dan operator ingin semuanya beroperasi komersial pada Juli 2027."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "tiga anak tangga di depo: kereta berupa garis di tangga pertama, kereta utuh di truk angkut di tangga kedua, kereta berisi penumpang di tangga ketiga",
-     "scale": "object",
-     "motion": "satu kereta naik dari tangga ke tangga dan makin utuh",
+     "show": "lima pos berurutan di satu rel dari kiri ke kanan: meja kontrak, lantai pabrik, truk angkut, jalur uji, peron berpenumpang; satu kereta berubah wujud di tiap pos",
+     "scale": "map",
+     "motion": "kereta bergerak dari pos ke pos tepat di tiap kata: stempel, rangka tersambung, naik truk, lampu uji, pintu terbuka",
      "transition": "cut",
      "labels": [
       {
-       "text": "ORDERED",
-       "word": "Ordered"
+       "text": "SIGNED",
+       "word": "signed"
       },
       {
        "text": "DELIVERED",
        "word": "delivered"
       },
       {
-       "text": "RUNNING",
-       "word": "running"
+       "text": "TESTED",
+       "word": "tested"
       }
      ],
      "count": {
-      "value": 3,
+      "value": 5,
       "as": "timeline"
      }
     },
@@ -1007,6 +1081,11 @@
      "url": "https://www.inka.co.id/artikel/inka-matangkan-strategi-delivery-di-2027",
      "claim": "Target seluruh 16 beroperasi komersial Juli 2027",
      "id": "C08"
+    },
+    {
+     "url": "https://www.kai.id/publikasi/siaran-pers/dirut-kai-cek-langsung-krl-inka-rangkaian-kedelapan-targetkan-layani-jabodetabek-mulai-1-desember-2026",
+     "claim": "Rangkaian ke-8: uji akhir dijadwalkan 11 Nov, target beroperasi 1 Des",
+     "id": "C06"
     }
    ]
   },
@@ -1051,15 +1130,15 @@
    "id": "s22",
    "role": "body",
    "narration": {
-    "en": "The schedule reported on November tenth had one more train due in December, one in early January, and the last seven between April and July of twenty twenty-seven. The eighth train had been set to enter service on December first.",
-    "id": "Jadwal yang diberitakan 10 November: satu rangkaian pada Desember, satu pada awal Januari, dan tujuh terakhir antara April dan Juli 2027. Rangkaian kedelapan semula ditargetkan melayani penumpang mulai 1 Desember."
+    "en": "The schedule reported on November tenth had one more train starting service in December, one in early January, and the last seven between April and July of twenty twenty-seven. The eighth train had a target of December first, with a final test scheduled for November eleventh. These are plans, and only service on the rails can confirm them.",
+    "id": "Jadwal yang diberitakan 10 November: satu rangkaian lagi mulai beroperasi pada Desember, satu pada awal Januari, dan tujuh terakhir antara April dan Juli 2027. Rangkaian kedelapan ditargetkan beroperasi 1 Desember, dengan pengujian akhir dijadwalkan 11 November. Semua itu rencana, dan hanya operasi di rel yang bisa membuktikannya."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "garis waktu dari Desember 2026 sampai Juli 2027, satu kereta di Desember, satu di Januari, tujuh berkumpul di rentang April sampai Juli",
+     "show": "garis waktu Desember 2026 sampai Juli 2027 khusus tahap mulai beroperasi: satu kereta di Desember, satu di Januari, tujuh di rentang April sampai Juli, semuanya bergaris putus sebagai rencana",
      "scale": "map",
-     "motion": "penanda menyala bergantian dan kereta mendarat di tiap penanda",
+     "motion": "penanda menyala bergantian dan kereta bergaris putus mendarat di tiap penanda",
      "transition": "cut",
      "labels": [
       {
@@ -1078,16 +1157,23 @@
     },
     {
      "sentence": 2,
-     "show": "satu rangkaian keluar dari depo menuju peron, penanda tanggal 1 Desember di tiang peron",
+     "show": "pembesaran penanda Desember: jalur uji dengan tanggal sebelas, lalu pintu depo menuju peron dengan tanggal satu bergaris putus",
      "scale": "place",
-     "motion": "kereta merayap keluar depo, penanda tanggal menyala",
+     "motion": "lampu jalur uji menyala di tanggal sebelas, penanda satu Desember berdenyut tanpa kereta tiba",
      "transition": "push",
      "labels": [
       {
-       "text": "DEC 1 TARGET",
-       "word": "December"
+       "text": "TARGET DEC 1",
+       "word": "target"
       }
      ]
+    },
+    {
+     "sentence": 3,
+     "show": "garis waktu rencana bergaris putus di atas, rel kosong yang sebenarnya di bawahnya menunggu",
+     "scale": "map",
+     "motion": "garis putus tetap, satu titik cahaya berjalan di rel kosong",
+     "transition": "hold"
     }
    ],
    "sources": [
@@ -1154,8 +1240,8 @@
    "id": "s24",
    "role": "body",
    "narration": {
-    "en": "The report used here gives no cause for the derailments. That month, CNBC Indonesia reported, seven trains were pulled after a problem with an underframe part on one of them.",
-    "id": "Laporan yang dipakai di sini tidak menyebut penyebab anjlokan itu. Pada bulan itu, menurut CNBC Indonesia, tujuh rangkaian ditarik setelah ada masalah komponen rangka bawah pada salah satunya."
+    "en": "The report used here gives no cause for the derailments. In a separate account of that month, CNBC Indonesia reported that a problem with an underframe part on one train led to seven being pulled.",
+    "id": "Laporan yang dipakai di sini tidak menyebut penyebab anjlokan itu. Dalam kabar terpisah di bulan yang sama, CNBC Indonesia memberitakan masalah komponen rangka bawah pada satu rangkaian membuat tujuh rangkaian ditarik."
    },
    "shots": [
     {
@@ -1200,8 +1286,8 @@
    "id": "s25",
    "role": "body",
    "narration": {
-    "en": "A recalled train goes back to the workshop to be fixed. While it sits there, it carries nobody.",
-    "id": "Kereta yang ditarik kembali masuk bengkel untuk diperbaiki. Selama di sana, ia tidak mengangkut siapa pun."
+    "en": "A recalled train goes to the workshop, and while it sits there, it carries nobody. KAI said the maintenance moved in stages, with checks on systems and components, then testing before a train could return.",
+    "id": "Kereta yang ditarik masuk bengkel, dan selama di sana ia tidak mengangkut siapa pun. KAI menyebut perawatan dilakukan bertahap: pemeriksaan sistem dan komponen, lalu pengujian sebelum rangkaian boleh kembali beroperasi."
    },
    "shots": [
     {
@@ -1213,14 +1299,32 @@
     },
     {
      "sentence": 2,
-     "show": "kursi dan pegangan kosong di dalam kereta yang diam di bengkel",
+     "show": "tiga pos bengkel berurutan: pemeriksaan sistem dengan lampu periksa, pembongkaran komponen di dongkrak, jalur uji pendek menuju pintu keluar",
      "scale": "inside",
-     "motion": "pegangan berayun pelan lalu diam",
+     "motion": "satu rangkaian maju dari pos ke pos, tiap pos menyala saat dilewati",
      "transition": "push",
-     "mood": "faded"
+     "labels": [
+      {
+       "text": "CHECKS",
+       "word": "checks"
+      },
+      {
+       "text": "TESTING",
+       "word": "testing"
+      }
+     ],
+     "count": {
+      "value": 3,
+      "as": "timeline"
+     }
     }
    ],
    "sources": [
+    {
+     "url": "https://www.kai.id/publikasi/siaran-pers/6-trainset-krl-ie305-kembali-beroperasi-kai-dan-inka-tuntaskan-perawatan-satu-trainset-terakhir",
+     "claim": "5 Okt: dari 7 rangkaian dalam perawatan, 6 sudah kembali",
+     "id": "C05"
+    },
     {
      "url": "https://www.cnbcindonesia.com/news/20261028104207-4-780119/disemprot-kemenhub-soal-krl-cli-225-sering-gangguan-inka-buka-suara",
      "claim": "September: 7 rangkaian ditarik setelah masalah komponen rangka bawah pada satu rangkaian",
@@ -1229,11 +1333,46 @@
    ]
   },
   {
+   "id": "s27",
+   "role": "body",
+   "narration": {
+    "en": "By October fifth, KAI reported that six of the seven trains in maintenance were back in service, with one still being finished.",
+    "id": "Per 5 Oktober, KAI melaporkan enam dari tujuh rangkaian yang dirawat sudah kembali beroperasi, sedangkan satu masih diselesaikan."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "pintu bengkel terbuka, enam rangkaian meluncur kembali ke rel, satu masih di dalam dengan lampu kerja menyala",
+     "scale": "place",
+     "motion": "enam kereta keluar satu per satu, satu tetap tinggal",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "6 BACK",
+       "word": "six"
+      }
+     ],
+     "count": {
+      "value": 6,
+      "as": "items"
+     },
+     "mood": "day"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.kai.id/publikasi/siaran-pers/6-trainset-krl-ie305-kembali-beroperasi-kai-dan-inka-tuntaskan-perawatan-satu-trainset-terakhir",
+     "claim": "5 Okt: dari 7 rangkaian dalam perawatan, 6 sudah kembali",
+     "id": "C05"
+    }
+   ]
+  },
+  {
    "id": "s26",
    "role": "body",
    "narration": {
-    "en": "In October, a senior rail regulator voiced concern about the recalls, and the next day INKA apologised to riders and promised fixes. KAI said the work covered door systems, springs, air springs, and the design of the wheel units, and reported five hundred test cycles on each door with good results.",
-    "id": "Pada Oktober, Dirjen Perkeretaapian menyatakan prihatin atas banyaknya kereta yang ditarik, dan sehari kemudian INKA meminta maaf kepada pengguna serta berjanji memperbaiki. KAI menyebut penyempurnaannya mencakup sistem pintu, pegas ulir, pegas udara, dan desain bogie, serta melaporkan uji pintu 500 kali per pintu dengan hasil baik."
+    "en": "In October, a senior rail regulator voiced concern about the recalls, and the next day INKA apologised to riders and promised fixes. In November, KAI said improvements tied to the eighth train covered doors, springs, air springs, and wheel unit design, with five hundred test cycles on each door and good results. A passed test and a return to service are real steps, but neither is a long reliability record, which this research did not find.",
+    "id": "Pada Oktober, Dirjen Perkeretaapian menyatakan prihatin atas banyaknya kereta yang ditarik, dan sehari kemudian INKA meminta maaf kepada pengguna serta berjanji memperbaiki. Pada November, KAI menyebut penyempurnaan pada rangkaian kedelapan mencakup pintu, pegas ulir, pegas udara, dan desain bogie, dengan uji 500 kali per pintu berhasil baik. Lulus uji dan kembali beroperasi adalah kemajuan nyata, tetapi keduanya bukan catatan keandalan jangka panjang, yang tidak ditemukan dalam riset ini."
    },
    "shots": [
     {
@@ -1251,14 +1390,14 @@
     },
     {
      "sentence": 2,
-     "show": "satu kereta di bengkel dengan empat titik kerja tersorot: pintu, pegas ulir, bantalan udara, unit roda, penghitung uji pintu di samping",
+     "show": "rangkaian kedelapan bernomor di jalur uji dengan empat titik kerja tersorot: pintu, pegas ulir, bantalan udara, unit roda, penghitung uji pintu di samping; penanda bulan November di tiang",
      "scale": "inside",
-     "motion": "pintu membuka menutup berulang, pegas memantul, bantalan udara mengembang, penghitung naik",
+     "motion": "pintu membuka menutup berulang, pegas memantul, bantalan mengembang, penghitung naik sampai lima ratus",
      "transition": "push",
      "labels": [
       {
-       "text": "DOORS",
-       "word": "door"
+       "text": "EIGHTH TRAIN",
+       "word": "eighth"
       },
       {
        "text": "500 TESTS",
@@ -1268,6 +1407,16 @@
      "count": {
       "value": 500,
       "as": "items"
+     }
+    },
+    {
+     "sentence": 3,
+     "show": "tiga jalur sejajar: centang uji, kereta kembali ke rel, dan garis jejak keandalan panjang yang hampir seluruhnya kosong",
+     "scale": "object",
+     "motion": "dua jalur pertama menyala, jalur ketiga terisi sedikit lalu berhenti",
+     "transition": "wipe",
+     "faces": {
+      "enggang": "calm"
      }
     }
    ],
@@ -1291,51 +1440,11 @@
      "url": "https://www.kai.id/publikasi/siaran-pers/dirut-kai-cek-langsung-krl-inka-rangkaian-kedelapan-targetkan-layani-jabodetabek-mulai-1-desember-2026",
      "claim": "Pintu diuji 500 kali per pintu, hasil baik",
      "id": "C15"
-    }
-   ]
-  },
-  {
-   "id": "s27",
-   "role": "body",
-   "narration": {
-    "en": "By October fifth, KAI reported that six of the seven trains in maintenance were back in service. Returning to the track is real progress, and a long reliability record is a separate thing that this research did not find.",
-    "id": "Per 5 Oktober, KAI melaporkan enam dari tujuh rangkaian yang dirawat sudah kembali beroperasi. Kembali ke rel adalah kemajuan nyata, sedangkan catatan keandalan jangka panjang adalah hal lain yang tidak ditemukan dalam riset ini."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "pintu bengkel terbuka, enam rangkaian meluncur kembali ke rel, satu masih di dalam dengan lampu kerja menyala",
-     "scale": "place",
-     "motion": "enam kereta keluar satu per satu, satu tetap tinggal",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "6 BACK",
-       "word": "six"
-      }
-     ],
-     "count": {
-      "value": 6,
-      "as": "items"
-     },
-     "mood": "day"
     },
     {
-     "sentence": 2,
-     "show": "kereta berjalan menjauh di rel, grafik jejak di bawah rel baru terisi sedikit di ujung kiri dan selebihnya kosong",
-     "scale": "place",
-     "motion": "kereta menjauh, jejak terisi pelan lalu berhenti",
-     "transition": "hold",
-     "faces": {
-      "enggang": "calm"
-     }
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://www.kai.id/publikasi/siaran-pers/6-trainset-krl-ie305-kembali-beroperasi-kai-dan-inka-tuntaskan-perawatan-satu-trainset-terakhir",
-     "claim": "5 Okt: dari 7 rangkaian dalam perawatan, 6 sudah kembali",
-     "id": "C05"
+     "url": null,
+     "claim": "Baru lebih murah atau mahal dari bekas sepanjang umur",
+     "id": "C21"
     }
    ]
   },
@@ -1433,17 +1542,31 @@
    "id": "s30",
    "role": "body",
    "narration": {
-    "en": "In the house story, picture a builder short of money for bricks while the next payment waits for the next wall.",
-    "id": "Dalam cerita rumah tadi, bayangkan tukang yang kehabisan uang membeli bata, sementara bayaran berikutnya menunggu tembok berikutnya."
+    "en": "That leaves two clocks running: parts have to be bought now, while the next payment follows progress on work not yet finished.",
+    "id": "Jadi ada dua jam yang berjalan: komponen harus dibeli sekarang, sementara pembayaran berikutnya mengikuti kemajuan pekerjaan yang belum selesai."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "rumah analogi dengan tembok berhenti setengah, tumpukan bata tinggal sedikit, koin menunggu di atas bagian tembok yang belum ada",
+     "show": "dua jam besar di atas lantai pabrik: di bawah jam kiri rak komponen yang harus diisi, di bawah jam kanan koin pembayaran tertahan di balik rangkaian setengah jadi",
      "scale": "object",
-     "motion": "tukang membalik kantong kosong, koin tetap melayang menunggu",
+     "motion": "jam kiri berputar cepat sambil rak menipis, jam kanan merambat dan koin tetap tertahan",
      "transition": "wipe",
-     "mood": "warm"
+     "labels": [
+      {
+       "text": "PARTS NOW",
+       "word": "parts"
+      },
+      {
+       "text": "PAYMENT LATER",
+       "word": "payment"
+      }
+     ],
+     "count": {
+      "value": 2,
+      "as": "split"
+     },
+     "mood": "cool"
     }
    ],
    "sources": [
@@ -1506,6 +1629,83 @@
    ]
   },
   {
+   "id": "s37",
+   "role": "rehook",
+   "narration": {
+    "en": "With the import cancelled and supply set to come from home, this order raises a larger question about Indonesian train building. Can it build enough trains, at the right quality, on the dates its contracts set, for the people waiting? Ambition and capacity are two separate things, and riders depend on both.",
+    "id": "Dengan impor dibatalkan dan pasokan diarahkan dari dalam negeri, pesanan ini memunculkan pertanyaan yang lebih besar tentang industri kereta Indonesia. Mampukah ia membuat cukup banyak kereta, dengan mutu yang tepat, pada tanggal yang ditetapkan kontrak, untuk orang yang menunggu? Cita-cita dan kemampuan adalah dua hal berbeda, dan penumpang bergantung pada keduanya."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "peta Indonesia sederhana dengan lampu pabrik kereta di Jawa, satu garis pasokan dari pabrik ke Jakarta, kapal impor menjauh di tepi",
+     "scale": "map",
+     "motion": "kamera mundur dari lantai pabrik ke peta, garis pasokan tergambar",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "BUILT AT HOME",
+       "word": "home"
+      }
+     ],
+     "mood": "dusk"
+    },
+    {
+     "sentence": 2,
+     "show": "timbangan lima bidang: jumlah kereta, mutu, tanggal kontrak, kapasitas pabrik, dan penumpang di peron, disusun melingkari satu rel",
+     "scale": "object",
+     "motion": "tiap bidang menyala di katanya, bidang penumpang terakhir membesar",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "ENOUGH",
+       "word": "enough"
+      },
+      {
+       "text": "QUALITY",
+       "word": "quality"
+      },
+      {
+       "text": "ON TIME",
+       "word": "dates"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "dua rel sejajar: satu rel rencana bergaris cahaya, satu rel nyata yang panjangnya belum menyamai, peron berada di ujung keduanya",
+     "scale": "map",
+     "motion": "rel rencana memanjang cepat, rel nyata menyusul pelan dan belum sampai",
+     "transition": "hold",
+     "faces": {
+      "enggang": "neutral"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://katadata.co.id/amp/finansial/makro/6aec65cdc2b9f/kai-batalkan-impor-krl-bekas-23-trainset-akan-dipasok-dari-dalam-negeri",
+     "claim": "5 Nov 2026 KAI membatalkan impor KRL bekas; pasokan dari dalam negeri",
+     "id": "C16"
+    },
+    {
+     "url": "https://nasional.kompas.com/read/2026/09/23/19251311/kai-ungkap-9-dari-16-krl-yang-dipesan-dari-inka-molor-setahun",
+     "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)",
+     "id": "C34"
+    },
+    {
+     "url": "https://rri.co.id/bisnis/2360712/pengguna-krl-jabodetabek-mencapai-349-juta-orang-selama-tahun-2025",
+     "claim": "Sekitar 349 juta pengguna KRL Jabodetabek pada 2025",
+     "id": "C19"
+    },
+    {
+     "url": "https://investortrust.id/business/114004/krl-baru-dari-inka-molor-kai-commuter-ungkap-ada-denda-dan-penalti",
+     "claim": "24 Agu: Direktur KAI Commuter menyatakan ada kontrak, dan denda serta penalti akan dikenakan bila tidak dipenuhi; nilai tidak disebut",
+     "id": "C42"
+    }
+   ]
+  },
+  {
    "id": "s32",
    "role": "rehook",
    "narration": {
@@ -1560,8 +1760,8 @@
    "id": "s33",
    "role": "body",
    "narration": {
-    "en": "Jakarta's commuter lines carried about three hundred forty-nine million riders in twenty twenty-five. Each of them can ask something specific.",
-    "id": "KRL Jabodetabek mengangkut sekitar 349 juta pengguna sepanjang 2025. Masing-masing bisa bertanya hal yang spesifik."
+    "en": "Jakarta's commuter lines carried about three hundred forty-nine million riders in twenty twenty-five. For them, a few accountability questions are still open.",
+    "id": "KRL Jabodetabek mengangkut sekitar 349 juta pengguna sepanjang 2025. Bagi mereka, beberapa pertanyaan pertanggungjawaban masih terbuka."
    },
    "shots": [
     {
@@ -1605,8 +1805,8 @@
    "id": "s34",
    "role": "body",
    "narration": {
-    "en": "What exactly was done about the finding, and has the auditor accepted it? Will late deliveries cost the maker a penalty, and how much? Will the next twenty-three be priced within the buyer's estimate, and will they stay on the rails?",
-    "id": "Apa persisnya tindak lanjut atas temuan itu, dan sudahkah diterima auditor? Apakah keterlambatan akan berbuah penalti bagi pabrik, dan berapa? Apakah harga 23 rangkaian berikutnya akan berada dalam batas perkiraan harga pembeli, dan apakah mereka akan andal di rel?"
+    "en": "What exactly was done about the finding, and has the auditor accepted it? Will late deliveries cost the maker a penalty, and how much? Will future train purchases stay within the buyer's price estimate? And can domestic manufacturers consistently meet quality and delivery requirements?",
+    "id": "Apa persisnya tindak lanjut atas temuan itu, dan sudahkah diterima auditor? Apakah keterlambatan akan berbuah penalti bagi pabrik, dan berapa? Apakah pembelian kereta berikutnya akan berada dalam batas perkiraan harga pembeli? Dan mampukah produsen dalam negeri konsisten memenuhi syarat mutu dan pengiriman?"
    },
    "shots": [
     {
@@ -1625,7 +1825,7 @@
     },
     {
      "sentence": 3,
-     "show": "palang batas harga dari awal berdiri di depan dua puluh tiga bayangan kereta, penawarannya belum ada, rel panjang di belakangnya",
+     "show": "palang batas harga dari awal berdiri di depan dua puluh tiga bayangan kereta, batang penawarannya belum ada",
      "scale": "map",
      "motion": "palang naik ke tengah bingkai, bayangan kereta berhenti tepat sebelum palang",
      "transition": "push",
@@ -1639,9 +1839,31 @@
       "value": 23,
       "as": "items"
      }
+    },
+    {
+     "sentence": 4,
+     "show": "lantai pabrik dengan dua alat ukur di jalur keluar: cincin pemeriksa mutu dan jam jadwal, deretan kereta bayangan menunggu melewatinya",
+     "scale": "place",
+     "motion": "satu kereta bergerak menuju cincin dan berhenti sebelum masuk, jarum jam terus berjalan",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "QUALITY",
+       "word": "quality"
+      },
+      {
+       "text": "DELIVERY",
+       "word": "delivery"
+      }
+     ]
     }
    ],
    "sources": [
+    {
+     "url": null,
+     "claim": "KAI Commuter (23 Jul 2026): temuan sudah ditanggapi dan ditindaklanjuti PT KAI sesuai rekomendasi BPK",
+     "id": "C39"
+    },
     {
      "url": "https://investortrust.id/business/114004/krl-baru-dari-inka-molor-kai-commuter-ungkap-ada-denda-dan-penalti",
      "claim": "24 Agu: Direktur KAI Commuter menyatakan ada kontrak, dan denda serta penalti akan dikenakan bila tidak dipenuhi; nilai tidak disebut",
@@ -1651,6 +1873,11 @@
      "url": "https://www.inka.co.id/artikel/inka-sambut-rencana-pengadaan-23-trainset-baru-tegaskan-komitmen-hadirkan-sarana-andal-bagi-pengguna-commuter-line",
      "claim": "Tambahan 23 rangkaian: direncanakan, INKA menyatakan berkomitmen",
      "id": "C17"
+    },
+    {
+     "url": "https://nasional.kompas.com/read/2026/09/23/19251311/kai-ungkap-9-dari-16-krl-yang-dipesan-dari-inka-molor-setahun",
+     "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)",
+     "id": "C34"
     }
    ]
   },
@@ -1658,15 +1885,15 @@
    "id": "s35",
    "role": "payoff",
    "narration": {
-    "en": "You wouldn't call the house finished because the contract is signed. A train deal is finished when the price can be explained, the trains arrive, and they keep running.",
-    "id": "Kamu tidak akan menyebut rumahmu selesai hanya karena kontraknya sudah diteken. Pembelian kereta baru bisa disebut tuntas saat harganya bisa dijelaskan, keretanya tiba, dan terus beroperasi."
+    "en": "A train deal isn't finished just because a contract is signed. Its price has to be explainable, the trains have to arrive, and they have to keep running.",
+    "id": "Pembelian kereta belum tuntas hanya karena kontraknya sudah diteken. Harganya harus bisa dijelaskan, keretanya harus tiba, dan harus terus beroperasi."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "rumah dari analogi dengan kontrak berstempel di pintu tetapi atapnya belum ada, palang batas anggaran di sampingnya",
+     "show": "meja kontrak berstempel di awal rel, rel di depannya belum terisi kereta, palang batas harga dari tengah video di sampingnya",
      "scale": "object",
-     "motion": "angin meniup kain penutup atap, stempel tetap di pintu",
+     "motion": "stempel turun, kamera menyusuri rel kosong",
      "transition": "wipe",
      "faces": {
       "enggang": "calm"
@@ -1864,8 +2091,8 @@
    "title": "The factory's cash"
   },
   {
-   "scene": "s32",
-   "title": "What still needs answers"
+   "scene": "s37",
+   "title": "Can capacity keep up?"
   }
  ],
  "tags": [
@@ -1901,14 +2128,29 @@
    "claim": "LHP BPK (kepatuhan PT KAI 2024, 24 Sep 2025): perencanaan dan pengadaan KRL baru tidak sesuai pedoman pengadaan"
   },
   {
-   "scene": "s02",
-   "url": "https://www.kai.id/publikasi/siaran-pers/investasi-sarana-kai-group-bersama-inka-capai-lebih-dari-rp146-triliun",
-   "claim": "Kontrak KRL baru INKA: 16 rangkaian (192 kereta), hampir Rp3,83 triliun"
+   "scene": "s01",
+   "url": "https://nasional.kompas.com/read/2026/09/23/19251311/kai-ungkap-9-dari-16-krl-yang-dipesan-dari-inka-molor-setahun",
+   "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)"
   },
   {
    "scene": "s02",
-   "url": "https://www.kai.id/publikasi/siaran-pers/investasi-sarana-kai-group-bersama-inka-capai-lebih-dari-rp146-triliun",
-   "claim": "27 Juli: 7 rangkaian beroperasi, 9 masih produksi, uji, sertifikasi, persiapan"
+   "url": "https://www.kai.id/publikasi/siaran-pers/6-trainset-krl-ie305-kembali-beroperasi-kai-dan-inka-tuntaskan-perawatan-satu-trainset-terakhir",
+   "claim": "5 Okt: dari 7 rangkaian dalam perawatan, 6 sudah kembali"
+  },
+  {
+   "scene": "s02",
+   "url": "https://www.cnbcindonesia.com/news/20261028104207-4-780119/disemprot-kemenhub-soal-krl-cli-225-sering-gangguan-inka-buka-suara",
+   "claim": "September: 7 rangkaian ditarik setelah masalah komponen rangka bawah pada satu rangkaian"
+  },
+  {
+   "scene": "s02",
+   "url": "https://www.antaranews.com/berita/5598856/kai-percepat-regenerasi-armada-krl-jabodetabek-lewat-pmn",
+   "claim": "PMN 2024 Rp2 T terserap; PMN 2025 Rp1,8 T diteruskan ke KCI 20 Mei 2026, Rp744,46 miliar dibayarkan ke INKA, sisa mengikuti progres 9 rangkaian; PMN 2026 Rp1,5 T proyeksi"
+  },
+  {
+   "scene": "s02",
+   "url": "https://nasional.kompas.com/read/2026/09/23/19251311/kai-ungkap-9-dari-16-krl-yang-dipesan-dari-inka-molor-setahun",
+   "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)"
   },
   {
    "scene": "s03",
@@ -1956,9 +2198,24 @@
    "claim": "Kontrak KRL baru INKA: 16 rangkaian (192 kereta), hampir Rp3,83 triliun"
   },
   {
+   "scene": "s07",
+   "url": "https://www.kai.id/publikasi/siaran-pers/investasi-sarana-kai-group-bersama-inka-capai-lebih-dari-rp146-triliun",
+   "claim": "27 Juli: 7 rangkaian beroperasi, 9 masih produksi, uji, sertifikasi, persiapan"
+  },
+  {
    "scene": "s08",
    "url": "https://madiun.inews.id/read/705009/bpk-temukan-potensi-pemborosan-rp193-m-di-pengadaan-16-trainset-kai-ke-inka-inikah-sebab-integrasi",
    "claim": "Penawaran INKA diloloskan walau melampaui HPS dan kontrak diteken di atas HPS; Rp193 miliar disebut berpotensi pemborosan / berpotensi merugikan KCI"
+  },
+  {
+   "scene": "s08",
+   "url": null,
+   "claim": "Retrofit: penawaran Rp2,347 triliun di atas HPS Rp2,235 triliun (selisih Rp111,85 miliar)"
+  },
+  {
+   "scene": "s09",
+   "url": null,
+   "claim": "Retrofit: penawaran Rp2,347 triliun di atas HPS Rp2,235 triliun (selisih Rp111,85 miliar)"
   },
   {
    "scene": "s10",
@@ -2026,6 +2283,11 @@
    "claim": "Target seluruh 16 beroperasi komersial Juli 2027"
   },
   {
+   "scene": "s20",
+   "url": "https://www.kai.id/publikasi/siaran-pers/dirut-kai-cek-langsung-krl-inka-rangkaian-kedelapan-targetkan-layani-jabodetabek-mulai-1-desember-2026",
+   "claim": "Rangkaian ke-8: uji akhir dijadwalkan 11 Nov, target beroperasi 1 Des"
+  },
+  {
    "scene": "s21",
    "url": "https://investortrust.id/business/114004/krl-baru-dari-inka-molor-kai-commuter-ungkap-ada-denda-dan-penalti",
    "claim": "24 Agu: Direktur KAI Commuter menyatakan ada kontrak, dan denda serta penalti akan dikenakan bila tidak dipenuhi; nilai tidak disebut"
@@ -2057,8 +2319,18 @@
   },
   {
    "scene": "s25",
+   "url": "https://www.kai.id/publikasi/siaran-pers/6-trainset-krl-ie305-kembali-beroperasi-kai-dan-inka-tuntaskan-perawatan-satu-trainset-terakhir",
+   "claim": "5 Okt: dari 7 rangkaian dalam perawatan, 6 sudah kembali"
+  },
+  {
+   "scene": "s25",
    "url": "https://www.cnbcindonesia.com/news/20261028104207-4-780119/disemprot-kemenhub-soal-krl-cli-225-sering-gangguan-inka-buka-suara",
    "claim": "September: 7 rangkaian ditarik setelah masalah komponen rangka bawah pada satu rangkaian"
+  },
+  {
+   "scene": "s27",
+   "url": "https://www.kai.id/publikasi/siaran-pers/6-trainset-krl-ie305-kembali-beroperasi-kai-dan-inka-tuntaskan-perawatan-satu-trainset-terakhir",
+   "claim": "5 Okt: dari 7 rangkaian dalam perawatan, 6 sudah kembali"
   },
   {
    "scene": "s26",
@@ -2081,9 +2353,9 @@
    "claim": "Pintu diuji 500 kali per pintu, hasil baik"
   },
   {
-   "scene": "s27",
-   "url": "https://www.kai.id/publikasi/siaran-pers/6-trainset-krl-ie305-kembali-beroperasi-kai-dan-inka-tuntaskan-perawatan-satu-trainset-terakhir",
-   "claim": "5 Okt: dari 7 rangkaian dalam perawatan, 6 sudah kembali"
+   "scene": "s26",
+   "url": null,
+   "claim": "Baru lebih murah atau mahal dari bekas sepanjang umur"
   },
   {
    "scene": "s28",
@@ -2116,6 +2388,26 @@
    "claim": "Danantara mengkaji suntikan modal ke INKA, besaran belum disebut"
   },
   {
+   "scene": "s37",
+   "url": "https://katadata.co.id/amp/finansial/makro/6aec65cdc2b9f/kai-batalkan-impor-krl-bekas-23-trainset-akan-dipasok-dari-dalam-negeri",
+   "claim": "5 Nov 2026 KAI membatalkan impor KRL bekas; pasokan dari dalam negeri"
+  },
+  {
+   "scene": "s37",
+   "url": "https://nasional.kompas.com/read/2026/09/23/19251311/kai-ungkap-9-dari-16-krl-yang-dipesan-dari-inka-molor-setahun",
+   "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)"
+  },
+  {
+   "scene": "s37",
+   "url": "https://rri.co.id/bisnis/2360712/pengguna-krl-jabodetabek-mencapai-349-juta-orang-selama-tahun-2025",
+   "claim": "Sekitar 349 juta pengguna KRL Jabodetabek pada 2025"
+  },
+  {
+   "scene": "s37",
+   "url": "https://investortrust.id/business/114004/krl-baru-dari-inka-molor-kai-commuter-ungkap-ada-denda-dan-penalti",
+   "claim": "24 Agu: Direktur KAI Commuter menyatakan ada kontrak, dan denda serta penalti akan dikenakan bila tidak dipenuhi; nilai tidak disebut"
+  },
+  {
    "scene": "s32",
    "url": "https://www.inka.co.id/artikel/inka-sambut-rencana-pengadaan-23-trainset-baru-tegaskan-komitmen-hadirkan-sarana-andal-bagi-pengguna-commuter-line",
    "claim": "Tambahan 23 rangkaian: direncanakan, INKA menyatakan berkomitmen"
@@ -2132,6 +2424,11 @@
   },
   {
    "scene": "s34",
+   "url": null,
+   "claim": "KAI Commuter (23 Jul 2026): temuan sudah ditanggapi dan ditindaklanjuti PT KAI sesuai rekomendasi BPK"
+  },
+  {
+   "scene": "s34",
    "url": "https://investortrust.id/business/114004/krl-baru-dari-inka-molor-kai-commuter-ungkap-ada-denda-dan-penalti",
    "claim": "24 Agu: Direktur KAI Commuter menyatakan ada kontrak, dan denda serta penalti akan dikenakan bila tidak dipenuhi; nilai tidak disebut"
   },
@@ -2139,6 +2436,11 @@
    "scene": "s34",
    "url": "https://www.inka.co.id/artikel/inka-sambut-rencana-pengadaan-23-trainset-baru-tegaskan-komitmen-hadirkan-sarana-andal-bagi-pengguna-commuter-line",
    "claim": "Tambahan 23 rangkaian: direncanakan, INKA menyatakan berkomitmen"
+  },
+  {
+   "scene": "s34",
+   "url": "https://nasional.kompas.com/read/2026/09/23/19251311/kai-ungkap-9-dari-16-krl-yang-dipesan-dari-inka-molor-setahun",
+   "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)"
   },
   {
    "scene": "s35",

@@ -1,52 +1,54 @@
 # Naskah: siklus 005 (T02)
 
-Status: **draf, menunggu persetujuan kreator** (2026-11-30). Dibuat dari `03-script.json`.
+Status: **revisi 1 (2026-11-30), menunggu persetujuan kreator**. Dibuat dari `03-script.json`; arah visual di `03-visual.json`.
 
 - Judul kerja: Indonesia's Auditor Flagged Its New Train Deal. Who Pays?
-- 36 scene, 73 shot, 1156 kata EN, 968 kata ID. Perkiraan durasi sekitar 8-9 menit; baru pasti setelah TTS.
+- 37 scene, 81 shot, 1351 kata EN, 1136 kata ID. Durasi baru pasti setelah TTS.
 - Anti-slop teks (dinilai sendiri oleh agent): EN 40/50, ID 38/50. Lulus ambang 35.
 - **Cek ulang 1 Des sebelum dikunci:** status rangkaian ke-8 (s22) dan kontrak 23 rangkaian (s32).
-- **Rp193 miliar tidak dipakai:** sumber kedua yang bisa dibuka belum ada; Monitor Indonesia tidak memuatnya.
+- **Rp193 miliar tidak dipakai:** sumber kedua yang bisa dibuka belum ada.
 
 ## Checklist cerita (`gaya-cerita.md`)
 
-- [x] Scene 1: "you" di momen kunci, 2 kalimat.
-- [x] Analogi rumah di fondasi (s05), kembali di s30 dan penutup (s35).
-- [x] Tebakan dipatahkan: s03 (temuan audit bukan putusan atau angka akhir).
-- [x] Mesin insentif: dibawa lewat tindakan tiap pihak (s12-s13, s17, s29), tanpa absen pemain. Paling lemah: motif tiap pihak tidak diucapkan tersurat karena tidak ada klaim motif.
-- [x] Callback dengan twist: rumah (s30, tukang kehabisan uang bata).
-- [x] Steelman: s14, s16, s27.
-- [x] Penutup membingkai ulang (s35-s36) dan satu ajakan ke video 001.
-- [x] Klaim fakta merujuk id riset berstatus terverifikasi atau disederhanakan; ketiadaan temuan (s15, s27) dinyatakan sebagai batas riset.
-- [x] Subtipe: KRL INKA baru, peremajaan, dan impor baru disebut terpisah.
+- [x] Scene 1: "you" di momen kunci, 2 kalimat. Konflik ketiga dan pertanyaan di s02.
+- [x] Analogi rumah hanya di s05 (atas permintaan kreator). **Penyimpangan:** analogi tidak diulang secara lisan di penutup; callback dibawa palang harga (s34, s35) dan peron (s36).
+- [x] Tebakan dipatahkan: s03, s09.
+- [x] Mesin insentif: dibawa lewat tindakan dan kewajiban tiap pihak (s12-s13, s29-s30, s37); motif tidak diucapkan karena tidak ada klaim motif.
+- [x] Callback dengan perubahan: palang harga (s06 → s34, s35), peron (s01 → s36).
+- [x] Steelman: s14, s17, s26-s27.
+- [x] Penutup membingkai ulang dan satu ajakan ke video 001.
+- [x] Klaim fakta merujuk id riset; ketiadaan temuan dinyatakan sebagai batas riset.
+- [x] KRL baru INKA, peremajaan, impor baru, dan impor bekas disebut terpisah.
 
-Konsep baru (6): trainset, price estimate, state capital, state auditor, working capital, credit rating.
+Konsep baru (7): trainset, price estimate, bid, state capital, state auditor, working capital, credit rating.
 
 ## Gate kesiapan visual
 
-36 scene punya entri `03-visual.json` versi 2, tanpa `needs`. Kelemahan: entri dibuat dari pustaka subjek dan lingkungan bersama, sehingga komposisi per scene masih bertumpu pada `show` di shot. Bentuk KRL, bagian bawah, dan pabrik digambar sebagai `metaphor` sampai ada klaim bentuk.
+37 scene punya entri versi 2 yang ditulis per scene (posisi 16:9 dan 9:16, urutan gerak terikat kata, larangan gambar, catatan editor), tanpa `needs`. Bentuk KRL, rangka bawah, bengkel, dan pabrik tetap token generik karena belum diriset.
 
 ## Narasi
 
 ### A flag on a new train purchase
 
-**s01** (C27, C28, C36)
+**s01** (C27, C28, C36, C34)
 
-EN: You're waiting on a Jakarta platform for a new train that public money helped buy. The state auditor says the way new trains were bought did not follow procurement guidelines.
+EN: You're waiting on a Jakarta platform for a new train that public money helped buy. The state auditor has questioned how new trains were bought, and by late September, nine of sixteen ordered from the Indonesian maker INKA still hadn't arrived.
 
-ID: Kamu menunggu di peron Jakarta, menanti kereta baru yang ikut dibeli dengan uang negara. Auditor negara menyatakan pengadaan kereta baru itu tidak sesuai pedoman pengadaan barang dan jasa.
+ID: Kamu menunggu di peron Jakarta, menanti kereta baru yang ikut dibeli dengan uang negara. Auditor negara mempersoalkan cara kereta baru dibeli, dan per akhir September, sembilan dari enam belas rangkaian yang dipesan dari INKA, pabrik kereta Indonesia, belum juga diterima.
 
-**s02** (C01, C04)
+**s02** (C05, C24, C28, C34)
 
-EN: In July, sixteen new trains were on order from the Indonesian maker INKA, and seven were running. Each of those trains is a trainset, twelve cars that travel as one unit.
+EN: In September, some that were already running were pulled for repairs. So what happens when public money is already committed, but the trains aren't arriving or performing as expected?
 
-ID: Pada Juli, enam belas rangkaian kereta baru dipesan dari INKA, pabrik kereta Indonesia, dan tujuh sudah beroperasi. Satu rangkaian berarti dua belas kereta yang berjalan sebagai satu kesatuan.
+ID: Pada September, sebagian yang sudah beroperasi juga ditarik untuk diperbaiki. Lalu apa yang terjadi ketika uang negara sudah disalurkan, tetapi keretanya belum datang atau belum bekerja seperti yang diharapkan?
+
+> Catatan editor: Tahan komposisi tiga benda 0,8 detik setelah pertanyaan selesai.
 
 **s03** (C36, C37)
 
-EN: A finding like this is a flag raised on a process. It is neither a court ruling nor a final figure for money lost, so the useful question is what exactly got flagged.
+EN: The story starts with an audit finding, which is a flag raised on a process. It is neither a court ruling nor a final figure for money lost, so the useful question is what exactly got flagged.
 
-ID: Temuan seperti ini adalah tanda yang diangkat atas sebuah proses. Ia bukan putusan pengadilan dan bukan angka akhir uang yang hilang, jadi pertanyaan yang berguna: apa persisnya yang dipersoalkan?
+ID: Ceritanya berawal dari temuan audit, yaitu tanda yang diangkat atas sebuah proses. Ia bukan putusan pengadilan dan bukan angka akhir uang yang hilang, jadi pertanyaan yang berguna: apa persisnya yang dipersoalkan?
 
 ### The price line
 
@@ -64,53 +66,65 @@ ID: Bayangkan rumah: kamu menetapkan batas anggaran, tukang menawar di atasnya, 
 
 **s06** (C37, C19)
 
-EN: A buyer here also draws that line first, as its own estimate of a fair price. The operator is KAI Commuter, which runs Jakarta's commuter trains.
+EN: A buyer here draws that line first: its own estimate of a fair price. The supplier then names its price, called the bid. The buyer is KAI Commuter, which runs Jakarta's commuter trains.
 
-ID: Pembeli di sini juga menarik garis itu lebih dulu, berupa perkiraan harga wajar menurut hitungannya sendiri. Pembelinya KAI Commuter, operator KRL Jabodetabek.
+ID: Pembeli di sini menarik garis itu lebih dulu: perkiraan harga wajar menurut hitungannya sendiri. Pemasok lalu mengajukan harganya, yang disebut penawaran. Pembelinya KAI Commuter, operator KRL Jabodetabek.
 
-**s07** (C37, C01)
+**s07** (C37, C01, C04)
 
-EN: According to iNews, which reported the audit, INKA's bid came in above the buyer's own price estimate, passed evaluation anyway, and the contract was signed above it too. The contract covered sixteen trains for almost three point eight three trillion rupiah.
+EN: According to iNews, which reported the audit, INKA's bid came in above the buyer's own price estimate, passed evaluation anyway, and the contract was signed above it too. That contract covered sixteen trainsets, each a unit of twelve cars, for almost three point eight three trillion rupiah, and in July seven of them were running.
 
-ID: Menurut iNews yang memberitakan hasil audit itu, penawaran INKA melampaui perkiraan harga pembeli, tetap lolos evaluasi, dan kontraknya diteken di atasnya. Kontraknya mencakup enam belas rangkaian dengan nilai hampir Rp3,83 triliun.
+ID: Menurut iNews yang memberitakan hasil audit itu, penawaran INKA melampaui perkiraan harga pembeli, tetap lolos evaluasi, dan kontraknya diteken di atasnya. Kontrak itu mencakup enam belas rangkaian, masing-masing dua belas kereta, senilai hampir Rp3,83 triliun, dan pada Juli tujuh di antaranya sudah beroperasi.
 
-**s08** (C37)
+> Catatan editor: Tidak menaruh angka pada palang untuk 16 rangkaian; laporan tidak memberikannya.
 
-EN: The same report describes a second job, rebuilding older trains, where the bid was about two point three five trillion rupiah against an estimate of about two point two four. It says that bid passed as well.
+**s08** (C37, C38)
 
-ID: Laporan yang sama juga menyebut pekerjaan kedua, peremajaan kereta lama: penawarannya sekitar Rp2,35 triliun, sedangkan perkiraan harganya sekitar Rp2,24 triliun. Menurut laporan itu, penawaran tersebut juga diloloskan.
+EN: For those new trains, the report used here gives no estimate figure. It does give both numbers for a second job, rebuilding older trains: an estimate of about two point two four trillion rupiah, and a bid of about two point three five trillion. It says the procurement team judged that bid acceptable.
 
-**s09** ()
+ID: Untuk kereta baru itu, laporan yang dipakai di sini tidak mencantumkan angka perkiraan harga. Laporan itu mencantumkan kedua angka untuk pekerjaan lain, yaitu peremajaan kereta lama: perkiraan harga sekitar Rp2,24 triliun dan penawaran sekitar Rp2,35 triliun. Menurut laporan itu, tim pengadaan menyatakan penawaran tersebut sesuai.
 
-EN: That gap is a difference between two numbers on paper. On its own, it is not a proven loss.
+> Catatan editor: Overlay diagram: dua batang dari nol, satuan 'triliun rupiah' kecil di bawah, keterangan 'peremajaan kereta lama' agar tidak dikira 16 rangkaian baru.
 
-ID: Selisih itu adalah jarak antara dua angka di atas kertas. Dengan sendirinya, itu belum kerugian yang terbukti.
+**s09** (C38)
+
+EN: The gap is about one hundred and ten billion rupiah. It is a difference between a bid and an estimate, and on its own it is neither a proven loss nor proof of overpricing.
+
+ID: Selisihnya sekitar Rp110 miliar. Itu jarak antara penawaran dan perkiraan, dan dengan sendirinya bukan kerugian yang terbukti maupun bukti kemahalan.
+
+> Catatan editor: Sisipan wajib bertanda kaca pembesar supaya penonton tidak membaca selisih sebagai besar.
 
 ### Whose money
 
 **s10** (C27)
 
-EN: So whose money is waiting on the other side of that line? The wider train program was put at about nine point one eight trillion rupiah, as KAI's chief told parliament in June.
+EN: So whose money is waiting on the other side of that line? That money passes through several institutions before it becomes a train you can board. The wider train program was put at about nine point one eight trillion rupiah, as KAI's chief told parliament in June.
 
-ID: Lalu uang siapa yang menunggu di balik garis itu? Program kereta yang lebih luas disebut bernilai sekitar Rp9,18 triliun, seperti disampaikan Dirut KAI di DPR pada Juni.
+ID: Lalu uang siapa yang menunggu di balik garis itu? Uang itu melewati beberapa lembaga sebelum menjadi kereta yang bisa kamu naiki. Program kereta yang lebih luas disebut bernilai sekitar Rp9,18 triliun, seperti disampaikan Dirut KAI di DPR pada Juni.
+
+> Catatan editor: Diagram aliran dana: pertahankan posisi lembaga yang sama sampai s13.
 
 **s11** (C27)
 
-EN: About fifty-eight percent of it was state capital, money the government puts into its own company. Another three point six nine trillion was bank loans, and about one hundred ninety billion came from the operator's own cash.
+EN: The biggest share, about fifty-eight percent, was state capital, money the government puts into its own company. Another three point six nine trillion was bank loans, and about one hundred ninety billion came from the operator's own cash.
 
-ID: Sekitar 58 persen berupa penyertaan modal negara, yaitu uang yang ditanam pemerintah ke perusahaan miliknya sendiri. Sekitar Rp3,69 triliun berupa pinjaman bank, dan sekitar Rp190 miliar dari kas operator sendiri.
+ID: Porsi terbesar, sekitar 58 persen, berupa penyertaan modal negara, yaitu uang yang ditanam pemerintah ke perusahaan miliknya sendiri. Sekitar Rp3,69 triliun berupa pinjaman bank, dan sekitar Rp190 miliar dari kas operator sendiri.
+
+> Catatan editor: Bedakan tiga porsi dengan pola isian, bukan warna saja.
 
 **s12** (C28)
 
-EN: Money like this moves in steps. State capital from twenty twenty-five, one point eight trillion rupiah, reached KAI Commuter in May, and about seven hundred forty-four billion had been paid to INKA. The rest follows progress on nine trains still being delivered, like paying for the walls as they rise.
+EN: Then the money moves in steps. State capital from twenty twenty-five, one point eight trillion rupiah, reached KAI Commuter in May, and from there about seven hundred forty-four billion had been paid to INKA. The rest follows progress on nine trains still being delivered, so the next payments wait for the work.
 
-ID: Uang seperti ini bergerak bertahap. Modal negara tahun 2025 sebesar Rp1,8 triliun sampai ke KAI Commuter pada Mei, dan sekitar Rp744 miliar sudah dibayarkan ke INKA. Sisanya mengikuti kemajuan sembilan rangkaian yang masih dikirim, seperti membayar tembok seiring ia berdiri.
+ID: Lalu uang itu bergerak bertahap. Modal negara tahun 2025 sebesar Rp1,8 triliun sampai ke KAI Commuter pada Mei, dan dari sana sekitar Rp744 miliar sudah dibayarkan ke INKA. Sisanya mengikuti kemajuan sembilan rangkaian yang masih dikirim, jadi pembayaran berikutnya menunggu pekerjaannya.
+
+> Catatan editor: Tinggi irisan 744B harus sekitar 41% dari tumpukan 1,8T.
 
 **s13** (C27, C28, C10)
 
-EN: Follow one coin along the route. It can leave the state or a bank, reach the operator, move on to the factory, and become parts for a train that later pulls into your station. Each stop is a fair place to ask how much, and when.
+EN: Follow one coin along the route. It leaves the state or a bank, reaches the operator, moves on to the factory, becomes parts, and finally becomes a train pulling into your station. Each handover is a fair place to ask how much, and when.
 
-ID: Ikuti satu keping uang di sepanjang jalurnya. Uang itu berangkat dari negara atau bank, sampai ke operator, lanjut ke pabrik, menjadi komponen, lalu menjadi kereta yang kelak masuk stasiunmu. Di tiap perhentian, wajar bertanya: berapa, dan kapan.
+ID: Ikuti satu keping uang di sepanjang jalurnya. Ia berangkat dari negara atau bank, sampai ke operator, lanjut ke pabrik, menjadi komponen, dan akhirnya menjadi kereta yang masuk ke stasiunmu. Di setiap perpindahan tangan, wajar bertanya: berapa, dan kapan.
 
 ### The answers
 
@@ -146,17 +160,21 @@ EN: Jakarta's train maker was expected to build eight trains a year. In Septembe
 
 ID: Pabrik kereta untuk Jakarta diproyeksikan membuat delapan rangkaian per tahun. Pada September, Dirut KAI menyampaikan di DPR bahwa realisasinya hanya dua sampai tiga.
 
+> Catatan editor: Perbandingan kapasitas: ini visual puncak babak; beri jeda 1 detik setelah angka 2-3 muncul.
+
 **s19** (C34)
 
 EN: By September twenty-third, nine of the sixteen had not arrived, more than a year behind. For riders, that means promised trains still missing from the platform.
 
 ID: Per 23 September, sembilan dari enam belas rangkaian belum diterima, terlambat lebih dari setahun. Bagi penumpang, itu berarti kereta yang dijanjikan tetapi belum tiba di peron.
 
-**s20** (C07, C08)
+**s20** (C07, C08, C06)
 
-EN: Ordered, delivered, and running are three different steps. On November twenty-third, INKA said trains nine through sixteen had not yet been delivered, and that the operator wants them in commercial service by July twenty twenty-seven.
+EN: A train passes several milestones: contract signed, built, delivered to the operator, tested, and only then carrying riders. On November twenty-third, INKA said trains nine through sixteen had not yet been delivered, and that the operator wants them in commercial service by July twenty twenty-seven.
 
-ID: Dipesan, dikirim, dan beroperasi adalah tiga tahap berbeda. Pada 23 November, INKA menyatakan rangkaian ke-9 sampai ke-16 belum dikirim, dan operator ingin semuanya beroperasi komersial pada Juli 2027.
+ID: Sebuah kereta melewati beberapa tahap: kontrak diteken, dibuat, dikirim ke operator, diuji, baru kemudian mengangkut penumpang. Pada 23 November, INKA menyatakan rangkaian ke-9 sampai ke-16 belum dikirim, dan operator ingin semuanya beroperasi komersial pada Juli 2027.
+
+> Catatan editor: Timeline tahapan: pos yang statusnya tidak diberitakan tidak boleh dicentang.
 
 **s21** (C42)
 
@@ -166,9 +184,11 @@ ID: Direktur KAI Commuter mengatakan pada Agustus bahwa ada kontraknya, dan dend
 
 **s22** (C43, C06)
 
-EN: The schedule reported on November tenth had one more train due in December, one in early January, and the last seven between April and July of twenty twenty-seven. The eighth train had been set to enter service on December first.
+EN: The schedule reported on November tenth had one more train starting service in December, one in early January, and the last seven between April and July of twenty twenty-seven. The eighth train had a target of December first, with a final test scheduled for November eleventh. These are plans, and only service on the rails can confirm them.
 
-ID: Jadwal yang diberitakan 10 November: satu rangkaian pada Desember, satu pada awal Januari, dan tujuh terakhir antara April dan Juli 2027. Rangkaian kedelapan semula ditargetkan melayani penumpang mulai 1 Desember.
+ID: Jadwal yang diberitakan 10 November: satu rangkaian lagi mulai beroperasi pada Desember, satu pada awal Januari, dan tujuh terakhir antara April dan Juli 2027. Rangkaian kedelapan ditargetkan beroperasi 1 Desember, dengan pengujian akhir dijadwalkan 11 November. Semua itu rencana, dan hanya operasi di rel yang bisa membuktikannya.
+
+> Catatan editor: Judul kecil diagram: 'rencana mulai beroperasi, diberitakan 10 Nov'. Cek status 1 Des sebelum kunci; bila sudah beroperasi, narasi dan isian kereta diperbarui.
 
 ### When trains had problems
 
@@ -178,29 +198,37 @@ EN: Delivery is only the first test, because a train also has to stay in service
 
 ID: Pengiriman baru ujian pertama, karena kereta juga harus tetap bisa beroperasi. Pada 4 September, detikcom memberitakan dua KRL buatan INKA anjlok di Jakarta Kota dan Manggarai, dan 17 perjalanan dibatalkan.
 
+> Catatan editor: Tanpa asap, percikan, atau penumpang terluka; sumber tidak melaporkannya.
+
 **s24** (C23, C24)
 
-EN: The report used here gives no cause for the derailments. That month, CNBC Indonesia reported, seven trains were pulled after a problem with an underframe part on one of them.
+EN: The report used here gives no cause for the derailments. In a separate account of that month, CNBC Indonesia reported that a problem with an underframe part on one train led to seven being pulled.
 
-ID: Laporan yang dipakai di sini tidak menyebut penyebab anjlokan itu. Pada bulan itu, menurut CNBC Indonesia, tujuh rangkaian ditarik setelah ada masalah komponen rangka bawah pada salah satunya.
+ID: Laporan yang dipakai di sini tidak menyebut penyebab anjlokan itu. Dalam kabar terpisah di bulan yang sama, CNBC Indonesia memberitakan masalah komponen rangka bawah pada satu rangkaian membuat tujuh rangkaian ditarik.
 
-**s25** (C24)
+> Catatan editor: Dilarang: panah, garis, atau transisi morph dari anjlokan ke komponen.
 
-EN: A recalled train goes back to the workshop to be fixed. While it sits there, it carries nobody.
+**s25** (C05, C24)
 
-ID: Kereta yang ditarik kembali masuk bengkel untuk diperbaiki. Selama di sana, ia tidak mengangkut siapa pun.
+EN: A recalled train goes to the workshop, and while it sits there, it carries nobody. KAI said the maintenance moved in stages, with checks on systems and components, then testing before a train could return.
 
-**s26** (C25, C26, C14, C15)
+ID: Kereta yang ditarik masuk bengkel, dan selama di sana ia tidak mengangkut siapa pun. KAI menyebut perawatan dilakukan bertahap: pemeriksaan sistem dan komponen, lalu pengujian sebelum rangkaian boleh kembali beroperasi.
 
-EN: In October, a senior rail regulator voiced concern about the recalls, and the next day INKA apologised to riders and promised fixes. KAI said the work covered door systems, springs, air springs, and the design of the wheel units, and reported five hundred test cycles on each door with good results.
-
-ID: Pada Oktober, Dirjen Perkeretaapian menyatakan prihatin atas banyaknya kereta yang ditarik, dan sehari kemudian INKA meminta maaf kepada pengguna serta berjanji memperbaiki. KAI menyebut penyempurnaannya mencakup sistem pintu, pegas ulir, pegas udara, dan desain bogie, serta melaporkan uji pintu 500 kali per pintu dengan hasil baik.
+> Catatan editor: Urutan tiga pos tidak boleh dibalik.
 
 **s27** (C05)
 
-EN: By October fifth, KAI reported that six of the seven trains in maintenance were back in service. Returning to the track is real progress, and a long reliability record is a separate thing that this research did not find.
+EN: By October fifth, KAI reported that six of the seven trains in maintenance were back in service, with one still being finished.
 
-ID: Per 5 Oktober, KAI melaporkan enam dari tujuh rangkaian yang dirawat sudah kembali beroperasi. Kembali ke rel adalah kemajuan nyata, sedangkan catatan keandalan jangka panjang adalah hal lain yang tidak ditemukan dalam riset ini.
+ID: Per 5 Oktober, KAI melaporkan enam dari tujuh rangkaian yang dirawat sudah kembali beroperasi, sedangkan satu masih diselesaikan.
+
+**s26** (C25, C26, C14, C15, C21)
+
+EN: In October, a senior rail regulator voiced concern about the recalls, and the next day INKA apologised to riders and promised fixes. In November, KAI said improvements tied to the eighth train covered doors, springs, air springs, and wheel unit design, with five hundred test cycles on each door and good results. A passed test and a return to service are real steps, but neither is a long reliability record, which this research did not find.
+
+ID: Pada Oktober, Dirjen Perkeretaapian menyatakan prihatin atas banyaknya kereta yang ditarik, dan sehari kemudian INKA meminta maaf kepada pengguna serta berjanji memperbaiki. Pada November, KAI menyebut penyempurnaan pada rangkaian kedelapan mencakup pintu, pegas ulir, pegas udara, dan desain bogie, dengan uji 500 kali per pintu berhasil baik. Lulus uji dan kembali beroperasi adalah kemajuan nyata, tetapi keduanya bukan catatan keandalan jangka panjang, yang tidak ditemukan dalam riset ini.
+
+> Catatan editor: Kartu 'NOV' wajib terlihat saat empat bagian muncul agar tidak dikira perbaikan tujuh rangkaian yang ditarik.
 
 ### The factory's cash
 
@@ -218,9 +246,9 @@ ID: Seperti diberitakan, alasannya: likuiditas tertekan, modal kerja terbatas, k
 
 **s30** (C10, C28)
 
-EN: In the house story, picture a builder short of money for bricks while the next payment waits for the next wall.
+EN: That leaves two clocks running: parts have to be bought now, while the next payment follows progress on work not yet finished.
 
-ID: Dalam cerita rumah tadi, bayangkan tukang yang kehabisan uang membeli bata, sementara bayaran berikutnya menunggu tembok berikutnya.
+ID: Jadi ada dua jam yang berjalan: komponen harus dibeli sekarang, sementara pembayaran berikutnya mengikuti kemajuan pekerjaan yang belum selesai.
 
 **s31** (C09, C31)
 
@@ -228,7 +256,17 @@ EN: The rating is about debt risk, so it does not grade whether a door closes. I
 
 ID: Peringkat itu soal risiko utang, jadi ia tidak menilai apakah pintu kereta menutup dengan baik. Awal Oktober, Danantara, badan pengelola investasi negara, menyatakan sedang mengkaji suntikan modal ke INKA, tanpa menyebut angka.
 
-### What still needs answers
+> Catatan editor: Tanpa aliran apa pun di pipa.
+
+### Can capacity keep up?
+
+**s37** (C16, C34, C19, C42)
+
+EN: With the import cancelled and supply set to come from home, this order raises a larger question about Indonesian train building. Can it build enough trains, at the right quality, on the dates its contracts set, for the people waiting? Ambition and capacity are two separate things, and riders depend on both.
+
+ID: Dengan impor dibatalkan dan pasokan diarahkan dari dalam negeri, pesanan ini memunculkan pertanyaan yang lebih besar tentang industri kereta Indonesia. Mampukah ia membuat cukup banyak kereta, dengan mutu yang tepat, pada tanggal yang ditetapkan kontrak, untuk orang yang menunggu? Cita-cita dan kemampuan adalah dua hal berbeda, dan penumpang bergantung pada keduanya.
+
+> Catatan editor: Visual kapasitas manufaktur: netral, tidak ada pembanding kualitas impor lawan lokal.
 
 **s32** (C17, C43)
 
@@ -236,29 +274,35 @@ EN: More is on the way. KAI planned to sign for twenty-three additional trains i
 
 ID: Masih ada pesanan berikutnya. KAI berencana meneken kontrak 23 rangkaian tambahan pada Desember, dan INKA menyatakan berkomitmen.
 
+> Catatan editor: Stempel harus kosong kecuali ada bukti penandatanganan.
+
 **s33** (C19)
 
-EN: Jakarta's commuter lines carried about three hundred forty-nine million riders in twenty twenty-five. Each of them can ask something specific.
+EN: Jakarta's commuter lines carried about three hundred forty-nine million riders in twenty twenty-five. For them, a few accountability questions are still open.
 
-ID: KRL Jabodetabek mengangkut sekitar 349 juta pengguna sepanjang 2025. Masing-masing bisa bertanya hal yang spesifik.
+ID: KRL Jabodetabek mengangkut sekitar 349 juta pengguna sepanjang 2025. Bagi mereka, beberapa pertanyaan pertanggungjawaban masih terbuka.
 
-**s34** (C42, C17)
+**s34** (C39, C42, C17, C34)
 
-EN: What exactly was done about the finding, and has the auditor accepted it? Will late deliveries cost the maker a penalty, and how much? Will the next twenty-three be priced within the buyer's estimate, and will they stay on the rails?
+EN: What exactly was done about the finding, and has the auditor accepted it? Will late deliveries cost the maker a penalty, and how much? Will future train purchases stay within the buyer's price estimate? And can domestic manufacturers consistently meet quality and delivery requirements?
 
-ID: Apa persisnya tindak lanjut atas temuan itu, dan sudahkah diterima auditor? Apakah keterlambatan akan berbuah penalti bagi pabrik, dan berapa? Apakah harga 23 rangkaian berikutnya akan berada dalam batas perkiraan harga pembeli, dan apakah mereka akan andal di rel?
+ID: Apa persisnya tindak lanjut atas temuan itu, dan sudahkah diterima auditor? Apakah keterlambatan akan berbuah penalti bagi pabrik, dan berapa? Apakah pembelian kereta berikutnya akan berada dalam batas perkiraan harga pembeli? Dan mampukah produsen dalam negeri konsisten memenuhi syarat mutu dan pengiriman?
+
+> Catatan editor: Tidak ada satu pun benda yang dijawab (tanpa centang atau silang).
 
 **s35** (C27, C37)
 
-EN: You wouldn't call the house finished because the contract is signed. A train deal is finished when the price can be explained, the trains arrive, and they keep running.
+EN: A train deal isn't finished just because a contract is signed. Its price has to be explainable, the trains have to arrive, and they have to keep running.
 
-ID: Kamu tidak akan menyebut rumahmu selesai hanya karena kontraknya sudah diteken. Pembelian kereta baru bisa disebut tuntas saat harganya bisa dijelaskan, keretanya tiba, dan terus beroperasi.
+ID: Pembelian kereta belum tuntas hanya karena kontraknya sudah diteken. Harganya harus bisa dijelaskan, keretanya harus tiba, dan harus terus beroperasi.
 
 **s36** (C28, C16)
 
 EN: Public money helped buy the train at your platform, which makes your questions fair ones. To see why Jakarta turned down Japan's old trains in the first place, watch that story next.
 
 ID: Uang negara ikut membeli kereta di peronmu, jadi pertanyaanmu sah. Untuk tahu kenapa Jakarta menolak kereta bekas Jepang sejak awal, tonton cerita itu berikutnya.
+
+> Catatan editor: Sisakan 8 detik dan ruang kanan atas untuk elemen end screen.
 
 ## Shorts
 
