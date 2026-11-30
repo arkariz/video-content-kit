@@ -26,6 +26,12 @@ Konsep baru (7): trainset, price estimate, bid, state capital, state auditor, wo
 
 38 scene punya entri versi 2 yang ditulis per scene (posisi 16:9 dan 9:16, urutan gerak terikat kata, larangan gambar, catatan editor), tanpa `needs`. Bentuk KRL, rangka bawah, bengkel, dan pabrik tetap token generik karena belum diriset.
 
+## Riset visual dan prioritas
+
+- KRL baru digambar dari C45-C49 (perak, oranye-merah); interior C48; peron C51; alur pabrik C50.
+- Scene hero (still lebih dulu): s01, s04, s07, s38, s08, s10, s13, s18, s20, s22, s25, s26, s29, s37, s34, s36.
+- Bogie, pegas, bantalan udara, hanggar, dan interior pabrik masih token bergaya.
+
 ## Narasi
 
 ### A flag on a new train purchase
