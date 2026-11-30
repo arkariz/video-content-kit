@@ -1166,3 +1166,7 @@ Bagian 0 sampai 15 disimpan apa adanya (aturan 0.1 poin 2). Bila berbeda, bagian
 | 10 | 4.5: jadwal pengiriman 23 rangkaian | INKA triwulan IV 2027, media awal 2028; tanda tangan tidak ditemukan | Tetap belum |
 | 11 | Belum ada soal penyelamatan INKA | Danantara mengkaji suntikan modal (C31); akuisisi oleh KAI direncanakan (C32, belum) | Relevan langsung untuk "who pays" |
 | 12 | Log: siklus 004 ditahan | Di catatan rilis repo, 004 **masih terjadwal**: master 2 Des 10.00 WIB, Short 3 Des 12.00 dan 4 Des 16.00 (YouTube dan Facebook). Agent tidak mengubah platform | Perlu tindakan atau keputusan kreator |
+
+## 16.3 Keputusan kreator, 30 Nov 2026
+
+Siklus 004 **dibiarkan tayang** sesuai jadwal (2 sampai 4 Des). Ini menggantikan keputusan "004 ditahan" di bagian 0, 13.4, dan baris 12 tabel 16.2. Temuan cek fakta s25 dan s30 tidak diperbaiki.

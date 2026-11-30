@@ -8,10 +8,10 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
-langkah_berikutnya: "005: setujui brief, cek status TS 8 (1 Des) lalu naskah; 004: putuskan jadwal 2-4 Des; analitik lengkap 001 2026-12-03"
+langkah_berikutnya: "005: setujui brief, cek status TS 8 (1 Des) lalu naskah; 004: dibiarkan tayang 2-4 Des; analitik lengkap 001 2026-12-03"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 profil_publish: "default"     # nama API profil Upload-Post yang tampil sebagai "equatorlogic" (channel Asia Tenggara)
-menunggu_keputusan: "004: dokumen siklus 005 menyebut 004 ditahan, tetapi masih terjadwal 2-4 Des (s25 dan s30 belum diperbaiki); batalkan, perbaiki, atau biarkan? 005: setujui 02-brief.md?"
+menunggu_keputusan: "005: setujui 02-brief.md?"
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---
@@ -91,6 +91,8 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 | 2026-11-26 | 002 (GTA) dikerjakan penuh lebih dulu dengan target tayang 2026-12-01; Jawa jadi siklus 003 setelah penilaian V2 | Mengejar hype GTA VI (rilis 2026-11-19 menurut riset); paket uji V2 tetap 2 long-form + 6 Shorts | sesi 2026-11-26 |
 | 2026-11-28 | Cara hitung V2 untuk video yang tayang sebelum 2026-12-07: semua video bertanda uji-V2 dihitung, termasuk yang tayang lebih awal; video di luar V2 tidak dihitung; ambang dan aturan keputusan tetap, `validasi/rencana.md` tidak diubah | Ditetapkan sebelum penilaian 2027-01-03, setelah sebagian angka awal (24 sampai 72 jam) sudah terlihat; penyimpangan periode tayang disebut saat penilaian | sesi 2026-11-28, disetujui kreator |
 | 2026-11-30 | Siklus 005 dibuka dengan sudut "Who Pays for Indonesia's Bet on New Trains?"; menurut dokumen kreator siklus 004 ditahan | Komentar dan retensi video 001; dokumen induk 005 (tanggal keputusan di dokumen: 2026-11-29) | siklus/005-who-pays-for-new-trains/00-dokumen-induk.md |
+| 2026-11-30 | Siklus 004 dibiarkan tayang sesuai jadwal 2-4 Des; menggantikan catatan "ditahan" di dokumen 005 | Pilihan kreator setelah diberi tahu jadwal masih aktif; temuan s25 dan s30 di 004/05-cek-fakta.md tidak diperbaiki | sesi 2026-11-30 |
+
 
 ## Log
 
@@ -165,3 +167,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-29: Atas persetujuan kreator, saringan topik dari bedah channel Basically Primitive masuk backlog.md dan learnings.md sebagai aturan uji. Paket V2, jadwal, dan ambang tidak berubah.
 - 2026-11-29: Status 003 disamakan dengan hasil di dashboard rilis: tayang (2026-11-29).
 - 2026-11-30: Siklus 005 dibuat dari dokumen induk kreator: sumber dicek ulang (klaim C01-C35), brief draf ditulis. Temuan baru: dana program Rp9,18 T (Antara), dua anjlokan KRL INKA 4 Sep, suntikan modal INKA dikaji. Naskah belum ditulis. 004 masih terjadwal 2-4 Des di catatan rilis; platform tidak diubah.
+- 2026-11-30: Kreator memutuskan 004 dibiarkan tayang sesuai jadwal. Narasi, video, dan platform tidak diubah.
