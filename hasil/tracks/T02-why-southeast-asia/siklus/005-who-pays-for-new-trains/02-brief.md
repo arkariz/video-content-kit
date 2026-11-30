@@ -38,7 +38,7 @@ Dasar: C27, C37. **Hanya boleh dipakai setelah LHP BPK atau sumber kedua untuk a
 | 6:15-7:30 | Kas pabrik | alasan PEFINDO; suntikan modal masih dikaji | C09, C10, C31 |
 | 7:30-9:00 | Yang harus dijawab | status tindak lanjut audit; denda keterlambatan; harga 23 rangkaian terhadap HPS; keandalan; juga pembelian kereta impor dipersoalkan auditor | C40, C17, C21 |
 
-- **Jangkar:** peta aliran uang negara/bank → operator → pabrik → pemasok → kereta → penumpang.
+- **Jangkar:** peta aliran uang negara/bank → operator → pabrik → pemasok → kereta → penumpang, dengan palang batas harga.
 - **Analogi:** rumah yang kamu pesan dengan batas anggaran. Tukang menawar di atas batas, kontrak tetap diteken, lalu pembayaran mengikuti kemajuan. Kembali di penutup.
 - **Tebakan dipatahkan:** temuan audit "berpotensi pemborosan" berbeda dari korupsi yang terbukti.
 - **Mesin insentif:** negara ingin industri sendiri, operator ingin kereta cepat datang, pabrik butuh pesanan dan kas, penumpang ingin kereta jalan.
@@ -46,6 +46,29 @@ Dasar: C27, C37. **Hanya boleh dipakai setelah LHP BPK atau sumber kedua untuk a
 - **Steelman:** KAI menyatakan temuan sudah ditindaklanjuti (C39); auditor juga mempersoalkan pembelian impor, jadi masalahnya bukan hanya "buatan dalam negeri" (C40); kereta yang ditarik kembali beroperasi setelah perawatan (C05).
 - **Konsep baru (6 dari maksimal 8):** rangkaian, HPS, PMN, auditor negara (BPK), modal kerja, peringkat kredit.
 - **Penutup:** "uang publik ikut membeli, jadi pertanyaannya sah"; satu ajakan ke video berikutnya.
+
+## Arah visual awal (dicocokkan dengan `gaya-visual.md` dan `STYLE.md`, 2026-11-30)
+
+Dirinci di `03-visual.json` versi 2 setelah naskah. Cerita yang disetujui tidak berubah.
+
+| Babak | Pola | Gambar utama | Perlakuan |
+| --- | --- | --- | --- |
+| Temuan | P02, P11 | penumpang di momen kereta datang; satu angka | angka `simplified` (C37) |
+| Batas harga | P07 | palang batas harga di jalur uang; penawaran lewat di atasnya | `metaphor` |
+| Uangnya siapa | P09 | peta aliran uang, benda berjalan melewati tahap | `metaphor` |
+| Jawaban pihak terkait | P07 | sisi lain setara, suasana berubah | `simplified` |
+| Terlambat | P11 | 16 kereta dihitung satu per satu; 8 lawan 2-3 per tahun | `simplified` (C34) |
+| Saat bermasalah | P08 | garis waktu 4 Sep sampai Okt | `simplified`; tanpa panah sebab |
+| Kas pabrik | P06 | rantai tunda, kas, modal kerja, pemasok, ditandai penilaian PEFINDO | `metaphor` |
+| Yang harus dijawab | P14 | kembali ke peta dan palang, dengan pertanyaan terbuka pada benda | `metaphor` |
+
+- **Satu jangkar:** peta aliran uang dengan palang batas harga. Analogi rumah hanya versi lisan dari palang yang sama, bukan metafora kedua. Muncul di fondasi, tengah, dan penutup.
+- **Palet T02** (`STYLE.md` 8): krem hangat, senja, malam, livery KRL merah dan kuning, teal. Warna palang dan maknanya ditetapkan di `palette.meaning`.
+- **Pemeran:** maskot Enggang sebagai pemandu (makna budayanya belum diriset). Komo tidak dipakai. Lembaga **tidak** diberi wajah di siklus ini dan tidak diberi logo.
+- **Dilarang digambar** (`must_not`): pejabat atau orang yang dikenali, amplop, borgol, uang beterbangan, tas uang, wajah licik. Semuanya menyiratkan korupsi (C22).
+- **Tanpa papan teks:** laporan audit digambar sebagai benda; label maksimal 3 kata; atribusi dan tanggapan sebagai catatan kaki kecil atau label pada benda.
+- **Riset visual yang belum ada:** bentuk KRL CLI-225, pintu, bogie, suspensi, pabrik. Sampai ada klaim bentuk, tidak boleh `literal`.
+- **Kedalaman:** 3D berkedalaman, lima lapisan, satu tengara per tempat; vertikal 9:16 dengan tata letak sendiri.
 
 ## Shorts
 
@@ -88,7 +111,7 @@ Dasar: C27, C37. **Hanya boleh dipakai setelah LHP BPK atau sumber kedua untuk a
 2. Minta tanggapan atau cari penjelasan harga dari INKA (belum ditemukan).
 3. Status rangkaian ke-8 (1 Des) dan kontrak 23 rangkaian (Des).
 4. Sumber primer untuk C27 dan C28.
-5. Baca `gaya-visual.md` dan `STYLE.md` (belum dibaca agent: pembacaan diblokir hook dan `rtk bulk-read` meminta `GEMINI_API_KEY`).
+5. Riset visual KRL CLI-225 dan bagiannya (lihat Arah visual awal).
 6. Footage berlisensi: belum ada.
 
 ## Risiko yang perlu diketahui kreator

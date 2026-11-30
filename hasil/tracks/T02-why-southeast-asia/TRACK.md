@@ -8,7 +8,7 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
-langkah_berikutnya: "005: naskah (brief v2 disetujui); dulu: baca gaya-visual dan STYLE, LHP BPK atau sumber kedua Rp193 M, cek TS 8 (1 Des); 004 tayang 2-4 Des; analitik lengkap 001 2026-12-03"
+langkah_berikutnya: "005: naskah (brief v2 disetujui); dulu: LHP BPK atau sumber kedua Rp193 M, cek TS 8 (1 Des); 004 tayang 2-4 Des; analitik lengkap 001 2026-12-03"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 profil_publish: "default"     # nama API profil Upload-Post yang tampil sebagai "equatorlogic" (channel Asia Tenggara)
 menunggu_keputusan: null
@@ -174,3 +174,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-30: Kreator memutuskan 004 dibiarkan tayang sesuai jadwal. Narasi, video, dan platform tidak diubah.
 - 2026-11-30: Brief 005 versi 2 (akuntabilitas) ditulis, menunggu persetujuan. LHP BPK asli belum dibuka.
 - 2026-11-30: Kreator menyetujui brief 005 versi 2. Syarat sebelum naskah di bagian "Yang harus beres" tetap berlaku.
+- 2026-11-30: gaya-visual.md dan STYLE.md dibaca per bagian atas izin kreator (hook tidak diubah); brief 005 ditambah arah visual awal, cerita tidak berubah.
