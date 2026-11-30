@@ -2,14 +2,14 @@
 // bilah lampu, penyapu rintangan, sisi perak, pantograf. Tanpa logo, nomor, atau tulisan. Empat pintu per sisi adalah penyederhanaan (C47 belum).
 import React from "react";
 import { Shade, rr, type Tones, type V2 } from "@r3/art";
-import { R } from "@r3/kit";
+import { Glow, R } from "@r3/kit";
 import { VP } from "./station";
 
 const L: V2 = [0.82, -0.57];
 const STEEL: Tones = ["#5b6280", "#8d96ac", "#cfd6df", "#fff6ec"];
 const RED: Tones = ["#6e1420", "#9c2126", "#dc4430", "#ff9a6a"];
 const DARK: Tones = ["#0c0a1c", "#17132e", "#262248", "#6a5a8a"];
-const CX = 1235, BASE = 905; // posisi muka kereta saat k = 1
+const CX = 1245, BASE = 838; // posisi muka kereta saat k = 1
 
 /** Sisi badan dalam perspektif: u 0 = sambungan dengan muka, makin besar makin jauh. */
 const side = (u: number, v: number) => { const x0 = CX - 205, y0 = BASE + v; const k = 1 / (1 + u * 0.9); return [VP[0] + (x0 - VP[0]) * k, VP[1] + (y0 - VP[1]) * k] as const; };
@@ -49,7 +49,7 @@ const Front: React.FC<{ t: number; glow: number }> = ({ t, glow }) => (
     <Shade d={rr(-174, -502, 348, 74, 44, 12)} tones={DARK} L={L} s={[3, 9, 5]} />
     <path d={rr(-66, -486, 132, 36, 8)} fill="#07050f" />
     {Array.from({ length: 22 }, (_, i) => <circle key={i} cx={-54 + (i % 11) * 10.8} cy={-476 + Math.floor(i / 11) * 15} r={2.6} fill="#ffab3d" opacity={0.35 + 0.6 * R(i, 8)} />)}
-    {[-128, 128].map((x) => <g key={x}><circle cx={x} cy={-465} r={46} fill="#ffe8b0" opacity={0.3 * glow} /><circle cx={x - 15} cy={-465} r={13} fill="#fff6da" /><circle cx={x + 16} cy={-465} r={10} fill="#ffd98a" /></g>)}
+    {[-128, 128].map((x) => <g key={x}><Glow x={x} y={-465} r={70} color="#ffe8b0" p={glow} /><circle cx={x - 15} cy={-465} r={13} fill="#fff6da" /><circle cx={x + 16} cy={-465} r={10} fill="#ffd98a" /></g>)}
     {/* kaca depan tiga bidang */}
     <Shade d={rr(-172, -420, 344, 174, 18)} tones={["#0d1030", "#171d48", "#2a3566", "#6f7cb4"]} L={L} s={[4, 14, 8]}>
       <path d="M-170 -250L-40 -420H34L-104 -250Z" fill="#8f9ad0" opacity={0.28} />
@@ -63,7 +63,7 @@ const Front: React.FC<{ t: number; glow: number }> = ({ t, glow }) => (
     <path d={rr(-182, -238, 364, 128, 14, 34)} fill="#b52a25" />
     {Array.from({ length: 168 }, (_, i) => { const c = i % 28, r = Math.floor(i / 28); return <circle key={i} cx={-170 + c * 12.6 + (r % 2) * 6} cy={-228 + r * 12} r={Math.max(0.8, 5.6 - r * 0.95)} fill="#2a0c20" />; })}
     <path d={rr(-104, -178, 208, 20, 10)} fill="#fff8ec" /><path d={rr(-120, -190, 240, 44, 22)} fill="#fff2d0" opacity={0.28 * glow} />
-    {[-146, 146].map((x) => <g key={x}><circle cx={x} cy={-168} r={42} fill="#fff0c0" opacity={0.35 * glow} /><circle cx={x} cy={-168} r={19} fill="#241238" /><circle cx={x} cy={-168} r={13} fill="#fff4d2" /><circle cx={x + 4} cy={-172} r={4} fill="#fff" /></g>)}
+    {[-146, 146].map((x) => <g key={x}><Glow x={x} y={-168} r={66} color="#fff0c0" p={glow} /><circle cx={x} cy={-168} r={19} fill="#241238" /><circle cx={x} cy={-168} r={13} fill="#fff4d2" /><circle cx={x + 4} cy={-172} r={4} fill="#fff" /></g>)}
     <path d="M-190 -446Q-188 -508 -132 -516" stroke="#ffb890" strokeWidth={8} fill="none" strokeLinecap="round" />
     <path d="M205 -440V-190" stroke="#ffd9a6" strokeWidth={7} strokeLinecap="round" strokeDasharray="120 26 60" />
     {/* bilah perak berkisi */}
@@ -87,7 +87,7 @@ export const Train: React.FC<{ k: number; t: number; glow: number }> = ({ k, t, 
   <g transform={`translate(${VP[0]} ${VP[1]}) scale(${k}) translate(${-VP[0]} ${-VP[1] + Math.sin(t * 17) * 0.8})`}>
     <ellipse cx={CX - 40} cy={BASE + 24} rx={330} ry={34} fill="#180c30" opacity={0.55} />
     <Side t={t} />
-    <ellipse cx={CX} cy={BASE - 150} rx={330} ry={210} fill="#ffd9a0" opacity={0.1 * glow} />
+    <Glow x={CX} y={BASE - 150} r={430} color="#ffd9a0" p={0.35 * glow} />
     <Front t={t} glow={glow} />
   </g>
 );

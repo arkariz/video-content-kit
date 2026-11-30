@@ -65,6 +65,15 @@ export const Station: React.FC<{ t: number }> = ({ t }) => (
     </g>
     {/* lampu peron menyala bergiliran */}
     {[0.22, 0.38, 0.62, 1].map((k, i) => { const [x, y] = P(330, 60, k).split(" ").map(Number); return <g key={k}><circle cx={x} cy={y + 20 * k} r={52 * k} fill="#ffd68a" opacity={0.2 + 0.08 * Math.sin(t * 3 + i * 1.8)} /><path d={rr(x - 34 * k, y + 12 * k, 68 * k, 14 * k, 7 * k)} fill="#fff0c4" /></g>; })}
+    {/* bayangan kolom di lantai peron */}
+    {[0.3, 0.47, 0.78].map((k) => { const bx = VP[0] + (130 - VP[0]) * k, by = VP[1] + (930 - VP[1]) * k; return <path key={k} d={`M${bx} ${by}L${bx - 360 * k} ${by + 70 * k}H${bx - 300 * k}L${bx + 26 * k} ${by}Z`} fill="#6a3a62" opacity={0.45} />; })}
+    {/* pagar dan penumpang peron seberang */}
+    {Array.from({ length: 16 }, (_, i) => { const k = 1.25 / (1 + i * 0.22); const [x, y] = P(1990, 842, k).split(" ").map(Number); return <path key={i} d={`M${x} ${y}v${-96 * k}M${x} ${y - 82 * k}h${70 * k}`} stroke="#3a245c" strokeWidth={9 * k} strokeLinecap="round" />; })}
+    {([[1860, 0.3, 2], [1900, 0.42, 12], [1830, 0.55, 5], [1935, 0.66, 9]] as const).map(([x, k, s]) => { const [px, py] = P(x, 850, k).split(" ").map(Number); return <Person key={s} x={px} y={py} s={k * 0.95} seed={s} t={t} />; })}
+    {/* bangku, tempat sampah, koper */}
+    {([[300, 0.42], [250, 0.7]] as const).map(([x, k]) => { const [px, py] = P(x, 900, k).split(" ").map(Number); return <g key={k} transform={`translate(${px} ${py}) scale(${k})`}><ellipse cx={0} cy={4} rx={150} ry={20} fill="#1c0f36" opacity={0.4} /><path d="M-110 0V-52M110 0V-52" stroke="#14304f" strokeWidth={18} strokeLinecap="round" /><Shade d={rr(-140, -74, 280, 30, 12)} tones={BLUE} L={L} /><Shade d={rr(-134, -150, 268, 46, 14)} tones={BLUE} L={L} />{[-70, 0, 70].map((a) => <path key={a} d={`M${a} -146V-108`} stroke="#14304f" strokeWidth={6} />)}</g>; })}
+    {(() => { const [px, py] = P(520, 900, 0.62).split(" ").map(Number); return <g transform={`translate(${px} ${py}) scale(0.62)`}><ellipse cx={0} cy={4} rx={50} ry={10} fill="#1c0f36" opacity={0.4} /><Shade d={rr(-34, -104, 68, 104, 14)} tones={["#17544f", "#1f6f6a", "#2c8c86", "#9fded0"]} L={L} /><path d={rr(-42, -118, 84, 20, 9)} fill="#14304f" /></g>; })()}
+    {(() => { const [px, py] = P(585, 900, 0.95).split(" ").map(Number); return <g transform={`translate(${px} ${py}) scale(0.8)`}><ellipse cx={0} cy={4} rx={46} ry={9} fill="#1c0f36" opacity={0.4} /><path d="M-14 -96V-130H16V-96" stroke="#2b1b4c" strokeWidth={8} fill="none" /><Shade d={rr(-34, -98, 68, 94, 14)} tones={["#6a3a18", "#9a5a22", "#d08a32", "#ffd490"]} L={L}><path d="M-16 -98V-4M16 -98V-4" stroke="#8a4c1c" strokeWidth={6} /></Shade></g>; })()}
     {/* penjual minuman di balik pagar kanan */}
     <g transform="translate(1790 730) scale(0.8)">
       <path d="M0 -130V-20" stroke="#2b1b4c" strokeWidth={7} />
