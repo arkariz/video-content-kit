@@ -1179,3 +1179,7 @@ Permintaan kreator: memperkuat brief ke sudut korupsi, kickback, dan motif polit
 - Ditemukan pemberitaan temuan audit BPK atas pengadaan KRL (C36-C40). Ini menjadi tulang punggung `02-brief.md` versi 2.
 - Ada perkara korupsi lain yang melibatkan mantan direktur INKA (C41), tidak terkait kontrak KRL, tidak dipakai.
 - C34 naik menjadi terverifikasi (pernyataan Dirut KAI di DPR, 23 Sep).
+
+## 16.5 Gate C (brief), 30 Nov 2026
+
+Kreator menyetujui `02-brief.md` versi 2. Naskah belum ditulis; bagian "Yang harus beres sebelum naskah" di brief tetap berlaku.

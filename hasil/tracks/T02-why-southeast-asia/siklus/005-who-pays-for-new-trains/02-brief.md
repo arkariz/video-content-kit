@@ -1,6 +1,6 @@
 # Brief: siklus 005 (T02, di luar paket V2)
 
-Status: **draf versi 2, sudut akuntabilitas, menunggu persetujuan kreator**. Naskah belum ditulis. Tanggal: 2026-11-30.
+Status: **versi 2, sudut akuntabilitas, disetujui kreator 2026-11-30**. Naskah belum ditulis. Tanggal: 2026-11-30.
 
 Permintaan kreator (2026-11-30): perkuat ke sudut korupsi, kickback, dan motif politik untuk menarik penonton Indonesia yang merasa dirugikan pejabat. Yang dikerjakan: diperkuat dengan **temuan auditor negara** (C36-C40). Korupsi, kickback, dan motif politik **tidak dipakai**: tidak ditemukan bukti untuk pengadaan KRL ini (C22).
 
