@@ -419,7 +419,7 @@
    ],
    "composition": {
     "camera": "sejajar mata di peron, lebar sedang",
-    "placement": "16:9: kereta masuk dari x 1750 menuju x 1150; Enggang di x 420 pada tepi peron; kisi 8x2 slot menempati y 300-640 di shot 2, map di kiri x 330. 9:16: kereta di sepertiga tengah menuju bawah, Enggang di bawah kiri; kisi menjadi 4x4 di tengah.",
+    "placement": "16:9 (dari still putaran 2): muka kereta berpusat x 1245 dengan alas y 838, sisi badan surut ke titik hilang (700,545); koin di sisi kereta pertama; Enggang x 350 y 842 dan satu penumpang pembanding x 520; peron dan kolom kiri, jam x 548 y 262; peron seberang, pagar, penumpang, dan penjual x 1790; latar depan bahu penumpang kanan bawah. Shot 2: map x 330 y 520; papan enam belas slot x 600-1780 y 256-640; semua benda penting di atas y 860. 9:16: kereta memenuhi tengah; shot 2 map atas dan dua baris delapan slot di tengah.",
     "focal": "rangkaian KRL baru (token bergaya, bukan gambar teknis CLI-225): paling jenuh dan paling kontras",
     "negative_space": "bagian atas untuk label"
    },

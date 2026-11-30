@@ -8,7 +8,7 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
-langkah_berikutnya: "005: 04-shots.tsx dan still, mulai scene hero (spec visual sudah diperdalam); 004 tayang 2-4 Des; analitik lengkap 001 2026-12-03"
+langkah_berikutnya: "005: kreator menilai still uji s01 (putaran 2), lalu TTS dan kode adegan scene lain; 004 tayang 2-4 Des; analitik lengkap 001 2026-12-03"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 profil_publish: "default"     # nama API profil Upload-Post yang tampil sebagai "equatorlogic" (channel Asia Tenggara)
 menunggu_keputusan: null
@@ -180,3 +180,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-30: Keputusan kreator: s22 dan s32 tetap ditulis sebagai rencana (belum terjadi). Atas kiriman verifikasi kreator, sumber kedua Rp193 miliar ditemukan (Monitor Indonesia 9 Mei, Rp193,8 M, C44); naskah revisi 2 menambah s38 dan mengoreksi s08. Nomor LHP dan kontrak, Ayotasik, dan Nusantara62 tidak terverifikasi agent. Short S1 tidak diubah.
 - 2026-11-30: Kreator menyetujui naskah 005 revisi 2 dan menyatakan LHP serta kontrak ada (konfirmasi kreator; isi dokumen belum dibuka agent, status klaim tidak diubah). Spec visual diminta diperdalam.
 - 2026-11-30: Spec visual 005 diperdalam: riset visual (C45-C51; KRL CLI-225 perak dan oranye-merah, bukan merah-kuning palet T02), teknik dari transkrip video proses Kurzgesagt (uFk0mgljtns), pembanding R04 dilihat lewat browser atas izin kreator. Rata-rata subjek per scene 2,8 ke 8,7; latar depan, tengah, dan jauh unik per scene; prioritas hero dan jembatan antar-scene. Belum dibuktikan dengan still.
+- 2026-11-30: Atas permintaan kreator, proses pra-visual dan visual dari video proses Kurzgesagt masuk gaya-visual.md bagian 2a dan 04-naskah.md. Uji scene s01: 3 putaran still (16:9 dan 9:16), caption perkiraan tanpa TTS; skor agent 3 pada material, komposisi, polesan, jadi belum lulus.

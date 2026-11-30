@@ -1,7 +1,7 @@
 // T02 005. Baru s01 (uji scene). Spesifikasi: 03-visual.json s01; bentuk KRL dari klaim C45, C46, C49; peron C51.
 import React from "react";
 import { Easing } from "remotion";
-import { Frame, Glow, Layer, cast, clamp, defineShots, mix, seg, shot, useShot } from "@r3";
+import { Frame, Glow, Layer, Pill, cast, clamp, defineShots, mix, seg, shot, useLabel, useShot } from "@r3";
 import { Shade, rr, Cloud, FarCity, Gables, Tree, WaterTower, MistBand, type Tones, type V2 } from "@r3/art";
 import { R } from "@r3/kit";
 import { Station, Crowd, Person, VP } from "./parts/station";
@@ -61,10 +61,11 @@ const Dust: React.FC<{ t: number }> = ({ t }) => (
 
 /** Latar depan ekstrem: bahu dan ransel penumpang, buram, keluar bingkai. */
 const Foreground: React.FC<{ t: number; vertical: boolean }> = ({ t, vertical }) => (
-  <g filter="url(#r3b3)" transform={`translate(${vertical ? -420 : 0} ${Math.sin(t * 1.1) * 4})`}>
+  <g filter="url(#r3b3)" transform={`translate(${vertical ? -420 : 0} ${Math.sin(t * 1.1) * 4}) translate(1960 1080) scale(0.72) translate(-1860 -1080)`}>
     <path d="M1668 1150C1672 900 1700 790 1800 760C1900 735 2010 790 2040 900V1150Z" fill="#24133f" />
     <circle cx={1818} cy={668} r={86} fill="#2c1848" />
     <path d="M1736 652Q1750 566 1834 576Q1910 590 1902 668Q1862 618 1736 652Z" fill="#170c2c" />
+    <path d="M1690 880Q1696 800 1752 774" stroke="#ff9a6a" strokeWidth={8} fill="none" strokeLinecap="round" />
     <path d={"M1742 628Q1764 590 1806 584"} stroke="#ffb36b" strokeWidth={10} fill="none" strokeLinecap="round" />
     <path d="M1756 808Q1770 772 1830 766Q1916 772 1930 850L1944 1060H1768Z" fill="#46286a" />
     <path d="M1772 806Q1790 780 1826 778" stroke="#ffb36b" strokeWidth={11} fill="none" strokeLinecap="round" />
@@ -95,6 +96,8 @@ const Arrive: React.FC = () => {
         {coin > 0 && (
           <g transform={`translate(${cx} ${cy}) scale(${k * coin})`}>
             <Glow x={0} y={0} r={140} color="#ffd66a" t={t} />
+            <circle r={68} fill="none" stroke="#fff1c0" strokeWidth={6} strokeDasharray="34 18" strokeLinecap="round" transform={`rotate(${t * 20})`} />
+            <path transform={`translate(52 -56) scale(${1 + 0.2 * Math.sin(t * 5)})`} d="M0 -26Q4 -4 26 0Q4 4 0 26Q-4 4 -26 0Q-4 -4 0 -26Z" fill="#fffbe6" />
             <Shade d="M-52 0A52 52 0 1 0 52 0A52 52 0 1 0 -52 0Z" tones={["#8a5410", "#c9861c", "#ffc233", "#ffeaa0"]} L={L} s={[5, 13, 8]}>
               <circle r={34} fill="none" stroke="#c9861c" strokeWidth={6} />
               <path d="M-14 -14H12Q22 -14 22 -4Q22 4 12 4H-14ZM-14 4H14Q24 4 24 12Q24 18 14 18H-14Z" fill="#c9861c" opacity={0.0} />
@@ -111,13 +114,14 @@ const Arrive: React.FC = () => {
 
 const Question: React.FC = () => {
   const { t, word, vertical } = useShot();
+  const lAud = useLabel("AUDIT QUESTION"), lNine = useLabel("9 OF 16");
   const tAud = tw(word("auditor"), 0.6), tNine = tw(word("nine"), 4.2);
   const drop = seg(t, tAud - 0.2, tAud + 0.4, Easing.out(Easing.back(1.25)));
   const grid = seg(t, tNine - 1.6, tNine - 0.6, Easing.out(Easing.cubic));
   const dim = 0.4 * seg(t, tAud, tAud + 0.8);
   const cam = { x: 960 + Math.sin(t * 0.3) * 6, y: 540, z: mix(1.14, 1.05, seg(t, 0, 3)) };
-  const cols = vertical ? 4 : 8, cw = vertical ? 138 : 150, ch = vertical ? 132 : 168;
-  const gx = vertical ? 960 - (cols * cw) / 2 + cw / 2 : 650, gy = vertical ? 430 : 400;
+  const cols = 8, cw = vertical ? 62 : 138, ch = vertical ? 106 : 150;
+  const gx = vertical ? 960 - (cols * cw) / 2 + cw / 2 : 668, gy = vertical ? 560 : 360;
   const bw = cols * cw + 68, bh = (16 / cols) * ch + 34;
   return (
     <Frame vignette={0.5}>
@@ -134,19 +138,21 @@ const Question: React.FC = () => {
             {Array.from({ length: 16 }, (_, i) => {
               const missing = i >= 7, off = missing ? seg(t, tNine + (i - 7) * 0.09, tNine + (i - 7) * 0.09 + 0.22) : 0;
               const p = seg(t, tNine - 1.5 + i * 0.04, tNine - 1.2 + i * 0.04, Easing.out(Easing.back(1.5)));
-              return <MiniSet key={i} x={gx + (i % cols) * cw} y={gy + Math.floor(i / cols) * ch} s={p * (vertical ? 0.86 : 0.92)} off={off} t={t + i} />;
+              return <MiniSet key={i} x={gx + (i % cols) * cw} y={gy + Math.floor(i / cols) * ch} s={p * (vertical ? 0.48 : 0.92)} off={off} t={t + i} />;
             })}
           </g>
         )}
-        <g transform={`translate(${vertical ? 960 : 330} ${mix(-420, vertical ? 235 : 520, drop)}) rotate(${mix(-14, -4, drop)}) scale(${vertical ? 0.62 : 1})`}><AuditFolder t={t} /></g>
+        <g transform={`translate(${vertical ? 960 : 330} ${mix(-420, vertical ? 300 : 520, drop)}) rotate(${mix(-14, -4, drop)}) scale(${vertical ? 0.4 : 1})`}><AuditFolder t={t} /></g>
         {!vertical && (
-          <g transform="translate(1690 842)">
+          <g transform="translate(1760 852)">
             <ellipse cx={0} cy={4} rx={90} ry={14} fill="#0f0826" opacity={0.5} />
-            <Enggang x={0} y={0} s={0.5} t={t} expr="shock" flip />
+            <Enggang x={0} y={0} s={0.36} t={t} expr="shock" flip />
           </g>
         )}
-        {!vertical && <g opacity={0.9}><Person x={170} y={850} s={1.35} seed={3} t={t} tones={SUIT} /></g>}
+        {!vertical && <g opacity={0.9}><Person x={600} y={852} s={1.2} seed={3} t={t} tones={SUIT} /></g>}
         <Dust t={t + 9} />
+        <Pill x={vertical ? 960 : 330} y={vertical ? 170 : 232} text="AUDIT QUESTION" p={lAud} bg="#e2682f" />
+        <Pill x={vertical ? 960 : 1500} y={vertical ? 470 : 232} text="9 OF 16" p={lNine} bg="#1f7f86" />
       </Layer>
       <rect x={-200} y={-200} width={2400} height={1500} fill="url(#sun005)" />
       <defs><radialGradient id="sun005" gradientUnits="userSpaceOnUse" cx={1600} cy={520} r={clamp(900)}><stop offset={0} stopColor="#ffb36b" stopOpacity={0.14} /><stop offset={1} stopColor="#ffb36b" stopOpacity={0} /></radialGradient></defs>
@@ -157,6 +163,6 @@ const Question: React.FC = () => {
 export default defineShots({
   s01: [
     shot(Arrive, { labels: { "PUBLIC MONEY": [925, 330] }, labelBg: ["#c9861c"], drift: false, focus: 1060 }),
-    shot(Question, { labels: { "AUDIT QUESTION": [330, 232], "9 OF 16": [1560, 268] }, labelBg: ["#e2682f", "#1f7f86"], drift: false, focus: 960 }),
+    shot(Question, { labels: "own", drift: false, focus: 960 }),
   ],
 });

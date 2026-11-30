@@ -115,8 +115,85 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-11-30",
+     "still": [
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Master16x9-t5.4.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Master16x9-t14.6.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Short9x16-t5.4.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Short9x16-t14.6.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 3,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 3,
+      "kedalaman": 4,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "kritik": [
+      {
+       "masalah": "shot 2 masih terbaca sebagai papan diagram; dunia di belakangnya redup dan kereta jauh hampir tertutup",
+       "penyebab": "enam belas slot memakai satu bidang datar di tengah",
+       "perbaikan": "belum; slot sebagai jalur depo bertingkat kedalaman",
+       "hasil": "terbuka"
+      },
+      {
+       "masalah": "material baja, beton, dan kain belum tegas dibedakan dibanding acuan",
+       "penyebab": "rampa nada serupa, sedikit detail permukaan T3",
+       "perbaikan": "belum",
+       "hasil": "terbuka"
+      },
+      {
+       "masalah": "penumpang seragam dan kepadatan benda kecil jauh di bawah R04",
+       "penyebab": "satu komponen kapsul, sedikit jenis kejadian kecil",
+       "perbaikan": "belum",
+       "hasil": "terbuka"
+      },
+      {
+       "masalah": "latar depan kanan masih gumpalan gelap",
+       "penyebab": "bentuk tanpa cukup detail di area yang tertutup caption",
+       "perbaikan": "belum",
+       "hasil": "terbuka"
+      },
+      {
+       "masalah": "9:16: Enggang dan penumpang di luar bingkai shot 1; label 9 OF 16 menimpa bawah map",
+       "penyebab": "tata letak tegak hanya menggeser posisi 16:9",
+       "perbaikan": "belum; susun ulang khusus tegak",
+       "hasil": "terbuka"
+      }
+     ],
+     "lulus": false
     }
-   ]
+   ],
+   "still": [
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Master16x9-t5.4.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Master16x9-t14.6.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Short9x16-t5.4.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Short9x16-t14.6.jpg"
+   ],
+   "skor": {
+    "siluet": 4,
+    "kompleksitas": 4,
+    "hierarki": 4,
+    "material": 3,
+    "cahaya": 4,
+    "lingkungan": 4,
+    "komposisi": 3,
+    "kedalaman": 4,
+    "akurasi": 4,
+    "polesan": 3
+   },
+   "catatan": "Putaran 2. Dibanding R04 dan P01b: kedalaman dan fokus shot 1 sudah mendekati; polesan, material, kepadatan, dan shot 2 masih di bawah. Menunggu penilaian kreator."
   }
+ },
+ "kreator": {
+  "disetujui": false
  }
 }
