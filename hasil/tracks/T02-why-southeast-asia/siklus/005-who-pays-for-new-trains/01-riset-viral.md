@@ -126,6 +126,12 @@ Dicek 2026-11-30. `terverifikasi` pada klaim perusahaan atau pejabat berarti **p
 - "KAI, KCI, INKA tetap melanjutkan kontrak dan memperbaiki rangkaian" adalah langkah operasional, **bukan** status tindak lanjut audit. Status penerimaan BPK tetap tidak diketahui (C39 satu-satunya pernyataan).
 - Keputusan kreator: s22 dan s32 dibiarkan ditulis sebagai rencana.
 
+Tambahan (kiriman kreator, nomor kontrak dan LHP):
+
+- **Nomor kontrak 051/AL.101/KCI/III/2023** (diteken 9 Mar 2023, Rp3.829.999.992.000, periode 16 Jun 2023 sampai 16 Feb 2026; menurut kreator dari Laporan Tahunan KCI 2023): **belum diverifikasi agent**. Pencarian tidak menemukan nomornya; hanya tanggal teken 9 Mar 2023 yang muncul di hasil pencarian. PDF: https://www.kci.id/files/download/annual_report/FAAR_2023.pdf (tidak dibuka; situs KCI sebelumnya menolak akses otomatis).
+- Periode kontrak **jangan dipakai** sebelum dicek terhadap adendum: hasil pencarian menyebut adendum Desember 2025 (belum dibuka).
+- **LHP 62/T/LHP/DJPKN-VII/PBN.02/09/2025**: halaman permintaan e-PPID BPK kiriman kreator menolak akses otomatis (403), jadi nomor belum diverifikasi agent. Menurut kreator tercantum di IHPS II 2025 (BUMN dan Badan Lainnya). Permintaan salinan butuh login dan KTP; hanya kreator yang bisa melakukannya.
+
 ## Sumber
 
 Lihat kolom URL. Menolak akses otomatis (403): dua artikel Bisnis.com di dokumen induk, halaman KCI, Kompas, Tempo. PDF rating PEFINDO terenkripsi. Teks PDF DPR tidak bisa diekstrak utuh. Beritajatim (temuan BPK) menolak akses (403). Pencarian video pembanding hanya dua halaman YouTube.
