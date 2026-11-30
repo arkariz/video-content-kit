@@ -4,10 +4,10 @@ kapasitas_jam_per_minggu: 12     # kreator menerima di atas 10 jam/minggu (2026-
 batas_track_aktif: 2             # maksimal track di tahap "aktif" sekaligus
 batas_track_validasi: 2          # maksimal track di tahap "validasi" sekaligus
 track_fokus: T01                # track yang dikerjakan bila kreator hanya bilang "mulai", contoh T01
-langkah_berikutnya: "T02: 003 terjadwal 29 Nov-1 Des, perbaiki s25/s30 004, analitik lengkap 001 12-03; T01: 005 tayang 29 Nov-1 Des, analitik 001 12-02, ganti unggahan 002 dengan versi baru sebelum 2 Des"
+langkah_berikutnya: "T02: putuskan jadwal 004 (2-4 Des) dan setujui brief 005, analitik lengkap 001 12-03; T01: 005 tayang 29 Nov-1 Des, analitik 001 12-02, ganti unggahan 002 dengan versi baru sebelum 2 Des"
 menunggu_keputusan: null
 review_portfolio_berikutnya: null   # tanggal ISO
-terakhir_diperbarui: 2026-11-28
+terakhir_diperbarui: 2026-11-30
 ---
 
 # STATE portfolio
@@ -19,7 +19,7 @@ File ini adalah memori kerja tingkat portfolio. Progres per track ada di `hasil/
 | ID | Niche | Sudut | Tahap | Channel | Langkah berikutnya | Jam/minggu | Keputusan terakhir |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T01 | Sejarah dan cara kerja uang | The plumbing of money | validasi | Money Plumbing | 002 terjadwal 28 Nov; 004 tayang; 005 menunggu SETUJU; analitik 001 mulai 12-02 | 5,5 | 2026-11-27: 004 tayang |
-| T02 | Indonesia dan Asia Tenggara dari dalam | Why Southeast Asia works like this | validasi | Channel Asia Tenggara (@equator.logic di TikTok) | 003 terjadwal 28 Nov; 004 menunggu keputusan; analitik 001 | 6 | 2026-11-27: 002 tayang, 003 terjadwal |
+| T02 | Indonesia dan Asia Tenggara dari dalam | Why Southeast Asia works like this | validasi | Channel Asia Tenggara (@equator.logic di TikTok) | 005 brief menunggu persetujuan; 004 masih terjadwal 2-4 Des; analitik 001 | 6 | 2026-11-27: 002 tayang, 003 terjadwal |
 | T03 | Sejarah dan cara kerja uang | When money breaks | usulan | Channel uang | Cadangan | - | 2026-11-24: cadangan |
 | T04 | Sejarah dan cara kerja uang | Asian business empires | usulan | Channel uang (atau pilar channel Asia Tenggara) | Cadangan | - | 2026-11-24: cadangan |
 | T05 | Indonesia dan Asia Tenggara dari dalam | Nusantara before the maps | usulan | Channel Asia Tenggara | Cadangan | - | 2026-11-24: cadangan |
@@ -107,3 +107,4 @@ Tahap: `usulan` → `validasi` → `aktif` ⇄ `jeda` → `drop`. Lihat `instruk
 - 2026-11-27: T02-004 dicatat LULUS QA anti-slop atas keputusan kreator tanpa pemeriksaan; status siap-publish.
 - 2026-11-27: Alat rilis dilengkapi pengaman unggah ganda, sinkron status TRACK.md, arsip sekaligus, dan analitik membaca 06-rilis.json; instruksi 06 dan 07 diperbarui atas permintaan kreator.
 - 2026-11-28: Maskot Peli (T01) dan Enggang (T02) ditambahkan ke mesin bersama (pemeran baru, aditif) atas permintaan kreator, di sesi thumbnail dan maskot. Still contoh P01b identik dengan sebelum perubahan.
+- 2026-11-30: T02 siklus 005 dibuka (di luar V2): riset fakta dan brief draf. Dokumen kreator menyebut 004 ditahan, jadwal platform 004 belum diubah.
