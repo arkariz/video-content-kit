@@ -1,6 +1,6 @@
 # Naskah: siklus 005 (T02)
 
-Status: **revisi 2 (2026-11-30), menunggu persetujuan kreator**. Dibuat dari `03-script.json`; arah visual di `03-visual.json`.
+Status: **revisi 2, disetujui kreator 2026-11-30**. Dibuat dari `03-script.json`; arah visual di `03-visual.json`.
 
 - Judul kerja: Indonesia's Auditor Flagged Its New Train Deal. Who Pays?
 - 38 scene, 83 shot, 1397 kata EN, 1166 kata ID. Durasi baru pasti setelah TTS.
