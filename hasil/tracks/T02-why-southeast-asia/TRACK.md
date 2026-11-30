@@ -11,7 +11,7 @@ siklus_aktif: "005-who-pays-for-new-trains"
 langkah_berikutnya: "005: setujui brief, cek status TS 8 (1 Des) lalu naskah; 004: dibiarkan tayang 2-4 Des; analitik lengkap 001 2026-12-03"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 profil_publish: "default"     # nama API profil Upload-Post yang tampil sebagai "equatorlogic" (channel Asia Tenggara)
-menunggu_keputusan: "005: setujui 02-brief.md?"
+menunggu_keputusan: "005: setujui 02-brief.md versi 2 (sudut temuan audit BPK)?"
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---
@@ -93,6 +93,8 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 | 2026-11-30 | Siklus 005 dibuka dengan sudut "Who Pays for Indonesia's Bet on New Trains?"; menurut dokumen kreator siklus 004 ditahan | Komentar dan retensi video 001; dokumen induk 005 (tanggal keputusan di dokumen: 2026-11-29) | siklus/005-who-pays-for-new-trains/00-dokumen-induk.md |
 | 2026-11-30 | Siklus 004 dibiarkan tayang sesuai jadwal 2-4 Des; menggantikan catatan "ditahan" di dokumen 005 | Pilihan kreator setelah diberi tahu jadwal masih aktif; temuan s25 dan s30 di 004/05-cek-fakta.md tidak diperbaiki | sesi 2026-11-30 |
 
+| 2026-11-30 | Siklus 005 diperkuat ke akuntabilitas lewat temuan audit BPK; korupsi, kickback, dan motif politik tidak dipakai | Kreator meminta sudut korupsi dan motif politik; tidak ditemukan bukti untuk pengadaan KRL (C22), temuan audit ada (C36-C40) | siklus/005-who-pays-for-new-trains/02-brief.md |
+
 
 ## Log
 
@@ -168,3 +170,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-29: Status 003 disamakan dengan hasil di dashboard rilis: tayang (2026-11-29).
 - 2026-11-30: Siklus 005 dibuat dari dokumen induk kreator: sumber dicek ulang (klaim C01-C35), brief draf ditulis. Temuan baru: dana program Rp9,18 T (Antara), dua anjlokan KRL INKA 4 Sep, suntikan modal INKA dikaji. Naskah belum ditulis. 004 masih terjadwal 2-4 Des di catatan rilis; platform tidak diubah.
 - 2026-11-30: Kreator memutuskan 004 dibiarkan tayang sesuai jadwal. Narasi, video, dan platform tidak diubah.
+- 2026-11-30: Brief 005 versi 2 (akuntabilitas) ditulis, menunggu persetujuan. LHP BPK asli belum dibuka.

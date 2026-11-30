@@ -1170,3 +1170,12 @@ Bagian 0 sampai 15 disimpan apa adanya (aturan 0.1 poin 2). Bila berbeda, bagian
 ## 16.3 Keputusan kreator, 30 Nov 2026
 
 Siklus 004 **dibiarkan tayang** sesuai jadwal (2 sampai 4 Des). Ini menggantikan keputusan "004 ditahan" di bagian 0, 13.4, dan baris 12 tabel 16.2. Temuan cek fakta s25 dan s30 tidak diperbaiki.
+
+## 16.4 Penguatan sudut akuntabilitas, 30 Nov 2026
+
+Permintaan kreator: memperkuat brief ke sudut korupsi, kickback, dan motif politik. Hasil pengecekan:
+
+- Tidak ditemukan penyidikan, putusan, atau bukti korupsi, kickback, atau motif politik untuk pengadaan KRL ini (C22). Aturan 1.2C dan 11 tetap berlaku.
+- Ditemukan pemberitaan temuan audit BPK atas pengadaan KRL (C36-C40). Ini menjadi tulang punggung `02-brief.md` versi 2.
+- Ada perkara korupsi lain yang melibatkan mantan direktur INKA (C41), tidak terkait kontrak KRL, tidak dipakai.
+- C34 naik menjadi terverifikasi (pernyataan Dirut KAI di DPR, 23 Sep).

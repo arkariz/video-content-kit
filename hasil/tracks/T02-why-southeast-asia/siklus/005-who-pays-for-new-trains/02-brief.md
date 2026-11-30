@@ -1,79 +1,98 @@
 # Brief: siklus 005 (T02, di luar paket V2)
 
-Status: **draf, menunggu persetujuan kreator**. Naskah belum ditulis. Tanggal: 2026-11-30.
+Status: **draf versi 2, sudut akuntabilitas, menunggu persetujuan kreator**. Naskah belum ditulis. Tanggal: 2026-11-30.
 
-- **Janji video:** Setelah menonton, kamu bisa menjelaskan dari mana uang KRL baru berasal, kenapa kas pabriknya menentukan kapan kereta datang, dan cara menilai apakah pilihan membeli dari dalam negeri berhasil.
-- **Penonton:** penonton global infrastruktur dan kereta, termasuk penonton video 001. Tahu Jakarta memakai kereta bekas Jepang; belum tahu PMN, modal kerja, atau peringkat kredit. Audio Indonesia untuk penumpang KRL.
-- **Pertanyaan utama:** kalau pembuat kereta kehabisan kas, siapa yang menanggung?
-- **Pesan inti:** sebagian besar dana program dirancang datang dari modal negara dan pinjaman (C27), sedangkan keberhasilannya baru terlihat dari kereta yang benar-benar jalan.
-- **Format:** master 8-10 menit, 2 Shorts, versi Indonesia: ya.
+Permintaan kreator (2026-11-30): perkuat ke sudut korupsi, kickback, dan motif politik untuk menarik penonton Indonesia yang merasa dirugikan pejabat. Yang dikerjakan: diperkuat dengan **temuan auditor negara** (C36-C40). Korupsi, kickback, dan motif politik **tidak dipakai**: tidak ditemukan bukti untuk pengadaan KRL ini (C22).
+
+- **Janji video:** Setelah menonton, kamu bisa menjelaskan apa yang dipersoalkan auditor negara pada pembelian KRL baru, siapa yang menyediakan uangnya, dan pertanyaan apa yang masih harus dijawab.
+- **Penonton:** utama warga Indonesia, terutama penumpang KRL, yang ingin tahu apakah uang publik dibelanjakan dengan benar (audio dan metadata Indonesia); kedua penonton global infrastruktur. Belum tahu BPK, HPS, atau PMN.
+- **Pertanyaan utama:** kenapa pembelian ini dipersoalkan auditor, dan siapa yang menanggung bila kemahalan atau terlambat?
+- **Pesan inti:** uang publik berhak ditanyakan sampai tuntas: harganya terhadap perkiraan pembeli, jadwalnya, dan hasilnya di rel.
+- **Format:** master 8-10 menit, 2 Shorts, versi Indonesia: ya. Master tetap Inggris (`bahasa_konten` track).
 - **Judul (3 varian):**
-  1. Indonesia Rejected Japan's Old Trains. Who Pays for the New Ones? (disarankan; di narasi disebut bahwa KAI yang membatalkan, C16)
-  2. Jakarta Bet Its Commute on One Trainmaker. Who Carries the Risk?
-  3. Indonesia Chose Its Own Trainmaker. Was It the Right Choice?
+  1. Indonesia's Auditor Flagged Its New Train Deal. Who Pays? (disarankan) · ID: BPK Soroti Pembelian KRL Baru. Siapa yang Bayar?
+  2. Jakarta's New Trains: What the State Auditor Found · ID: KRL Baru Jakarta: Ini Temuan Auditor Negara
+  3. Indonesia Rejected Japan's Old Trains. Who Pays for the New Ones?
 - **Teks thumbnail (2 varian, maksimal 4 kata):**
-  1. WHO PAYS FOR THIS?
-  2. NEW TRAINS, WHOSE BILL?
+  1. WHO CHECKED THE PRICE? · ID: SIAPA CEK HARGANYA?
+  2. AUDITOR FLAGGED IT · ID: DISOROT BPK
 
 ## Hook draf (scene 1)
 
-> "You're waiting for a new Jakarta train that was supposed to be built at home. Its maker is short of cash, and much of the money behind it is public."
+> EN: "Public money is helping buy Jakarta's new trains. The state auditor flagged about 193 billion rupiah of that purchase as potential waste."
+>
+> ID: "Uang negara ikut membeli KRL baru Jakarta. Auditor negara menilai sekitar Rp193 miliar dari pengadaan itu berpotensi pemborosan."
 
-Dasar: C07, C10, C27. Draf dokumen induk tidak dipakai apa adanya karena "multi-trillion-rupiah bet" belum mengatakan siapa yang membayar.
+Dasar: C27, C37. **Hanya boleh dipakai setelah LHP BPK atau sumber kedua untuk angka Rp193 miliar didapat.** Hook cadangan tanpa angka: "...The state auditor found the purchase didn't follow procurement rules." (C36)
 
 ## Alur pengungkapan
 
 | Waktu | Babak | Isi | Klaim |
 | --- | --- | --- | --- |
-| 0:00-0:30 | Konflik | 16 dipesan; per 23 Nov, 8 belum terkirim. Impor bekas sudah dibatalkan | C07, C16 |
-| 0:30-1:30 | Fondasi | peta aliran uang dan analogi rumah yang dibayar per tahap | C28 |
-| 1:30-3:00 | Siapa membayar | Rp9,18 T program: modal negara, bank, kas sendiri | C27, C28, C01 |
-| 3:00-4:30 | Kenapa dibangun di dalam negeri | argumen terbaik pendukung; pembatalan impor | C16, C17, C18 (perlu sumber) |
-| 4:30-6:00 | Saat kereta berhenti | anjlokan, penarikan, perbaikan, kembali jalan; penyebab tidak disimpulkan | C23-C26, C05, C14 |
-| 6:00-7:30 | Masalah kas | tunda → kas masuk tertahan → modal kerja → pemasok (alasan PEFINDO) | C09, C10, C29-C31 |
-| 7:30-9:00 | Ujian publik | tepat waktu, andal, biaya rawat, kapasitas; biaya seumur pakai belum bisa dihitung | C06, C08, C17, C19, C21 |
+| 0:00-0:30 | Temuan | auditor mempersoalkan; "berpotensi", bukan kerugian final dan bukan putusan pengadilan | C36, C37 |
+| 0:30-1:30 | Batas harga | perkiraan harga pembeli (HPS); penawaran di atasnya diloloskan dan kontrak diteken | C37, C38 |
+| 1:30-2:45 | Uangnya siapa | modal negara, pinjaman bank, kas sendiri; pembayaran mengikuti progres | C27, C28, C01 |
+| 2:45-3:45 | Jawaban pihak terkait | KAI Commuter: sudah ditanggapi dan ditindaklanjuti; alasan memilih produksi dalam negeri | C39, C16 |
+| 3:45-5:00 | Terlambat | 16 dipesan, 7 beroperasi per 23 Sep; diproyeksikan 8 per tahun, jadi 2-3 | C34, C07 |
+| 5:00-6:15 | Saat bermasalah | anjlokan, penarikan, perbaikan, kembali jalan; penyebab tidak disimpulkan | C23-C26, C05, C14 |
+| 6:15-7:30 | Kas pabrik | alasan PEFINDO; suntikan modal masih dikaji | C09, C10, C31 |
+| 7:30-9:00 | Yang harus dijawab | status tindak lanjut audit; denda keterlambatan; harga 23 rangkaian terhadap HPS; keandalan; juga pembelian kereta impor dipersoalkan auditor | C40, C17, C21 |
 
 - **Jangkar:** peta aliran uang negara/bank → operator → pabrik → pemasok → kereta → penumpang.
-- **Analogi:** memesan rumah yang dibayar sesuai kemajuan pembangunan. Kalau tukang tak mampu membeli bahan, tahap berikutnya tertunda. Muncul di fondasi, kembali di penutup.
-- **Tebakan dipatahkan:** angka kontrak bukan harga per kereta dan bukan seluruh biayanya.
-- **Mesin insentif:** apa yang diinginkan negara, operator, pabrik, dan penumpang.
-- **Callback:** "16 dipesan" kembali di penutup dengan hitungan terbaru.
-- **Steelman:** industri sendiri butuh pesanan berulang; kereta yang ditarik sebagian besar sudah kembali dan disempurnakan (C05, C14); peringkat kredit bukan nilai mutu.
-- **Konsep baru (5 dari maksimal 8):** rangkaian (trainset), PMN/modal negara, modal kerja, peringkat kredit, biaya seumur pakai. Satu pendalaman teknis: bogie dan suspensi, hanya setelah riset visual.
-- **Penutup:** membingkai ulang: pertanyaannya bukan di mana kereta dibuat, melainkan apakah ia datang dan berfungsi; satu ajakan ke video berikutnya.
+- **Analogi:** rumah yang kamu pesan dengan batas anggaran. Tukang menawar di atas batas, kontrak tetap diteken, lalu pembayaran mengikuti kemajuan. Kembali di penutup.
+- **Tebakan dipatahkan:** temuan audit "berpotensi pemborosan" berbeda dari korupsi yang terbukti.
+- **Mesin insentif:** negara ingin industri sendiri, operator ingin kereta cepat datang, pabrik butuh pesanan dan kas, penumpang ingin kereta jalan.
+- **Callback:** batas harga di awal kembali pada pertanyaan harga 23 rangkaian.
+- **Steelman:** KAI menyatakan temuan sudah ditindaklanjuti (C39); auditor juga mempersoalkan pembelian impor, jadi masalahnya bukan hanya "buatan dalam negeri" (C40); kereta yang ditarik kembali beroperasi setelah perawatan (C05).
+- **Konsep baru (6 dari maksimal 8):** rangkaian, HPS, PMN, auditor negara (BPK), modal kerja, peringkat kredit.
+- **Penutup:** "uang publik ikut membeli, jadi pertanyaannya sah"; satu ajakan ke video berikutnya.
 
 ## Shorts
 
 | # | Judul kerja | Kalimat 1 dan 2 (draf) | Klaim | Thumbnail |
 | --- | --- | --- | --- | --- |
-| S1 | Who Pays for Jakarta's New Trains? | "Jakarta's new train program is mostly funded by state capital and bank loans. State capital alone is planned at more than half." | C27, C28 | WHO PAYS THE BILL? |
-| S2 | Why Jakarta's Trainmaker Is Short of Cash | "Indonesia's train maker had its credit rating cut in November. The agency pointed to tight cash and delayed work." | C09, C10 | OUT OF CASH? |
+| S1 | What the Auditor Found in Jakarta's Train Deal | "Indonesia's state auditor questioned how Jakarta's new trains were bought. It flagged about 193 billion rupiah as potential waste, and the operator says it has responded." | C36, C37, C39 | WHO CHECKED THE PRICE? |
+| S2 | Eight Trains a Year Promised. Two or Three Built. | "Jakarta's trainmaker was expected to build eight trains a year. The railway's chief told parliament it managed only two to three." | C34 | WHERE ARE THE TRAINS? |
+
+## Aturan bahasa (wajib di naskah, judul, thumbnail, komentar)
+
+| Pakai | Jangan |
+| --- | --- |
+| berpotensi pemborosan / potential waste | korupsi, mark up, uang dikorupsi, kerugian negara |
+| auditor mempersoalkan / flagged, questioned | terbukti curang, skandal, mafia |
+| di atas perkiraan harga pembeli | digelembungkan |
+| atribusi: "menurut temuan BPK yang diberitakan ..." | menyebut atau menggambar pejabat sebagai pelaku |
+
+- Tanggapan KAI Commuter selalu muncul di video dan Short yang memuat temuan.
+- Perkara korupsi mantan direktur INKA (C41) **tidak dimasukkan**, termasuk sebagai gambar atau sindiran: proyeknya lain dan menempelkannya memberi kesan kontrak KRL korup.
 
 ## Learnings yang diterapkan
 
-- Konflik dengan satu angka sebelum memperkenalkan pihak; tanpa absen pemain; di 90 detik pertama hanya angka yang dibutuhkan (`learnings.md`, uji).
+- Konflik dengan satu angka sebelum memperkenalkan pihak; tanpa absen pemain (`learnings.md`, uji).
 - Short: kalimat pertama berdiri sendiri, jawaban mulai di kalimat kedua (`learnings-global.md`, uji).
-- Fondasi dulu, anggaran konsep, satu peta tetap, satu pendalaman (`learnings-global.md`).
-- Komentar pertama berisi satu pertanyaan terbuka di `06-teks-rilis.json`.
-- `saringan topik: memenuhi`: pintu masuk Jakarta, hal yang bertentangan dengan dugaan (kereta "buatan sendiri" bergantung pada kas pabrik yang tertekan), mekanisme bersumber (C10, C27, C28).
+- Fondasi dulu, anggaran konsep, satu peta tetap (`learnings-global.md`).
+- Komentar pertama berupa pertanyaan terbuka: "Menurut kamu, informasi apa dari pengadaan ini yang harus dibuka ke publik?"
+- `saringan topik: memenuhi`: Jakarta, hal yang bertentangan dengan dugaan (harga di atas perkiraan pembeli diloloskan), mekanisme bersumber.
 
 ## Hal yang sengaja dihindari
 
-- Korupsi, kickback, motif politik, nama pejabat sebagai penjahat cerita.
+- Korupsi, kickback, motif politik (tidak ada bukti), nama pejabat.
+- Menyatakan Rp193 miliar sebagai kerugian atau menghitung sendiri selisihnya.
 - Perbandingan harga baru vs bekas (C03 vs C20).
 - Menyambungkan komponen rangka bawah dengan anjlokan.
-- Menyebut INKA bangkrut atau gagal bayar; menyebut kontrak 23 rangkaian sudah diteken.
-- Menjumlahkan Rp5 T (C35) dengan Rp9,18 T (C27).
+- Menyebut INKA bangkrut; menyebut kontrak 23 rangkaian sudah diteken.
 
 ## Yang harus beres sebelum naskah
 
-1. Status rangkaian ke-8 pada 1 Desember (C06) dan kontrak 23 rangkaian pada Desember (C17).
-2. Sumber primer untuk C27 dan C28.
-3. Laporan keuangan audited INKA 2025 (C11, C30) atau angka itu tetap tidak dipakai.
-4. Sumber untuk C18.
-5. Footage berlisensi: belum ada.
+1. **LHP BPK** (kepatuhan PT KAI 2024, bertanggal 24 September 2025): dokumen asli lewat BPK atau PPID. Perjelas apakah Rp193 miliar untuk 16 rangkaian, retrofit, atau keduanya, dan status tindak lanjut.
+2. Minta tanggapan atau cari penjelasan harga dari INKA (belum ditemukan).
+3. Status rangkaian ke-8 (1 Des) dan kontrak 23 rangkaian (Des).
+4. Sumber primer untuk C27 dan C28.
+5. Baca `gaya-visual.md` dan `STYLE.md` (belum dibaca agent: pembacaan diblokir hook dan `rtk bulk-read` meminta `GEMINI_API_KEY`).
+6. Footage berlisensi: belum ada.
 
 ## Risiko yang perlu diketahui kreator
 
-- `TRACK.md` bagian "Tidak akan dibahas" memuat politik berjalan; topik ini keputusan publik yang masih berjalan.
-- `instruksi/03-riset-konten-viral.md` melarang topik keuangan, hukum, atau kesehatan dengan narasi suara AI. Siklus ini menyentuh keuangan publik dan perusahaan (bukan nasihat keuangan). Keputusan menerima risiko ada pada kreator.
+- Menyangkut nama baik lembaga nyata (KAI, KAI Commuter, INKA): salah satu kata bisa menjadi tuduhan.
+- `TRACK.md` "Tidak akan dibahas" memuat politik berjalan; `instruksi/03` melarang topik keuangan atau hukum dengan suara AI. Sudut ini lebih dekat ke keduanya daripada versi 1.
+- Menggeser sasaran ke penonton Indonesia bisa mengubah audiens channel, sementara hipotesis T02 menguji penonton global.

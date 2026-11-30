@@ -40,7 +40,7 @@ Rantai uang dari negara sampai penumpang: siapa menyediakan dana, kapan dibayark
 | B | Indonesia Chose Its Own Trainmaker. Was It the Right Choice? | "Jakarta bet its commute on one factory." | sama | vonis tanpa data keandalan |
 | C | Indonesia Wants to Build Its Own Trains. But at What Cost? | "A train is paid for long after it is bought." | sama | data TCO tidak ada |
 
-**Sudut disetujui kreator: A** (dokumen induk, 2026-11-29). Judul final belum dikunci.
+**Sudut disetujui kreator: A** (dokumen induk, 2026-11-29). Judul final belum dikunci. Pada 2026-11-30 kreator meminta sudut diperkuat ke akuntabilitas (brief versi 2).
 
 ## Riset fakta
 
@@ -69,7 +69,7 @@ Dicek 2026-11-30. `terverifikasi` pada klaim perusahaan atau pejabat berarti **p
 | C19 | Sekitar 349 juta pengguna KRL Jabodetabek pada 2025 | https://rri.co.id/bisnis/2360712/pengguna-krl-jabodetabek-mencapai-349-juta-orang-selama-tahun-2025 ; https://industri.kontan.co.id/news/penumpang-kai-commuter-capai-400-juta-pada-tahun-2025 | cuplikan: 349,1 dan 349,3 juta | disederhanakan | ucapkan "sekitar 349 juta" |
 | C20 | KRL bekas Rp570-705 juta per kereta (review 2023) | https://kumparan.com/kumparanbisnis/bpkp-tak-beri-restu-impor-krl-dari-jepang-batal-209SPsVdqOh | tidak dibuka | belum | jangan dibandingkan dengan C03 |
 | C21 | Baru lebih murah atau mahal dari bekas sepanjang umur | (tidak ada) | | belum | boleh disebut sebagai pertanyaan yang belum bisa dijawab |
-| C22 | Ada kickback atau korupsi | (tidak ada) | | belum | **dilarang** di narasi, label, dan gambar |
+| C22 | Ada kickback, korupsi, atau motif politik pada pengadaan KRL | tiga pencarian 2026-11-30: tidak ditemukan penyidikan atau putusan | | belum | **dilarang** di narasi, label, dan gambar; tidak ditemukan bukan berarti terbukti tidak ada |
 | C23 | 4 Sep 2026: dua anjlokan KRL INKA iE305 (Jakarta Kota, Manggarai); 17 perjalanan dibatalkan | https://news.detik.com/berita/d-8653741/tentang-krl-buatan-inka-yang-masuk-bengkel-berujung-perjalanan-krl-berkurang | detik 8 Sep 2026 | disederhanakan | satu sumber dibuka; **penyebab tidak disebut** |
 | C24 | September: 7 rangkaian ditarik setelah masalah komponen rangka bawah pada satu rangkaian | https://www.cnbcindonesia.com/news/20261028104207-4-780119/disemprot-kemenhub-soal-krl-cli-225-sering-gangguan-inka-buka-suara | CNBC 28 Okt | disederhanakan | jangan dinyatakan sebagai penyebab anjlok |
 | C25 | 26 Okt: Dirjen Perkeretaapian menyatakan prihatin banyak kereta perlu di-recall | URL C24 | "banyak kereta beberapa minggu terakhir perlu di-recall" | disederhanakan | kutipan pejabat lewat satu media |
@@ -81,8 +81,14 @@ Dicek 2026-11-30. `terverifikasi` pada klaim perusahaan atau pejabat berarti **p
 | C31 | Danantara mengkaji suntikan modal ke INKA, besaran belum disebut | URL C30 | "sedang kita kaji" | terverifikasi | per 2 Okt |
 | C32 | KAI direncanakan mengakuisisi INKA, target sebelum 2027 | https://www.kompas.id/artikel/mandat-danantara-kai-akan-akuisisi-inka ; https://www.urbannews.id/2026/09/30/merger-kai-dan-inka-ditargetkan-selesai-sebelum-2027/ | cuplikan | belum | tanda tangan tidak ditemukan; buka sumber sebelum dipakai |
 | C33 | Awal pengiriman 23 rangkaian | URL C07 ; https://www.idxchannel.com/news/kai-pesan-23-trainset-krl-ke-inka-kontrak-ditargetkan-desember-2026 | INKA: triwulan IV 2027; media: awal 2028 (cuplikan) | belum | berselisih |
-| C34 | Proyeksi INKA 8 rangkaian per tahun, realisasi 2-3; tingkat TRL | https://www.metrotvnews.com/play/NxGCXq5a-dulu-ditolak-kini-indonesia-mau-impor-krl-bekas-dari-jepang | dipakai siklus 001; Bisnis menolak akses | belum | jangan diulang tanpa sumber kedua |
+| C34 | INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep) | https://nasional.kompas.com/read/2026/09/23/19251311/kai-ungkap-9-dari-16-krl-yang-dipesan-dari-inka-molor-setahun ; https://www.metrotvnews.com/play/NxGCXq5a-dulu-ditolak-kini-indonesia-mau-impor-krl-bekas-dari-jepang | Dirut KAI di DPR: "Hanya dua sampai tiga unit" | terverifikasi | pernyataan pejabat; tingkat TRL tetap belum |
 | C35 | Nov 2025: Rp5 T disetujui untuk 30 rangkaian baru | https://afu.id/ekonomi/dirut-kai-batalkan-impor-23-krl-bekas-jepang-yang-sudah-disetujui-dpr-ini-alasannya | dari siklus 001 + cuplikan | belum | hubungannya dengan C27 tidak jelas; **jangan dijumlahkan** |
+| C36 | LHP BPK (kepatuhan PT KAI 2024, 24 Sep 2025): perencanaan dan pengadaan KRL baru tidak sesuai pedoman pengadaan | https://madiun.inews.id/read/705009/bpk-temukan-potensi-pemborosan-rp193-m-di-pengadaan-16-trainset-kai-ke-inka-inikah-sebab-integrasi ; https://monitorindonesia.com/hukum/read/2026/05/625141/skandal-pengadaan-kai-terkuak-bpk-sorot-proyek-rp382-t-dan-kerugian-miliaran | inews: "tidak sesuai pedoman pengadaan barang dan jasa" | disederhanakan | LHP asli belum dibuka; inews menulis 16 rangkaian, Monitor Indonesia 27 (termasuk impor). Tidak ada halaman yang menyebut korupsi atau penyidikan |
+| C37 | Penawaran INKA diloloskan walau melampaui HPS dan kontrak diteken di atas HPS; Rp193 miliar disebut berpotensi pemborosan / berpotensi merugikan KCI | URL inews (C36), 24 Jul 2026 | "berpotensi memboroskan keuangan negara Rp193 miliar" | disederhanakan | **satu halaman dibuka**; cakupan angka (16 rangkaian, retrofit, atau keduanya) tidak jelas; bukan kerugian final |
+| C38 | Retrofit: penawaran Rp2,347 triliun di atas HPS Rp2,235 triliun (selisih Rp111,85 miliar) | URL inews | angka penawaran dan HPS | disederhanakan | satu sumber |
+| C39 | KAI Commuter (23 Jul 2026): temuan sudah ditanggapi dan ditindaklanjuti PT KAI sesuai rekomendasi BPK | URL inews | "sudah diberikan tanggapan dan ditindaklanjuti" | disederhanakan | pernyataan perusahaan; tanggapan INKA tidak ditemukan |
+| C40 | Auditor juga menilai pengadaan 11 rangkaian impor baru (USD181 juta) tidak dapat diyakini kewajarannya | URL Monitor Indonesia (C36) | "tidak dapat diyakini kewajarannya" | disederhanakan | satu sumber |
+| C41 | Perkara terpisah: mantan direktur utama INKA (2018-2020) divonis dalam kasus dana talangan proyek di Kongo | https://surabaya.kompas.com/read/2026/06/24/222603478/tak-mampu-bayar-uang-pengganti-rp-185-miliar-rumah-dan-tanah-terpidana ; https://lintasperkoro.com/baca-9765-direktur-utama-pt-inka-divonis-10-tahun-karena-korupsi | Kompas memuat vonis terdakwa lain (inkrah); vonis direktur dari satu media | belum | **tidak dipakai**: tidak ada kaitan dengan kontrak KRL; status banding direktur tidak diketahui |
 
 **Subjek yang akan digambar** (dirinci di `03-visual.json` setelah brief disetujui):
 - KRL INKA CLI-225 12 kereta (C05): bentuk badan, pintu, jendela, bogie **belum diriset visual**.
@@ -99,9 +105,9 @@ Dicek 2026-11-30. `terverifikasi` pada klaim perusahaan atau pejabat berarti **p
 **Belum pasti / sengaja tidak dipakai:**
 - Isi kontrak: termin, penalti, garansi, cakupan.
 - MTBF/MDBF, ketersediaan armada, perbandingan keandalan dan TCO (C21).
-- Korupsi atau kickback (C22). Judul media soal kasus hukum INKA muncul di pencarian, tidak dibuka dan tidak dipakai.
-- C11, C13, C18, C20, C32-C35.
+- Korupsi, kickback, motif politik (C22). Perkara lain mantan direktur INKA (C41).
+- C11, C13, C18, C20, C32, C33, C35, C41.
 
 ## Sumber
 
-Lihat kolom URL. Menolak akses otomatis (403): dua artikel Bisnis.com di dokumen induk, halaman KCI, Kompas, Tempo. PDF rating PEFINDO terenkripsi. Teks PDF DPR tidak bisa diekstrak utuh. Pencarian video pembanding hanya dua halaman YouTube.
+Lihat kolom URL. Menolak akses otomatis (403): dua artikel Bisnis.com di dokumen induk, halaman KCI, Kompas, Tempo. PDF rating PEFINDO terenkripsi. Teks PDF DPR tidak bisa diekstrak utuh. Beritajatim (temuan BPK) menolak akses (403). Pencarian video pembanding hanya dua halaman YouTube.
