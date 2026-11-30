@@ -1,0 +1,18 @@
+{
+ "_catatan": "Uji scene s01 (2026-11-30). Dirender dengan uji-still.script.json dan caption perkiraan (belum ada TTS). Skor adalah perkiraan agent dari still; belum ada penilaian kreator. Pembanding: produksi/acuan-visual/eksternal/R04-penyelam-bakteri.webp dan benchmark P01b putaran 6.",
+ "scenes": {"s01": {"lulus": false, "riwayat": [
+  {"putaran": 0, "tanggal": "2026-11-30",
+   "still": ["hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-0/s01-Master16x9-t5.4.jpg", "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-0/s01-Master16x9-t14.6.jpg"],
+   "skor": {"siluet": 4, "kompleksitas": 3, "hierarki": 3, "material": 3, "cahaya": 3, "lingkungan": 3, "komposisi": 3, "kedalaman": 3, "akurasi": 4, "polesan": 3},
+   "kritik": [
+    {"masalah": "rok depan, roda, dan kaki Enggang tertutup pita caption", "penyebab": "alas kereta y 905 dan Enggang y 905, di bawah zona aman 860", "perbaikan": "naikkan alas kereta, Enggang, dan orang di shot 2", "hasil": "lihat putaran 1"},
+    {"masalah": "koin menutup kaca depan dan lampu; label PUBLIC MONEY jauh dari koin", "penyebab": "koin di muka kereta, label di posisi tetap kanan atas", "perbaikan": "koin pindah ke sisi kereta pertama, label tepat di atas koin", "hasil": "lihat putaran 1"},
+    {"masalah": "lampu kereta berupa cakram transparan bertepi keras", "penyebab": "circle beropasitas, bukan gradien radial", "perbaikan": "pakai Glow radial", "hasil": "lihat putaran 1"},
+    {"masalah": "peron dan sisi kanan kosong, penumpang kecil dan seragam", "penyebab": "hanya kolom dan orang; tidak ada perabot peron, pagar, atau orang di peron seberang", "perbaikan": "bangku, tempat sampah, koper, bayangan kolom, pagar dan penumpang seberang", "hasil": "lihat putaran 1"},
+    {"masalah": "Enggang jauh lebih besar dari penumpang di dekatnya", "penyebab": "s 0.62", "perbaikan": "perkecil dan majukan satu penumpang pembanding", "hasil": "lihat putaran 1"},
+    {"masalah": "latar depan kanan terbaca sebagai gumpalan gelap", "penyebab": "tidak ada kepala; sebagian besar tertutup caption", "perbaikan": "gambar kepala dan bahu di atas y 860", "hasil": "lihat putaran 1"},
+    {"masalah": "shot 2 terbaca diagram datar; dunia mati tertutup lapisan gelap", "penyebab": "overlay 0.62 dan panel polos tanpa benda penyangga", "perbaikan": "overlay lebih tipis, panel jadi papan gantung berkerangka, tiap slot punya rel alas, kereta jauh terlihat di bawah papan", "hasil": "lihat putaran 1"},
+    {"masalah": "label 9 OF 16 menunjuk ruang kosong", "penyebab": "posisi di bawah papan", "perbaikan": "label di atas slot yang kosong", "hasil": "lihat putaran 1"}
+   ], "lulus": false}
+ ]}}
+}
