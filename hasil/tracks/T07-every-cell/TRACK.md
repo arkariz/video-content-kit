@@ -8,8 +8,8 @@ channel: "Every Cell in Your Body (channel baru, belum dibuat)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: null
-langkah_berikutnya: "V2: kreator menyetujui rencana (validasi/rencana.md), lalu buat channel dan buka siklus 001"
-menunggu_keputusan: "Setujui dan kunci rencana V2 di validasi/rencana.md (paket, tanggal 28 Des - 17 Jan, ambang)?"
+langkah_berikutnya: "persiapan 7-27 Des: kreator membuat channel; agent membuka siklus 001 (sel darah merah tanpa inti) mulai riset fakta"
+menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
@@ -60,6 +60,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 
 | Tanggal | Keputusan | Alasan (data) | Sumber |
 | --- | --- | --- | --- |
+| 2026-12-03 | Rencana V2 disetujui dan dikunci (tayang 2026-12-28 sampai 2027-01-17, dinilai 2027-01-24) | V1 lulus 5/5 | validasi/rencana.md |
 | 2026-12-03 | Track dibuat langsung di tahap validasi; batas track validasi dinaikkan ke 3 | Keputusan kreator (P1 C) | 00-riset-niche/verifikasi-every-cell-2026-12-03.md |
 | 2026-12-03 | Pakai kit ini; 8 sampai 10 menit; pilot sel darah merah lalu imun; master EN + audio ID; akurasi tanpa peninjau biologi; syarat V1 bukti kreator diganti | Keputusan kreator (P2 sampai P7: A) | idem |
 
@@ -67,3 +68,4 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 
 - 2026-12-03: Track dibuat dari ide kreator (riset ChatGPT yang diverifikasi).
 - 2026-12-03: V1 LULUS (5/5, baris sudut visual tipis). Backlog 23 ide. Rencana V2 draf menunggu persetujuan.
+- 2026-12-03: Rencana V2 disetujui kreator dan dikunci.

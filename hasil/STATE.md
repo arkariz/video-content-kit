@@ -24,7 +24,7 @@ File ini adalah memori kerja tingkat portfolio. Progres per track ada di `hasil/
 | T04 | Sejarah dan cara kerja uang | Asian business empires | usulan | Channel uang (atau pilar channel Asia Tenggara) | Cadangan | - | 2026-11-24: cadangan |
 | T05 | Indonesia dan Asia Tenggara dari dalam | Nusantara before the maps | usulan | Channel Asia Tenggara | Cadangan | - | 2026-11-24: cadangan |
 | T06 | Indonesia dan Asia Tenggara dari dalam | Indonesia dalam 60 detik (Shorts ID) | usulan | Channel Asia Tenggara + FB/IG | Cadangan | - | 2026-11-24: cadangan |
-| T07 | Biologi sel manusia | Every Cell in Your Body | validasi | Every Cell in Your Body (belum dibuat) | V2: setujui rencana | 7 | 2026-12-03: V1 lulus |
+| T07 | Biologi sel manusia | Every Cell in Your Body | validasi | Every Cell in Your Body (belum dibuat) | V2 terkunci; buat channel, siklus 001 | 7 | 2026-12-03: V2 dikunci |
 
 Tahap: `usulan` → `validasi` → `aktif` ⇄ `jeda` → `drop`. Lihat `instruksi/02-validasi-niche.md` dan `instruksi/09-review-portfolio.md`.
 
@@ -113,3 +113,4 @@ Tahap: `usulan` → `validasi` → `aktif` ⇄ `jeda` → `drop`. Lihat `instruk
 - 2026-11-30: T02 siklus 005 brief versi 2 disetujui kreator.
 - 2026-12-03: Riset eksternal (ChatGPT) niche biologi sel "Every Cell in Your Body" diverifikasi dan dipetakan ke kit. Belum ada track; menunggu keputusan P1-P7.
 - 2026-12-03: Kreator memilih semua rekomendasi kecuali P1 = C: T07 (Every Cell in Your Body) dibuat di tahap validasi, batas_track_validasi 2 ke 3, kapasitas 12 ke 19 jam (angka perkiraan agent). V1 T07 LULUS; rencana V2 menunggu persetujuan.
+- 2026-12-03: Rencana V2 T07 disetujui dan dikunci (6 Shorts + 2 long-form, tayang 2026-12-28 sampai 2027-01-17).

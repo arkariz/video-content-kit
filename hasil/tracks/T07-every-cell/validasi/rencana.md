@@ -1,6 +1,8 @@
 # Rencana validasi: T07
 
-Ditulis: 2026-12-03 · Status: **V1 dinilai; V2 DRAF, belum dikunci.** Dikunci setelah kreator menyetujui. Setelah dikunci, kriteria tidak diubah.
+**Dikunci: 2026-12-03 (disetujui kreator). Paket, variasi, tanggal, ambang, dan aturan keputusan di file ini tidak boleh diubah lagi.**
+
+Ditulis: 2026-12-03 · V1 dinilai 2026-12-03.
 
 ## Hipotesis yang diuji
 
@@ -25,7 +27,7 @@ Catatan V1:
 - Sudut pilot "sel darah merah membuang inti" sudah dipakai banyak Short 2026 (9 dari 10 hasil teratas), semuanya di bawah 400 view. Judul itu saja tidak membedakan; long-form harus membawa cerita lebih jauh (akibat tanpa inti, umur sekitar 120 hari, akhir di limpa; semua masih harus jadi klaim bersumber).
 - Banyak outlier kecil berupa Shorts, sebagian kemungkinan konten AI massal (`belum terverifikasi`).
 
-## Tahap V2: validasi pasar (DRAF)
+## Tahap V2: validasi pasar
 
 - **Channel:** channel YouTube baru "Every Cell in Your Body" (dibuat kreator; ketersediaan nama dan handle belum dipastikan). Penilaian hanya dari YouTube.
 - **Paket uji:** 6 Shorts + 2 long-form dalam 3 minggu, master Inggris + audio Indonesia.
