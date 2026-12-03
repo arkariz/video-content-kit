@@ -112,9 +112,9 @@ ID: Selisihnya sekitar Rp110 miliar. Itu jarak antara penawaran dan perkiraan, d
 
 **s10** (C27)
 
-EN: So whose money is waiting on the other side of that line? That money passes through several institutions before it becomes a train you can board. The wider train program was put at about nine point one eight trillion rupiah, as KAI's chief told parliament in June.
+EN: So whose money is waiting on the other side of that line? It comes from three directions, and it passes through several institutions before it becomes a train you can board. The wider train program was put at about nine point one eight trillion rupiah, as KAI's chief told parliament in June.
 
-ID: Lalu uang siapa yang menunggu di balik garis itu? Uang itu melewati beberapa lembaga sebelum menjadi kereta yang bisa kamu naiki. Program kereta yang lebih luas disebut bernilai sekitar Rp9,18 triliun, seperti disampaikan Dirut KAI di DPR pada Juni.
+ID: Lalu uang siapa yang menunggu di balik garis itu? Uang itu datang dari tiga arah, lalu melewati beberapa lembaga sebelum menjadi kereta yang bisa kamu naiki. Program kereta yang lebih luas disebut bernilai sekitar Rp9,18 triliun, seperti disampaikan Dirut KAI di DPR pada Juni.
 
 > Catatan editor: Diagram aliran dana: pertahankan posisi lembaga yang sama sampai s13.
 
@@ -128,17 +128,17 @@ ID: Porsi terbesar, sekitar 58 persen, berupa penyertaan modal negara, yaitu uan
 
 **s12** (C28)
 
-EN: Then the money moves in steps. State capital from twenty twenty-five, one point eight trillion rupiah, reached KAI Commuter in May, and from there about seven hundred forty-four billion had been paid to INKA. The rest follows progress on nine trains still being delivered, so the next payments wait for the work.
+EN: Then the money moves in steps. State capital from twenty twenty-five, one point eight trillion rupiah, reached KAI Commuter in May, and from there about seven hundred forty-four billion had been paid to INKA. The rest follows progress on nine trains still being delivered, so the next payments wait for the work. The payment terms themselves aren't in the sources used here.
 
-ID: Lalu uang itu bergerak bertahap. Modal negara tahun 2025 sebesar Rp1,8 triliun sampai ke KAI Commuter pada Mei, dan dari sana sekitar Rp744 miliar sudah dibayarkan ke INKA. Sisanya mengikuti kemajuan sembilan rangkaian yang masih dikirim, jadi pembayaran berikutnya menunggu pekerjaannya.
+ID: Lalu uang itu bergerak bertahap. Modal negara tahun 2025 sebesar Rp1,8 triliun sampai ke KAI Commuter pada Mei, dan dari sana sekitar Rp744 miliar sudah dibayarkan ke INKA. Sisanya mengikuti kemajuan sembilan rangkaian yang masih dikirim, jadi pembayaran berikutnya menunggu pekerjaannya. Isi termin pembayarannya tidak ada di sumber yang dipakai di sini.
 
 > Catatan editor: Tinggi irisan 744B harus sekitar 41% dari tumpukan 1,8T.
 
 **s13** (C27, C28, C10)
 
-EN: Follow one coin along the route. It leaves the state or a bank, reaches the operator, moves on to the factory, becomes parts, and finally becomes a train pulling into your station. Each handover is a fair place to ask how much, and when.
+EN: Picture one coin riding the whole route, as a stand-in, since real money can't be traced coin by coin. It leaves the state or a bank, reaches the operator, moves on to the factory, becomes parts, and finally becomes a train pulling into your station. Each handover is a fair place to ask how much, and when.
 
-ID: Ikuti satu keping uang di sepanjang jalurnya. Ia berangkat dari negara atau bank, sampai ke operator, lanjut ke pabrik, menjadi komponen, dan akhirnya menjadi kereta yang masuk ke stasiunmu. Di setiap perpindahan tangan, wajar bertanya: berapa, dan kapan.
+ID: Bayangkan satu keping uang menempuh seluruh jalur, sebagai perumpamaan, karena uang asli tidak bisa dilacak per keping. Ia berangkat dari negara atau bank, sampai ke operator, lanjut ke pabrik, menjadi komponen, dan akhirnya menjadi kereta yang masuk ke stasiunmu. Di setiap perpindahan tangan, wajar bertanya: berapa, dan kapan.
 
 ### The answers
 

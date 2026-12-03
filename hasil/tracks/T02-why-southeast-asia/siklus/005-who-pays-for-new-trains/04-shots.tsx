@@ -1,4 +1,4 @@
-// T02 005. Baru s01 (uji scene). Spesifikasi: 03-visual.json s01; bentuk KRL dari klaim C45, C46, C49; peron C51.
+// T02 005. s01 dan uji mekanisme s10-s13 (parts/money-shots.tsx). Spesifikasi: 03-visual.json s01; bentuk KRL dari klaim C45, C46, C49; peron C51.
 import React from "react";
 import { Easing } from "remotion";
 import { Frame, Glow, Layer, Pill, cast, defineShots, mix, seg, shot, useLabel, useShot } from "@r3";
@@ -9,6 +9,7 @@ import { Person } from "./parts/people";
 import { Train } from "./parts/krl";
 import { Yard, DepotBack, Ledge, Leaves } from "./parts/depot";
 import { AuditFolder } from "./parts/props";
+import { moneyShots } from "./parts/money-shots";
 
 const { Enggang } = cast.T02;
 const tw = (x: number, fb: number) => (Number.isFinite(x) ? x : fb);
@@ -165,6 +166,7 @@ const Question: React.FC = () => {
 };
 
 export default defineShots({
+  ...moneyShots,
   s01: [
     shot(Arrive, { labels: { "PUBLIC MONEY": [925, 330] }, labelBg: ["#c9861c"], drift: false, focus: 1060 }),
     shot(Question, { labels: "own", drift: false, focus: 960 }),

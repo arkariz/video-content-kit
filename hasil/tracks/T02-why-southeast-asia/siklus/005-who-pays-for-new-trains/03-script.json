@@ -596,30 +596,30 @@
    "id": "s10",
    "role": "rehook",
    "narration": {
-    "en": "So whose money is waiting on the other side of that line? That money passes through several institutions before it becomes a train you can board. The wider train program was put at about nine point one eight trillion rupiah, as KAI's chief told parliament in June.",
-    "id": "Lalu uang siapa yang menunggu di balik garis itu? Uang itu melewati beberapa lembaga sebelum menjadi kereta yang bisa kamu naiki. Program kereta yang lebih luas disebut bernilai sekitar Rp9,18 triliun, seperti disampaikan Dirut KAI di DPR pada Juni."
+    "en": "So whose money is waiting on the other side of that line? It comes from three directions, and it passes through several institutions before it becomes a train you can board. The wider train program was put at about nine point one eight trillion rupiah, as KAI's chief told parliament in June.",
+    "id": "Lalu uang siapa yang menunggu di balik garis itu? Uang itu datang dari tiga arah, lalu melewati beberapa lembaga sebelum menjadi kereta yang bisa kamu naiki. Program kereta yang lebih luas disebut bernilai sekitar Rp9,18 triliun, seperti disampaikan Dirut KAI di DPR pada Juni."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "kamera menyusuri jalur uang mundur dari palang ke tiga sumber yang masih tertutup kabut",
+     "show": "kamera mundur dari palang harga; tiga jalur rel dari tiga asal uang tersibak dari kabut",
      "scale": "map",
-     "motion": "kamera pan ke kiri, kabut tersibak dari tiga sumber",
+     "motion": "kamera mundur, kabut tersibak dari kubah negara, pilar bank, dan brankas operator",
      "transition": "push",
      "mood": "dusk"
     },
     {
      "sentence": 2,
-     "show": "seluruh jalur uang terlihat dari tiga sumber sampai peron, perhentiannya menyala satu per satu",
+     "show": "tiga gerobak koin berangkat bergiliran di tiga jalur rel menuju satu wesel di depan depo operator, jalur diteruskan sampai pabrik dan peron",
      "scale": "map",
-     "motion": "satu garis cahaya berjalan dari sumber ke peron, berhenti sebentar di tiap lembaga",
-     "transition": "hold"
+     "motion": "gerobak berangkat satu per satu, perhentian menyala saat disebut",
+     "transition": "cut"
     },
     {
      "sentence": 3,
-     "show": "tiga aliran menyatu menjadi satu kolam besar di depan gedung parlemen yang digambar sebagai atap saja",
+     "show": "di wesel, tiga gerobak sudah merapat; papan jumlah program berdiri di tiang di samping wesel, ditandai pernyataan Dirut KAI di DPR",
      "scale": "map",
-     "motion": "tiga aliran mengisi kolam sampai penuh",
+     "motion": "papan naik dan menyala saat angka diucapkan",
      "transition": "cut",
      "labels": [
       {
@@ -647,9 +647,9 @@
    "shots": [
     {
      "sentence": 1,
-     "show": "kisi seratus koin, lima puluh delapan berubah emas dan mengalir dari gedung negara ke depo perusahaan",
+     "show": "halaman depo dengan seratus peti bertanda koin tersusun sepuluh kali sepuluh berkedalaman; lima puluh delapan bergeser membentuk blok negara",
      "scale": "object",
-     "motion": "koin diwarnai bertahap sampai lima puluh delapan lalu bergerak ke depo",
+     "motion": "peti terangkat sedikit dan bergeser bertahap sampai lima puluh delapan",
      "transition": "cut",
      "labels": [
       {
@@ -668,10 +668,10 @@
     },
     {
      "sentence": 2,
-     "show": "sisa kisi koin terbagi: tumpukan besar mengalir dari gedung bank, tumpukan sangat kecil keluar dari brankas operator",
+     "show": "sisa peti terpisah: empat puluh ke blok bank, dua masuk kotak kas operator yang kecil",
      "scale": "object",
-     "motion": "dua tumpukan bergerak ke kolam, tumpukan kecil tetap tampak kecil",
-     "transition": "hold",
+     "motion": "dua kelompok bergeser, kelompok dua peti tetap kecil",
+     "transition": "cut",
      "labels": [
       {
        "text": "BANK LOANS",
@@ -696,22 +696,22 @@
    "id": "s12",
    "role": "body",
    "narration": {
-    "en": "Then the money moves in steps. State capital from twenty twenty-five, one point eight trillion rupiah, reached KAI Commuter in May, and from there about seven hundred forty-four billion had been paid to INKA. The rest follows progress on nine trains still being delivered, so the next payments wait for the work.",
-    "id": "Lalu uang itu bergerak bertahap. Modal negara tahun 2025 sebesar Rp1,8 triliun sampai ke KAI Commuter pada Mei, dan dari sana sekitar Rp744 miliar sudah dibayarkan ke INKA. Sisanya mengikuti kemajuan sembilan rangkaian yang masih dikirim, jadi pembayaran berikutnya menunggu pekerjaannya."
+    "en": "Then the money moves in steps. State capital from twenty twenty-five, one point eight trillion rupiah, reached KAI Commuter in May, and from there about seven hundred forty-four billion had been paid to INKA. The rest follows progress on nine trains still being delivered, so the next payments wait for the work. The payment terms themselves aren't in the sources used here.",
+    "id": "Lalu uang itu bergerak bertahap. Modal negara tahun 2025 sebesar Rp1,8 triliun sampai ke KAI Commuter pada Mei, dan dari sana sekitar Rp744 miliar sudah dibayarkan ke INKA. Sisanya mengikuti kemajuan sembilan rangkaian yang masih dikirim, jadi pembayaran berikutnya menunggu pekerjaannya. Isi termin pembayarannya tidak ada di sumber yang dipakai di sini."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "jalur uang berupa anak tangga dari negara ke operator ke pabrik, koin menunggu di anak tangga pertama",
+     "show": "gerobak koin modal negara berhenti di palang perlintasan pada jalur menuju pabrik",
      "scale": "map",
-     "motion": "koin melompat satu anak tangga",
+     "motion": "gerobak meluncur lalu berhenti di palang",
      "transition": "cut"
     },
     {
      "sentence": 2,
-     "show": "tumpukan koin tiba di depo operator, sebagian lebih kecil melanjutkan perjalanan ke gerbang pabrik",
+     "show": "tumpukan modal negara 2025 sampai di depo operator pada Mei; satu gerobak bermuatan 41 persen tingginya sudah lewat palang menuju pabrik",
      "scale": "map",
-     "motion": "tumpukan tiba di bulan Mei pada garis waktu kecil, sebagian terpisah dan masuk pabrik",
+     "motion": "tumpukan terbelah, 41 persen melaju melewati palang",
      "transition": "cut",
      "labels": [
       {
@@ -726,9 +726,9 @@
     },
     {
      "sentence": 3,
-     "show": "sembilan rangkaian setengah jadi di lantai pabrik, tiap kali satu kereta tersambung satu koin turun dari antrean pembayaran",
+     "show": "sisa uang menunggu di depan palang; sembilan rangka kereta di lantai pabrik bertambah ruas, palang terangkat sedikit setiap ada kemajuan",
      "scale": "place",
-     "motion": "kereta tersambung bertahap, koin turun hanya setelah sambungan selesai",
+     "motion": "ruas tersambung bertahap, palang naik sedikit demi sedikit",
      "transition": "wipe",
      "labels": [
       {
@@ -740,6 +740,19 @@
       "value": 9,
       "as": "items"
      }
+    },
+    {
+     "sentence": 4,
+     "show": "map termin tertutup bersegel tergantung di tiang palang perlintasan, isinya tidak terlihat",
+     "scale": "object",
+     "motion": "map berayun pelan di tiang, tetap tertutup",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "TERMS NOT SOURCED",
+       "word": "terms"
+      }
+     ]
     }
    ],
    "sources": [
@@ -754,23 +767,23 @@
    "id": "s13",
    "role": "rehook",
    "narration": {
-    "en": "Follow one coin along the route. It leaves the state or a bank, reaches the operator, moves on to the factory, becomes parts, and finally becomes a train pulling into your station. Each handover is a fair place to ask how much, and when.",
-    "id": "Ikuti satu keping uang di sepanjang jalurnya. Ia berangkat dari negara atau bank, sampai ke operator, lanjut ke pabrik, menjadi komponen, dan akhirnya menjadi kereta yang masuk ke stasiunmu. Di setiap perpindahan tangan, wajar bertanya: berapa, dan kapan."
+    "en": "Picture one coin riding the whole route, as a stand-in, since real money can't be traced coin by coin. It leaves the state or a bank, reaches the operator, moves on to the factory, becomes parts, and finally becomes a train pulling into your station. Each handover is a fair place to ask how much, and when.",
+    "id": "Bayangkan satu keping uang menempuh seluruh jalur, sebagai perumpamaan, karena uang asli tidak bisa dilacak per keping. Ia berangkat dari negara atau bank, sampai ke operator, lanjut ke pabrik, menjadi komponen, dan akhirnya menjadi kereta yang masuk ke stasiunmu. Di setiap perpindahan tangan, wajar bertanya: berapa, dan kapan."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "satu koin emas membesar di awal jalur uang, seluruh peta tampak di belakangnya",
+     "show": "satu koin perumpamaan dengan tepi bergaris putus membesar di awal jalur, seluruh dunia jalur uang di belakangnya",
      "scale": "map",
-     "motion": "koin mulai menggelinding di jalur",
+     "motion": "koin membesar lalu mulai menggelinding",
      "transition": "wipe"
     },
     {
      "sentence": 2,
-     "show": "koin melewati gedung negara dan bank, depo operator, gerbang pabrik, berubah menjadi komponen lalu menjadi kereta yang masuk peron",
+     "show": "kamera mengikuti koin dari sumber ke depo operator, pabrik, berubah menjadi komponen, lalu kereta masuk peron",
      "scale": "map",
-     "motion": "koin berganti wujud di tiap perhentian dan berakhir sebagai kereta",
-     "transition": "hold",
+     "motion": "satu perjalanan kamera tanpa potongan, wujud berganti di tiap perhentian",
+     "transition": "cut",
      "labels": [
       {
        "text": "OPERATOR",
@@ -784,10 +797,10 @@
     },
     {
      "sentence": 3,
-     "show": "tiap perhentian di peta mendapat tanda tanya kecil dan jam kecil",
+     "show": "mundur penuh: tiap perpindahan tangan mendapat jam kecil dan tanda tanya kecil yang sama besar",
      "scale": "map",
      "motion": "tanda muncul berurutan dari kiri ke kanan",
-     "transition": "hold",
+     "transition": "cut",
      "faces": {
       "enggang": "neutral"
      }
