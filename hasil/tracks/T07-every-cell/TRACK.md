@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
-langkah_berikutnya: "siklus 001: QA anti-slop (05-qa.md LULUS), render master dan Shorts, campur musik dramatis, audio ID; publish hanya dengan SETUJU kreator; A/B judul dipasang di Studio setelah tayang"
-menunggu_keputusan: null
+langkah_berikutnya: "siklus 001: perbaiki temuan 05-qa.md sesuai keputusan kreator (TTS, caption, still adegan yang berubah), QA ulang sampai LULUS, lalu render master dan Shorts, campur musik, audio ID"
+menunggu_keputusan: "QA anti-slop siklus 001 GAGAL (05-qa.md): fakta salah di s19. Pilih: perbaiki T1 sampai T4 (disarankan), atau T1 saja"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---

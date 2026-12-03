@@ -24,3 +24,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: 43 adegan ditulis (parts/bab1-4.tsx). Still putaran 1 dinilai (25 adegan perlu perbaikan), diperbaiki di putaran 2. Musik dramatis dan 8 efek khusus dibuat.
 - 2026-12-03: Still putaran 3: s35, s43, dan s39 tegak diperbaiki; 43 adegan lulus penilaian agent. Menunggu persetujuan still dari kreator.
 - 2026-12-03: Kreator menyetujui still 43 adegan. Lanjut QA anti-slop.
+- 2026-12-03: QA anti-slop sebelum render GAGAL: s19 menghilangkan syarat 'per volume' (narasi dan label). Menunggu keputusan kreator.
