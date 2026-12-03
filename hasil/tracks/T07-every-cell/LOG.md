@@ -21,3 +21,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Kreator: gambar terlalu abstrak. Aset biologi dibuat ulang (parts/biologi.tsx), celah limpa mengikuti struktur dinding sinus (klaim baru C55), versi berlabel untuk cek keterbacaan (putaran 12-13). Menunggu penilaian kreator.
 - 2026-12-03: Kreator: terlalu bergaris tegas dibanding contoh P01b. Garis tepi dan detail garis dihapus, shading kembali ke nada datar bertingkat (putaran 14-16). Menunggu penilaian kreator.
 - 2026-12-03: Tiga kelemahan putaran 16 diperbaiki atas permintaan kreator: penghuni sumsum dan pulpa limpa (parts/penghuni.tsx, klaim C56-C57), makrofag diredam, dinding limpa dibuat sel berinti dengan juluran samping (putaran 17-18).
+- 2026-12-03: 43 adegan ditulis (parts/bab1-4.tsx). Still putaran 1 dinilai (25 adegan perlu perbaikan), diperbaiki di putaran 2. Musik dramatis dan 8 efek khusus dibuat.

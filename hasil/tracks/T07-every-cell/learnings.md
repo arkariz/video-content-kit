@@ -19,4 +19,5 @@ Diisi oleh langkah analitik dan hasil validasi track ini. Setiap siklus baru di 
 - Arahan kreator 2026-12-03 (siklus 001, belum ada data): opening mulai dari fenomena yang dikenal penonton, istilah ilmiah menyusul setelah analoginya (pusat kendali → nukleus → DNA).
 - Arahan kreator 2026-12-03: gambar harus langsung terbaca biologinya (cakram cekung, tulang, pembuluh, dinding limpa), bukan hiasan abstrak. Cek tiap still dengan versi berlabel.
 - Arahan kreator 2026-12-03: tanpa garis tegas; patokan rasa gambar adalah still contoh P01b (nada datar bertingkat, latar tenang). Bila deskripsi gaya lain bertentangan, tanyakan sebelum menambah garis.
+- Arahan kreator 2026-12-03: musik harus dramatis. Satu musik utama baru plus musik mood per babak emosi (pelontaran inti, perjalanan, keraguan, ujian limpa, penutup), dengan efek khusus di kejadian puncak (`04-audio.json`).
 - Uji A/B siklus 001: judul dan thumbnail bahasa awam ("brain") melawan bahasa biologi ("DNA"). Ukur porsi watch time dari A/B testing YouTube.
