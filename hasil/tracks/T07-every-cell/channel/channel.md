@@ -1,16 +1,24 @@
 # Profil channel T07: Microcosm - Every Cell in Your Body (@microcosmis)
 
-## Identitas (2026-12-03, menunggu pilihan kreator)
+## Identitas (2026-12-03)
 
-| Opsi | Foto profil | Banner | Catatan |
-| --- | --- | --- | --- |
-| **A. Aksolotl pengamat (rekomendasi)** | kepala aksolotl dengan enam insang luar, memegang kaca pembesar | aksolotl mengintip satu sel besar di antara banyak sel | maskot hewan bersiluet khas, bisa berkostum seperti Peli dan Enggang |
-| B. Satu sel menyala | satu cakram sel koral di antara sel redup | deretan sel redup, satu menyala | tanpa maskot; paling dekat dengan sudut "satu sel protagonis" |
-| C. Gurita pemandu | kepala gurita dengan lengan melingkari satu sel | lengan gurita menunjuk bagian sel | maskot; lengan bisa memegang benda, lebih berat dianimasikan |
+Keputusan kreator: **konsep A (maskot aksolotl)**, dengan **foto profil dari konsep B (satu sel menyala)**. Aset di bawah menunggu pilihan varian. Belum diunggah ke platform.
 
-Palet usulan: plum gelap `#2A1240`, koral `#FF6B6B`, toska `#3ED6C4`, krem `#FFF1D6`.
+| File | Isi |
+| --- | --- |
+| `profil-A-tunggal.png` (1080×1080) | satu sel besar; paling jelas di ukuran sangat kecil |
+| `profil-B-kerumunan.png` (**rekomendasi**) | satu sel menyala di antara sel redup; paling dekat dengan sketsa yang dipilih |
+| `profil-C-lingkar.png` | sel di dalam cincin toska |
+| `banner-A-plum.png` (2560×1440, **rekomendasi**) | aksolotl, nama channel, dan sel; latar plum senada foto profil |
+| `banner-B-lagun.png` | komposisi sama, latar toska |
+| `pratinjau.png` | potongan bulat (270, 98, 32 px) dan potongan banner di HP |
+| `maskot/` | lembar karakter aksolotl |
 
-Tardigrade tidak diusulkan: lekat dengan channel Journey to the Microcosmos, yang namanya juga berdekatan.
+Palet: plum `#2A1240`, koral `#FF6B6B`, toska `#3ED6C4`, krem `#FFF1D6`, magenta insang `#E8488C`.
+
+Sel digambar sebagai cakram bercekung tanpa inti (bentuk sel darah merah, distilisasi). Klaim bentuk ini belum masuk tabel riset; masukkan di riset fakta siklus 001.
+
+Render ulang: `node hasil/tracks/T07-every-cell/channel/render.mjs`, lalu `python3.12 hasil/tracks/T07-every-cell/channel/pratinjau.py`. Riwayat putaran: `putaran.md`.
 
 ## Teks profil (draf)
 

@@ -39,7 +39,7 @@ export const Head: React.FC<{ t?: number; expr?: Expr }> = ({ t = 0, expr = "san
       {expr === "curiga" && <path d={`M${x - 24} ${y - 24}H${x + 24}V${y - 3}H${x - 24}Z`} fill={BODY[2]} />}
       {expr === "curiga" && line(`M${x - 20} ${y - 3}H${x + 20}`, INK, 6)}</g>;
   };
-  const alis = expr === "serius" ? "M-104 -56L-52 -40M104 -56L52 -40" : expr === "sedih" ? "M-104 -40L-54 -56M104 -40L54 -56" : expr === "bingung" ? "M-104 -48L-52 -48M52 -52Q80 -78 104 -58" : null;
+  const alis = expr === "ide" ? "M-102 -52Q-76 -70 -50 -54M50 -54Q76 -70 102 -52" : expr === "serius" ? "M-104 -56L-52 -40M104 -56L52 -40" : expr === "sedih" ? "M-104 -40L-54 -56M104 -40L54 -56" : expr === "bingung" ? "M-104 -48L-52 -48M52 -52Q80 -78 104 -58" : null;
   const mulut = expr === "kaget" ? null : expr === "sedih" ? "M-34 40Q0 18 34 40" : expr === "curiga" || expr === "serius" ? "M-34 32L34 28" : expr === "bingung" ? "M-34 34q17 -14 34 0t34 -2" : "M-46 24Q0 54 46 24";
   return (
     <g>
@@ -51,6 +51,7 @@ export const Head: React.FC<{ t?: number; expr?: Expr }> = ({ t = 0, expr = "san
       <path d={oval(-96, 24, 24, 13)} fill={GILL[2]} opacity={0.45} /><path d={oval(96, 24, 24, 13)} fill={GILL[2]} opacity={0.45} />
       {mata(-1)}{mata(1)}
       {alis && line(alis, INK, 10)}
+      {expr === "ide" && <path d="M0 -190Q0 -158 32 -158Q0 -158 0 -126Q0 -158 -32 -158Q0 -158 0 -190Z" fill="#3ed6c4" />}
       {mulut ? line(mulut, INK, 9) : <path d={oval(0, 36, 20, 25)} fill={INK} />}
     </g>);
 };
@@ -104,9 +105,13 @@ export const Sel: React.FC<{ r: number; tones?: Tones; rinci?: boolean; sx?: num
   return (
     <g transform={`rotate(${rot}) scale(${sx} ${sy})`}>
       <Shade d={circ(0, 0, r)} tones={tones} L={L} s={[r * 0.07, r * 0.22, r * 0.09]}>
-        {/* cekungan: arah terang terbalik dari kubah luar */}
-        <path d={oval(r * 0.03, r * 0.04, r * 0.52, r * 0.5)} fill={base} />
-        <Shade d={oval(0, 0, r * 0.47, r * 0.45)} tones={[core, core, sh, base]} L={[-L[0], -L[1]]} s={[r * 0.05, r * 0.15, r * 0.05]} />
+        {/* cekungan dangkal (bukan lubang): bertingkat, arah terang terbalik dari kubah luar */}
+        <path d={oval(r * 0.02, r * 0.03, r * 0.58, r * 0.55)} fill={lt} opacity={0.3} />
+        <Shade d={oval(0, 0, r * 0.54, r * 0.51)} tones={[sh, sh, base, base]} L={[-L[0], -L[1]]} s={[r * 0.1, r * 0.26, 0]}>
+          <path d={oval(-r * 0.05, -r * 0.06, r * 0.3, r * 0.27)} fill={sh} opacity={0.38} />
+          <path d={oval(r * 0.08, r * 0.11, r * 0.26, r * 0.22)} fill={base} />
+        </Shade>
+        {rinci && line(`M${r * 0.12} ${r * 0.37}Q${r * 0.33} ${r * 0.3} ${r * 0.39} ${r * 0.1}`, lt, r * 0.045, 0.85)}
         {rinci && <path d={oval(r * 0.34, r * 0.6, r * 0.3, r * 0.14)} fill={base} opacity={0.7} />}
       </Shade>
       {rinci && <g>

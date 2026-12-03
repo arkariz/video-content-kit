@@ -9,7 +9,7 @@ bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: null
 langkah_berikutnya: "persiapan 7-27 Des: siklus 001 (sel darah merah tanpa inti), mulai riset fakta"
-menunggu_keputusan: "identitas channel: A aksolotl pengamat (rekomendasi), B satu sel menyala, C gurita pemandu (channel/channel.md)"
+menunggu_keputusan: "aset channel: pilih varian foto profil (rekomendasi B-kerumunan) dan banner (rekomendasi A-plum), serta setujui lembar aksolotl (channel/channel.md)"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
@@ -63,6 +63,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-03 | Rencana V2 disetujui dan dikunci (tayang 2026-12-28 sampai 2027-01-17, dinilai 2027-01-24) | V1 lulus 5/5 | validasi/rencana.md |
 | 2026-12-03 | Track dibuat langsung di tahap validasi; batas track validasi dinaikkan ke 3 | Keputusan kreator (P1 C) | 00-riset-niche/verifikasi-every-cell-2026-12-03.md |
 | 2026-12-03 | Pakai kit ini; 8 sampai 10 menit; pilot sel darah merah lalu imun; master EN + audio ID; akurasi tanpa peninjau biologi; syarat V1 bukti kreator diganti | Keputusan kreator (P2 sampai P7: A) | idem |
+| 2026-12-03 | Identitas channel: maskot aksolotl (konsep A), foto profil satu sel menyala (konsep B) | Keputusan kreator | channel/channel.md |
 
 ## Log
 

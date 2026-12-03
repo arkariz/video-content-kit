@@ -73,13 +73,13 @@ const Banner: React.FC<{ k: Tema }> = ({ k }) => (
     {line("M-80 330C260 250 520 360 860 320S1500 230 2000 330", k.serat, 8, 0.35)}{line("M-80 790C300 860 640 740 1000 800S1640 870 2000 760", k.serat, 8, 0.35)}
     <Kerumunan tones={k.dekat} at={[[110, 520, 150, 24], [30, 860, 120, -34], [1800, 640, 130, -22], [1900, 900, 96, 40], [330, 108, 84, -48], [1500, 960, 104, 12]]} />
     {/* sel protagonis dan aksolotl di area aman */}
-    <Glow x={1420} y={540} r={290} c={k.glow} o={0.65} />
-    <g transform="translate(1432 540)"><Sel r={126} /></g>
-    <Spark x={1530} y={430} r={24} /><Spark x={1316} y={650} r={15} c="#3ed6c4" />
-    <Axo x={560} y={690} s={0.77} expr="senang" prop="kaca" flip />
-    <Judul x={1000} y={522} s={104} w={560} c={k.judul[0]} d={k.judul[1]}>MICROCOSM</Judul>
-    <path d={rr(722, 552, 556, 62, 31)} fill={k.pita[0]} opacity={0.94} />
-    <text x={1000} y={595} textAnchor="middle" fontFamily="'Arial Black','Helvetica Neue',sans-serif" fontWeight={900} fontSize={31} textLength={500} lengthAdjust="spacingAndGlyphs" fill={k.pita[1]}>EVERY CELL IN YOUR BODY</text>
+    <Glow x={1416} y={540} r={270} c={k.glow} o={0.65} />
+    <g transform="translate(1416 540)"><Sel r={106} /></g>
+    <Spark x={1498} y={444} r={22} /><Spark x={1326} y={638} r={14} c="#3ed6c4" />
+    <Axo x={586} y={686} s={0.68} expr="senang" prop="kaca" flip />
+    <Judul x={1052} y={522} s={100} w={488} c={k.judul[0]} d={k.judul[1]}>MICROCOSM</Judul>
+    <path d={rr(808, 552, 488, 62, 31)} fill={k.pita[0]} opacity={0.94} />
+    <text x={1052} y={594} textAnchor="middle" fontFamily="'Arial Black','Helvetica Neue',sans-serif" fontWeight={900} fontSize={28} textLength={436} lengthAdjust="spacingAndGlyphs" fill={k.pita[1]}>EVERY CELL IN YOUR BODY</text>
     {/* latar depan: dua sel gelap sebagian keluar bingkai */}
     <g transform="translate(-60 1110)"><Sel r={230} tones={["#08020f", "#120620", "#1c0a30", "#341a4e"]} rinci={false} /></g>
     <g transform="translate(1990 40)"><Sel r={210} tones={["#08020f", "#120620", "#1c0a30", "#341a4e"]} rinci={false} rot={30} /></g>
