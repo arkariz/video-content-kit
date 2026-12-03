@@ -154,3 +154,24 @@ Tulang menjadi kisi, sisi korda limpa berisi serat retikuler. Versi berlabel (`k
 | Still s14 | tulang, makrofag dengan sel muda, pembuluh berisi cakram, inti terlontar, sel muda merah | makrofag masih bergaya makhluk bertentakel; balok tulang belum rapat seperti spons |
 | Still s37 | cakram cekung, celah, sel dinding bersimpai, sel tua tersangkut, makrofag, jala serat | simpai terbaca pagar; proporsi celah dibuat lebih lebar dari nyata agar sel penerobos terlihat |
 | Thumbnail dan Shorts | sel darah merah khas hadir di tiap gambar | thumbnail A/B tidak memuat makrofag; sengaja agar sederhana |
+
+## Putaran 14: kreator, "terlalu bergaris tegas dibanding contoh" (2026-12-03)
+
+Acuan yang dikirim kreator: still contoh P01b (`s01-Master16x9`). Bertentangan dengan "garis tepi bersih" pada deskripsi sebelumnya; permintaan terbaru yang dipakai, dan selaras dengan `learnings-global.md` ("tanpa garis kaku").
+
+| Beda dari contoh | Penyebab di kode | Perbaikan |
+| --- | --- | --- |
+| Setiap benda dikelilingi garis gelap | `Organ` memberi stroke tepi `tepi` dan rim garis penuh | tanpa stroke; bentuk dipisahkan nada, memakai `Shade` (T1) seperti contoh |
+| Banyak garis halus: putus-putus, cincin, busur kejut, serat memanjang, deret manik | detail digambar sebagai stroke | dibuang atau diganti bidang datar (sabit highlight terisi) |
+| Dinding pembuluh, simpai, dan serat bergaris ganda | lapisan stroke gelap di bawah warna | satu bidang warna, satu nada terang lembut |
+| Latar ramai bintik dan butiran kuas | butir banyak, tekstur kuat | butir dan tekstur dikurangi; kedalaman lewat geser warna |
+
+### Hasil putaran 14, dibandingkan berdampingan dengan contoh
+
+Sudah seperti contoh: tanpa garis tepi, nada datar bertingkat, sabit highlight terisi, latar tenang.
+
+| Masalah yang terlihat | Perbaikan | Hasil |
+| --- | --- | --- |
+| Cekungan sel darah merah dan ceruk sel muda terbaca lubang (bertentangan C04) | nada cekungan dilunakkan, pusat tetap terisi | putaran 15 |
+| Tulang gading lebih kontras daripada subjek utama | warna tulang digeser ke warna langit | putaran 15 |
+| Subjek utama belum punya rim hangat dan kilap seperti contoh | rim jingga sebagian (bidang terisi) di sisi cahaya | putaran 15 |

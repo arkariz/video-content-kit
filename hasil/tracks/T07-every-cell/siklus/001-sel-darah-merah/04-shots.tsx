@@ -23,13 +23,13 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
     <Frame vignette={0.5}>
       <Langit S={S} t={t} kuat={0.65} />
       {/* jauh: kisi tulang spons dan sel darah merah, pudar ke arah cahaya (C43) */}
-      <Buram b={7} o={0.85}>
+      <Buram b={2.5} o={0.82}>
         <TulangSpons p={[[-80, 210], [300, 360], [520, -20], [900, -90]]} w0={96} w1={50} S={S} seed={31} w={jauh} pori={14} />
         <TulangSpons p={[[420, -80], [520, 200], [470, 420], [200, 560]]} w0={46} w1={70} S={S} seed={33} w={jauh} pori={10} />
         <TulangSpons p={[[1140, -80], [1250, 180], [1560, 150], [1720, 420]]} w0={58} w1={80} S={S} seed={35} w={jauh} pori={12} />
         <TulangSpons p={[[780, 1150], [960, 900], [1300, 900], [1700, 640]]} w0={70} w1={66} S={S} seed={37} w={jauh} pori={13} />
       </Buram>
-      <Buram b={3.5}>{(vertical ? [[800, 300, 26, 0.2], [1230, 330, 30, 0.6], [790, 700, 22, 0.4]] : [[640, 200, 30, 0.2], [1620, 560, 34, 0.55], [1030, 110, 22, 0.75], [880, 930, 30, 0.35]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 47} S={S} w={pudar(DARAH, "#8e2c58", 0.35)} t={t} seed={i * 5 + 3} />)}</Buram>
+      <Buram b={1.5}>{(vertical ? [[800, 300, 26, 0.2], [1230, 330, 30, 0.6], [790, 700, 22, 0.4]] : [[640, 200, 30, 0.2], [1620, 560, 34, 0.55], [1030, 110, 22, 0.75], [880, 930, 30, 0.35]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 47} S={S} w={pudar(DARAH, "#8e2c58", 0.35)} t={t} seed={i * 5 + 3} />)}</Buram>
       <Cahaya x={S[0]} y={S[1]} r={vertical ? 230 : 440} c="#ffae2a" o={0.75} />
       <Cahaya x={S[0]} y={S[1]} r={vertical ? 90 : 170} c="#fff2c0" o={0.9} />
       <Gelap S={S} o={0.62} />
@@ -63,9 +63,9 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
         <Eritrosit x={1815} y={330} r={90} tilt={0.5} rot={38} S={S} t={t} seed={45} />
       </g>}
       {vertical && <Eritrosit x={830} y={690} r={78} tilt={0.35} rot={-24} S={S} t={t} seed={41} />}
-      <Butir S={S} n={vertical ? 30 : 60} seed={5} t={t} r={[1.6, 5]} o={0.75} />
+      <Butir S={S} n={vertical ? 18 : 34} seed={5} t={t} r={[1.6, 4.5]} o={0.7} />
       {teks && <Cahaya x={vertical ? 1010 : 380} y={vertical ? 90 : 20} r={vertical ? 500 : 900} c="#02010f" o={1} layar={false} />}
-      <Tekstur o={0.24} />
+      <Tekstur o={0.1} />
       {label && <g>
         <Penanda dari={[1655, 80]} ke={[1700, 205]} teks="SPONGY BONE" />
         <Penanda dari={[330, 70]} ke={[265, 270]} teks="MACROPHAGE" />
@@ -95,15 +95,15 @@ const Celah: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =>
     <Frame vignette={0.5}>
       <Langit S={S} t={t} kuat={0.6} />
       {/* pulpa merah di sisi kiri: sel darah merah lain, pudar di kejauhan (C44) */}
-      <Buram b={5} o={0.9}>{(vertical ? [[790, 300, 34, 0.3], [810, 970, 30, 0.7], [900, 180, 22, 0.5]] : [[330, 180, 46, 0.3], [640, 990, 52, 0.65], [120, 520, 34, 0.5], [760, 130, 30, 0.2], [420, 870, 28, 0.4]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 53} S={S} w={pudar(DARAH, "#6e2458", 0.4)} t={t} seed={i * 9 + 2} />)}</Buram>
+      <Buram b={2} o={0.85}>{(vertical ? [[790, 300, 34, 0.3], [810, 970, 30, 0.7], [900, 180, 22, 0.5]] : [[330, 180, 46, 0.3], [640, 990, 52, 0.65], [120, 520, 34, 0.5], [760, 130, 30, 0.2], [420, 870, 28, 0.4]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 53} S={S} w={pudar(DARAH, "#6e2458", 0.4)} t={t} seed={i * 9 + 2} />)}</Buram>
       {/* jala serat retikuler pulpa merah (C44) */}
-      <Buram b={2.5} o={0.8}><Serat S={S} seed={7} vertical={vertical} /></Buram>
+      <Buram b={1.5} o={0.8}><Serat S={S} seed={7} vertical={vertical} /></Buram>
       <Cahaya x={S[0]} y={S[1]} r={vertical ? 300 : 620} c="#ffae2a" o={0.8} />
       <Cahaya x={c.x + c.w * 1.1} y={c.y} r={vertical ? 130 : 240} c="#fff2c0" o={0.9} />
       <Gelap S={S} o={0.6} />
       {/* sel darah merah antre menuju celah: bentuk cakram cekung terbaca (C04) */}
       {(vertical ? [[815, 510, 78, 0.3, -18], [800, 815, 56, 0.62, 22]] : teks ? [[470, 640, 130, 0.28, -16], [670, 920, 80, 0.6, 24]] : [[330, 400, 150, 0.26, -18], [620, 255, 92, 0.64, 20], [150, 700, 92, 0.5, 34]]).map(([x, y, r, k, rot], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={rot} S={S} t={t} seed={i * 4 + 11} />)}
-      <Arus a={[c.x - c.r * 4.6, c.y + c.r * 0.5]} k={[c.x - c.r * 2, c.y]} b={[c.x - c.w * 0.4, c.y]} n={90} seed={17} c={["#ffa53c", "#ffe08a"]} lebar={c.r * 0.5} t={t * 2} s={4.5} />
+      <Arus a={[c.x - c.r * 4.6, c.y + c.r * 0.5]} k={[c.x - c.r * 2, c.y]} b={[c.x - c.w * 0.4, c.y]} n={40} seed={17} c={["#ffa53c", "#ffe08a"]} lebar={c.r * 0.5} t={t * 2} s={4.5} />
       <DindingSinus x={c.x} baris={baris} lebar={c.w} vx={c.vx} vy={c.vy} S={S} t={t} />
       <Cahaya x={c.x + c.w * 0.42} y={c.y} r={c.gap * 1.7} c="#ffe08a" o={0.85} />
       <g transform={`translate(${c.x - c.w * 0.08} ${c.y})`}>
@@ -112,9 +112,9 @@ const Celah: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =>
       {/* sel tua tersangkut di celah bawah, makrofag menjangkaunya (C26, C27, C29) */}
       <SelTua x={tua[0]} y={tua[1]} r={c.w * 0.48} S={S} t={t} rot={-8} />
       <MakrofagKaya x={vertical ? 790 : teks ? 840 : 560} y={vertical ? 1010 : teks ? 1075 : 950} r={vertical ? 78 : teks ? 120 : 140} S={S} t={t} seed={19} lengan={[[vertical ? -20 : -12, vertical ? 1.5 : teks ? 1.5 : 2.1, -0.4], [-50, 1.2, 0.5], [24, 0.9, 0.5], [-130, 0.9, -0.5], [175, 0.8, 0.4]]} />
-      <Butir S={S} n={vertical ? 30 : 60} seed={29} t={t} r={[1.6, 5]} o={0.75} />
+      <Butir S={S} n={vertical ? 18 : 34} seed={29} t={t} r={[1.6, 4.5]} o={0.7} />
       {teks && <Cahaya x={vertical ? 1010 : 300} y={vertical ? 100 : -20} r={vertical ? 480 : 950} c="#02010f" o={0.95} layar={false} />}
-      <Tekstur o={0.24} />
+      <Tekstur o={0.1} />
       {label && <g>
         <Penanda dari={[300, 130]} ke={[330, 360]} teks="RED BLOOD CELL" />
         <Penanda dari={[1700, 1040]} ke={[1445, 905]} teks="SPLEEN WALL CELLS" />
