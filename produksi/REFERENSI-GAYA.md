@@ -145,6 +145,10 @@ Prototipe P01 melakukan kebalikannya: gradien lembut dan blur pada bentuk dasar 
 | T18 | **Busur dan garis putus berarah** | Langit atau ruang diisi busur konsentris putus dengan tebal beragam yang mengantar mata ke pusat (R08, R11) | `circle` ber-`strokeDasharray` ber-seed, diputar acak |
 | T19 | **Rim sebagian** | Tepi terang hanya pada potongan yang menghadap sumber cahaya, ujung bulat, tidak pernah mengelilingi benda (R10) | Stroke pendek pada sebagian path |
 | T20 | **Kontras fokus** | Latar satu keluarga hue berkontras rendah; subjek memakai komplementer hangat dan putih; ruang kosong tenang di sekitar fokus (R06, R04) | Redupkan lapisan latar dengan geser warna, simpan koral dan emas untuk subjek |
+| T21 | **Gelap sebagai kedalaman** | Latar hampir hitam kebiruan; subjek memancarkan warnanya sendiri; benda belakang berbentuk sama tetapi nilainya diturunkan 40 sampai 70% (R12) | warna benda jauh = `lerpColor(warna, latar, k)`; glow radial sewarna di belakang hero; vinyet kuat |
+| T22 | **Massa bingkai dan arus butir** | Dua massa jaringan besar sebagian keluar bingkai di sudut berseberangan, diisi cincin dan kapsul berlapis; di antaranya arus bintik rapat yang menipis mengantar mata ke subjek, susunan diagonal (R12) | path massa + sel bercincin; sebaran ber-seed sepanjang kurva dengan ukuran mengecil |
+| T23 | **Cakrawala lengkung raksasa** | Potongan benda sangat besar naik dari bawah bingkai sebagai cakrawala melengkung, berlapis pita warna jenuh; di atasnya ruang gelap luas untuk judul (R13) | busur tebal bertingkat, garis dalam sejajar (T13), satu rim terang di tepi atas |
+| T24 | **Thumbnail satu subjek** | Judul huruf kapital sangat besar (maks. 4 kata) di sisi bersih; satu subjek memenuhi sekitar separuh lebih bingkai dengan emosi yang terbaca; sinar menyebar dan busur konsentris dari belakang subjek; warna subjek berkomplemen dengan latar (R14) | `Thumbnail` + shot khusus; sinar baji ber-opasitas rendah; cek pada lebar 320 px |
 
 **Untuk tetes air (benchmark s01):**
 - Tetes digambar dengan T1, T2, T9, dan T10:

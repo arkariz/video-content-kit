@@ -212,6 +212,17 @@ Krem hangat #fff6dc, senja #f3a15f → #6d3f7a, malam #1c1f4a → #3b1f5e; teal 
 ### T07 (sel manusia)
 Plum dan indigo senja (latar, mis. #2a1240), koral #ff6b6b (sel yang dibahas), toska #3ed6c4, kuning judul #ffe24a, magenta insang #e8488c. Sumber: identitas channel disetujui kreator 2026-12-03 (`hasil/tracks/T07-every-cell/channel/channel.md`).
 
+**Arah video dan thumbnail: dramatis dan sinematik** (keputusan kreator 2026-12-03, acuan R12 sampai R14, resep T21 sampai T24). Banner dan foto profil tidak diubah.
+
+| Hal | Aturan |
+| --- | --- |
+| Latar | hampir hitam kebiruan #05030f → #150a30, menggantikan plum senja terang di dalam video |
+| Warna | subjek jenuh menyala: koral #ff6b6b ke jingga #ffa53c (sel yang dibahas), ungu-biru berpendar #7b5cff → #8fe3ff (inti), toska #3ed6c4 (makrofag), magenta #e8488c; kuning #ffe24a hanya untuk penanda dan judul |
+| Cahaya | satu sumber kunci hangat, rim dingin di sisi berlawanan, glow di belakang subjek; sisanya jatuh ke gelap |
+| Kedalaman | tiga tingkat nilai: bingkai depan gelap besar sebagian keluar, subjek penuh, populasi belakang diredupkan (T21, T22) |
+| Sinema | satu subjek dominan per frame; sudut dekat (makro) bergantian dengan lebar; susunan diagonal; momen besar diberi tahan sejenak, gelombang kejut, dan percikan |
+| Thumbnail | T24: kata di kiri atau atas, subjek raksasa, boleh bermata (metafora emosi, `STYLE.md` 9.1) hanya di thumbnail |
+
 ### Contoh (`produksi/contoh-r3/`)
 Contoh di luar track boleh punya palet sendiri, ditulis di `03-visual.json` contoh itu.
 
@@ -290,7 +301,7 @@ Cara memakainya:
 
 ### 10.2 Acuan eksternal dari kreator (lokal, tidak di-commit)
 
-Ada 11 still pihak ketiga yang dikirim kreator pada 2026-11-26 sebagai acuan tingkat kematangan. Lokasinya `produksi/acuan-visual/eksternal/R01`–`R11` (`.webp`).
+Ada 11 still pihak ketiga yang dikirim kreator pada 2026-11-26 sebagai acuan tingkat kematangan, ditambah 3 pada 2026-12-03 (R12 sampai R14, acuan dramatis T07). Lokasinya `produksi/acuan-visual/eksternal/`.
 
 - **Folder ini diabaikan git (`.gitignore`).** Hak cipta gambar milik pemiliknya dan repo ini tersambung ke GitHub. Agent di mesin lain (cloud, clone baru) tidak punya folder ini. Di sana, pakai resep tertulis `produksi/REFERENSI-GAYA.md` (T1–T13) dan galeri 10.1.
 - **Pemakaian:** hanya untuk membandingkan tingkat polesan, kepadatan detail, cara shading, warna, dan kedalaman, sesuai resep T1–T13. **Dilarang** menyalin tokoh, komposisi, bentuk aset, atau palet persisnya, dan dilarang menampilkannya di video atau thumbnail.
@@ -308,6 +319,9 @@ Ada 11 still pihak ketiga yang dikirim kreator pada 2026-11-26 sebagai acuan tin
 | `R09-garis-waktu-spiral.webp` | garis waktu spiral dinosaurus | P08 garis waktu, T12 jalur spiral |
 | `R10-gua-cahaya.webp` | gua cahaya | T5 lapisan berpita, T13 |
 | `R11-observatorium-malam.webp` | observatorium malam | T1, T8 lampu dengan glow |
+| `R12-medan-sel-imun-gelap.webp` | medan sel imun di latar hampir hitam | T21, T22 |
+| `R13-potongan-sel-raksasa.jpg` | potongan sel raksasa dengan judul | T23 |
+| `R14-thumbnail-judul-raksasa.webp` | thumbnail judul raksasa, satu subjek | T24 |
 
 ### 10.3 Contoh visual lain
 

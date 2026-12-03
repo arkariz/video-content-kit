@@ -19,3 +19,6 @@ __pycache__/
 .rilis-penjadwal.json
 .rilis-segar.json
 hasil/tracks/*/siklus/9[0-9][0-9]-uji-alat/
+
+# Acuan pihak ketiga tidak di-commit (produksi/STYLE.md 10.2)
+produksi/acuan-visual/eksternal/
