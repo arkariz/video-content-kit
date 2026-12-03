@@ -233,7 +233,7 @@ const S14: React.FC = () => {
             </g>
           </Sumsum>
         </Lapis>
-        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={vertical ? ["kiri", "kanan"] : ["kiri", "bawah", "kanan"]} jenis="sel" warna={GELAP_SUMSUM} tebal={200} blur={9} seed={24} rapat={0.8} /></Lapis>
+        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kiri", "kanan"]} jenis="sel" warna={GELAP_SUMSUM} tebal={200} blur={9} seed={24} rapat={0.8} /></Lapis>
         <Langkah daftar={["DNA AND ALL", "ONE SIDE", "TIGHTENING RING", "BREAKS AWAY"]} x={960} y={vertical ? 200 : 130} />
       </Frame>
     </Palet>
@@ -302,7 +302,7 @@ const S16a: React.FC = () => {
             <SelMuda x={1600 + Math.sin(t * 0.6) * 10} y={560} r={150} tahap={2} S={S} t={t} seed={60} />
           </Sumsum>
         </Lapis>
-        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kiri", "kanan"]} jenis="sel" warna={GELAP_SUMSUM} tebal={190} blur={9} seed={31} /></Lapis>
+        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["atas", "bawah"]} jenis="sel" warna={GELAP_SUMSUM} tebal={150} blur={9} seed={31} /></Lapis>
       </Frame>
     </Palet>
   );
@@ -344,7 +344,7 @@ export const babB = {
   ],
   s12: [shot(S12, k({ labels: { IRON: [820, 400], HEMOGLOBIN: [1260, 230] } }, [{ at: 0, x: 520, y: 560, z: 1.5 }, { at: "iron+0.4", x: 620, y: 560, z: 1.45 }, { at: "iron+2.2", x: 1000, y: 540, z: 1.35 }, { at: "divides", x: 1080, y: 520, z: 1.2 }, { at: "hemoglobin+0.6", x: 1000, y: 530, z: 1.02 }, { at: "akhir", x: 990, y: 530, z: 1.0, e: "rata" }])), null],
   s13: [shot(S13, k({ labels: "own", from: [960, 525] }, [{ at: 0, x: 960, y: 540, z: 1.0 }, { at: "tighter", x: 960, y: 530, z: 1.12 }, { at: "tenth", x: 1010, y: 500, z: 1.5 }, { at: "akhir", x: 1020, y: 495, z: 1.56, e: "rata" }])), null],
-  s14: [shot(S14, k({ labels: "own" }, [{ at: 0, x: 1090, y: 520, z: 1.0, r: -2 }, { at: "side", x: 1060, y: 540, z: 1.15, r: 0 }, { at: "ring", x: 990, y: 600, z: 1.42 }, { at: "breaks", x: 970, y: 610, z: 1.48 }, { at: "breaks+1.2", x: 1010, y: 560, z: 1.06 }, { at: "akhir", x: 1010, y: 555, z: 1.02, e: "rata" }])), null, null],
+  s14: [shot(S14, k({ labels: "own" }, [{ at: 0, x: 1090, y: 520, z: 1.0, r: -2 }, { at: "side", x: 1060, y: 540, z: 1.15, r: 0 }, { at: "ring", x: 940, y: 610, z: 1.42 }, { at: "breaks", x: 940, y: 610, z: 1.48 }, { at: "breaks+1.2", x: 1000, y: 600, z: 1.06 }, { at: "akhir", x: 1000, y: 600, z: 1.02, e: "rata" }])), null, null],
   s15: [
     shot(S15a, k({ labels: { "EAT ME": [960, 200, "none"], SWALLOWED: [960, 200, "none"] } }, [{ at: 0, x: 900, y: 560, z: 1.25 }, { at: "eat+0.4", x: 920, y: 540, z: 1.3 }, { at: "takes", x: 1060, y: 530, z: 1.12 }, { at: "akhir", x: 1120, y: 520, z: 1.2, e: "rata" }])),
     null,
