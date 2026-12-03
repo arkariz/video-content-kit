@@ -9,7 +9,7 @@ bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
 langkah_berikutnya: "siklus 001: setelah still disetujui (isi kreator.disetujui), render master dan Shorts, campur musik, audio ID, thumbnail, QA otomatis, paket review; publish hanya dengan SETUJU kreator"
-menunggu_keputusan: "Persetujuan still s02, s19, s32, s43 yang berubah setelah perbaikan QA (siklus 001): setujui lalu render, atau sebut yang perlu diubah"
+menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
