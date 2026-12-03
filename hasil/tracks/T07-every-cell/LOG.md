@@ -42,3 +42,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Kreator menyetujui still bab E dan F (s28-s36, putaran 17): "Approve, start G+H".
 - 2026-12-03: Bab G dan H gaya sinema (s37-s43): limpa anggur hampir hitam dengan cahaya jingga dari celah, kenangan hari 0 dan 120, malam ke fajar untuk besi, sumsum tenang lalu peta akhir emas, kulit siang; teks billion+/every day jadi huruf besar (R8). Still putaran 18 sampai 19 (dinding sinus terlalu terang, bingkai tegak Short S2, serat otot peta). Menunggu persetujuan still kreator.
 - 2026-12-03: Kreator menyetujui still bab G dan H (s37-s43, putaran 19): "Approve, go to QA". Teks keterangan huruf kecil di s07, s08, s13, s15 diganti huruf besar (R8), still putaran 20 dicek; kreator.disetujui diisi.
+- 2026-12-03: QA ulang lapisan visual sesudah produksi ulang gaya sinema: LULUS (05-qa.md, sidik 4b1c3c5101b9). Lembar tegak Short S1 dan S2 dicek. QA pra-render: kritis 0.
