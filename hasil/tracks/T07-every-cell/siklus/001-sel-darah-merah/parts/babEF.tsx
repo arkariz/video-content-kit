@@ -40,6 +40,10 @@ const Sorot: React.FC<{ x: number; lantai: number; w?: number; o?: number }> = (
     <ellipse cx={x} cy={lantai + 10} rx={w * 1.05} ry={w * 0.16} fill="#f4ecc8" opacity={0.22} />
   </g>);
 
+/** lapisan warna mauve kelabu: lingkungan bab F memudar tanpa mengubah bentuk */
+const Kelabu: React.FC<{ o: number; c?: string }> = ({ o, c = "#6a5a78" }) => (
+  <g pointerEvents="none"><rect x={-400} y={-400} width={2720} height={1880} fill={c} opacity={o} style={{ mixBlendMode: "color" }} /><rect x={-400} y={-400} width={2720} height={1880} fill="#2a2236" opacity={o * 0.35} style={{ mixBlendMode: "multiply" }} /></g>);
+
 /* ================= bab E: kenapa dibuang ================= */
 
 /* s28: museum malam; maskot menoleh dari buku ke cakram yang lewat, mengangguk; dua alas bertutup naik di bawah sorot */
@@ -59,7 +63,7 @@ const S28: React.FC = () => {
             {t > why - 0.2 && <Angka x={690} y={330} teks="?" s={170} p={pop(t, why - 0.2, 0.3)} c="#ffe24a" />}
           </Panggung>
         </Lapis>
-        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kiri", "bawah"]} jenis="gumpal" warna={RAK} tebal={170} blur={9} seed={121} /></Lapis>
+        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["bawah"]} jenis="gumpal" warna={RAK} tebal={120} blur={9} seed={121} /></Lapis>
       </Frame>
     </Palet>
   );
@@ -104,7 +108,7 @@ const S29b: React.FC = () => {
 
 /* s30: burung di dahan, setetes darah membesar; jendela oval berinti vs cakram; rak siluet hewan */
 const S30a: React.FC = () => {
-  const { t, dur, cam } = useShot(); const S: V2 = [1500, 200]; const tetes = seg(t, 1, dur);
+  const { t, dur, cam } = useShot(); const S: V2 = [1500, 200]; const tetes = seg(t, 0.3, dur * 0.8);
   return (
     <Palet p={MUSEUM}>
       <Frame vignette={0.5}>
@@ -265,6 +269,7 @@ const S33a: React.FC = () => {
             <Protagonis x={mix(820, 1420, p)} y={500} r={210} S={S} t={t} />
           </Lorong>
         </Lapis>
+        <Kelabu o={0.45} />
         <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["atas", "bawah"]} jenis="sel" warna={KELABU} tebal={150} blur={8} seed={141} /></Lapis>
       </Frame>
     </Palet>
@@ -281,6 +286,7 @@ const S33b: React.FC = () => {
             <g opacity={seg(t, dv - 1.6, dv - 0.8)}><path d="M960 250V810" stroke="#fff3d0" strokeWidth={9} strokeDasharray="28 24" strokeLinecap="round" fill="none" />{t > dv + 0.2 && <g transform={`translate(960 280) scale(${pop(t, dv + 0.2, 0.3)})`}><circle r={66} fill="#12062e" /><path d="M-30 -30L30 30M30 -30L-30 30" stroke="#ff4f6e" strokeWidth={17} strokeLinecap="round" /></g>}</g>
           </Lorong>
         </Lapis>
+        <Kelabu o={0.45} />
         <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kiri", "kanan"]} jenis="sel" warna={KELABU} tebal={160} blur={8} seed={143} /></Lapis>
       </Frame>
     </Palet>
@@ -322,8 +328,9 @@ const S34a: React.FC = () => {
             <Protein x={920} y={520} s={130} jenis={1} S={S} t={t} retak={retak} />
           </Dalam>
         </Lapis>
+        <Kelabu o={0.25} />
         <Lapis cam={cam} d={1.15}><Debu t={t} x={960} y={-100} n={30} arah={90} sebar={70} warna="#e8c8c0" /></Lapis>
-        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kanan", "bawah"]} jenis="gumpal" warna={["#1a0410", "#3a0c20", "#6a2a3a"]} tebal={160} blur={9} seed={147} /></Lapis>
+        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["bawah"]} jenis="gumpal" warna={["#1a0410", "#3a0c20", "#6a2a3a"]} tebal={110} blur={9} seed={147} /></Lapis>
       </Frame>
     </Palet>
   );
@@ -341,6 +348,7 @@ const S34b: React.FC = () => {
             {[470, 740, 1010, 1280, 1550].map((x, i) => <g key={i}><Protein x={x} y={555} s={92} jenis={i} S={S} t={t} /><g opacity={clamp(aus * 5 - i * 0.7)}>{[0, 1, 2].map((j) => <path key={j} d={gumpal(x - 36 + j * 34, 535 + (j % 2) * 34, 17, 10, i * 3 + j, 0.45, 6)} fill="#1c0420" opacity={0.7} />)}</g></g>)}
           </Dalam>
         </Lapis>
+        <Kelabu o={0.25} />
         <Lapis cam={cam} d={1.15}><Debu t={t} x={960} y={-100} n={24} arah={90} sebar={70} warna="#e8c8c0" /></Lapis>
         <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["atas"]} jenis="gumpal" warna={["#1a0410", "#3a0c20", "#6a2a3a"]} tebal={150} blur={9} seed={149} /></Lapis>
       </Frame>
@@ -363,6 +371,7 @@ const S35a: React.FC = () => {
             {Array.from({ length: 9 }, (_, i) => { const u = clamp((t - bub - i * 0.45) / 1.8); if (u <= 0 || u >= 1) return null; const a = i * 2.4; return <g key={i} opacity={1 - u}><Gelembung x={x + Math.cos(a) * mix(r * 0.9, r + 220, u) - u * 260} y={y + Math.sin(a) * mix(r * 0.7, r + 90, u)} r={30 - u * 10} S={S} /></g>; })}
           </Lorong>
         </Lapis>
+        <Kelabu o={0.6} />
         <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["atas", "bawah"]} jenis="sel" warna={KELABU} tebal={150} blur={8} seed={151} /></Lapis>
       </Frame>
     </Palet>
@@ -394,8 +403,8 @@ const S36a: React.FC = () => {
     <Palet p={SENJA}>
       <Frame vignette={0.45}>
         <Lapis cam={cam} d={1}><Peta t={t * 0.6} nyala={[0.2, 0.2, 0.2, seg(t, tw - 0.4, tw + 0.6)]} pos={mix(0.48, 0.7, seg(t, 0, dur))} hari={h} sorotHari={0.6} malam={0.45} /></Lapis>
-        <Lapis cam={cam} d={0.5}><SinarBesar x={1820} y={260} rx={260} ry={200} t={t} rot={0} o={0.75} warna={["#fff0d8", "#f8b888", "#c86a7a"]} /></Lapis>
-        <Lapis cam={cam} d={1.25}><Bingkai t={t} sisi={["bawah", "kiri"]} jenis="daun" warna={["#0e0a1a", "#1e1630", "#3a2a4a"]} tebal={160} blur={7} seed={155} /></Lapis>
+        <Lapis cam={cam} d={0.5}><SinarBesar x={2000} y={-60} rx={260} ry={200} t={t} rot={0} o={0.75} warna={["#fff0d8", "#f8b888", "#c86a7a"]} /></Lapis>
+        <Lapis cam={cam} d={1.25}><Bingkai t={t} sisi={["kiri"]} jenis="daun" warna={["#0e0a1a", "#1e1630", "#3a2a4a"]} tebal={120} blur={7} seed={155} /></Lapis>
       </Frame>
     </Palet>
   );
