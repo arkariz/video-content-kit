@@ -45,3 +45,4 @@ Uji pada long-form T02 berikutnya yang naskahnya belum dikunci. Aturan ini melen
 3. Bandingkan setelah minimal 5 video per kelompok, long-form dan Shorts terpisah. Bila salah satu kelompok kurang dari 5, belum disimpulkan.
 
 **Cara mengukur:** CTR long-form dan tetap menonton (Shorts), median per kelompok, pada umur tayang yang sama (7 hari). Paket V2 dan ambang di `validasi/rencana.md` tidak berubah.
+  - Data 7 hari 001 (2026-12-03, `analitik/retensi-001-2026-12-03.md`): 64,9% di 0:30, 42,1% di 1:34; penurunan tajam di detik 6, 12, 18, 24, 29, termasuk saat "Four players run this story". Mendukung dugaan, masih 1 video; ini angka dasar pembanding.

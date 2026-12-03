@@ -174,3 +174,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-28: Kreator menerima contoh thumbnail Peli. Paket A/B/C 005 tetap; platform tidak diubah.
 - 2026-11-29: Atas persetujuan kreator, saringan topik dari bedah channel Basically Primitive masuk backlog.md dan learnings.md sebagai aturan uji. Paket V2, jadwal, dan ambang tidak berubah.
 - 2026-11-29: Status 005 disamakan dengan hasil di dashboard rilis: tayang (2026-11-29).
+- 2026-12-03: Analitik 7 hari (analitik/2026-12-03.md). Sementara uji-V2: Shorts rata-rata ditonton median 45,0% (zona gagal), long-form 001 CTR 3,1% dengan 96 impresi. Penyegaran Facebook gagal (token, kode 190).
