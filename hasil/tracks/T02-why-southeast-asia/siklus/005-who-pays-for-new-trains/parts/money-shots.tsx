@@ -230,10 +230,10 @@ const Calendar: React.FC<{ x: number; y: number; p: number }> = ({ x, y, p }) =>
 
 const S12Paid: React.FC = () => {
   const { t, word, dur } = useShot();
-  const tTr = tw(word("trillion"), 3.4), tMay = tw(word("May"), 5.8), tPd = tw(word("paid"), 9), D = Math.max(dur, 11);
-  const cam = drift(camMix({ x: 1250, y: 560, z: 1.18 }, { x: 1530, y: 560, z: 1.08 }, seg(t, tPd - 1.4, tPd + 0.6, io)), t);
+  const tTr = tw(word("trillion"), 3.4), tMay = tw(word("May"), 5.8), tPd = tw(word("paid"), 9), tSv = tw(word("seven"), tPd - 2), D = Math.max(dur, 11);
+  const cam = drift(camMix({ x: 1250, y: 560, z: 1.18 }, { x: 1530, y: 560, z: 1.08 }, seg(t, tSv - 0.3, tSv + 1.4, io)), t);
   const arrive = seg(t, 0.2, tMay - 0.2, io);
-  const split = seg(t, tPd - 1.3, tPd - 0.7, io), go = seg(t, tPd - 0.7, Math.min(D - 0.2, tPd + 1.3), io);
+  const split = seg(t, tSv - 0.15, tSv + 0.45, io), go = seg(t, tSv + 0.45, Math.min(D - 0.6, tPd + 0.3), io);
   const H = 330, cut = H * (744.46 / 1800); // C28: irisan sekitar 41% tinggi tumpukan 2025
   const sx = mix(780, 1285, arrive);
   const slx = mix(sx, 1760, go);
@@ -243,7 +243,7 @@ const S12Paid: React.FC = () => {
     <Frame vignette={0.38}>
       <Ground t={t} cam={cam} dusk />
       <Layer cam={cam} d={1}>
-        <MoneyWorld t={t} gate={seg(t, tPd - 1.2, tPd - 0.6, io) * (1 - seg(t, tPd + 1.5, tPd + 2, io))} />
+        <MoneyWorld t={t} gate={seg(t, tSv, tSv + 0.55, io) * (1 - seg(t, tPd + 0.7, tPd + 1.2, io))} />
         {/* alas tumpukan: gerbong datar di rel */}
         <g transform={`translate(${sx} 690)`}><ellipse cx={8} cy={14} rx={130} ry={16} fill="#2c1a4a" opacity={0.45} /><Shade d={rr(-112, -34, 224, 36, 8)} tones={WOOD} L={L} s={[3, 9, 5]} />{[-76, 76].map((o) => <circle key={o} cx={o} cy={6} r={17} fill="#2c2456" stroke="#b7a8d8" strokeWidth={5} />)}</g>
         <Stack x={sx} base={656} w={150} h={H - cut} />
@@ -285,7 +285,7 @@ const S12Progress: React.FC = () => {
         <path d="M-60 750H520" stroke="#4a3458" strokeWidth={30} /><path d="M-60 744H520" stroke="#fff2d8" strokeWidth={5} />
         <Cart x={175} y={742} s={1.35} t={0} load={3} />
         <Gate x={360} y={680} open={0.05 + 0.4 * adv + Math.sin(t * 5) * 0.012} t={t} />
-        {[0, 1, 2].map((i) => { const k = seg(adv, 0.12 + i * 0.3, 0.3 + i * 0.3, io); if (k <= 0 || k >= 1) return null; return <Coin key={i} x={mix(260, 690, k)} y={mix(610, 700, k) - Math.sin(Math.PI * k) * 150} r={30} />; })}
+        {[0, 1, 2].map((i) => { const k = seg(adv, 0.12 + i * 0.3, 0.3 + i * 0.3, io); if (k <= 0 || k >= 1) return null; return <g key={i}><Glow x={mix(220, 640, k)} y={mix(600, 720, k) - Math.sin(Math.PI * k) * 170} r={110} color="#ffd24a" t={t} /><Coin x={mix(220, 640, k)} y={mix(600, 720, k) - Math.sin(Math.PI * k) * 170} r={50} /></g>; })}
       </Layer>
       <Layer cam={cam} d={1.2}><FgFence t={t + 4} /></Layer>
       <Pill x={420} y={180} text="PAY ON PROGRESS" p={lab} bg="#2c8c86" />
