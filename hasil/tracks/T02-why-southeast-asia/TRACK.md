@@ -8,10 +8,10 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
-langkah_berikutnya: "005: kreator menilai still uji s10-s13 putaran 3; lalu klip uji tanpa suara atau lanjut kode scene lain; perapian dokumen di sesi portfolio terpisah"
+langkah_berikutnya: "005: kreator menonton klip uji s10-s13 dan menguji pada orang awam; lalu perbaikan s12 (pembayaran terlalu singkat) dan keputusan gaya mekanisme untuk scene lain; perapian dokumen di sesi portfolio terpisah"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 profil_publish: "default"     # nama API profil Upload-Post yang tampil sebagai "equatorlogic" (channel Asia Tenggara)
-menunggu_keputusan: "005: nilai still uji s10-s13 putaran 3 (material dan polesan 3 menurut agent); render klip uji tanpa suara sebelum QA atau tidak"
+menunggu_keputusan: "005: hasil klip uji s10-s13 (apakah tiga sumber, uang yang menunggu pekerjaan, dan ujungnya terbaca)"
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---
@@ -188,3 +188,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-12-03: Kreator memilih alternatif visual s10 B, s11 A, s12 A, s13 A; beda narasi dan beat visual diajukan di 02-brief.md. Disepakati: uji s10-s13 lebih dulu, perapian dokumen (audit tempelan kreator) di sesi portfolio terpisah. Urutan QA/render yang bertentangan di instruksi/05 diperbaiki sekarang.
 - 2026-12-03: Kreator menyetujui beda narasi s10-s13 dan menjadikan still s01 putaran 4 patokan (dipoles lagi setelah TTS). Narasi, spec visual, dan kode s10-s13 diterapkan; shot `hold` s10, s11, s13 menjadi `cut` dengan kamera bersambung. Still putaran 1 dan 2 (caption perkiraan, 16:9): belum lulus, material, cahaya, polesan 3 menurut agent. Kreator mengizinkan agent melihat still lewat salinan kecil.
 - 2026-12-03: Still uji s10-s13 putaran 3: lapangan diisi (rumput, pelat, perabot jalur, kampung), gerobak dipisah, halaman peti dan lantai pabrik dipoles. Menurut agent komposisi dan lingkungan 4; material dan polesan masih 3, jadi belum lulus. Klip belum dirender.
+- 2026-12-03: Atas keputusan kreator, klip uji s10-s13 (92,6 dtk, 16:9, audio hening, waktu caption perkiraan; versi dengan dan tanpa caption) dirender sebelum still lulus dan sebelum QA; bahan uji, bukan rilis. Lembar frame: irisan 744B baru terbelah sekitar 2 dtk sebelum adegan berganti. File di produksi/render/_contoh/005-who-pays-for-new-trains/.
