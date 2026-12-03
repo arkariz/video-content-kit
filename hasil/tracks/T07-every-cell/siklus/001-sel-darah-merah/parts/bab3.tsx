@@ -45,6 +45,10 @@ const S22b: React.FC = () => {
       <Organ d="M-420 -300H2340V330C1700 380 1200 320 960 345S320 380 -420 325Z" x={960} y={150} r={190} w={["#3c2464", "#6a4c94", "#a88cc4", "#eadcff"]} S={S}><Cahaya x={960} y={60} r={760} c="#dcefff" o={0.55} /></Organ>
       <Organ d="M-420 325C320 380 720 320 960 345S1700 380 2340 330V440C1700 490 1200 430 960 455S320 490 -420 435Z" x={960} y={385} r={70} w={["#7c2c5c", "#b8587c", "#ee9aa0", "#ffdcc8"]} S={S} terang />
       <rect x={-420} y={455} width={2760} height={620} fill="#3c0420" />
+      <Cahaya x={960} y={640} r={820} c="#c22c4c" o={0.3} />
+      {Array.from({ length: 24 }, (_, i) => <Butiran key={`a${i}`} x={(R(i, 41) * 2100 - 90 + t * (10 + (i % 4) * 5)) % 2100} y={40 + R(i, 42) * 230 + Math.sin(t * 1.3 + i) * 14} r={9 + R(i, 43) * 8} o={0.75} />)}
+      {Array.from({ length: 6 }, (_, i) => { const x = 90 + i * 360, y = 384 + Math.sin(i * 2.1) * 12; return <g key={`n${i}`}><path d={bulat(x, y, 96, 30)} fill="#c8607c" /><path d={bulat(x + 12, y - 4, 44, 14)} fill="#7a40a8" /></g>; })}
+      {Array.from({ length: 15 }, (_, i) => <path key={`k${i}`} d={gumpal((R(i, 51) * 2100 + t * 34) % 2100 - 90, 520 + R(i, 52) * 460, 15 + R(i, 53) * 15, 10 + R(i, 54) * 9, i, 0.3, 7, t)} fill={i % 3 ? "#e8907a" : "#b8689c"} opacity={0.65} />)}
       <Eritrosit x={960 + Math.sin(t * 0.5) * 18} y={725} r={255} tilt={0.3} rot={-4} S={S} t={t} w={nada} seed={2} />
       <Eritrosit x={300 + t * 26} y={790} r={130} tilt={0.55} rot={20} S={S} t={t} w={nada} seed={6} /><Eritrosit x={1620 + t * 26} y={700} r={120} tilt={0.4} rot={-28} S={S} t={t} w={nada} seed={8} />
       {Array.from({ length: 14 }, (_, i) => { const u = clamp((t - d - i * 0.17) / 1.4); const x0 = 420 + R(i, 3) * 1080, y0 = 90 + R(i, 4) * 200, x1 = 800 + (i % 5) * 80, y1 = 640 + Math.floor(i / 5) * 75; return <Butiran key={i} x={mix(x0, x1, u) + Math.sin(t * 2 + i) * 10 * (1 - u)} y={mix(y0, y1, u)} r={17} />; })}
@@ -62,7 +66,7 @@ const S23a: React.FC = () => {
     <Layar t={t} dur={dur}>
       <Langit S={S} t={t} kuat={0.55} />
       <Pembuluh p={[[900, 560], [1250, 420], [1700, 760], [2300, 420]]} lebar={300} S={S} t={t * 1.8} seed={13} n={7} />
-      <Jantung x={640} y={540} r={400} S={S} remas={remas} />
+      <Jantung x={620} y={590} r={310} S={S} remas={remas} />
       <Protagonis x={mix(700, 1900, lontar)} y={mix(540, 540, lontar) + Math.sin(lontar * 3.14) * 40} r={mix(110, 150, lontar)} tilt={mix(0.3, 0.6, lontar)} S={S} t={t} />
     </Layar>
   );
@@ -84,7 +88,7 @@ const S23b: React.FC = () => {
         </g>
         {Array.from({ length: Math.min(6, laps) }, (_, i) => <ellipse key={i} cx={960} cy={560} rx={648 + i * 26} ry={326 + i * 18} fill="none" stroke="#ffe24a" strokeWidth={9} opacity={0.5 - i * 0.06} />)}
       </Peta>
-      {t > m - 0.2 && <Angka x={1350} y={600} teks="~1 min" s={92} p={pop(t, m - 0.2, 0.3)} c="#ffe24a" />}
+      
     </Layar>
   );
 };
@@ -272,7 +276,7 @@ const S29b: React.FC = () => {
 /* s30: burung */
 const Cabang: React.FC<{ S: V2 }> = ({ S }) => (
   <g><Organ d="M-420 820C0 760 220 720 460 740S760 660 900 560L930 600C800 720 640 800 480 810S60 860 -420 960Z" x={300} y={780} r={90} w={["#3c1040", "#741c58", "#b83c70", "#ff9a80"]} S={S} />
-    {[[860, 570, 90], [930, 520, 70], [790, 540, 62], [180, 770, 100], [90, 720, 72], [260, 700, 66]].map(([x, y, r], i) => <Organ key={i} d={gumpal(x, y, r, r * 0.72, i + 3, 0.18, 9)} x={x} y={y} r={r} w={["#05403a", "#0e7458", "#2cc27c", "#c4f59a"]} S={S} />)}</g>);
+    {[[850, 590, 170, -62], [900, 560, 190, -18], [880, 585, 130, 34], [210, 790, 200, -112], [190, 800, 170, -160], [230, 780, 150, -70]].map(([x, y, l, a], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${a})`}><path d={`M0 0C${l * 0.22} ${-l * 0.34} ${l * 0.7} ${-l * 0.3} ${l} 0C${l * 0.7} ${l * 0.3} ${l * 0.22} ${l * 0.34} 0 0Z`} fill={i % 2 ? "#0e7458" : "#13885f"} /><path d={`M0 0C${l * 0.22} ${-l * 0.34} ${l * 0.7} ${-l * 0.3} ${l} 0C${l * 0.6} ${-l * 0.06} ${l * 0.3} ${-l * 0.04} 0 0Z`} fill={i % 2 ? "#2cc27c" : "#46d68a"} /></g>)}</g>);
 const S30a: React.FC = () => {
   const { t, dur } = useShot(); const S: V2 = [1400, 300]; const tetes = seg(t, 1, dur);
   return (
@@ -336,6 +340,7 @@ const S31b: React.FC = () => {
     <Layar t={t} dur={dur} z={[1.05, 1.15]}>
       <Panggung S={S} t={t} lantai={940}>
         <SelBurung x={960} y={520} r={520} S={S} t={t} rot={-6} seed={3} hbInti={seg(t, pos + 0.8, nu + 0.6)} />
+        {Array.from({ length: 13 }, (_, i) => { const a = i * 2.4, q = Math.sqrt((i + 0.5) / 13) * 0.78; return <path key={`kr${i}`} d={gumpal(960 + Math.cos(a) * q * 205, 520 + Math.sin(a) * q * 118, 34 - (i % 3) * 7, 22 - (i % 3) * 4, i + 90, 0.25, 7, t)} fill={i % 3 ? "#34188c" : "#9a7cff"} opacity={0.75} />; })}
         <ellipse cx={960} cy={522} rx={228} ry={136} fill="none" stroke="#fff3d0" strokeWidth={7} strokeDasharray="28 22" strokeDashoffset={-t * 34} strokeLinecap="round" transform="rotate(-6 960 520)" />
         {Array.from({ length: 22 }, (_, i) => { const a = i * 2.4, q = 0.58 + (i % 5) * 0.07; return <Hemoglobin key={i} x={960 + Math.cos(a) * 500 * q} y={520 + Math.sin(a) * 300 * q} s={22} S={S} t={t} seed={i} />; })}
         {[0, 1, 2, 3].map((i) => { const u = clamp((t - pos - i * 0.6) / 1.6); if (u <= 0 || u >= 1) return null; return <Hemoglobin key={`m${i}`} x={mix(960 + [-420, 430, -300, 330][i], 960 + (i - 1.5) * 84, u)} y={mix(520 + [-90, -60, 170, 150][i], 520 + (i % 2 ? 36 : -36), u)} s={26} S={S} t={t} seed={i + 50} />; })}
@@ -356,8 +361,6 @@ const S32a: React.FC = () => {
         <CincinHari x={x2} y={700} rx={390} ry={185} n={42} p={seg(t, 0.8, tw + 0.5, Easing.linear)} t={t} />
         <SelBurung x={x1} y={690} r={105} S={S} t={t} rot={-10} seed={2} /><Eritrosit x={x2} y={670} r={125} tilt={0.35} rot={-12} S={S} t={t} seed={1} />
         <Hewan x={x1} y={420} jenis="burung" /><Hewan x={x2} y={330} jenis="mamalia" />
-        {t > fo - 0.2 && <Angka x={x1} y={920} teks="~40 days" s={74} p={pop(t, fo - 0.2, 0.3)} c="#ffe24a" />}
-        {t > tw - 0.2 && <Angka x={x2} y={520} teks="~120 days" s={74} p={pop(t, tw - 0.2, 0.3)} c="#ffe24a" />}
         {jauh > 0 && Array.from({ length: 12 }, (_, i) => { const kiri = i < 6, a = (i % 6) * 1.047 + t * 0.5; const cx = (kiri ? x1 : x2) + Math.cos(a) * (kiri ? 270 : 470), cy = (kiri ? 700 : 690) + Math.sin(a) * (kiri ? 150 : 250);
           return <path key={i} opacity={jauh} d={i % 3 === 0 ? bulat(cx, cy, 24) : i % 3 === 1 ? kotak(cx - 22, cy - 22, 44, 44, 9) : `M${cx} ${cy - 28}L${cx + 27} ${cy + 20}H${cx - 27}Z`} fill={["#3ed6c4", "#e8488c", "#ffa53c", "#8f7aff"][i % 4]} />; })}
       </Panggung>
@@ -381,7 +384,7 @@ const S32b: React.FC = () => {
 const o = (C: React.FC, labels?: Record<string, [number, number] | [number, number, "down" | "up" | "left" | "right" | "none"]>, extra: object = {}) => shot(C, { ...(labels ? { labels } : {}), ...extra });
 export const bab3 = {
   s22: [o(S22a, { "AIR SAC": [1450, 300] }), o(S22b, { "LOCKS ON": [1360, 560, "none"], "BRIGHT RED": [520, 540, "none"] }), null],
-  s23: [o(S23a, { HEART: [640, 200] }), o(S23b, { "ABOUT 1 MINUTE": [960, 150, "none"] })],
+  s23: [o(S23a, { HEART: [1060, 270, "left"] }), o(S23b, { "ABOUT 1 MINUTE": [960, 150, "none"] })],
   s24: [o(S24a, { STACKED: [960, 190, "none"] }), o(S24b, { CAPILLARY: [1560, 400], NARROWER: [1700, 780, "none"] })],
   s25: [o(S25a), o(S25b, { FOLDS: [640, 180, "none"], "SPRINGS BACK": [1400, 180, "none"] })],
   s26: [o(S26, { "USED FAST": [520, 260, "none"], "LETS GO": [1360, 390, "none"] }), null],
@@ -390,6 +393,6 @@ export const bab3 = {
   s29: [o(S29a, { "BENDS EASIER?": [570, 200, "none"] }), o(S29b, { "MORE ROOM?": [1450, 200, "none"] })],
   s30: [o(S30a), o(S30b, { "NUCLEUS KEPT": [640, 160, "none"] }), o(S30c, { "ONLY MAMMALS": [1500, 150, "none"] })],
   s31: [o(S31a, { SIMILAR: [960, 190, "none"] }), null, o(S31b, { POSSIBLY: [960, 160, "none"] })],
-  s32: [o(S32a, { "~40 DAYS": [520, 200, "none"], "~120 DAYS": [1330, 150, "none"] }), null, o(S32b, { "OPEN QUESTION": [1330, 150, "none"] })],
+  s32: [o(S32a, { "~40 DAYS": [470, 230, "none"], "~120 DAYS": [1390, 200, "none"] }), null, o(S32b, { "OPEN QUESTION": [1330, 150, "none"] })],
 };
 export { Buram, DINDING, Lorong, garis, pudar, tirus };

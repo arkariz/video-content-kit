@@ -13,7 +13,7 @@ export const titikPeta = (pos: number): V2 => { const a = Math.PI + pos * Math.P
 
 export const Peta: React.FC<{ t: number; nyala: number[]; pos: number; hari: number; sorotHari: number; tanya?: number; malam?: number; children?: React.ReactNode }> = ({ t, nyala, pos, hari, sorotHari, tanya = 0, malam = 0, children }) => {
   const S: V2 = [CX, CY - 40], [px, py] = titikPeta(pos), air: Warna = ["#3a0420", "#6e0a2e", "#a81c3e", "#ff7a62"];
-  const redup = (i: number) => 0.42 + Math.min(1, nyala[i] ?? 0) * 0.58;
+  const redup = (i: number) => 0.68 + Math.min(1, nyala[i] ?? 0) * 0.32;
   const pendar = (i: number, x: number, y: number) => (nyala[i] ?? 0) > 0.02 ? <Cahaya x={x} y={y} r={260} c="#ffd84a" o={(nyala[i] ?? 0) * 0.5} /> : null;
   return (
     <g>

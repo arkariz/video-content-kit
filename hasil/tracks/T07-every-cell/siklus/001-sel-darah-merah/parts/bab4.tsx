@@ -2,7 +2,7 @@
 // Dinding sinus: sel panjang sejajar dengan juluran samping dan simpai serat (C55); celah digambar lebih lebar dari nyata.
 import React from "react";
 import { Easing } from "remotion";
-import { R, cast, clamp, mix, pop, seg, shot, useShot } from "@r3";
+import { Pill, R, cast, clamp, mix, pop, seg, shot, useShot } from "@r3";
 import type { V2 } from "@r3/art";
 import { DARAH, DindingSinus, Eritrosit, GADING, Pembuluh, SelMuda, SelTua, TulangSpons } from "./biologi";
 import { Alas, Angka, Buku, Butiran, Hemoglobin, JaringRangka, OrganBukit, Perakit, Protagonis, Protein, kotak } from "./aset";
@@ -39,7 +39,8 @@ const S33b: React.FC = () => {
   const k = t < dv + 0.3 ? seg(t, dv - 1.6, dv + 0.3) : 1 - seg(t, dv + 0.4, dv + 0.9, Easing.out(Easing.back(2.6)));
   return (
     <Layar t={t} dur={dur} z={[1.02, 1.08]}>
-      <Lorong S={S} t={t} arus={0.4} sel={false}><g transform={`translate(${Math.sin(t * 30) * 5 * (t > dv - 0.6 && t < dv + 0.4 ? 1 : 0)} 0)`}><Jepit x={960} y={530} r={280} k={k * 0.85} S={S} /></g></Lorong>
+      <Lorong S={S} t={t} arus={0.4} sel={false}><g transform={`translate(${Math.sin(t * 30) * 5 * (t > dv - 0.6 && t < dv + 0.4 ? 1 : 0)} 0)`}><Jepit x={960} y={530} r={280} k={k * 0.85} S={S} /></g>
+        <g opacity={seg(t, dv - 1.6, dv - 0.8)}><path d="M960 250V810" stroke="#fff3d0" strokeWidth={9} strokeDasharray="28 24" strokeLinecap="round" fill="none" />{t > dv + 0.2 && <g transform={`translate(960 280) scale(${pop(t, dv + 0.2, 0.3)})`}><circle r={66} fill="#12062e" /><path d="M-30 -30L30 30M30 -30L-30 30" stroke="#ff4f6e" strokeWidth={17} strokeLinecap="round" /></g>}</g></Lorong>
     </Layar>
   );
 };
@@ -65,6 +66,8 @@ const S34a: React.FC = () => {
   return (
     <Layar t={t} dur={dur} pan={[-50, 0]}>
       <Dalam S={S} t={t} w={["#46020f", "#a8081f", "#d82430", "#ff8a3c"]}>
+        <Cahaya x={1000} y={520} r={760} c="#ff8a4a" o={0.25} />
+        {Array.from({ length: 26 }, (_, i) => <g key={`hb${i}`} opacity={0.4}><Hemoglobin x={R(i, 61) * 1900 + Math.sin(t * 0.7 + i) * 14} y={i % 2 ? 90 + R(i, 62) * 190 : 800 + R(i, 62) * 200} s={22 + R(i, 63) * 22} S={S} t={t} seed={i + 70} /></g>)}
         <Organ d={kotak(260, 520, 430, 52, 26)} x={475} y={546} r={60} w={W.nila} S={S} terang /><Organ d={kotak(1180, 700, 620, 58, 28)} x={1490} y={729} r={70} w={W.nila} S={S} terang />
         <g opacity={1 - hilangBuku} transform={`translate(0 ${-hilangBuku * 120})`}><Buku x={475} y={400} s={130} S={S} t={t} /></g>
         <path d={kotak(375, 300, 200, 220, 18)} fill="none" stroke="#ffe0c8" strokeWidth={7} strokeDasharray="22 20" strokeLinecap="round" opacity={hilangBuku * 0.8} />
@@ -80,6 +83,8 @@ const S34b: React.FC = () => {
   return (
     <Layar t={t} dur={dur} z={[1, 1.08]}>
       <Dalam S={S} t={t} w={["#46020f", "#a8081f", "#d82430", "#ff8a3c"]}>
+        <Cahaya x={1000} y={520} r={760} c="#ff8a4a" o={0.25} />
+        {Array.from({ length: 22 }, (_, i) => <g key={`hb${i}`} opacity={0.4}><Hemoglobin x={R(i, 64) * 1900 + Math.sin(t * 0.7 + i) * 14} y={i % 2 ? 90 + R(i, 65) * 240 : 810 + R(i, 65) * 190} s={22 + R(i, 66) * 22} S={S} t={t} seed={i + 40} /></g>)}
         <Organ d={kotak(300, 650, 1420, 60, 30)} x={1010} y={680} r={80} w={W.nila} S={S} terang />
         {[470, 740, 1010, 1280, 1550].map((x, i) => <g key={i}><Protein x={x} y={555} s={92} jenis={i} S={S} t={t} /><g opacity={clamp(aus * 5 - i * 0.7)}>{[0, 1, 2].map((j) => <path key={j} d={gumpal(x - 36 + j * 34, 535 + (j % 2) * 34, 17, 10, i * 3 + j, 0.45, 6)} fill="#1c0420" opacity={0.7} />)}</g></g>)}
       </Dalam>
@@ -99,7 +104,6 @@ const S35a: React.FC = () => {
       <Lorong S={S} t={t} arus={1.6}>
         <g transform={`translate(${x} ${y}) scale(${1 + bentur * 0.07} ${1 - bentur * 0.09}) translate(${-x} ${-y})`}><Protagonis x={x} y={y} r={r} S={S} t={t} tilt={mix(0.3, 0.14, p)} /></g>
         {Array.from({ length: 9 }, (_, i) => { const u = clamp((t - bub - i * 0.45) / 1.8); if (u <= 0 || u >= 1) return null; const a = i * 2.4; return <g key={i} opacity={1 - u}><Gelembung x={x + Math.cos(a) * mix(r * 0.9, r + 220, u) - u * 260} y={y + Math.sin(a) * mix(r * 0.7, r + 90, u)} r={30 - u * 10} S={S} /></g>; })}
-        {t > fifth - 0.2 && <Angka x={1550} y={330} teks="up to 20%" s={86} p={pop(t, fifth - 0.2, 0.3)} c="#ffe24a" />}
       </Lorong>
     </Layar>
   );
@@ -144,7 +148,7 @@ const S36b: React.FC = () => {
 
 /* ---------------- limpa ---------------- */
 type G = { x: number; y: number; r: number; gap: number; h: number; w: number; vx: number; vy: number };
-const geo = (vertical: boolean): G => (vertical ? { x: 1060, y: 650, r: 132, gap: 62, h: 195, w: 105, vx: 330, vy: -190 } : { x: 1130, y: 520, r: 232, gap: 104, h: 300, w: 190, vx: 960, vy: -345 });
+const geo = (vertical: boolean): G => (vertical ? { x: 1110, y: 620, r: 132, gap: 62, h: 195, w: 105, vx: 330, vy: -190 } : { x: 1130, y: 520, r: 232, gap: 104, h: 300, w: 190, vx: 960, vy: -345 });
 const barisDari = (c: G): [number, number][] => { const a = c.y - c.gap / 2, b = c.y + c.gap / 2; return [[a - c.h * 1.5 - 42, c.h], [a - c.h / 2, c.h], [b + c.h / 2, c.h], [b + c.h * 1.5 + 42, c.h]]; };
 const sumber = (c: G): V2 => [c.x + c.vx * 0.42, c.y + c.vy * 0.2];
 const Dinding: React.FC<{ c: G; t: number; children?: React.ReactNode }> = ({ c, t, children }) => { const S = sumber(c); return (
@@ -154,12 +158,11 @@ const Dinding: React.FC<{ c: G; t: number; children?: React.ReactNode }> = ({ c,
 const S37a: React.FC = () => {
   const { t, dur, word, vertical } = useShot(); const sp = kata(word, "spleen", 3.2); const c = geo(vertical), S = sumber(c);
   const p = seg(t, 0, dur + 0.2, Easing.in(Easing.quad));
-  const x = mix(vertical ? 780 : 120, c.x - c.w * 0.5 - c.r * 0.9, p), y = mix(vertical ? 330 : 430, c.y, seg(t, 0, dur));
+  const x = mix(vertical ? 850 : 120, c.x - c.w * 0.5 - c.r * 0.9, p), y = mix(vertical ? 430 : 430, c.y, seg(t, 0, dur));
   return (
     <Layar t={t} dur={dur} z={[1, 1.1]} c={[c.x, c.y]}>
       <Pulpa S={S} t={t * 2} vertical={vertical}>
         <Dinding c={c} t={t} />
-        <MakrofagKaya x={vertical ? 800 : 420} y={vertical ? 990 : 930} r={vertical ? 76 : 130} S={S} t={t} seed={19} lengan={[[-18, 1.5, -0.4], [-60, 1.1, 0.5], [24, 0.9, 0.5], [-140, 0.9, -0.5], [175, 0.8, 0.4]]} />
         {[0, 1, 2, 3, 4].map((i) => <g key={i} transform={`translate(${x - c.r * (0.9 + i * 0.12)} ${y + (i - 2) * c.r * 0.34})`}><path d={tirus([-c.r * 0.5, 0], [-c.r * (1.1 + (i % 3) * 0.3), 0], c.r * 0.075, 1)} fill={i % 2 ? "#ff7a8a" : "#ffc27a"} opacity={0.7} /></g>)}
         <Protagonis x={x} y={y} r={c.r * 0.72} S={S} t={t} tilt={0.3} />
       </Pulpa>
@@ -193,7 +196,7 @@ const S38a: React.FC = () => {
         <Dinding c={c} t={t} />
         {p <= 0.01 ? <Protagonis x={mix(c.x - c.r * 2.6, c.x - c.w * 0.5 - c.r * 0.7, masuk)} y={c.y} r={c.r * 0.72} S={S} t={t} tilt={0.2} />
           : keluar <= 0 ? <g transform={`translate(${c.x - c.w * 0.08 + p * c.r * 0.12} ${c.y})`}><SelTerobosKaya r={c.r * 0.86} gap={c.gap} p={p} t={t} S={[S[0] - c.x, -c.r * 1.1]} /></g>
-          : <Protagonis x={mix(c.x + c.r * 0.7, c.x + c.w * 0.6 + c.r * 1.5, keluar)} y={c.y - keluar * 26} r={c.r * 0.7} S={S} t={t} tilt={0.3} />}
+          : <Protagonis x={mix(c.x + c.r * 0.7, c.x + c.w * 0.6 + c.r * (vertical ? 0.8 : 1.5), keluar)} y={c.y - keluar * 26} r={c.r * 0.7} S={S} t={t} tilt={0.3} />}
       </Pulpa>
     </Layar>
   );
@@ -215,7 +218,7 @@ const S38b: React.FC = () => {
 const S39a: React.FC = () => {
   const { t, dur, word, vertical } = useShot(); const m = kata(word, "macrophages", 4.2); const c = geo(vertical), S = sumber(c);
   const raih = seg(t, 0.6, m - 0.8, Easing.out(Easing.cubic)), tarik = seg(t, m - 0.4, m + 1.2);
-  const sx = c.x - c.w * 0.5 - c.r * 0.34, mx = vertical ? 820 : 470, my = vertical ? 900 : 820, mr = vertical ? 100 : 175;
+  const sx = c.x - c.w * 0.5 - c.r * 0.34, mx = vertical ? 830 : 470, my = vertical ? 420 : 760, mr = vertical ? 88 : 170;
   const a = (Math.atan2(c.y - my, sx - mx) * 180) / Math.PI, j = Math.hypot(sx - mx, c.y - my);
   return (
     <Layar t={t} dur={dur} z={[1.1, 1.18]} c={[sx - 120, c.y + 120]}>
@@ -230,16 +233,18 @@ const S39a: React.FC = () => {
 };
 const S39b: React.FC = () => {
   const { t, dur, word, vertical } = useShot(); const b = kata(word, "billion", 3.4); const S: V2 = [960, 200];
-  const titik = (i: number) => { const hati = i % 2, cx = hati ? 1130 : 430, cy = hati ? 560 : 640; return [cx + (R(i, 3) - 0.5) * (hati ? 520 : 270), cy + (R(i, 4) - 0.5) * (hati ? 230 : 220)] as const; };
+  const titik = (i: number) => { const hati = i % 2, cx = vertical ? (hati ? 1070 : 850) : hati ? 1130 : 430, cy = vertical ? (hati ? 520 : 590) : hati ? 560 : 640, k = vertical ? 0.46 : 1; return [cx + (R(i, 3) - 0.5) * (hati ? 520 : 270) * k, cy + (R(i, 4) - 0.5) * (hati ? 230 : 220) * k] as const; };
   return (
-    <Layar t={t} dur={dur} z={vertical ? [1, 1.02] : [1.1, 1]} c={[800, 560]}>
-      <g transform={vertical ? "translate(960 560) scale(0.62) translate(-780 -600)" : undefined}>
-        <Lembah S={S} t={t}>
+    <Layar t={t} dur={dur} z={vertical ? [1, 1.02] : [1.1, 1]} c={vertical ? [960, 560] : [800, 560]}>
+      <g>
+        <Lembah S={S} t={t} tegak={vertical}>
           {Array.from({ length: 34 }, (_, i) => { const [x, y] = titik(i), k = (t * 1.1 + R(i, 5) * 1.6) % 1.6; if (k > 0.9 || t < 0.3 + (i / 34) * 2) return null; return <g key={i}><circle cx={x} cy={y} r={14 + k * 34} fill="#5ff0dc" opacity={0.65 * (1 - k)} /><circle cx={x} cy={y} r={9 * (1 - k)} fill="#e01c30" /></g>; })}
         </Lembah>
       </g>
       {t > 0.4 && <Angka x={960} y={vertical ? 330 : 250} teks={`${Math.round(seg(t, 0.4, b + 0.4) * 100)} billion+`} s={vertical ? 76 : 112} c="#ffe24a" />}
       <Angka x={960} y={vertical ? 400 : 322} teks="every day" s={vertical ? 38 : 48} />
+      <Pill x={vertical ? 830 : 330} y={vertical ? 684 : 470} text="SPLEEN" p={seg(t, 0.4, 0.7)} bg="#7a2c8c" ptr="none" size={vertical ? 32 : 42} />
+      <Pill x={vertical ? 1130 : 1330} y={vertical ? 450 : 440} text="LIVER" p={seg(t, 0.6, 0.9)} bg="#a8503c" ptr="none" size={vertical ? 32 : 42} />
     </Layar>
   );
 };
@@ -249,8 +254,8 @@ const Ceruk: React.FC<{ x: number; t: number; S: V2; tua: boolean; tarik: number
   const mx = x + 140, my = 560;
   return (
     <g opacity={pudarP}>
-      <path d={gumpal(x, 560, 440, 360, tua ? 7 : 5, 0.06, 12)} fill="#1c0c48" opacity={0.85} />
-      <MakrofagKaya x={mx} y={my} r={165} S={S} t={t} seed={tua ? 33 : 31} redam={tua ? 0.25 : 0.55} lengan={[[180, mix(1.5, 0.6, tarik), 0.45], [135, mix(1.0, 0.8, tarik), -0.6], [-135, mix(1.0, 0.7, tarik), 0.6], [30, 0.8, 0.4], [-45, 0.7, -0.4]]} />
+      <path d={gumpal(x, 560, 440, 360, tua ? 7 : 5, 0.06, 12)} fill="#33196e" opacity={0.95} />
+      <MakrofagKaya x={mx} y={my} r={165} S={S} t={t} seed={tua ? 33 : 31} redam={tua ? 0.1 : 0.2} lengan={[[180, mix(1.5, 0.6, tarik), 0.45], [135, mix(1.0, 0.8, tarik), -0.6], [-135, mix(1.0, 0.7, tarik), 0.6], [30, 0.8, 0.4], [-45, 0.7, -0.4]]} />
       {tua ? <SelTua x={mix(x - 260, mx - 50, tarik)} y={my} r={mix(120, 76, tarik)} S={S} t={t} /> : <Paket x={mix(x - 260, mx - 50, tarik)} y={my} r={mix(92, 56, tarik)} S={S} t={t} />}
     </g>);
 };
@@ -259,9 +264,8 @@ const S40a: React.FC = () => {
   return (
     <Layar t={t} dur={dur} z={[1, 1.05]}>
       <Panggung S={S} t={t} lantai={1040}>
-        <Ceruk x={490} t={t} S={S} tua={false} tarik={seg(t, 0.8, z + 1)} pudarP={0.78} />
+        <Ceruk x={490} t={t} S={S} tua={false} tarik={seg(t, 0.8, z + 1)} pudarP={1} />
         <Ceruk x={1430} t={t} S={S} tua tarik={seg(t, tw - 0.4, tw + 1.8)} pudarP={seg(t, tw - 1.6, tw - 0.4)} />
-        <Angka x={490} y={920} teks="day 0" s={70} /><g opacity={seg(t, tw - 1.6, tw - 0.4)}><Angka x={1430} y={920} teks="day ~120" s={70} /></g>
       </Panggung>
     </Layar>
   );
@@ -289,7 +293,7 @@ const S41a: React.FC = () => {
       <Lembah S={S} t={t}>
         <MakrofagKaya x={360} y={760} r={105} S={S} t={t} redam={0.2} lengan={[[-20, 1.1, 0.4], [-80, 0.9, -0.5], [40, 0.8, 0.4], [170, 0.7, -0.4]]} />
         {Array.from({ length: 12 }, (_, i) => { const u = clamp((t - ir - i * 0.34) / 3); if (u <= 0 || u >= 1) return null; const [x, y] = jalur(u, i % 3 === 0 ? 0 : 1); return <g key={i}><path d={`M${x - 46} ${y + 20}Q${x} ${y + 52} ${x + 46} ${y + 20}Q${x} ${y + 34} ${x - 46} ${y + 20}Z`} fill="#2cc27c" /><Besi x={x} y={y} /></g>; })}
-        <g transform="translate(1130 470)"><path d="M-70 40V-10Q0 -84 70 -10V40Z" fill="#ffb066" /><path d={kotak(-22, -4, 44, 44, 8)} fill="#4a1c10" /></g>
+        <g transform="translate(1130 510)"><Cahaya x={0} y={0} r={190} c="#ffc46a" o={0.55} /><path d={gumpal(0, 0, 100, 84, 12, 0.07, 10, t)} fill="#5c2418" /><path d={gumpal(4, -4, 86, 70, 13, 0.07, 10, t)} fill="#ffb066" opacity={0.4} />{[[-38, -14], [8, -34], [40, 2], [-8, 14], [-44, 28], [26, 36]].map(([a, b], i) => <Besi key={i} x={a} y={b} s={0.62 + 0.08 * Math.sin(t * 3 + i)} />)}</g>
       </Lembah>
     </Layar>
   );
@@ -333,7 +337,6 @@ const S42b: React.FC = () => {
       <Peta t={t} nyala={[1, 0.7, 0.7, 0.7]} pos={pos % 1} hari={hari} sorotHari={seg(t, mo - 0.5, mo + 0.3)}>
         <Alas x={150} y={800} w={220} S={[960, 300]} t={t} tinggi={60} /><Buku x={150} y={710} s={86} S={[960, 300]} t={t} />
       </Peta>
-      {t > mo - 0.3 && <Angka x={960} y={600} teks="~4 months" s={104} p={pop(t, mo - 0.3, 0.3)} c="#ffe24a" />}
     </Layar>
   );
 };
@@ -372,16 +375,16 @@ const S43b: React.FC = () => {
 const o = (C: React.FC, labels?: Record<string, [number, number] | [number, number, "down" | "up" | "left" | "right" | "none"]>, extra: object = {}) => shot(C, { ...(labels ? { labels } : {}), ...extra });
 const tegak = { focus: 1010 };
 export const bab4 = {
-  s33: [o(S33a), o(S33b, { "CAN'T DIVIDE": [960, 190, "none"] }), o(S33c, { "MARROW ONLY": [700, 380] })],
+  s33: [o(S33a), o(S33b, { "CAN'T DIVIDE": [960, 150, "none"] }), o(S33c, { "MARROW ONLY": [700, 380] })],
   s34: [o(S34a, { "NO BUILDERS": [1500, 480], "NO NEW PROTEINS": [920, 270] }), null, o(S34b)],
   s35: [o(S35a, { "UP TO 20%": [1550, 220, "none"] }), null, o(S35b, { "LESS BENDY": [1350, 250] })],
   s36: [o(S36a, { "NEAR DAY 120": [960, 600, "none"] }), o(S36b, { "LESS SPARE": [960, 160, "none"] })],
   s37: [o(S37a, { "YOUR SPLEEN": [960, 160, "none"] }, tegak), o(S37b, { "UNDER 1 MICRON": [960, 170, "none"], SLIT: [1260, 380, "none"], "7-8 MICRONS": [620, 250, "none"] }, tegak), null],
-  s38: [o(S38a, { PASSES: [960, 180, "none"] }, tegak), o(S38b, { STUCK: [960, 180, "none"] }, tegak)],
-  s39: [o(S39a, { MACROPHAGE: [960, 180, "none"] }, tegak), o(S39b, { "100B+ A DAY": [960, 150, "none"] }, { focus: 960 })],
+  s38: [o(S38a, { PASSES: [960, 180, "none"] }, { focus: 1070 }), o(S38b, { STUCK: [960, 180, "none"] }, { focus: 1070 })],
+  s39: [o(S39a, { MACROPHAGE: [960, 180, "none"] }, tegak), shot(S39b, { labels: "own", focus: 960 })],
   s40: [o(S40a, { "DAY 0": [490, 200, "none"], "DAY ~120": [1430, 200, "none"] }), null, o(S40b)],
   s41: [o(S41a, { IRON: [820, 420] }), o(S41b, { "NEW CELLS": [1300, 220] })],
-  s42: [o(S42a, { "WHY?": [1500, 190, "none"], "STILL OPEN": [420, 230, "none"] }), null, o(S42b, { "ABOUT 4 MONTHS": [960, 130, "none"] })],
+  s42: [o(S42a, { "WHY?": [1500, 190, "none"], "STILL OPEN": [420, 230, "none"] }), null, o(S42b, { "ABOUT 4 MONTHS": [960, 560, "none"] })],
   s43: [o(S43a, { SPLINTER: [1330, 300, "left"] }), o(S43b)],
 };
 export { Arus, Butiran, Dalam, GADING, Keping, Limfosit, OrganBukit, JaringRangka, TulangSpons, pudar };

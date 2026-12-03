@@ -121,7 +121,7 @@ export const Pulpa: React.FC<{ S: V2; t: number; lebar?: number; vertical?: bool
   </g>);
 
 /** dua bukit organ: limpa dan hati, dengan kisi tulang jauh sebagai tujuan (C27, C44, C47) */
-export const Lembah: React.FC<{ S: V2; t: number; children?: React.ReactNode }> = ({ S, t, children }) => (
+export const Lembah: React.FC<{ S: V2; t: number; tegak?: boolean; children?: React.ReactNode }> = ({ S, t, tegak, children }) => (
   <g>
     <Langit S={S} t={t} kuat={0.6} />
     <TulangSpons p={[[1500, -100], [1560, 180], [1800, 230], [2060, 480]]} w0={130} w1={150} S={S} seed={61} w={tulang} pori={18} />
@@ -129,8 +129,8 @@ export const Lembah: React.FC<{ S: V2; t: number; children?: React.ReactNode }> 
     <Gelap S={S} o={0.6} />
     <Organ d="M-420 760C100 650 640 820 1060 760S1860 690 2340 800V1400H-420Z" x={960} y={980} r={260} w={["#230a34", "#42154e", "#6c2a6a", "#e08a8a"]} S={S} />
     <Pembuluh p={[[-180, 900], [500, 780], [1250, 1040], [2100, 520]]} lebar={110} S={S} t={t} seed={65} n={9} sel={0.22} />
-    <OrganBukit x={430} y={640} s={0.95} jenis="limpa" S={S} t={t} />
-    <OrganBukit x={1130} y={560} s={1.12} jenis="hati" S={S} t={t} />
+    <OrganBukit x={tegak ? 850 : 430} y={tegak ? 590 : 640} s={tegak ? 0.46 : 0.95} jenis="limpa" S={S} t={t} />
+    <OrganBukit x={tegak ? 1070 : 1130} y={tegak ? 520 : 560} s={tegak ? 0.5 : 1.12} jenis="hati" S={S} t={t} />
     {children}
     <Butir S={S} n={24} seed={31} t={t} r={[1.6, 4]} o={0.6} />
   </g>);

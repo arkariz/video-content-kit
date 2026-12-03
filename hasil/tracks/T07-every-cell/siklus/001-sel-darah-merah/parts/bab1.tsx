@@ -63,16 +63,18 @@ const S02: React.FC = () => {
 
 /* s03 */
 const S03a: React.FC = () => {
-  const { t, dur } = useShot(); const S: V2 = [960, 160]; const p = seg(t, 0, dur + 0.5);
+  const { t, dur } = useShot(); const S: V2 = [960, 170]; const p = seg(t, 0, dur + 0.5);
   return (
     <Layar t={t} dur={dur} z={[1, 1.14]} c={[960, 540]}>
-      <Sunyi S={S} t={t}>
+      <Panggung S={S} t={t} lantai={860}>
+        {[[190, 420, 74], [330, 790, 52], [1650, 360, 66], [1780, 720, 90], [1500, 850, 44]].map(([x, y, r], i) => <g key={i} opacity={0.5}><SelMuda x={x} y={y + Math.sin(t * 0.8 + i) * 12} r={r} tahap={i % 2 ? 2 : 0} S={S} t={t} seed={i * 7 + 3} /></g>)}
+        <ellipse cx={1050} cy={866} rx={250} ry={34} fill="#08021e" opacity={0.5} />
         <g opacity={1 - p * 0.75} transform={`translate(${mix(0, -230, p)} ${mix(0, 150, p)})`}>
           <Organ d={gumpal(520, 640, 106, 100, 57, 0.05, 10, t)} x={520} y={640} r={106} w={["#46020f", "#a8081f", "#ea2430", "#ff8a3c"]} S={S} />
           <Organ d={gumpal(523, 642, 78, 75, 63, 0.05, 10, t)} x={523} y={642} r={80} w={W.inti} S={S} />
         </g>
         <Protagonis x={1050} y={520} r={235} S={S} t={t} tilt={0.22} />
-      </Sunyi>
+      </Panggung>
     </Layar>
   );
 };
@@ -195,7 +197,7 @@ const S07a: React.FC = () => {
 const S07b: React.FC = () => {
   const { t, dur, word } = useShot(); const h = kata(word, "hundred", 3);
   const p = seg(t, 0.4, h + 0.6);
-  return <Layar t={t} dur={dur} z={[1, 1.04]}><Peta t={t} nyala={[1, 1, 1, 1]} pos={(0.75 + t * 0.12) % 1} hari={p} sorotHari={1} />{t > h - 0.3 && <Angka x={960} y={600} teks={`${Math.round(p * 120)}`} s={150} p={pop(t, h - 0.3, 0.3)} c="#ffe24a" />}</Layar>;
+  return <Layar t={t} dur={dur} z={[1, 1.04]}><Peta t={t} nyala={[1, 1, 1, 1]} pos={(0.75 + t * 0.12) % 1} hari={p} sorotHari={1} />{t > h - 0.3 && <g><Angka x={960} y={575} teks={`~${Math.round(p * 120)}`} s={150} p={pop(t, h - 0.3, 0.3)} c="#ffe24a" /><Angka x={960} y={650} teks="days" s={56} p={pop(t, h - 0.2, 0.3)} /></g>}</Layar>;
 };
 
 /* s08: jumlah dan ukuran */
@@ -219,8 +221,10 @@ const S08b: React.FC = () => {
       <Teras S={S} t={t}>
         {Array.from({ length: 100 }, (_, i) => { const kol = i % 10, bar = Math.floor(i / 10), x = 520 + kol * 98 - bar * 6, y = 330 + bar * 62, merah = i < 84, k = pop(t, 0.2 + (i / 100) * 1.4, 0.3), nyala = merah && i / 84 <= p;
           return <g key={i} transform={`translate(${x} ${y}) scale(${k})`}><ellipse cx={4} cy={22} rx={34} ry={10} fill="#0a0426" opacity={0.4} />{merah ? <g opacity={nyala ? 1 : 0.45}><ellipse rx={36} ry={27} fill="#a8081f" /><ellipse cx={3} cy={-3} rx={31} ry={22} fill="#ea2430" /><ellipse rx={15} ry={10} fill="#a8081f" opacity={0.7} /></g> : <g opacity={0.85}><ellipse rx={32} ry={27} fill={["#6e2ca8", "#12827c", "#9a7ac8"][i % 3]} /><circle r={11} fill="#c8b0ff" opacity={0.8} /></g>}</g>; })}
-        {t > tril - 0.3 && <Angka x={230} y={470} teks="25T" s={120} p={pop(t, tril - 0.3, 0.3)} />}
-        {t > e - 0.5 && <Angka x={1700} y={600} teks={`${Math.round(p * 84)}%`} s={150} p={pop(t, e - 0.5, 0.3)} c="#ffe24a" />}
+        {t > tril - 0.3 && <Angka x={230} y={480} teks="25T" s={140} p={pop(t, tril - 0.3, 0.3)} />}
+        {t > e - 0.5 && <Angka x={1700} y={570} teks={`${Math.round(p * 84)}%`} s={150} p={pop(t, e - 0.5, 0.3)} c="#ffe24a" />}
+        {t > tril - 0.3 && <Angka x={230} y={550} teks="red cells" s={44} />}
+        {t > e - 0.5 && <Angka x={1700} y={640} teks="of your cells" s={42} />}
       </Teras>
     </Layar>
   );
@@ -234,7 +238,6 @@ const S08c: React.FC = () => {
         <Organ d={kotak(150, 640, 1620, 120, 24)} x={960} y={700} r={90} w={["#2a1454", "#4a2c7c", "#7a56a8", "#d8b0d8"]} S={S} terang />
         {Array.from({ length: 51 }, (_, i) => <path key={i} d={kotak(190 + i * 30.8, 690, 5, i % 10 === 0 ? 56 : i % 5 === 0 ? 40 : 24, 2)} fill="#f2e4ff" opacity={0.8} />)}
         {Array.from({ length: n }, (_, i) => { const x = 192 + i * 11.85, y = 612 - Math.max(0, 1 - clamp((t - 0.3 - (i / 130) * (h + 1.5)) / 0.25)) * 120; return <g key={i}><ellipse cx={x} cy={y} rx={6.4} ry={27} fill="#a8081f" /><ellipse cx={x + 1.4} cy={y - 3} rx={4.6} ry={22} fill="#ea2430" /></g>; })}
-        {n > 0 && <Angka x={960} y={480} teks={`${n}`} s={120} c="#ffe24a" />}
         <g transform="translate(0 0)"><path d={kotak(190, 790, 1540, 10, 5)} fill="#ffe24a" /><path d={kotak(190, 772, 8, 44, 4)} fill="#ffe24a" /><path d={kotak(1722, 772, 8, 44, 4)} fill="#ffe24a" /></g>
         <Protagonis x={380} y={310} r={150} S={S} t={t} tilt={0.5} rot={-30} />
       </Panggung>
@@ -272,13 +275,13 @@ const S09c: React.FC = () => {
 const o = (C: React.FC, labels?: Record<string, [number, number] | [number, number, "down" | "up" | "left" | "right" | "none"]>, focus?: number) => shot(C, { ...(labels ? { labels } : {}), ...(focus ? { focus } : {}) });
 export const bab1 = {
   s01: [o(S01a, { OXYGEN: [470, 300] }), o(S01b, { MISSING: [960, 190] })],
-  s02: [o(S02, { "CONTROL CENTER": [660, 560], "THE 'BRAIN'": [660, 470, "none"] })],
+  s02: [o(S02, { "CONTROL CENTER": [660, 560], "THE 'BRAIN'": [660, 350, "none"] })],
   s03: [o(S03a, { "WHY?": [1050, 220] }), o(S03b, { "INSIDE YOUR BONES": [960, 150, "none"] })],
   s04: [o(S04a, { NUCLEUS: [640, 150, "none"], DNA: [380, 300], PROTEINS: [1440, 560] }), null, o(S04b, { COPIES: [1030, 270] })],
   s05: [o(S05a, { "MONTHS WITHOUT IT": [960, 170, "none"] }), o(S05b, { COURIER: [960, 150, "none"], "CARBON DIOXIDE": [1500, 200, "none"] })],
   s06: [o(S06a, { HEMOGLOBIN: [960, 170, "none"] }), null, o(S06b)],
-  s07: [o(S07a, { MARROW: [350, 360], SPLEEN: [1240, 870, "right"] }), null, o(S07b, { "ABOUT 120 DAYS": [960, 480, "none"] })],
-  s08: [o(S08a, { "RARE?": [1120, 300] }), o(S08b, { "ABOUT 84%": [1700, 420, "none"], "25 TRILLION": [230, 320, "none"] }), o(S08c, { "100+": [960, 330, "none"], "1 MILLIMETER": [960, 870, "none"] })],
+  s07: [o(S07a, { MARROW: [350, 360], SPLEEN: [1240, 870, "right"] }), null, shot(S07b, { labels: "own" })],
+  s08: [o(S08a, { "RARE?": [1120, 300] }), shot(S08b, { labels: "own" }), o(S08c, { "100+": [960, 420, "none"], "1 MILLIMETER": [960, 870, "none"] })],
   s09: [o(S09a), o(S09b, { "SPONGY BONE": [1200, 250, "left"] }), o(S09c, { "RED MARROW": [960, 190, "none"] })],
 };
 export { Cahaya, DARAH, Dalam, Coret, Hamparan, Limfosit, MakrofagKaya, Warna, bulat, cast, tirus };

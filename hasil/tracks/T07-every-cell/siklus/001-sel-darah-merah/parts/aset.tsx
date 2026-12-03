@@ -118,25 +118,42 @@ export const KantongParu: React.FC<{ x: number; y: number; r: number; S: V2; t: 
 
 /** serat otot bergaris yang memendek dan mengendur (C46) */
 export const SeratOtot: React.FC<{ y: number; h: number; S: V2; t: number; kuat?: number; x0?: number; x1?: number; terang?: number }> = ({ y, h, S, t, kuat = 1, x0 = -160, x1 = 2080, terang = 0 }) => {
-  const k = Math.max(0, Math.sin(t * 2.6)) * kuat, hh = h * (1 + k * 0.1);
-  const d = `M${x0} ${y - hh / 2}C${x0 + 500} ${y - hh * 0.62} ${x1 - 500} ${y - hh * 0.4} ${x1} ${y - hh / 2}L${x1} ${y + hh / 2}C${x1 - 500} ${y + hh * 0.62} ${x0 + 500} ${y + hh * 0.4} ${x0} ${y + hh / 2}Z`;
-  return (
-    <Organ d={d} x={(x0 + x1) / 2} y={y} r={h * 0.6} w={["#42061e", "#7c1232", "#b82c44", "#f0705a"]} S={S}>
-      {Array.from({ length: 30 }, (_, i) => { const x = x0 + ((x1 - x0) / 30) * i + k * 16 * Math.sin(i); return <path key={i} d={kotak(x, y - hh, 26 - k * 8, hh * 2, 10)} fill="#5c0a28" opacity={0.55} />; })}
-      {terang > 0 && <Cahaya x={960} y={y} r={700} c="#ffb060" o={terang * 0.5} />}
-    </Organ>);
-};
-
-/** ruang jantung: dinding tebal yang meremas lalu membuka (C12) */
-export const Jantung: React.FC<{ x: number; y: number; r: number; S: V2; remas: number }> = ({ x, y, r, S, remas }) => {
-  const k = 1 - remas * 0.14, w: Warna = ["#4a0620", "#861036", "#c43050", "#ff8a6c"];
+  const k = Math.max(0, Math.sin(t * 2.6)) * kuat, hh = h * (1 + k * 0.1), L = x1 - x0, n = 3, th = hh / n;
   return (
     <g>
-      <Organ d={gumpal(x, y, r * 1.2 * k, r * 1.08 * k, 5, 0.1, 11)} x={x} y={y} r={r} w={w} S={S} terang>
-        <path d={gumpal(x + r * 0.05, y + r * 0.03, r * 0.8 * k * k, r * 0.72 * k * k, 9, 0.12, 10)} fill="#2c0214" />
-        <path d={`M${x + r * 0.62 * k} ${y - r * 0.34}Q${x + r * (0.86 + remas * 0.2)} ${y - r * 0.08} ${x + r * 0.7 * k} ${y - r * 0.02}L${x + r * 0.76} ${y - r * 0.18}Z`} fill={w[3]} />
-        <path d={`M${x + r * 0.62 * k} ${y + r * 0.34}Q${x + r * (0.86 + remas * 0.2)} ${y + r * 0.1} ${x + r * 0.7 * k} ${y + r * 0.04}L${x + r * 0.76} ${y + r * 0.2}Z`} fill={w[3]} />
-      </Organ>
+      {[0, 1, 2].map((j) => { const cy = y - hh / 2 + th * (j + 0.5) + Math.sin(j * 2.3 + x0) * th * 0.1, a = x0 + Math.abs(Math.sin(j * 3.1 + y)) * L * 0.05, b = x1 - Math.abs(Math.cos(j * 1.7 + y)) * L * 0.05, w = th * (0.57 + 0.05 * Math.sin(j + y));
+        const d = `M${a} ${cy}C${a} ${cy - w * 0.9} ${a + L * 0.1} ${cy - w} ${a + L * 0.3} ${cy - w * (1 + k * 0.12)}S${b - L * 0.2} ${cy - w * 0.72} ${b - L * 0.08} ${cy - w * 0.82}S${b} ${cy - w * 0.5} ${b} ${cy}C${b} ${cy + w * 0.7} ${b - L * 0.1} ${cy + w * 0.9} ${b - L * 0.3} ${cy + w * (1 + k * 0.1)}S${a + L * 0.2} ${cy + w * 0.78} ${a + L * 0.08} ${cy + w * 0.9}S${a} ${cy + w * 0.6} ${a} ${cy}Z`;
+        return <Organ key={j} d={d} x={(a + b) / 2} y={cy} r={w * 0.9} w={j % 2 ? ["#4c0a24", "#8a1a38", "#c23a4a", "#f87c60"] : ["#42061e", "#7c1232", "#b02a44", "#ee6c58"]} S={S} terang>
+          {Array.from({ length: Math.max(4, Math.round(L / 150)) }, (_, i, ) => { const m = Math.max(4, Math.round(L / 150)), x = a + ((i + 0.5 + 0.2 * Math.sin(i * 5 + j)) / m) * (b - a) + k * 14 * Math.sin(i), q = th * 0.13; return <path key={i} d={`M${x} ${cy - w}q${q * 2} ${w} 0 ${w * 2}q${-q * 0.6} ${-w} 0 ${-w * 2}Z`} fill="#5c0a28" opacity={0.3} />; })}
+          {Array.from({ length: Math.max(2, Math.round(L / 520)) }, (_, i) => { const m = Math.max(2, Math.round(L / 520)), x = a + ((i + 0.35 + 0.3 * ((i + j) % 2)) / m) * (b - a), yy = cy + (i % 2 ? 1 : -1) * w * 0.52; return <path key={`n${i}`} d={bulat(x, yy, th * 0.36, th * 0.1)} fill="#6a3ab0" opacity={0.85} />; })}
+        </Organ>; })}
+      {terang > 0 && <Cahaya x={960} y={y} r={700} c="#ffb060" o={terang * 0.45} />}
+    </g>);
+};
+
+/** jantung terpotong: dua serambi, dua bilik gelap bersekat, pembuluh besar di atas (C12); tidak pernah biru */
+export const Jantung: React.FC<{ x: number; y: number; r: number; S: V2; remas: number }> = ({ x, y, r, S, remas }) => {
+  const k = 1 - remas * 0.1, w: Warna = ["#4a0620", "#8a1036", "#c8304e", "#ff8a6c"], vena: Warna = ["#24061e", "#481038", "#74204e", "#c06478"];
+  const L: V2 = [S[0] - x, S[1] - y];
+  const badan = "M-8 -52C30 -92 106 -84 114 -24C122 46 48 98 -40 122C-92 94 -122 34 -114 -28C-106 -86 -44 -94 -8 -52Z";
+  const pipa = (d: string, lw: number, wn: Warna) => <g><path d={d} fill="none" stroke={wn[0]} strokeWidth={lw} strokeLinecap="round" /><path d={d} fill="none" stroke={wn[2]} strokeWidth={lw * 0.72} strokeLinecap="round" transform="translate(-2 -3)" /><path d={d} fill="none" stroke={wn[3]} strokeWidth={lw * 0.16} strokeLinecap="round" transform="translate(-6 -8)" opacity={0.7} /></g>;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${r / 100})`}>
+      <Cahaya x={0} y={0} r={190} c="#ff5a6a" o={0.28 + remas * 0.2} />
+      {pipa("M-70 -50C-82 -92 -76 -112 -74 -136", 34, vena)}
+      {pipa("M-70 66C-86 104 -92 120 -96 146", 30, vena)}
+      {pipa("M4 -54C-2 -118 40 -138 66 -112C80 -96 82 -80 82 -62", 40, w)}
+      {pipa("M6 -118L2 -146", 15, w)}{pipa("M32 -128L38 -150", 15, w)}
+      {pipa("M-26 -50C-24 -86 4 -92 28 -84C58 -74 98 -80 128 -72", 30, vena)}
+      <g transform={`scale(${k})`}>
+        <Organ d={badan} x={0} y={8} r={104} w={w} S={[L[0] * 100 / r, L[1] * 100 / r]} terang>
+          <path d={`M-6 -24C-22 -52 -70 -52 -82 -16C-90 22 -70 60 -42 ${86 - remas * 10}C-20 62 -8 28 -6 -24Z`} fill="#34021a" />
+          <path d={`M14 -22C34 -50 80 -46 84 -8C86 30 48 62 -2 ${82 - remas * 10}C16 52 20 22 14 -22Z`} fill="#34021a" />
+          <path d="M-74 -30C-52 -18 -34 -20 -18 -32C-30 -10 -54 -6 -74 -14Z" fill={w[3]} opacity={0.9} />
+          <path d="M26 -30C44 -18 62 -20 76 -30C68 -8 42 -6 26 -16Z" fill={w[3]} opacity={0.9} />
+        </Organ>
+        <path d={sabit(0, 12, 96, 90, -168, -112, 0.06)} fill="#ffdcc4" opacity={0.8} />
+      </g>
     </g>);
 };
 
@@ -144,7 +161,7 @@ export const Jantung: React.FC<{ x: number; y: number; r: number; S: V2; remas: 
 export const JaringRangka: React.FC<{ x: number; y: number; rx: number; ry: number; o?: number }> = ({ x, y, rx, ry, o = 1 }) => {
   const titik: V2[] = [];
   for (let j = -4; j <= 4; j++) for (let i = -6; i <= 6; i++) { const u = (i + (j % 2) * 0.5) / 6.4, v = j / 4.6; if (u * u + v * v < 0.88) titik.push([x + u * rx, y + v * ry]); }
-  return <g opacity={o}>{titik.map(([a, b], i) => titik.slice(i + 1).filter(([c, d]) => Math.hypot((c - a) / rx, (d - b) / ry) < 0.27).map(([c, d], j) => <g key={`${i}-${j}`}>{garis(`M${f(a)} ${f(b)}L${f(c)} ${f(d)}`, "#5ff0dc", 6, 0.85)}</g>))}{titik.map(([a, b], i) => <circle key={`t${i}`} cx={a} cy={b} r={9} fill="#d6fff6" />)}</g>;
+  return <g opacity={o * 0.9}>{titik.map(([a, b], i) => titik.slice(i + 1).filter(([c, d]) => Math.hypot((c - a) / rx, (d - b) / ry) < 0.27).map(([c, d], j) => { const jauh = 1 - Math.min(1, Math.hypot((a - x) / rx, (b - y) / ry)); return <g key={`${i}-${j}`}>{garis(`M${f(a)} ${f(b)}Q${f((a + c) / 2 + 7)} ${f((b + d) / 2 - 7)} ${f(c)} ${f(d)}`, "#ffb49a", 3.5, 0.2 + jauh * 0.45)}</g>; }))}{titik.map(([a, b], i) => <circle key={`t${i}`} cx={a} cy={b} r={6} fill="#ffdcc0" opacity={0.35 + 0.5 * (1 - Math.min(1, Math.hypot((a - x) / rx, (b - y) / ry)))} />)}</g>;
 };
 
 /** burung kecil bertengger (pembanding C30, C41) */

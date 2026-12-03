@@ -2,7 +2,7 @@
 // s14 dan s15 juga dipakai Shorts: tata letak tegak disusun ulang lewat `vertical`.
 import React from "react";
 import { Easing } from "remotion";
-import { R, clamp, mix, pop, seg, shot, useShot } from "@r3";
+import { Pill, R, clamp, mix, pop, seg, shot, useShot } from "@r3";
 import type { V2 } from "@r3/art";
 import { DARAH, Eritrosit, GADING, Pembuluh, SelMuda, TulangSpons } from "./biologi";
 import { Angka, Butiran, Coret, Hemoglobin, kotak } from "./aset";
@@ -98,10 +98,16 @@ const S13: React.FC = () => {
           {Array.from({ length: 22 }, (_, i) => { const a = i * 2.4, q = r * Math.sqrt((i + 0.5) / 23) * mix(0.86, 0.74, p), px = x + Math.cos(a + Math.sin(t * 0.8 + i) * 0.1) * q, py = y + Math.sin(a) * q, pj = mix(96, 20, p), tb = mix(13, 36, p);
             return <path key={i} d={tirus([pj * 0.5, Math.sin(i + t) * 42 * (1 - p)], [pj, Math.cos(i * 2 + t * 0.7) * 30 * (1 - p)], tb, tb * 0.85)} transform={`translate(${px - pj / 2} ${py}) rotate(${R(i, 9) * 360} ${pj / 2} 0)`} fill={i % 3 ? W.inti[0] : W.inti[2]} />; })}
         </Organ>
-        {t > tenth - 0.2 && <Angka x={x + 470} y={y - 230} teks="1/10" s={130} p={pop(t, tenth - 0.2, 0.3)} c="#ffe24a" />}
+        {t > tenth - 0.2 && <g><Angka x={x + 470} y={y - 230} teks="1/10" s={130} p={pop(t, tenth - 0.2, 0.3)} c="#ffe24a" /><Angka x={x + 470} y={y - 160} teks="of its volume" s={42} p={pop(t, tenth - 0.1, 0.3)} /></g>}
       </Dalam>
     </Layar>
   );
+};
+
+/** langkah berurutan: hanya label terbaru yang tampil, supaya aksinya tidak tertutup */
+const Langkah: React.FC<{ daftar: string[]; x: number; y: number }> = ({ daftar, x, y }) => {
+  const { label } = useShot(); const p = daftar.map((d) => label(d));
+  return <g>{daftar.map((d, i) => { const ganti = p.slice(i + 1).some((v) => v > 0.02); return ganti ? null : <Pill key={d} x={x} y={y} text={d} p={p[i]} bg={["#e2573d", "#2d8a86", "#3d78b0", "#7a68b8"][i % 4]} ptr="none" size={46} />; })}</g>;
 };
 
 /* s14: hero, pelontaran inti (Short 1) */
@@ -146,6 +152,7 @@ const S14: React.FC = () => {
           </g>
         </Sumsum>
       </g>
+      <Langkah daftar={["DNA AND ALL", "ONE SIDE", "TIGHTENING RING", "BREAKS AWAY"]} x={vertical ? 1010 : 960} y={vertical ? 200 : 140} />
     </Layar>
   );
 };
@@ -153,7 +160,7 @@ const S14: React.FC = () => {
 /* s15: sinyal dan ditelan (Short 1) */
 const S15a: React.FC = () => {
   const { t, dur, word, vertical } = useShot(); const eat = kata(word, "eat", 3.6), takes = kata(word, "takes", 6.6);
-  const g = vertical ? { S: [960, 330] as V2, mx: 1060, my: 330, mr: 120, px: 960, py: 780, pr: 105 } : { S: [1010, 260] as V2, mx: 1430, my: 500, mr: 230, px: 600, py: 560, pr: 150 };
+  const g = vertical ? { S: [960, 300] as V2, mx: 1100, my: 370, mr: 105, px: 920, py: 650, pr: 100 } : { S: [1010, 260] as V2, mx: 1430, my: 500, mr: 230, px: 600, py: 560, pr: 150 };
   const raih = seg(t, takes - 0.7, takes + 0.1, Easing.out(Easing.cubic)), tarik = seg(t, takes + 0.2, takes + 1.8, Easing.inOut(Easing.cubic));
   const px = mix(g.px, g.mx - (vertical ? 20 : 90), tarik), py = mix(g.py, g.my + (vertical ? 60 : 20), tarik), pr = mix(g.pr, g.pr * 0.55, tarik);
   const a = (Math.atan2(g.py - g.my, g.px - g.mx) * 180) / Math.PI;
@@ -176,8 +183,9 @@ const S15b: React.FC = () => {
     <Layar t={t} dur={dur} z={[1.18, 1]}>
       <Sumsum S={S} t={t} kosong={pulau.map(([x, y, r]) => [x, y, r * 2.6] as [number, number, number])} tetangga={false} pembuluh={false} vertical={vertical}>
         {pulau.map(([x, y, r], i) => { const k = (t * 0.9 + i * 0.37) % 1.4, p = clamp(k / 0.9); return <g key={i}><Pulau x={x} y={y} r={r} S={S} t={t + i} n={5} /><g opacity={k < 0.95 ? 1 : 0}><Paket x={mix(x + r * 2.1, x + r * 0.3, p)} y={mix(y - r * 1.5, y, p)} r={r * 0.32 * (1 - p * 0.5)} S={S} t={t} /></g></g>; })}
-        <Angka x={960} y={vertical ? 330 : 190} teks={n.toLocaleString("en-US")} s={vertical ? 82 : 110} c="#ffe24a" />
-        <Angka x={960} y={vertical ? 400 : 260} teks="every second" s={vertical ? 38 : 46} />
+        <ellipse cx={960} cy={vertical ? 320 : 212} rx={vertical ? 290 : 430} ry={vertical ? 104 : 128} fill="#160a3c" opacity={0.62} />
+        <Angka x={960} y={vertical ? 290 : 180} teks={n.toLocaleString("en-US")} s={vertical ? 82 : 120} c="#ffe24a" />
+        <Angka x={960} y={vertical ? 372 : 272} teks="every second" s={vertical ? 44 : 52} />
       </Sumsum>
     </Layar>
   );
@@ -275,7 +283,6 @@ const S18b: React.FC = () => {
         {k < 0.8 ? <Retik x={960} y={530} r={r} S={S} t={t} kulit={1 - k} /> : <Eritrosit x={960} y={530} r={mix(270, 255, (k - 0.8) * 5)} tilt={0.18} rot={-12} S={S} t={t} seed={2} />}
         {Array.from({ length: 16 }, (_, i) => { const mulai = 0.4 + (i / 16) * (dur - 1.4), u = clamp((t - mulai) / 1.4); if (u <= 0 || u >= 1) return null; const a = i * 2.4, x = 960 + Math.cos(a) * mix(r, r + 280, u), y = 530 + Math.sin(a) * mix(r * 0.86, r + 170, u);
           return <path key={i} d={gumpal(x, y, 30 - u * 14, 18 - u * 8, i, 0.3, 6)} fill="#ff6a5e" opacity={1 - u} />; })}
-        {t > th - 0.2 && <Angka x={1520} y={330} teks="20–30%" s={104} p={pop(t, th - 0.2, 0.3)} c="#ffe24a" />}
       </Lorong>
     </Layar>
   );
@@ -335,9 +342,27 @@ const S20: React.FC = () => {
   );
 };
 
+/* s20c: energi dari gula, jauh dari hemoglobin; muatan oksigen utuh */
+const S20c: React.FC = () => {
+  const { t, dur, word } = useShot(); const S: V2 = [1480, 300]; const sp = kata(word, "spark", 1.6);
+  const px = 1480, py = 560;
+  return (
+    <Layar t={t} dur={dur} z={[1.02, 1.1]} c={[960, 540]}>
+      <Dalam S={S} t={t} w={["#46020f", "#a8081f", "#d82430", "#ff8a3c"]}>
+        {Array.from({ length: 17 }, (_, i) => { const a = i * 2.4, q = Math.sqrt((i + 0.5) / 17); return <Hemoglobin key={i} x={560 + Math.cos(a) * q * 470} y={520 + Math.sin(a) * q * 320} s={48} S={S} t={t} seed={i + 3} isi={4} />; })}
+        <Cahaya x={px} y={py} r={300 + Math.sin(t * 6) * 24} c="#ffd23f" o={0.55} />
+        <Organ d={gumpal(px, py, 128, 118, 33, 0.08, 10, t)} x={px} y={py} r={125} w={["#7a3c04", "#c4740a", "#ffc02c", "#fff2b0"]} S={S} terang />
+        {Array.from({ length: 6 }, (_, i) => { const a = i * 1.047 + t * 1.6; return <path key={i} d={gumpal(px + Math.cos(a) * 196, py + Math.sin(a) * 150, 24, 19, i, 0.22, 6)} fill="#ffe478" />; })}
+        {[0, 1, 2].map((i) => { const u = (t * 0.55 + i / 3) % 1, x = mix(1880, px + 90, u), y = mix(190 + i * 60, py - 50, u); return <g key={`g${i}`} opacity={1 - u * 0.5}><path d={`M${x} ${y - 30}L${x + 26} ${y - 15}V${y + 15}L${x} ${y + 30}L${x - 26} ${y + 15}V${y - 15}Z`} fill="#f4e8ff" /><circle cx={x} cy={y} r={9} fill="#c8a0e8" /></g>; })}
+        {t > sp - 0.3 && <g opacity={seg(t, sp - 0.3, sp + 0.2)}><Angka x={px} y={310} teks="energy from sugar" s={56} /><Angka x={560} y={150} teks="oxygen stays on board" s={52} c="#9ffcec" /></g>}
+      </Dalam>
+    </Layar>
+  );
+};
+
 /* s21: kapasitas dan hari pertama */
 const S21a: React.FC = () => {
-  const { t, dur, word } = useShot(); const S: V2 = [960, 260]; const mil = kata(word, "million", 2.4), four = kata(word, "four", 6.2), bil = kata(word, "billion", 9.6);
+  const { t, dur, word, label } = useShot(); const S: V2 = [960, 260]; const mil = kata(word, "million", 2.4), four = kata(word, "four", 6.2), bil = kata(word, "billion", 9.6);
   const dekat = seg(t, four - 1.4, four - 0.5);
   const n = Math.round(seg(t, 0.4, mil + 0.5, Easing.out(Easing.quad)) * 300);
   return (
@@ -347,7 +372,8 @@ const S21a: React.FC = () => {
           {Array.from({ length: 46 }, (_, i) => { const a = i * 2.4, q = 120 + Math.sqrt(i) * 130, kk = Math.min(0.62, 0.05 + i * 0.014); if (dekat > 0.5 && i < 7) return null; return <Hemoglobin key={i} x={960 + Math.cos(a) * q * 1.3} y={520 + Math.sin(a) * q * 0.7} s={Math.max(22, 62 - i)} S={S} t={t} seed={i + 5} k={kk} isi={seg(t, bil - 0.8, bil + 1) * 52 - i > 0 ? 4 : 0} />; })}
         </g>
         {dekat > 0 && <g transform={`translate(960 520) scale(${dekat}) translate(-960 -520)`}><Hemoglobin x={960} y={520} s={205} S={S} t={t} seed={1} isi={seg(t, four - 0.5, four + 1.4, Easing.linear) * 4} /></g>}
-        {t < four - 1 ? <Angka x={960} y={250} teks={`${n} million`} s={110} c="#ffe24a" /> : t > bil - 0.2 && <Angka x={960} y={190} teks="1,000,000,000+" s={104} p={pop(t, bil - 0.2, 0.3)} c="#ffe24a" />}
+        {t < four - 1 ? <Angka x={960} y={230} teks={`${n} million`} s={120} c="#ffe24a" /> : t > bil - 0.2 && <g><Angka x={960} y={190} teks="1,000,000,000+" s={104} p={pop(t, bil - 0.2, 0.3)} c="#ffe24a" /><Angka x={960} y={262} teks="oxygen molecules" s={46} p={pop(t, bil - 0.1, 0.3)} /></g>}
+        <Pill x={420} y={430} text="4 EACH" p={label("4 EACH")} bg="#2d8a86" ptr="none" size={46} />
       </Dalam>
     </Layar>
   );
@@ -355,7 +381,7 @@ const S21a: React.FC = () => {
 const S21b: React.FC = () => {
   const { t, dur, word } = useShot(); const b = kata(word, "begun", 3.6);
   const pos = seg(t, 0.6, dur + 0.4) * 0.22;
-  return <Layar t={t} dur={dur} z={[1.1, 1]} c={[500, 540]}><Peta t={t} nyala={[1 - pos * 2, pos * 4, 0.25, 0.25]} pos={pos} hari={t > b - 0.4 ? 1 / 120 : 0} sorotHari={seg(t, b - 0.3, b + 0.2)} />{t > b - 0.2 && <Angka x={960} y={600} teks="DAY 1" s={110} p={pop(t, b - 0.2, 0.3)} c="#ffe24a" />}</Layar>;
+  return <Layar t={t} dur={dur} z={[1.1, 1]} c={[500, 540]}><Peta t={t} nyala={[1 - pos * 2, pos * 4, 0.25, 0.25]} pos={pos} hari={t > b - 0.4 ? 1 / 120 : 0} sorotHari={seg(t, b - 0.3, b + 0.2)} />{t > b - 0.2 && <Angka x={960} y={600} teks="DAY 1" s={130} p={pop(t, b - 0.2, 0.3)} c="#ffe24a" />}</Layar>;
 };
 
 const o = (C: React.FC, labels?: Record<string, [number, number] | [number, number, "down" | "up" | "left" | "right" | "none"]> | "own", extra: object = {}) => shot(C, { ...(labels ? { labels } : {}), ...extra });
@@ -363,14 +389,14 @@ export const bab2 = {
   s10: [o(S10, { "PARENT CELL": [480, 240], "BIG NUCLEUS": [1060, 230], "2X WIDER": [1560, 380] }), null],
   s11: [o(S11a, { MACROPHAGE: [880, 280] }), null, o(S11b)],
   s12: [o(S12, { IRON: [800, 430], HEMOGLOBIN: [1300, 230] }), null],
-  s13: [o(S13, { "1/10 SIZE": [960, 160, "none"] }), null],
-  s14: [o(S14, undefined, { focus: 1010, drift: false }), null, null],
-  s15: [o(S15a, { "EAT ME": [960, 200, "none"], SWALLOWED: [960, 200, "none"] }, { focus: 1010 }), null, o(S15b, { "2M PER SECOND": [960, 880, "none"] }, { focus: 960 })],
+  s13: [o(S13, "own"), null],
+  s14: [o(S14, "own", { focus: 1010, drift: false }), null, null],
+  s15: [o(S15a, { "EAT ME": [960, 200, "none"], SWALLOWED: [960, 200, "none"] }, { focus: 1010 }), null, o(S15b, "own", { focus: 960 })],
   s16: [o(S16a, { "EAT ME": [330, 380] }), null, o(S16b, { "LEAVE ME": [900, 270, "none"] })],
   s17: [o(S17a, { "NOT FINISHED": [960, 160, "none"] }), o(S17b, { LEFTOVERS: [640, 220, "none"], "POWER STATIONS": [1300, 220, "none"] })],
-  s18: [o(S18a, { "1-2 DAYS": [960, 290, "none"] }), o(S18b, { "20-30% SHED": [420, 300, "none"] })],
+  s18: [o(S18a, { "1-2 DAYS": [960, 290, "none"] }), o(S18b, { "20-30% SHED": [1480, 300, "none"] })],
   s19: [o(S19a, { "7-8 MICRONS": [960, 160, "none"], "THICK RIM": [1250, 330], "NO HOLE": [960, 340] }), null, o(S19b, { "MORE SURFACE": [570, 220] })],
-  s20: [o(S20, { "USES SOME?": [580, 200], "USES NONE": [1270, 200] }), null],
-  s21: [o(S21a, { "300 MILLION": [960, 880, "none"], "4 EACH": [420, 330, "none"], "1 BILLION+": [1500, 330, "none"] }), null, o(S21b, { "DAY 1": [960, 340, "none"] })],
+  s20: [o(S20, { "USES SOME?": [580, 200], "USES NONE": [1270, 200] }), null, o(S20c, "own")],
+  s21: [o(S21a, "own"), null, o(S21b, "own")],
 };
 export { Butiran, GADING, Hamparan, Langit, Pembuluh, Sunyi, TulangSpons, pudar, titikPeta };
