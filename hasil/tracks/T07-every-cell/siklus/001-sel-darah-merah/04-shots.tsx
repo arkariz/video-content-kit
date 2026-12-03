@@ -18,7 +18,8 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
   const { t, vertical } = useShot();
   const g = vertical ? { S: [945, 400] as V2, x: 1085, y: 560, r: 188, ix: 925, iy: 832 } : teks ? { S: [1010, 610] as V2, x: 1430, y: 690, r: 285, ix: 880, iy: 790 } : { S: [1000, 270] as V2, x: 1285, y: 480, r: 258, ix: 765, iy: 640 };
   const S = g.S;
-  const jauh = pudar(GADING, "#a83c58", 0.52);
+  const jauh = pudar(GADING, "#6e2c66", 0.58);
+  const tulang = pudar(GADING, "#5a2c78", 0.3);
   return (
     <Frame vignette={0.5}>
       <Langit S={S} t={t} kuat={0.65} />
@@ -35,14 +36,14 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
       <Gelap S={S} o={0.62} />
       {/* tulang spons depan: kisi balok saling tersambung membentuk rongga di kanan atas (tengara sumsum) */}
       {!vertical && <g>
-        <TulangSpons p={[[1640, 110], [1600, 300], [1700, 430], [1860, 500]]} w0={66} w1={88} S={S} seed={14} pori={9} />
-        <TulangSpons p={[[1780, 150], [1900, 250], [1960, 260], [2090, 230]]} w0={70} w1={96} S={S} seed={17} pori={7} />
-        <TulangSpons p={[[1850, 720], [1960, 760], [2000, 840], [2100, 860]]} w0={72} w1={100} S={S} seed={19} pori={6} />
-        {teks && <TulangSpons p={[[1230, -90], [1330, 70], [1480, 40], [1560, 120]]} w0={80} w1={74} S={S} seed={23} pori={8} />}
+        <TulangSpons p={[[1640, 110], [1600, 300], [1700, 430], [1860, 500]]} w0={66} w1={88} S={S} w={tulang} seed={14} pori={9} />
+        <TulangSpons p={[[1780, 150], [1900, 250], [1960, 260], [2090, 230]]} w0={70} w1={96} S={S} w={tulang} seed={17} pori={7} />
+        <TulangSpons p={[[1850, 720], [1960, 760], [2000, 840], [2100, 860]]} w0={72} w1={100} S={S} w={tulang} seed={19} pori={6} />
+        {teks && <TulangSpons p={[[1230, -90], [1330, 70], [1480, 40], [1560, 120]]} w0={80} w1={74} S={S} w={tulang} seed={23} pori={8} />}
       </g>}
-      {vertical && <TulangSpons p={[[1170, 120], [1190, 280], [1260, 330], [1420, 300]]} w0={58} w1={80} S={S} seed={14} pori={7} />}
-      <TulangSpons p={vertical ? [[1110, -90], [1180, 120], [1320, 150], [1420, 430]] : [[1370, -170], [1530, 190], [1850, 110], [2080, 560]]} w0={vertical ? 105 : 170} w1={vertical ? 100 : 190} S={S} seed={4} pori={vertical ? 14 : 24} />
-      {!vertical && <TulangSpons p={[[1860, 330], [1770, 590], [1930, 800], [1800, 1180]]} w0={90} w1={150} S={S} seed={11} pori={16} />}
+      {vertical && <TulangSpons p={[[1170, 120], [1190, 280], [1260, 330], [1420, 300]]} w0={58} w1={80} S={S} w={tulang} seed={14} pori={7} />}
+      <TulangSpons p={vertical ? [[1110, -90], [1180, 120], [1320, 150], [1420, 430]] : [[1370, -170], [1530, 190], [1850, 110], [2080, 560]]} w0={vertical ? 105 : 170} w1={vertical ? 100 : 190} S={S} w={tulang} seed={4} pori={vertical ? 14 : 24} />
+      {!vertical && <TulangSpons p={[[1860, 330], [1770, 590], [1930, 800], [1800, 1180]]} w0={90} w1={150} S={S} w={tulang} seed={11} pori={16} />}
       {/* pulau sel: makrofag dikelilingi sel muda pada tahap berbeda (C16, C38, C40) */}
       {!vertical && !teks && <g>
         <MakrofagKaya x={265} y={300} r={150} S={S} t={t} lengan={[[40, 1.25, -0.55], [-8, 1.1, 0.5], [96, 1.0, 0.5], [-70, 0.75, -0.6], [168, 0.9, 0.45], [-140, 0.75, -0.4]]} />

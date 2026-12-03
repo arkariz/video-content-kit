@@ -108,12 +108,12 @@ export const HeroLontar: React.FC<{ x: number; y: number; r: number; ix: number;
       {/* bungkus membran dan inti padat */}
       <Organ d={gumpal(ix, iy, rn * 1.17, rn * 1.12, 57, 0.045, 10, t)} x={ix} y={iy} r={rn * 1.17} w={BADAN} S={S} terang />
       <Organ d={gumpal(ix + c * rn * 0.04, iy + s * rn * 0.04, rn * 0.9, rn * 0.86, 63, 0.045, 10, t)} x={ix} y={iy} r={rn * 0.92} w={W.inti} S={S}>
-        {Array.from({ length: 11 }, (_, i) => { const a = i * 2.4, q = rn * Math.sqrt((i + 0.6) / 12) * 0.68, k = rn * (0.13 + R(i, 73) * 0.13), px = ix + Math.cos(a) * q, py = iy + Math.sin(a) * q; return <path key={i} d={gumpal(px, py, k, k * 0.74, 80 + i, 0.22, 7)} fill={i % 3 ? W.inti[0] : W.inti[2]} opacity={0.85} />; })}
+        {Array.from({ length: 11 }, (_, i) => { const a = i * 2.4, q = rn * Math.sqrt((i + 0.6) / 12) * 0.68, k = rn * (0.13 + R(i, 73) * 0.13), px = ix + Math.cos(a) * q, py = iy + Math.sin(a) * q; return <path key={i} d={gumpal(px, py, k, k * 0.74, 80 + i, 0.22, 7)} fill={i % 3 ? W.inti[0] : W.inti[2]} opacity={0.6} />; })}
       </Organ>
       <path d={sabit(ix, iy, rn * 0.99, rn * 0.95, -78, -18, 0.07)} fill="#ffe0c8" opacity={0.9} />
       {/* badan sel */}
       <Organ d={badan} x={x} y={y} r={r} w={BADAN} S={S} terang>
-        <path d={gumpal(x + c * r * 0.46, y + s * r * 0.46, r * 0.46, r * 0.42, 9, 0.07, 9, t)} fill={BADAN[1]} opacity={0.7} />
+        <path d={gumpal(x + c * r * 0.46, y + s * r * 0.46, r * 0.44, r * 0.4, 9, 0.07, 9, t)} fill={BADAN[1]} opacity={0.36} />
         <Cahaya x={x + c * r * 0.92} y={y + s * r * 0.92} r={r * 0.66} c="#8a5cff" o={0.7} />
         {/* hemoglobin menumpuk sebagai bidang-bidang datar beragam (C48) */}
         {Array.from({ length: 10 }, (_, i) => { const a = i * 2.4 + 1, q = r * Math.sqrt((i + 1.2) / 12) * 0.72, px = x + Math.cos(a) * q, py = y + Math.sin(a) * q, k = r * (0.055 + R(i, 91) ** 1.5 * 0.13);
@@ -122,6 +122,8 @@ export const HeroLontar: React.FC<{ x: number; y: number; r: number; ix: number;
       </Organ>
       <path d={sabit(x, y, r * 0.84, r * 0.79, -112, -46, 0.065)} fill="#ffe4cc" opacity={0.92} />
       <circle cx={x - r * 0.44} cy={y - r * 0.66} r={r * 0.032} fill="#ffe4cc" />
+      {/* rim hangat sebagian di sisi sumber cahaya, bidang terisi (T19) */}
+      {(() => { const h = (Math.atan2(S[1] - y, S[0] - x) * 180) / Math.PI; return <g><path d={sabit(x, y, r * 0.95, r * 0.89, h - 44, h - 6, 0.04)} fill="#ffc060" /><path d={sabit(x, y, r * 0.95, r * 0.89, h + 6, h + 28, 0.035)} fill="#ffc060" opacity={0.85} /></g>; })()}
       {/* cincin benang yang mengencang di leher (C18, C19): satu pita terisi dengan pendar */}
       <g transform={`translate(${f(tx)} ${f(ty)}) rotate(${f(sudut)})`}>
         <Cahaya x={0} y={0} r={r * 0.44} c="#ffd860" o={0.85} />
@@ -140,10 +142,11 @@ export const SelTerobosKaya: React.FC<{ r: number; gap: number; p: number; t: nu
     <g>
       <Cahaya x={-r * 0.8} y={0} r={r * 2} c="#ff4a62" o={0.38} />
       <Organ d={d} x={-r * 0.45} y={0} r={r} w={BADAN} S={S} terang>
-        {/* cekungan bikonkaf yang tertarik (C04): dinding dalam seberang cahaya terang, sisi cahaya gelap */}
-        <path d={bulat(-r * 1.0, r * 0.03, r * 0.45, r * 0.36)} fill={BADAN[1]} />
-        <path d={`M${-r * 1.06} ${-r * 0.33}C${-r * 1.56} ${-r * 0.31} ${-r * 1.56} ${r * 0.37} ${-r * 1.04} ${r * 0.39}C${-r * 1.34} ${r * 0.2} ${-r * 1.35} ${-r * 0.16} ${-r * 1.06} ${-r * 0.33}Z`} fill="#ff6a52" />
-        <path d={sabit(-r * 1.0, r * 0.03, r * 0.42, r * 0.34, -64, 40, 0.1)} fill={BADAN[0]} opacity={0.7} />
+        {/* cekungan bikonkaf dangkal (C04): nada tipis, pusat tetap terisi (bukan lubang) */}
+        <path d={bulat(-r * 1.0, r * 0.03, r * 0.46, r * 0.37)} fill={BADAN[1]} opacity={0.5} />
+        <path d={sabit(-r * 1.0, r * 0.03, r * 0.44, r * 0.35, -60, 62, 0.14)} fill={BADAN[1]} opacity={0.85} />
+        <path d={sabit(-r * 1.0, r * 0.03, r * 0.43, r * 0.34, 122, 238, 0.12)} fill="#ff7a56" opacity={0.75} />
+        <path d={bulat(-r * 1.04, r * 0.02, r * 0.28, r * 0.22)} fill={BADAN[2]} opacity={0.75} />
         <Cahaya x={ujung - kepala * 0.4} y={0} r={r * 0.95} c="#ffc868" o={0.8} />
         {Array.from({ length: 14 }, (_, i) => { const x = -r * 1.6 + R(i, 131) * (ujung + r * 1.4), y = (R(i, 132) - 0.5) * (x < -r * 0.3 ? r * 1.4 : h * 1.4), k = r * (0.01 + R(i, 133) ** 2 * 0.028); return <circle key={i} cx={x} cy={y} r={k} fill="#ffb27a" opacity={0.6} />; })}
       </Organ>

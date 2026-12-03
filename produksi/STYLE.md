@@ -212,14 +212,14 @@ Krem hangat #fff6dc, senja #f3a15f → #6d3f7a, malam #1c1f4a → #3b1f5e; teal 
 ### T07 (sel manusia)
 Plum dan indigo senja (latar, mis. #2a1240), koral #ff6b6b (sel yang dibahas), toska #3ed6c4, kuning judul #ffe24a, magenta insang #e8488c. Sumber: identitas channel disetujui kreator 2026-12-03 (`hasil/tracks/T07-every-cell/channel/channel.md`).
 
-**Arah video dan thumbnail: dramatis dan sinematik** (keputusan kreator 2026-12-03, acuan R12 sampai R14 dan deskripsi gaya tertulis; resep T21 sampai T28). Sasarannya terasa seperti bingkai dokumenter sains animasi beranggaran besar. Banner dan foto profil tidak diubah. **Untuk video dan thumbnail T07, tabel ini mengalahkan aturan 2.2 soal gradien, garis tepi, dan satu arah cahaya tetap.**
+**Arah video dan thumbnail: dramatis dan sinematik** (keputusan kreator 2026-12-03, acuan R12 sampai R14 dan deskripsi gaya tertulis; resep T21 sampai T28). Sasarannya terasa seperti bingkai dokumenter sains animasi beranggaran besar. Banner dan foto profil tidak diubah. **Untuk video dan thumbnail T07, tabel ini mengalahkan aturan 2.2 hanya soal arah cahaya (menuju sumber pusat).**
 
 | Hal | Aturan |
 | --- | --- |
 | Perspektif | sudut lebar yang menyelam ke dalam dunia mikro: struktur raksasa di depan, benda sedang di tengah, jalinan rumit di belakang; komposisi diagonal, tabung dan membran melengkung mengantar mata ke satu fokus |
 | Cahaya | sumber emas-jingga terang di dekat pusat lingkungan; sorot tiap benda menghadap sumber itu, bayangan ungu, nila, dan biru; hamburan cahaya, tepi menyala, bloom lembut, butir bercahaya |
 | Warna | bayangan ungu tua dan biru malam; cahaya pusat jingga dan emas; struktur toska, sian, zamrud; aksen magenta dan koral |
-| Rendering | 2D lukisan tangan: bayangan berlapis, peralihan warna halus, garis tepi bersih berwarna gelap sewarna (bukan hitam), tekstur halus, bagian dalam yang dirancang |
+| Rendering | seperti contoh P01b (2.2): nada datar bertingkat dan sabit highlight terisi, peralihan cahaya lembut, **tanpa garis tepi dan tanpa detail yang digambar sebagai garis** (kreator 2026-12-03, mengganti "garis tepi bersih"); tekstur sangat halus; bagian dalam yang dirancang |
 | Bentuk | tiap jenis struktur punya siluet, lapisan permukaan, dan isi sendiri; tidak ada bentuk generik yang diulang |
 | Hindari | foto realistis, model 3D generik, infografik datar, kartun sederhana (termasuk sel bermata), keramaian berlebihan |
 | Keterbacaan biologi | **mengalahkan hiasan** (kreator 2026-12-03): tiap benda di bingkai punya nama dan klaim; adegan tentang sel darah merah selalu memperlihatkan cakram cekungnya; tempat dikenali dari ciri aslinya (tulang berpori gading, pembuluh berdinding sel berisi sel darah, sel panjang bersimpai di limpa). Tabung, jalinan, atau sel hias tanpa arti dibuang. Cek: buat versi berlabel; benda yang tidak bisa diberi label dihapus atau digambar ulang |

@@ -65,7 +65,7 @@ Pelontaran inti: memadat, bergeser ke satu sisi, cincin mengencang, terbungkus m
 
 ## Arah visual awal (pra-visual)
 
-- **Dramatis dan sinematik** (kreator 2026-12-03: tiga referensi dan deskripsi gaya; `STYLE.md` T07, resep T21 sampai T28): perspektif lebar yang menyelam, cahaya emas-jingga di dekat pusat, bayangan ungu dan biru malam, tabung dan membran diagonal, 2D lukisan tangan bergaris tepi sewarna, bloom dan butir bercahaya. Tanpa wajah dan bentuk kartun sederhana.
+- **Dramatis dan sinematik** (kreator 2026-12-03: tiga referensi dan deskripsi gaya; `STYLE.md` T07, resep T21 sampai T28): perspektif lebar yang menyelam, cahaya emas-jingga di dekat pusat, bayangan ungu dan biru malam, komposisi diagonal, 2D datar bertingkat seperti contoh P01b tanpa garis tepi, pendar lembut dan sedikit butir bercahaya. Tanpa wajah dan bentuk kartun sederhana.
 - Warna: koral ke emas (sel yang dibahas), ungu-biru berpendar (inti), toska, sian, dan zamrud (struktur hidup), magenta dan koral (aksen). Darah beroksigen koral terang, sesudah melepas oksigen merah anggur gelap (C11); tidak pernah biru. Inti ungu sebagai konvensi pewarnaan.
 - **Hero:** s01 (darah ke sel yang kehilangan sesuatu), s02 (reveal pembuangan), s14 (pelontaran inti), s37 (celah limpa). Still dibuat untuk ini lebih dulu.
 - Tiap beat opening punya fungsi gambar berbeda: aliran (dikenal), anatomi satu sel (keanehan), sumsum (reveal), ruang gelap (misteri), menyelam ke tulang (jalan masuk). Uji: keanehannya terbaca tanpa narasi.

@@ -27,10 +27,10 @@ export const Eritrosit: React.FC<{ x: number; y: number; r: number; S: V2; tilt?
       {th > 0 && <Organ d={badan} x={0} y={th / 2} r={r} w={[w[0], w[0], w[1], w[2]]} S={L} />}
       <Organ d={muka} x={0} y={0} r={r} w={w} S={L} terang>
         {/* cekungan: nada datar; dinding dalam sisi cahaya gelap, dinding seberang menangkap cahaya */}
-        <path d={bulat(0, ry * 0.02, cx, cy)} fill={w[1]} />
-        <path d={sabit(0, ry * 0.02, cx * 0.98, cy * 0.98, hadap - 68, hadap + 68, 0.2)} fill={w[0]} opacity={0.75} />
-        <path d={sabit(0, ry * 0.02, cx * 0.9, cy * 0.9, hadap + 112, hadap + 248, 0.17)} fill={w[3]} opacity={0.85} />
-        <path d={bulat(-ux * cx * 0.08, -uy * cy * 0.08, cx * 0.46, cy * 0.43)} fill={w[2]} opacity={0.75} />
+        <path d={bulat(0, ry * 0.02, cx, cy)} fill={w[1]} opacity={0.62} />
+        <path d={sabit(0, ry * 0.02, cx * 0.97, cy * 0.97, hadap - 62, hadap + 62, 0.15)} fill={w[1]} opacity={0.9} />
+        <path d={sabit(0, ry * 0.02, cx * 0.94, cy * 0.94, hadap + 120, hadap + 240, 0.13)} fill={w[3]} opacity={0.65} />
+        <path d={bulat(-ux * cx * 0.1, -uy * cy * 0.1, cx * 0.62, cy * 0.6)} fill={w[2]} opacity={0.72} />
         {Array.from({ length: 6 }, (_, i) => { const a = R(seed + i, 3) * 6.283, q = 0.7 + R(seed + i, 4) * 0.18; return <circle key={i} cx={Math.cos(a) * r * q} cy={Math.sin(a) * ry * q} r={r * (0.016 + R(seed + i, 5) * 0.02)} fill={w[3]} opacity={0.4} />; })}
       </Organ>
       <path d={sabit(0, 0, r * 0.82, ry * 0.8, -138, -76, 0.075)} fill="#ffdcc4" opacity={0.85} />

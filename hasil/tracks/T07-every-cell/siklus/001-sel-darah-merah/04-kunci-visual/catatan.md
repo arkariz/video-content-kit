@@ -175,3 +175,13 @@ Sudah seperti contoh: tanpa garis tepi, nada datar bertingkat, sabit highlight t
 | Cekungan sel darah merah dan ceruk sel muda terbaca lubang (bertentangan C04) | nada cekungan dilunakkan, pusat tetap terisi | putaran 15 |
 | Tulang gading lebih kontras daripada subjek utama | warna tulang digeser ke warna langit | putaran 15 |
 | Subjek utama belum punya rim hangat dan kilap seperti contoh | rim jingga sebagian (bidang terisi) di sisi cahaya | putaran 15 |
+
+### Putaran 15 dan 16
+
+Tulang lebih redup, cekungan sel dilunakkan (termasuk sel penerobos di putaran 16).
+
+| Gambar | Dibanding contoh P01b (penilaian agent) | Yang masih kalah |
+| --- | --- | --- |
+| Still s14 | tanpa garis, bidang datar bertingkat, fokus jelas | contoh punya lebih banyak detail terkendali di lingkungan; makrofag paling jenuh, bersaing dengan sel utama |
+| Still s37 | bentuk lunak, ruang tenang | sel dinding mirip pipa; sisi kiri kosong dibanding contoh |
+| Thumbnail dan Shorts | bersih dan terbaca | rim hangat pada sel utama hampir tidak terlihat |
