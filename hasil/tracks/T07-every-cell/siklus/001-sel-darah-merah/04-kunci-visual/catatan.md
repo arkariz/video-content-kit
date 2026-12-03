@@ -89,3 +89,13 @@ Hasil putaran 6: wajah hilang, toska dan zamrud kembali terpisah; still s14 pali
 | Masalah yang terlihat | Penyebab di kode | Perbaikan | Hasil |
 | --- | --- | --- | --- |
 | Thumbnail: cahaya pusat tertelan latar gelap judul | sumber di belakang judul; gelap judul terlalu luas | sumber diturunkan ke antara judul dan inti; gelap judul dipersempit | putaran 8 |
+
+### Putaran 8 (semua gambar, celah limpa digambar ulang)
+
+Hasil putaran 7: cahaya pusat terlihat di thumbnail. Celah limpa kini diterangi dari balik celah, dengan tabung, makrofag berisi, jalinan serat.
+
+| Masalah yang terlihat | Penyebab di kode | Perbaikan | Hasil |
+| --- | --- | --- | --- |
+| Cekungan sel penerobos terbaca inti (bertentangan C04) | oval jingga terang berbatas tegas | cekungan lembut tanpa oval terang | putaran 9 |
+| Dinding limpa masih datar dibanding unsur lain | memakai bayangan tiga nada lama | dinding digambar dengan badan berlukis yang disorot dari balik celah, permukaan dan isi diperkaya | putaran 9 |
+| Short S1: latar pudar di sekitar sel | cahaya terlalu luas untuk bingkai sempit | cahaya dipersempit, bayangan diperdalam | putaran 9 |

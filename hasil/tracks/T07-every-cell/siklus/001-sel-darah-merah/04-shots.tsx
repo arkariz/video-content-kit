@@ -5,18 +5,14 @@ import React from "react";
 import { Blur, Frame, defineShots, shot, useShot } from "@r3";
 import type { V2 } from "@r3/art";
 import { Buram, Butir, Cahaya, Gelap, HeroLontar, Jalinan, Langit, MakrofagKaya, Membran, SelKaya, Tabung, Tekstur, W, pudar } from "./parts/sinema";
+import { Arus, Bibir, LIMPA, redup, tirus } from "./parts/dunia";
+import { Buram, Butir, Cahaya, Gelap, HeroLontar, Jalinan, Langit, MakrofagKaya, Membran, SelKaya, SelTerobosKaya, Tabung, Tekstur, W, pudar } from "./parts/sinema";
 import { Arus, Balok, Bibir, Busur, KORAL, Kilau, Latar, LIMPA, Makrofag, Massa, Pendar, SelJauh, SelLontar, SelTerobos, Serat, Sinar, Sinus, TOSKA, gumpal, redup, tirus } from "./parts/dunia";
-
-const KIRI_BAWAH = "M-420 700C-220 640 -40 690 90 760C250 760 330 850 330 930C470 950 600 1060 640 1300L-420 1300Z";
-const KANAN_ATAS = "M1500 -420C1480 -150 1580 -30 1690 20C1660 150 1760 250 1860 250C1880 380 2040 430 2320 400L2320 -420Z";
-
-const Populasi: React.FC<{ t: number; daftar: number[][] }> = ({ t, daftar }) => (
-  <g>{daftar.map(([x, y, r, k, w], i) => <SelJauh key={i} x={x} y={y} r={r} k={k} seed={i * 13 + 5} t={t} tones={w ? TOSKA : KORAL} />)}</g>);
 
 /** Pelontaran inti di sumsum (C18, C43). Satu karya untuk thumbnail A dan B (hanya kata yang beda) dan still hero s14. */
 const Lontar: React.FC<{ teks: boolean }> = ({ teks }) => {
   const { t, vertical } = useShot();
-  const g = vertical ? { S: [955, 405] as V2, x: 1075, y: 550, r: 196, ix: 920, iy: 840 } : teks ? { S: [1050, 520] as V2, x: 1370, y: 705, r: 300, ix: 790, iy: 880 } : { S: [965, 295] as V2, x: 1225, y: 505, r: 290, ix: 655, iy: 735 };
+  const g = vertical ? { S: [955, 405] as V2, x: 1075, y: 550, r: 196, ix: 920, iy: 840 } : teks ? { S: [995, 655] as V2, x: 1380, y: 700, r: 308, ix: 745, iy: 862 } : { S: [965, 295] as V2, x: 1225, y: 505, r: 290, ix: 655, iy: 735 };
   const S = g.S;
   const jauh = pudar(W.nila, "#8a2468", 0.28);
   return (
@@ -63,38 +59,53 @@ const Lontar: React.FC<{ teks: boolean }> = ({ teks }) => {
         {vertical && <Tabung p={[[1180, -90], [1230, 90], [1330, 120], [1420, 300]]} w0={130} w1={90} w={pudar(W.nila, "#12063a", 0.25)} S={S} t={t} seed={33} cincin={4} />}
       </Buram>
       <Butir S={S} n={22} seed={61} t={t * 1.4} r={[9, 26]} bokeh o={0.75} />
-      {teks && <Cahaya x={vertical ? 1010 : 300} y={vertical ? 100 : -20} r={vertical ? 560 : 1200} c="#02010f" o={1} layar={false} />}
+      {teks && <Cahaya x={vertical ? 1010 : 380} y={vertical ? 90 : 30} r={vertical ? 500 : 900} c="#02010f" o={1} layar={false} />}
+      {teks && !vertical && <Cahaya x={S[0]} y={S[1]} r={330} c="#ffb83a" o={0.8} />}
       <Tekstur o={0.3} />
     </Frame>
   );
 };
 
-/** Celah limpa (C28, C29, C44). */
-const Celah: React.FC<{ mata: boolean; teks: boolean }> = ({ mata, teks }) => {
+/** Celah limpa (C28, C29, C44): cahaya emas menembus dari balik celah, jala serat, makrofag menunggu. */
+const Celah: React.FC<{ teks: boolean }> = ({ teks }) => {
   const { t, vertical } = useShot();
-  const c = vertical ? { x: 1050, y: 650, r: 150, gap: 62, w: 120 } : teks ? { x: 1260, y: 690, r: 265, gap: 106, w: 190 } : { x: 1150, y: 520, r: 290, gap: 112, w: 200 };
+  const c = vertical ? { x: 1050, y: 660, r: 150, gap: 64, w: 118 } : teks ? { x: 1240, y: 680, r: 268, gap: 108, w: 188 } : { x: 1150, y: 520, r: 292, gap: 114, w: 202 };
+  const S: V2 = [c.x + c.w * 1.55, c.y - c.gap * 0.15];
+  const serat = pudar(W.anggur, "#7a2058", 0.2);
   return (
-    <Frame vignette={0.8}>
-      <Latar a="#0b020d" b="#2a0824" />
-      <Pendar x={c.x + c.r * 1.7} y={c.y} r={860} c="#ff7a3c" o={0.8} />
-      <Sinar x={c.x} y={c.y} t={t * 0.4} c="#ffb061" o={0.085} n={18} />
-      <Serat seed={5} n={34} c="#4a0e34" w={11} o={0.75} />
-      <Makrofag x={vertical ? 1255 : 1790} y={vertical ? 360 : 225} r={vertical ? 78 : 135} t={t} k={0.42} seed={8} />
-      <Makrofag x={vertical ? 790 : 215} y={vertical ? 990 : 940} r={vertical ? 82 : 140} t={t} k={0.5} seed={19} />
-      <g>{(vertical ? [[800, 380, 34, 0.6], [1240, 920, 44, 0.55]] : [[330, 330, 52, 0.62], [610, 905, 38, 0.7], [1760, 800, 60, 0.55], [840, 165, 28, 0.74]]).map(([x, y, r, k], i) => <SelJauh key={i} x={x} y={y} r={r} k={k} seed={i * 7 + 2} t={t} inti={false} />)}</g>
-      <Arus a={vertical ? [700, 760] : [-100, 700]} k={[c.x - c.r * 2, c.y]} b={[c.x, c.y]} n={300} seed={17} c={["#ff5fb0", "#ffa53c", "#c03468"]} lebar={vertical ? 150 : 250} t={t * 2} s={6} />
+    <Frame vignette={0.55}>
+      <Langit S={S} t={t} />
+      <Buram b={8} o={0.6}><Jalinan S={S} seed={41} rMin={220} rMax={800} n={36} tebal={24} w={serat} /></Buram>
+      <Buram b={5} o={0.9}>{(vertical ? [[790, 300, 30], [1255, 450, 26], [800, 960, 34], [1250, 880, 22]] : [[420, 210, 42], [700, 880, 34], [1740, 640, 46], [1560, 170, 30], [250, 520, 26], [1850, 330, 24]]).map(([x, y, r], i) => <SelKaya key={i} x={x} y={y} r={r} jenis="cakram" w={pudar(W.koral, "#7a2060", 0.2)} S={S} t={t} seed={i * 11 + 3} rot={i * 37} />)}</Buram>
+      <Buram b={2.5}><Jalinan S={S} seed={77} rMin={620} rMax={1060} n={22} tebal={50} w={W.anggur} /></Buram>
+      <Gelap S={S} o={0.75} />
+      <Buram b={3}>
+        <Tabung p={vertical ? [[640, 120], [760, 330], [900, 330], [1000, 560]] : [[-180, 80], [300, 40], [620, 420], [980, 470]]} w0={vertical ? 70 : 140} w1={20} w={W.sian} S={S} t={t} seed={51} />
+        <Tabung p={vertical ? [[1420, 1120], [1280, 940], [1280, 820], [1180, 700]] : [[2120, 1080], [1800, 900], [1720, 700], [1430, 570]]} w0={vertical ? 100 : 190} w1={24} w={W.zamrud} S={S} t={t} seed={57} />
+      </Buram>
+      <Cahaya x={S[0]} y={S[1]} r={vertical ? 330 : 560} c="#ffb32a" o={0.85} />
+      <Cahaya x={S[0]} y={S[1]} r={vertical ? 130 : 220} c="#fff6c8" o={0.95} />
+      <Arus a={vertical ? [700, 780] : [-100, 720]} k={[c.x - c.r * 2, c.y]} b={[c.x, c.y]} n={230} seed={17} c={["#ff5fb0", "#ffa53c", "#ffe08a"]} lebar={vertical ? 150 : 250} t={t * 2} s={5} />
+      <MakrofagKaya x={vertical ? 1262 : 1760} y={vertical ? 350 : 200} r={vertical ? 70 : 138} S={S} t={t} seed={8} lengan={[[140, 1.5, 0.55], [196, 1.2, -0.6], [92, 1.3, 0.5], [45, 0.9, -0.5], [-70, 0.8, 0.5]]} />
+      <MakrofagKaya x={vertical ? 790 : 190} y={vertical ? 1000 : 930} r={vertical ? 84 : 160} S={S} t={t} seed={19} lengan={[[-18, 1.7, 0.55], [-74, 1.2, -0.6], [28, 1.0, 0.5], [-140, 1.0, -0.5], [180, 0.8, 0.4]]} />
       <g transform={`translate(${c.x} ${c.y})`}>
-        <g transform={`translate(${c.w * 0.95} 0) scale(1.08 1)`} opacity={0.9}><Bibir gap={c.gap * 1.35} t={t + 2} lebar={c.w * 0.8} tinggi={1000} tones={redup(LIMPA, 0.5)} /></g>
-        <Pendar x={c.w * 0.9} y={0} r={c.gap * 3.4} c="#ffe0a0" o={0.95} />
-        <Pendar x={c.w * 0.7} y={0} r={c.gap * 1.2} c="#fff6dc" o={0.9} />
-        <SelTerobos r={c.r} gap={c.gap} p={0.78} t={t} mata={mata} />
-        <Bibir gap={c.gap} t={t} lebar={c.w * 0.82} tinggi={1000} polos />
-        {/* jejak gerak: pita lengkung meruncing di belakang sel */}
-        {[-1.05, -0.62, -0.1, 0.55, 1.02].map((k, i) => <g key={i} transform={`translate(${-c.r * (1.85 + (i % 2) * 0.25)} ${k * c.r * 0.82})`}><path d={tirus([-c.r * 0.7, k * c.r * 0.1], [-c.r * (1.35 + (i % 3) * 0.4), k * c.r * 0.34], c.r * (0.09 - (i % 3) * 0.018), 1)} fill={i % 2 ? "#ff7a8a" : "#ffc27a"} opacity={0.75 - (i % 3) * 0.14} /></g>)}
-        {Array.from({ length: 12 }, (_, i) => <Kilau key={i} x={c.w * 0.5 + ((i * 53) % 360)} y={((i * 97) % 260) - 130} r={6 + (i % 4) * 4} o={0.55} />)}
+        {/* dinding belakang lalu celah depan: dua bibir berlapis (C28) */}
+        <g transform={`translate(${c.w * 1.0} 0)`} opacity={0.92}><Bibir gap={c.gap * 1.4} t={t + 2} lebar={c.w * 0.78} tinggi={1000} tones={redup(LIMPA, 0.35)} /></g>
+        <Cahaya x={c.w * 0.85} y={0} r={c.gap * 3.2} c="#ffd27a" o={0.95} />
+        <Cahaya x={c.w * 0.7} y={0} r={c.gap * 1.25} c="#fffbe6" o={0.95} />
+        {[-1.05, -0.62, -0.1, 0.55, 1.02].map((k, i) => <g key={i} transform={`translate(${-c.r * (1.85 + (i % 2) * 0.25)} ${k * c.r * 0.82})`}><path d={tirus([-c.r * 0.7, k * c.r * 0.1], [-c.r * (1.35 + (i % 3) * 0.4), k * c.r * 0.34], c.r * (0.09 - (i % 3) * 0.018), 1)} fill={i % 2 ? "#ff7a8a" : "#ffc27a"} opacity={0.7 - (i % 3) * 0.14} style={{ mixBlendMode: "screen" }} /></g>)}
+        <SelTerobosKaya r={c.r} gap={c.gap} p={0.78} t={t} S={[c.w * 1.55, -c.r * 1.1]} />
+        <Bibir gap={c.gap} t={t} lebar={c.w * 0.82} tinggi={1000} tones={["#1a0426", "#58104e", "#a8236a", "#ff9a5e"]} polos />
       </g>
-      <Blur b={10}><Serat seed={61} n={vertical ? 2 : 5} c="#12030f" w={34} box={vertical ? [640, 1010, 600, 90] : [-200, 1000, 2000, 150]} /></Blur>
-      {vertical && <path d={gumpal(1360, 1080, 140, 110, 4, 0.2)} fill={redup(LIMPA, 0.4)[1]} />}
+      <Butir S={S} n={vertical ? 90 : 180} seed={29} t={t} r={[1.6, 7]} />
+      <Buram b={5}>
+        {!vertical && <Membran p={[[-220, 120], [40, 140], [190, -40], [520, -90]]} tutup="L520 -300L-260 -300" w={pudar(W.nila, "#12063a", 0.2)} S={S} seed={71} t={t} butir={14} />}
+        {!vertical && <Tabung p={[[520, 1210], [900, 960], [1500, 1180], [2150, 930]]} w0={150} w1={210} w={pudar(W.anggur, "#0c0222", 0.3)} S={S} t={t} seed={73} cincin={10} />}
+        {vertical && <Tabung p={[[640, 1180], [820, 1010], [1060, 1120], [1420, 1030]]} w0={100} w1={120} w={pudar(W.anggur, "#0c0222", 0.3)} S={S} t={t} seed={73} cincin={7} />}
+      </Buram>
+      <Butir S={S} n={20} seed={83} t={t * 1.4} r={[9, 24]} bokeh o={0.75} />
+      {teks && <Cahaya x={vertical ? 1010 : 300} y={vertical ? 100 : -20} r={vertical ? 480 : 950} c="#02010f" o={0.95} layar={false} />}
+      <Tekstur o={0.3} />
     </Frame>
   );
 };
@@ -102,8 +113,8 @@ const Celah: React.FC<{ mata: boolean; teks: boolean }> = ({ mata, teks }) => {
 const A: React.FC = () => <Lontar teks />;
 const Kv14: React.FC = () => <Lontar teks={false} />;
 const S1: React.FC = () => <Lontar teks />;
-const S2: React.FC = () => <Celah mata teks />;
-const Kv37: React.FC = () => <Celah mata={false} teks={false} />;
+const S2: React.FC = () => <Celah teks />;
+const Kv37: React.FC = () => <Celah teks={false} />;
 
 const satu = (C: React.FC, focus = 1010) => [shot(C, { labels: "own", drift: false, focus })];
 export default defineShots({

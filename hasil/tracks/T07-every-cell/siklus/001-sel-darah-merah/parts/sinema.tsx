@@ -283,3 +283,25 @@ export const HeroLontar: React.FC<{ x: number; y: number; r: number; ix: number;
 /** tekan tepi bingkai ke biru malam di sekitar sumber (bayangan dalam) */
 export const Gelap: React.FC<{ S: V2; o?: number }> = ({ S, o = 0.88 }) => { const id = useSid(); return (
   <g style={{ mixBlendMode: "multiply" }}><defs><radialGradient id={`g${id}`} gradientUnits="userSpaceOnUse" cx={S[0] + 90} cy={S[1] + 80} r={1250}><stop offset={0.2} stopColor="#ffffff" /><stop offset={0.52} stopColor="#7e5cc0" /><stop offset={1} stopColor="#171052" /></radialGradient></defs><rect x={-1200} y={-700} width={4320} height={2480} fill={`url(#g${id})`} opacity={o} /></g>); };
+
+/** sel darah merah menerobos celah limpa (C04, C28, C29), disorot dari balik celah. (0,0) = tengah celah. */
+export const SelTerobosKaya: React.FC<{ r: number; gap: number; p: number; t: number; S: V2 }> = ({ r, gap, p, t, S }) => {
+  const h = gap * 0.46, ujung = r * (0.25 + 1.35 * p), kepala = r * (0.1 + 0.36 * p), w = Math.sin(t * 9) * r * 0.012;
+  const d = `M${-r * 1.72} ${w}C${-r * 1.8} ${-r * 0.94} ${-r * 0.86} ${-r * 1.1} ${-r * 0.5} ${-r * 0.72}C${-r * 0.3} ${-r * 0.48} ${-r * 0.2} ${-h} 0 ${-h}C${r * 0.24} ${-h} ${ujung - kepala * 1.5} ${-kepala} ${ujung - kepala * 0.5} ${-kepala}C${ujung + kepala * 0.5} ${-kepala} ${ujung + kepala * 0.5} ${kepala} ${ujung - kepala * 0.5} ${kepala}C${ujung - kepala * 1.5} ${kepala} ${r * 0.24} ${h} 0 ${h}C${-r * 0.2} ${h} ${-r * 0.3} ${r * 0.5} ${-r * 0.52} ${r * 0.74}C${-r * 0.9} ${r * 1.1} ${-r * 1.8} ${r * 0.92} ${-r * 1.72} ${w}Z`;
+  return (
+    <g>
+      <Cahaya x={-r * 0.8} y={0} r={r * 2} c="#ff3f6e" o={0.45} />
+      <Organ d={d} x={-r * 0.45} y={0} r={r * 1.3} w={["#4a0640", "#c8164e", "#ff5a52", "#ffb458"]} S={S} tepi={0.028} dingin="#58e4ff" terang>
+        {/* cekungan bikonkaf yang tertarik memanjang (C04) */}
+        <Buram b={r * 0.04}><path d={bulat(-r * 0.98, r * 0.05, r * 0.52, r * 0.4)} fill="#9a0e48" opacity={0.72} /></Buram>
+        <path d={bulat(-r * 0.92, r * 0.1, r * 0.4, r * 0.28)} fill="#ff6a52" opacity={0.78} />
+        {garis(`M${-r * 1.4} ${r * 0.04}Q${-r * 1.3} ${-r * 0.3} ${-r * 0.88} ${-r * 0.31}`, "#ffd08a", r * 0.03, 0.9)}
+        {/* garis regangan membran mengikuti aliran masuk celah */}
+        {[-0.56, -0.24, 0.3, 0.6].map((k, i) => <g key={i}>{garis(`M${-r * 1.45} ${r * k}C${-r * 0.7} ${r * k * 0.82} ${-r * 0.25} ${h * k * 1.4} ${r * 0.05} ${h * k * 1.3}S${ujung - kepala} ${kepala * k} ${ujung - kepala * 0.35} ${kepala * k * 0.9}`, i < 2 ? "#ffd08a" : "#7a0840", r * 0.022, 0.75, `${r * (0.3 + i * 0.06)} ${r * 0.11}`)}</g>)}
+        {Array.from({ length: 46 }, (_, i) => { const x = -r * 1.65 + R(i, 131) * (ujung + r * 1.5), y = (R(i, 132) - 0.5) * (x < -r * 0.3 ? r * 1.45 : h * 1.5), k = r * (0.007 + R(i, 133) ** 2 * 0.028); return <g key={i}><circle cx={x} cy={y} r={k} fill={i % 3 ? "#ffc27a" : "#7a0840"} opacity={0.75} /><circle cx={x + k * 0.3} cy={y - k * 0.3} r={k * 0.3} fill="#fff4d8" opacity={0.8} /></g>; })}
+      </Organ>
+      <path d={`M${-r * 1.38} ${-r * 0.74}Q${-r * 0.96} ${-r * 1.0} ${-r * 0.6} ${-r * 0.76}`} stroke="#fff2cc" strokeWidth={r * 0.045} strokeLinecap="round" strokeDasharray={`${r * 0.42} ${r * 0.09}`} fill="none" />
+      <circle cx={ujung - kepala * 0.42} cy={-kepala * 0.5} r={kepala * 0.15} fill="#fff4d8" />
+      <Cahaya x={ujung} y={0} r={r * 0.5} c="#fff0b0" o={0.65} />
+    </g>);
+};
