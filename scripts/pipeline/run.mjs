@@ -14,7 +14,7 @@ const stages = [
   { id: "visual", llm: "visual", build: () => script().scenes.length > 0 && script().scenes.every((s) => s.stage || s.shots?.length || s.broll), done: () => E("04-visual-spec.json") && E("04-stage.base.json") && E("04-broll-plan.json") && fs.statSync(path.join(dir, "04-visual-spec.json")).mtimeMs >= fs.statSync(path.join(dir, "03-script.json")).mtimeMs },
   { id: "kontrak", done: () => false, run: () => node("produksi/build-visual.mjs", ["--check"]) },
   { id: "tts-en", done: allDur, run: () => node("produksi/tts.mjs", ["--lang", "en"]) },
-  { id: "caption-en", done: () => fs.existsSync(path.join(ROOT, "produksi/captions", o.track, o.siklus, "en.json")), run: () => node("produksi/captions.mjs", ["--lang", "en"]) },
+  { id: "caption-en", done: () => { const c = readJson(path.join(ROOT, "produksi/captions", o.track, o.siklus, "en.json"), {}); return script().scenes.length > 0 && script().scenes.every((s) => c[s.id]); }, run: () => node("produksi/captions.mjs", ["--lang", "en"]) },
   // gate kualitas visual: still per scene dinilai rubrik dan disetujui kreator sebelum render (hanya naskah visual_spec versi 2)
   { id: "still", done: () => !stillBerlaku(dir, script()) || stillStatus(dir, script()).ok, run: () => node("pipeline/still.mjs") },
   { id: "footage", done: () => readJson(path.join(dir, "04-assets.json"), { footage: [] }).footage.length > 0, run: () => node("produksi/footage.mjs", ["plan"]) || node("produksi/footage.mjs", ["download"]) },

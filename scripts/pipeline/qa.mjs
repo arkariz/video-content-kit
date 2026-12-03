@@ -2,7 +2,7 @@
 // Satu temuan kritis = GAGAL. Item yang butuh manusia ditandai "manual", tidak pernah dianggap lulus.
 // --pra: sebelum render penuh; pemeriksaan hasil render dilewati dan hasilnya ditulis ke 05-qa.pra.*.
 import fs from "node:fs"; import path from "node:path";
-import { ROOT, args, resolveCycle, readJson, pauseSec } from "../produksi/lib.mjs"; import { cekR3 } from "./qa-r3.mjs"; import { cekKemasan } from "./kemasan.mjs";
+import { ROOT, args, resolveCycle, readJson, pauseSec } from "../produksi/lib.mjs"; import { cekR3 } from "./qa-r3.mjs"; import { cekKemasan } from "./kemasan.mjs"; import { hashFile, bacaSidecar } from "../produksi/alignment.mjs";
 const o = args(); const pra = !!o.pra; const akhiran = pra ? "pra" : "auto"; const { dir, scriptPath, assetsPath } = resolveCycle(o.track, o.siklus);
 const script = readJson(scriptPath), stage = readJson(path.join(dir, "04-stage.json"), {}), vspec = readJson(path.join(dir, "04-visual-spec.json"), {}), assets = readJson(assetsPath, { footage: [] });
 const trackDir = path.dirname(path.dirname(dir)); const trackMd = fs.readFileSync(path.join(trackDir, "TRACK.md"), "utf8");
@@ -53,10 +53,16 @@ if (bang > 24) add("Teks (bubble)", "kecil", "B2", `${bang} tanda seru/tanya di 
 // sumber
 const nSrc = (script.sources || []).length; if (nSrc < Math.ceil(sc.length / 10)) add("Teks", "sedang", "T-src", `sumber di 03-script.json ${nSrc}, perlu minimal ${Math.ceil(sc.length / 10)} (satu klaim fakta = satu tautan)`, "tambah `sources:[{scene,url,claim}]`");
 
-// audio: transkrip balik vs istilah
-const rawP = path.join(ROOT, "produksi/captions", o.track, o.siklus, "en.raw.json"); const raw = readJson(rawP, null) || readJson(path.join(ROOT, "produksi/captions", o.track, o.siklus, "en.json"), null);
-if (!raw) add("Audio", "kritis", "A1", "caption EN belum ada", "jalankan captions.mjs");
-else for (const p of script.pronunciations || []) { if (!/^[a-z]+$/i.test(p.term)) continue; for (const s of sc) if (new RegExp(`\\b${p.term}\\b`, "i").test(s.narration.en)) { const got = (raw[s.id] || []).map((w) => w.text.toLowerCase().replace(/[^a-z]/g, "")).join(" "); if (!got.includes(p.term.toLowerCase().replace(/[^a-z]/g, ""))) ((assets.ucapan_diterima?.scenes || []).includes(s.id) ? (cat, _t, ...x) => add(cat, "sedang", x[0], `${x[1]}; DITERIMA kreator ${assets.ucapan_diterima.tanggal} setelah didengar`, "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang") : add)("Audio", "kritis", "A2", `${s.id}: transkrip balik tidak memuat "${p.term}" (dugaan salah ucap)`, "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"); } }
+// audio: transkrip balik vs istilah. en.raw.json hanya wajib memuat scene berpronunciations. Caption (en.json) berejaan naskah,
+// jadi hanya boleh menggantikan transkrip pada siklus alur lama yang tidak punya raw maupun cache.
+const capDir = path.join(ROOT, "produksi/captions", o.track, o.siklus);
+const caps = readJson(path.join(capDir, "en.json"), null), cache = readJson(path.join(capDir, "en.cache.json"), null);
+const raw = readJson(path.join(capDir, "en.raw.json"), null) ?? (cache ? {} : caps);
+const basi = (id) => { const f = path.join(ROOT, "produksi/audio", o.track, o.siklus, "en", `${id}.mp3`); if (!fs.existsSync(f)) return false; const h = hashFile(f), c = cache?.[id]; return c ? c.stt !== h : !!bacaSidecar(f, h); };
+const belum = new Set();
+if (!caps) add("Audio", "kritis", "A1", "caption EN belum ada", "jalankan captions.mjs");
+else for (const p of script.pronunciations || []) { if (!/^[a-z]+$/i.test(p.term)) continue; for (const s of sc) if (new RegExp(`\\b${p.term}\\b`, "i").test(s.narration.en)) { if (!raw?.[s.id] || basi(s.id)) { belum.add(s.id); continue; } const got = raw[s.id].map((w) => w.text.toLowerCase().replace(/[^a-z]/g, "")).join(" "); if (!got.includes(p.term.toLowerCase().replace(/[^a-z]/g, ""))) ((assets.ucapan_diterima?.scenes || []).includes(s.id) ? (cat, _t, ...x) => add(cat, "sedang", x[0], `${x[1]}; DITERIMA kreator ${assets.ucapan_diterima.tanggal} setelah didengar`, "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang") : add)("Audio", "kritis", "A2", `${s.id}: transkrip balik tidak memuat "${p.term}" (dugaan salah ucap)`, "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"); } }
+if (belum.size) add("Audio", "kritis", "A6", `transkrip balik belum ada atau dari audio lama: ${[...belum].join(", ")}`, `jalankan captions.mjs --lang en --scenes ${[...belum].join(",")}`);
 if (!assets.voice?.type) add("Audio", "sedang", "A3", "jenis/lisensi suara belum dicatat (assets.voice.type)", "catat: clone milik kreator atau voice berlisensi komersial, paket berbayar");
 // musik latar: tiap konten punya musik utama sendiri dan musik mood untuk scene tertentu (keputusan kreator 2026-11-27)
 { const audio = readJson(path.join(dir, "04-audio.json"), null); const extraDir = (t, c) => path.join(ROOT, "produksi/audio", t, c, "extra", "music.mp3");

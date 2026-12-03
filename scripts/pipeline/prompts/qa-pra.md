@@ -8,7 +8,7 @@ Bahan:
 - Teks: `03-script.json`, `03-naskah.md` (narasi Inggris dan Indonesia, judul, teks thumbnail). Periksa juga bahwa kedua bahasa menyatakan hal yang sama (angka, nama, cakupan tuduhan).
 - Fakta: cocokkan klaim angka, nama orang dan perusahaan, serta status hukum dengan `01-riset-viral.md` dan tautan sumber; klaim yang tidak bisa dibuka dicatat sebagai temuan.
 - Visual: gambar diam di `produksi/render/{{track}}/{{siklus}}/stills/` (daftarnya di `04-still.json`).
-- Audio: `05-qa.pra.json` (temuan otomatis) dan `produksi/captions/{{track}}/{{siklus}}/en.raw.json` terhadap `pronunciations`.
+- Audio: `05-qa.pra.json` (temuan otomatis) dan `produksi/captions/{{track}}/{{siklus}}/en.raw.json` terhadap `pronunciations` (raw cukup memuat scene yang memakai istilah itu; `en.json` berejaan naskah dan tidak membuktikan ucapan).
 - Channel: bandingkan dengan 3 siklus sebelumnya di channel yang sama.
 
 Gerak, irama, dan campuran musik **tidak diperiksa** di sini (keputusan kreator 2026-11-27: dicek manual oleh kreator setelah render). Tulis begitu di laporan; jangan dianggap lulus atau gagal.

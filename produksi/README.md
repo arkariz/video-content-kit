@@ -9,7 +9,7 @@ Engine Remotion bersama untuk semua track. Data dan output dipisah per `<ID>/<si
 - `preview/`: pilihan footage (`*.picks.json`, di-commit); halaman pratinjau dan kandidat dibuat ulang oleh `footage.mjs search`.
 - `sfx/`, `voices.json`: efek suara orisinal dan suara per bahasa.
 - Dokumen: `PIPELINE.md` (tahap dan gate), `CONTRACT.md` (kontrak visual), `STYLE.md` (gambar dan pemeran), `REFERENSI-GAYA.md`.
-- `audio/ captions/ footage/ render/`: di-gitignore (captions di-commit).
+- `audio/ captions/ footage/ render/`: di-gitignore (captions di-commit). Caption disusun dari alignment TTS; speech-to-text hanya untuk cek salah ucap (PIPELINE.md, "Narasi dan caption").
 
 Urutan (dari root repo, `--env-file` dibaca Node, bukan agent):
 

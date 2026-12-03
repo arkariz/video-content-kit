@@ -20,7 +20,7 @@ Gaya wajib: ilustrasi gerak penjelas R3 (`instruksi/referensi/gaya-visual.md`); 
 | naskah | LLM | `03-script.json`, `03-naskah.md` (sumber per klaim, stop-slop ≥ 35) | ya |
 | visual | LLM | `anchor`, `cast`, dan `shots` per kalimat di `03-script.json`, arah visual per scene di `03-visual.json`, `broll` untuk scene dunia nyata, dan komponen adegan `04-shots.tsx` | ya |
 | kontrak | skrip | `build-visual.mjs --check`: shots, anchor, cast, dan komponen tiap scene di `04-shots.tsx` | ya |
-| tts-en, caption-en | skrip | audio, caption (disamakan dengan naskah, hasil STT mentah disimpan) | ya |
+| tts-en, caption-en | skrip | audio + waktu per karakter, caption berejaan naskah, transkrip balik scene berpronunciations (bagian "Narasi dan caption") | ya |
 | still | skrip + gate | `scripts/pipeline/still.mjs`: still per scene R3 → `04-still.json` dinilai rubrik (agent) lalu disetujui kreator. Hanya naskah `visual_spec` versi 2; berhenti kode 3 sampai lulus. Berlaku juga di mode `otomatis`. | ya |
 | footage | skrip | pilih otomatis footage nyata berlisensi (skor tag + durasi, tanpa duplikat), unduh, catat lisensi | ya |
 | adegan | skrip | scene footage jadi latar nyata | ya |
@@ -31,6 +31,16 @@ Gaya wajib: ilustrasi gerak penjelas R3 (`instruksi/referensi/gaya-visual.md`); 
 | paket-review | skrip | `hasil/review/<ID>-<siklus>/index.html` | selalu jalan |
 
 Tahap LLM berjalan lewat `claude -p` bila CLI `claude` ada di PATH. Kalau tidak, penggerak mencetak prompt (`scripts/pipeline/prompts/`) dan keluar dengan kode 3. Di sesi Claude Code, "lanjut T01" menjalankan tahap itu. Bagian `claude -p` belum teruji di mesin ini karena CLI belum terpasang.
+
+## Narasi dan caption
+
+- **`tts.mjs`** memanggil [`/v1/text-to-speech/{voice_id}/with-timestamps`](https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps) hanya untuk scene yang belum punya mp3. Hasilnya `produksi/audio/<ID>/<NNN>/<lang>/<scene>.mp3` dan `<scene>.align.json` (hash mp3, naskah, ejaan fonetik yang dikirim, waktu per karakter).
+- **`captions.mjs`** menyusun `produksi/captions/<ID>/<NNN>/<lang>.json` per kata (`text`, `startMs`, `endMs`) dari alignment itu, tanpa API. Waktu dihitung dari teks fonetik yang diucapkan, lalu dipetakan kembali ke ejaan naskah.
+- **Speech-to-text hanya untuk cek salah ucap (A2):** scene EN yang memuat istilah `pronunciations`, dan hanya bila audionya berubah. Hasilnya di `en.raw.json`. `<lang>.cache.json` (ikut di-commit) mencatat hash audio untuk caption dan transkrip, jadi menjalankan ulang tanpa perubahan audio tidak memanggil API dan perbaikan caption dengan tangan bertahan.
+- **Cadangan:** audio tanpa `align.json` (atau yang alignment-nya tidak cocok) dan belum punya caption untuk audio itu memakai speech-to-text. Siklus lama yang audio dan captionnya tidak berubah dibiarkan apa adanya.
+- **Mengulang:** `captions.mjs --lang en --scenes s01,s02` membatasi scene. Untuk membuat ulang suara, hapus mp3 scene itu lalu jalankan `tts.mjs` dan `captions.mjs`. Untuk menyusun ulang caption atau transkrip tanpa membuat ulang suara, hapus entri scene itu di `<lang>.cache.json` **dan** di `<lang>.json` / `en.raw.json`.
+- **QA:** A2 membandingkan `en.raw.json` dengan istilahnya; A6 (kritis) bila transkrip scene berpronunciations belum ada atau berasal dari audio lama.
+- Uji tanpa kredit (API tiruan): `node scripts/produksi/uji-caption.mjs`.
 
 ## Mesin R3 (`shots`): spesifikasi animasi
 
@@ -537,7 +547,7 @@ Status uji (2026-11-27): riset, login T02, dan `analitik.mjs` jalan dengan akun 
 Keputusan kreator 2026-11-27: QA anti-slop pindah ke sebelum render penuh agar kegagalan tidak memaksa render ulang. `qa-gate.mjs` membaca baris `Keputusan:` (`LULUS`, `GAGAL`, atau `DILEWATI` atas permintaan kreator) dan `Sidik isi:` di `05-qa.md`. Sidik dihitung dari naskah (tanpa durasi) dan semua `.tsx` siklus; mengubah salah satunya membuat laporan kedaluwarsa. `GAGAL` menghentikan pipeline (kode 2), belum diperiksa berhenti dengan kode 3. Tahap `render` memeriksa gate lagi, juga untuk `--only` dan `--from`; memanggil `render.mjs` langsung tidak diperiksa dan tidak boleh dipakai untuk render penuh sebelum gate lulus. Lapisan visual memakai still; gerak, irama, dan campuran musik dicek manual kreator. Siklus yang sudah punya master tidak terkena gate. QA otomatis sesudah render tetap jalan.
 
 ## Yang dicek QA otomatis
-Durasi ≥ 8:00 (jeda variabel: 0,65 dtk, 1,4 dtk sebelum re-hook/payoff/CTA), jarak re-hook, gaya R3 (G1 scene tanpa shots, G2 shot kurang dari kalimat, G3 shot tanpa show/motion, G4 label tidak di kalimatnya, G5 tanpa anchor, G6 kontrak atau komponen adegan bermasalah, G7 arah visual `03-visual.json` belum siap), footage ≤ ⅓ dan tidak lebih dari 2 scene berurutan, file dan lisensi footage, kelengkapan adegan, pola slop (em dash, kontras palsu, pembuka basa-basi, frasa slop ID), bubble yang mengulang narasi, jumlah sumber, salah ucap lewat transkrip balik, catatan suara, musik latar (berbeda tiap konten, musik mood), thumbnail. Kemasan (lapisan "Kemasan", selalu saran, tidak pernah kritis; `scripts/pipeline/kemasan.mjs`): pasangan judul dan teks thumbnail dilint dengan `title.py` (youtube-agent-skill, MIT, `scripts/vendor/`): terpotong di 40/60 karakter, kata kabur, thumbnail mengulang judul. Chapter dicek terhadap aturan YouTube: mulai 00:00, minimal 3, masing-masing minimal 10 dtk. Analitik retensi setelah tayang: `scripts/pipeline/retensi.mjs` (`instruksi/08`).
+Durasi ≥ 8:00 (jeda variabel: 0,65 dtk, 1,4 dtk sebelum re-hook/payoff/CTA), jarak re-hook, gaya R3 (G1 scene tanpa shots, G2 shot kurang dari kalimat, G3 shot tanpa show/motion, G4 label tidak di kalimatnya, G5 tanpa anchor, G6 kontrak atau komponen adegan bermasalah, G7 arah visual `03-visual.json` belum siap), footage ≤ ⅓ dan tidak lebih dari 2 scene berurutan, file dan lisensi footage, kelengkapan adegan, pola slop (em dash, kontras palsu, pembuka basa-basi, frasa slop ID), bubble yang mengulang narasi, jumlah sumber, salah ucap lewat transkrip balik (A2, dan A6 bila transkripnya belum ada atau basi), catatan suara, musik latar (berbeda tiap konten, musik mood), thumbnail. Kemasan (lapisan "Kemasan", selalu saran, tidak pernah kritis; `scripts/pipeline/kemasan.mjs`): pasangan judul dan teks thumbnail dilint dengan `title.py` (youtube-agent-skill, MIT, `scripts/vendor/`): terpotong di 40/60 karakter, kata kabur, thumbnail mengulang judul. Chapter dicek terhadap aturan YouTube: mulai 00:00, minimal 3, masing-masing minimal 10 dtk. Analitik retensi setelah tayang: `scripts/pipeline/retensi.mjs` (`instruksi/08`).
 
 ## Kebutuhan agar benar-benar tanpa tangan
 1. CLI `claude` terpasang (tahap LLM), atau tetap pakai sesi Claude Code.
