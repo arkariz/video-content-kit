@@ -9,7 +9,7 @@ bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
 langkah_berikutnya: "siklus 001: kreator menonton master dan Shorts serta mendengar audio EN dan ID; catat jenis suara (A3); publish hanya dengan SETUJU kreator di alat rilis; multi audio ID dan A/B judul dipasang manual di Studio. Video berikutnya memakai transisi halus; sambungkan posisi subjek antar shot"
-menunggu_keputusan: null
+menunggu_keputusan: "siklus 001: enhance gaya sinema sebelum publish? A mesin saja (transisi baru, master tanpa caption), B mesin + palet per bab, bingkai depan, kamera dan callout di 12 scene kunci (rekomendasi), C tulis ulang penuh, atau D tidak diubah. Lihat siklus/001-sel-darah-merah/04-review-sinema.md"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---

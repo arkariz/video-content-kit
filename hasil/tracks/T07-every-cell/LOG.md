@@ -30,3 +30,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Master EN selesai dirender (10:40, belum dicampur musik). Pipeline dijeda sebelum Shorts atas permintaan kreator.
 - 2026-12-03: Shorts, campuran musik (EN dan audio ID), thumbnail, QA otomatis, paket review, dan rencana rilis selesai. Ditemukan inti tertutup caption di Short S1; menunggu keputusan. Belum dipublikasikan.
 - 2026-12-03: Kreator: T07/001 tidak dirender ulang (transisi klasik dan inti tertutup caption di Short S1 diterima); transisi halus berlaku mulai video berikutnya.
+- 2026-12-03: Review gaya sinema siklus 001 (04-review-sinema.md): 8 temuan, antara lain palet seragam, tepi bernilai tengah, kamera kecil, transisi klasik, caption terbakar. Menunggu keputusan tingkat enhance.
