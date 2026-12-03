@@ -339,17 +339,54 @@
      ],
      "catatan": "Render pertama (putaran 0, tanpa caption: semua shot terambil di awal, shot hold memakai adegan pertama) diperbaiki sebelum kritiknya sempat ditulis; gambarnya tidak disimpan.",
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-12-03",
+     "still": [
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s10-Master16x9-shot1.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s10-Master16x9-shot2.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s10-Master16x9-shot3.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 3,
+      "cahaya": 3,
+      "lingkungan": 4,
+      "komposisi": 3,
+      "kedalaman": 3,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "kritik": [
+      {
+       "masalah": "gerobak negara dan bank masih saling menimpa di wesel",
+       "penyebab": "dua jalur umpan bertemu pada sudut sempit",
+       "perbaikan": "hentikan gerobak negara lebih jauh dari wesel",
+       "hasil": ""
+      },
+      {
+       "masalah": "pita bawah dan lapangan tengah kosong; cahaya dan bahan tanah datar",
+       "penyebab": "tanah hanya bidang warna dengan kerikil",
+       "perbaikan": "tambah bayangan panjang, perbedaan permukaan, dan benda jalur",
+       "hasil": ""
+      }
+     ],
+     "catatan": "Penilaian agent dari salinan still kecil (izin kreator 2026-12-03); caption perkiraan tanpa TTS; gerak dan 9:16 tidak dinilai.",
+     "lulus": false
     }
    ],
    "still": [
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s10-Master16x9-shot1.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s10-Master16x9-shot2.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s10-Master16x9-shot3.jpg"
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s10-Master16x9-shot1.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s10-Master16x9-shot2.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s10-Master16x9-shot3.jpg"
    ],
    "skor": {
     "siluet": 4,
-    "kompleksitas": 3,
-    "hierarki": 3,
+    "kompleksitas": 4,
+    "hierarki": 4,
     "material": 3,
     "cahaya": 3,
     "lingkungan": 4,
@@ -360,16 +397,16 @@
    },
    "kritik": [
     {
-     "masalah": "awan latar depan kiri bawah terbaca sebagai noda ungu",
-     "penyebab": "FgCloud terlalu besar, y 1050",
-     "perbaikan": "kecilkan dan turunkan",
-     "hasil": "lihat putaran 2"
+     "masalah": "gerobak negara dan bank masih saling menimpa di wesel",
+     "penyebab": "dua jalur umpan bertemu pada sudut sempit",
+     "perbaikan": "hentikan gerobak negara lebih jauh dari wesel",
+     "hasil": ""
     },
     {
-     "masalah": "tiga gerobak bertumpuk di wesel, gerobak negara tertutup tiang papan",
-     "penyebab": "faktor berhenti cartAt terlalu dekat wesel",
-     "perbaikan": "gerobak berhenti lebih berjarak di jalur masing-masing",
-     "hasil": "lihat putaran 2"
+     "masalah": "pita bawah dan lapangan tengah kosong; cahaya dan bahan tanah datar",
+     "penyebab": "tanah hanya bidang warna dengan kerikil",
+     "perbaikan": "tambah bayangan panjang, perbedaan permukaan, dan benda jalur",
+     "hasil": ""
     }
    ]
   },
@@ -405,11 +442,47 @@
      ],
      "catatan": "",
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-12-03",
+     "still": [
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s11-Master16x9-shot1.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s11-Master16x9-shot2.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 3,
+      "hierarki": 4,
+      "material": 3,
+      "cahaya": 3,
+      "lingkungan": 3,
+      "komposisi": 4,
+      "kedalaman": 3,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "kritik": [
+      {
+       "masalah": "lantai halaman polos dan koin latar depan hampir tak terlihat",
+       "penyebab": "lantai satu warna, koin di luar bingkai",
+       "perbaikan": "beri sambungan pelat, rel, dan benda halaman; naikkan koin",
+       "hasil": ""
+      },
+      {
+       "masalah": "peti netral dan peti negara berdekatan warnanya",
+       "penyebab": "keluarga WOOD dan BRICK",
+       "perbaikan": "dinginkan peti netral",
+       "hasil": ""
+      }
+     ],
+     "catatan": "",
+     "lulus": false
     }
    ],
    "still": [
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s11-Master16x9-shot1.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s11-Master16x9-shot2.jpg"
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s11-Master16x9-shot1.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s11-Master16x9-shot2.jpg"
    ],
    "skor": {
     "siluet": 4,
@@ -418,17 +491,23 @@
     "material": 3,
     "cahaya": 3,
     "lingkungan": 3,
-    "komposisi": 3,
+    "komposisi": 4,
     "kedalaman": 3,
     "akurasi": 4,
     "polesan": 3
    },
    "kritik": [
     {
-     "masalah": "kubah dan bank terpotong tepi bingkai",
-     "penyebab": "posisi x 180 dan 1740 ditambah zoom",
-     "perbaikan": "geser ke dalam",
-     "hasil": "lihat putaran 2"
+     "masalah": "lantai halaman polos dan koin latar depan hampir tak terlihat",
+     "penyebab": "lantai satu warna, koin di luar bingkai",
+     "perbaikan": "beri sambungan pelat, rel, dan benda halaman; naikkan koin",
+     "hasil": ""
+    },
+    {
+     "masalah": "peti netral dan peti negara berdekatan warnanya",
+     "penyebab": "keluarga WOOD dan BRICK",
+     "perbaikan": "dinginkan peti netral",
+     "hasil": ""
     }
    ]
   },
@@ -466,17 +545,55 @@
      ],
      "catatan": "",
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-12-03",
+     "still": [
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s12-Master16x9-shot1.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s12-Master16x9-shot2.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s12-Master16x9-shot3.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s12-Master16x9-shot4.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 3,
+      "material": 3,
+      "cahaya": 3,
+      "lingkungan": 4,
+      "komposisi": 3,
+      "kedalaman": 3,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "kritik": [
+      {
+       "masalah": "rangka di lantai pabrik kecil dan seragam, terbaca ikon",
+       "penyebab": "skala 0,9 sampai 1,1 dalam kisi 3x3",
+       "perbaikan": "perbesar baris depan, beri jalur rel dan pos las per rangka",
+       "hasil": ""
+      },
+      {
+       "masalah": "koin yang jatuh melewati palang tidak tertangkap still",
+       "penyebab": "terikat waktu singkat",
+       "perbaikan": "cek di klip uji",
+       "hasil": ""
+      }
+     ],
+     "catatan": "",
+     "lulus": false
     }
    ],
    "still": [
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s12-Master16x9-shot1.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s12-Master16x9-shot2.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s12-Master16x9-shot3.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s12-Master16x9-shot4.jpg"
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s12-Master16x9-shot1.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s12-Master16x9-shot2.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s12-Master16x9-shot3.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s12-Master16x9-shot4.jpg"
    ],
    "skor": {
     "siluet": 4,
-    "kompleksitas": 3,
+    "kompleksitas": 4,
     "hierarki": 3,
     "material": 3,
     "cahaya": 3,
@@ -488,10 +605,16 @@
    },
    "kritik": [
     {
-     "masalah": "gerobak shot 1 menimpa tiang palang",
-     "penyebab": "berhenti di x 1445",
-     "perbaikan": "berhenti sebelum lengan palang",
-     "hasil": "diperbaiki sebelum putaran ini; dicek di putaran 2"
+     "masalah": "rangka di lantai pabrik kecil dan seragam, terbaca ikon",
+     "penyebab": "skala 0,9 sampai 1,1 dalam kisi 3x3",
+     "perbaikan": "perbesar baris depan, beri jalur rel dan pos las per rangka",
+     "hasil": ""
+    },
+    {
+     "masalah": "koin yang jatuh melewati palang tidak tertangkap still",
+     "penyebab": "terikat waktu singkat",
+     "perbaikan": "cek di klip uji",
+     "hasil": ""
     }
    ]
   },
@@ -546,12 +669,49 @@
      ],
      "catatan": "",
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-12-03",
+     "still": [
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s13-Master16x9-shot1.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s13-Master16x9-shot2.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s13-Master16x9-shot3.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 3,
+      "hierarki": 3,
+      "material": 3,
+      "cahaya": 3,
+      "lingkungan": 4,
+      "komposisi": 3,
+      "kedalaman": 3,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "kritik": [
+      {
+       "masalah": "shot mundur penuh menyisakan sepertiga bawah kosong; gerobak penjual melayang di tengah lapangan",
+       "penyebab": "latar depan satu benda buram",
+       "perbaikan": "rancang latar depan berlapis",
+       "hasil": ""
+      },
+      {
+       "masalah": "enggang kecil dan jauh dari penumpang",
+       "penyebab": "ditaruh di tanah depan peron",
+       "perbaikan": "tempatkan di peron",
+       "hasil": ""
+      }
+     ],
+     "catatan": "",
+     "lulus": false
     }
    ],
    "still": [
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s13-Master16x9-shot1.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s13-Master16x9-shot2.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-1/s13-Master16x9-shot3.jpg"
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s13-Master16x9-shot1.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s13-Master16x9-shot2.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/uji-s10-s13/putaran-2/s13-Master16x9-shot3.jpg"
    ],
    "skor": {
     "siluet": 4,
@@ -567,28 +727,16 @@
    },
    "kritik": [
     {
-     "masalah": "label OPERATOR menempel tepi kiri",
-     "penyebab": "posisi mengikuti dunia tanpa jepitan",
-     "perbaikan": "jepit x minimal",
-     "hasil": "lihat putaran 2"
+     "masalah": "shot mundur penuh menyisakan sepertiga bawah kosong; gerobak penjual melayang di tengah lapangan",
+     "penyebab": "latar depan satu benda buram",
+     "perbaikan": "rancang latar depan berlapis",
+     "hasil": ""
     },
     {
-     "masalah": "gerobak penjual latar depan terbaca gumpalan di bawah",
-     "penyebab": "y 1010 tertutup caption",
-     "perbaikan": "turunkan",
-     "hasil": "lihat putaran 2"
-    },
-    {
-     "masalah": "enggang terlalu besar dan paruhnya terpotong; penanda perpindahan ketiga belum muncul",
-     "penyebab": "skala 0.62 di x 2920; urutan muncul terlambat",
-     "perbaikan": "perkecil, geser, percepat urutan",
-     "hasil": "lihat putaran 2"
-    },
-    {
-     "masalah": "pil HOW MUCH dan AND WHEN tidak ada di kontrak label",
-     "penyebab": "ditambahkan di kode",
-     "perbaikan": "hapus",
-     "hasil": "lihat putaran 2"
+     "masalah": "enggang kecil dan jauh dari penumpang",
+     "penyebab": "ditaruh di tanah depan peron",
+     "perbaikan": "tempatkan di peron",
+     "hasil": ""
     }
    ]
   }

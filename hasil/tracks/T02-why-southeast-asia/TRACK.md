@@ -8,10 +8,10 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
-langkah_berikutnya: "005: kreator menyetujui beda narasi s10-s13, lalu spec visual, kode, dan still uji; analitik lengkap 001 jatuh tempo 2026-12-03; perapian dokumen di sesi portfolio terpisah"
+langkah_berikutnya: "005: kreator melihat still uji s10-s13 putaran 2; lalu poles putaran 3 atau klip uji tanpa suara; perapian dokumen di sesi portfolio terpisah"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 profil_publish: "default"     # nama API profil Upload-Post yang tampil sebagai "equatorlogic" (channel Asia Tenggara)
-menunggu_keputusan: "005: setujui beda narasi s10-s13 (02-brief.md); nilai still s01 sebagai patokan atau poles lagi"
+menunggu_keputusan: "005: nilai still uji s10-s13 putaran 2 (belum lulus menurut agent); poles lagi atau render klip uji tanpa suara sebelum QA"
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---
@@ -186,3 +186,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-12-03: Ekspor Studio diterima. Tetap menonton Shorts uji-V2 median 44,1% (zona gagal). Jam produksi belum dicatat. Sambungan Facebook terbaca lagi.
 - 2026-12-03: Kreator menyatakan waktu produksi long-form dan Short di bawah ambang V2 (tanpa angka jam).
 - 2026-12-03: Kreator memilih alternatif visual s10 B, s11 A, s12 A, s13 A; beda narasi dan beat visual diajukan di 02-brief.md. Disepakati: uji s10-s13 lebih dulu, perapian dokumen (audit tempelan kreator) di sesi portfolio terpisah. Urutan QA/render yang bertentangan di instruksi/05 diperbaiki sekarang.
+- 2026-12-03: Kreator menyetujui beda narasi s10-s13 dan menjadikan still s01 putaran 4 patokan (dipoles lagi setelah TTS). Narasi, spec visual, dan kode s10-s13 diterapkan; shot `hold` s10, s11, s13 menjadi `cut` dengan kamera bersambung. Still putaran 1 dan 2 (caption perkiraan, 16:9): belum lulus, material, cahaya, polesan 3 menurut agent. Kreator mengizinkan agent melihat still lewat salinan kecil.

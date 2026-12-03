@@ -128,7 +128,7 @@ Dirinci di `03-visual.json` versi 2 setelah naskah. Cerita yang disetujui tidak 
 
 ## Uji "visualkan mekanisme": s10 sampai s13 (2026-12-03, disetujui kreator untuk diuji; narasi boleh diubah)
 
-Status: **alternatif dipilih kreator 2026-12-03 (s10 B, s11 A, s12 A, s13 A)**; beda narasi di bawah menunggu persetujuan. Naskah, spec, dan kode s10-s13 belum diubah.
+Status: **alternatif dan beda narasi disetujui kreator 2026-12-03**. Naskah, spec, dan kode s10-s13 sudah diubah; still uji putaran 2 belum lulus (`04-still.json`). Klip uji belum dirender.
 
 ### Peta sebab-akibat
 
@@ -174,7 +174,7 @@ Urutan memilih: akurat, lalu mudah dipahami, baru menarik.
 
 Klip s10-s13 tanpa suara: orang awam bisa menyebut tiga sumber, bahwa sebagian uang menunggu pekerjaan, dan ke mana ujungnya. Dibandingkan dengan versi sekarang.
 
-### Beda narasi yang diusulkan (belum masuk `03-script.json`)
+### Beda narasi (disetujui kreator 2026-12-03, sudah masuk `03-script.json`)
 
 | Scene | Sekarang | Usulan |
 | --- | --- | --- |

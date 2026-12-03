@@ -15,9 +15,9 @@ const drift = (c: Cam, t: number): Cam => ({ x: c.x + Math.sin(t * 0.37) * 6, y:
 
 /** Latar depan: awan besar buram terpotong bingkai (s10). */
 const FgCloud: React.FC<{ t: number }> = ({ t }) => (
-  <g filter="url(#r3b6)" opacity={0.9}>
-    <Cloud x={20 + Math.sin(t * 0.4) * 16} y={1050} s={190} seed={14} base="#e9b9ab" lit="#fff0dc" shadow="#a97a94" />
-    <Cloud x={1990 + Math.cos(t * 0.35) * 14} y={1100} s={150} seed={21} base="#e9b9ab" lit="#fff0dc" shadow="#a97a94" />
+  <g filter="url(#r3b6)" opacity={0.7}>
+    <Cloud x={20 + Math.sin(t * 0.4) * 16} y={1140} s={140} seed={14} base="#e9b9ab" lit="#fff0dc" shadow="#a97a94" />
+    <Cloud x={1990 + Math.cos(t * 0.35) * 14} y={1160} s={120} seed={21} base="#e9b9ab" lit="#fff0dc" shadow="#a97a94" />
   </g>
 );
 
@@ -45,7 +45,7 @@ const S10Reveal: React.FC = () => {
 
 const CARTS: { path: Bez; delay: number }[] = [{ path: FEED.state, delay: 0 }, { path: FEED.bank, delay: 0.55 }, { path: FEED.cash, delay: 1.1 }];
 /** Posisi gerobak: u 0..1 di jalur umpan. Tiga gerobak berhenti berderet di wesel, tidak menumpuk. */
-const cartAt = (i: number, u: number) => bez(CARTS[i].path, u * [0.97, 0.7, 0.66][i]);
+const cartAt = (i: number, u: number) => bez(CARTS[i].path, u * [0.74, 0.6, 0.56][i]);
 
 const S10Carts: React.FC = () => {
   const { t, word, dur } = useShot();
@@ -131,11 +131,11 @@ const CrateYard: React.FC<{ t: number; lit: number; split: number; bank: number;
       {/* lantai halaman: pelat bertebal dengan garis cat */}
       <path d="M520 372H1400L1860 886H60Z" fill="#f3dcb4" /><path d="M60 886H1860V920H60Z" fill="#a87480" /><path d="M520 372H1400" stroke="#fff6dc" strokeWidth={5} />
       {Array.from({ length: 11 }, (_, i) => <path key={i} d={`M${560 + i * 80} 384L${150 + i * 162} 874`} stroke="#e2c096" strokeWidth={3} />)}
-      <g transform="translate(180 520) scale(0.82)"><Dome x={0} base={0} t={t} /></g>
-      <g transform="translate(1740 520) scale(0.82)"><BankHouse x={0} base={0} /></g>
+      <g transform="translate(262 520) scale(0.8)"><Dome x={0} base={0} t={t} /></g>
+      <g transform="translate(1658 520) scale(0.8)"><BankHouse x={0} base={0} /></g>
       {/* garis penghubung ke asal uang */}
-      {split > 0 && <path d="M205 545Q250 640 380 660" stroke="#c4624e" strokeWidth={11} strokeLinecap="round" fill="none" strokeDasharray="4 24" strokeDashoffset={-t * 60} opacity={split} />}
-      {bank > 0 && <path d="M1715 545Q1670 640 1540 660" stroke="#6a5e98" strokeWidth={11} strokeLinecap="round" fill="none" strokeDasharray="4 24" strokeDashoffset={-t * 60} opacity={bank} />}
+      {split > 0 && <path d="M270 548Q300 640 400 660" stroke="#c4624e" strokeWidth={11} strokeLinecap="round" fill="none" strokeDasharray="4 24" strokeDashoffset={-t * 60} opacity={split} />}
+      {bank > 0 && <path d="M1650 548Q1620 640 1520 660" stroke="#6a5e98" strokeWidth={11} strokeLinecap="round" fill="none" strokeDasharray="4 24" strokeDashoffset={-t * 60} opacity={bank} />}
       {/* kotak kas operator: kecil, di depan celah tengah */}
       {cash > 0 && <g opacity={cash}><Safe x={1146} base={846} s={0.9} /><path d="M1090 806Q1060 820 1036 806" stroke="#2c8c86" strokeWidth={9} fill="none" strokeLinecap="round" strokeDasharray="4 18" /></g>}
       {Array.from({ length: 10 }, (_, r) => Array.from({ length: 10 }, (_, c) => {
@@ -321,7 +321,7 @@ const StandIn: React.FC<{ x: number; y: number; r: number; t: number }> = ({ x, 
 );
 
 const Vendor: React.FC<{ t: number }> = ({ t }) => (
-  <g filter="url(#r3b6)" transform={`translate(${1850 + Math.sin(t * 0.7) * 8} 1010)`}>
+  <g filter="url(#r3b6)" transform={`translate(${1850 + Math.sin(t * 0.7) * 8} 1085)`}>
     <path d={rr(-110, -90, 220, 110, 22)} fill="#2c8c86" /><path d="M-130 -90Q0 -200 130 -90Z" fill="#ff9f43" /><path d="M0 -140V-92" stroke="#3b1f5e" strokeWidth={10} />
     {[-64, 64].map((a) => <circle key={a} cx={a} cy={34} r={30} fill="#3b1f5e" />)}
   </g>
@@ -379,7 +379,7 @@ const S13Ride: React.FC = () => {
         {train > 0 && <g opacity={train}><Consist x={tx} y={TRUNK_Y - 4} s={1.25} /></g>}
       </Layer>
       <Layer cam={cam} d={1.35}><Vendor t={t + 2} /></Layer>
-      <Pill x={ox} y={Math.max(140, oy)} text="OPERATOR" p={a * (1 - seg(t, tFa + 0.6, tFa + 1))} bg="#a8473c" />
+      <Pill x={Math.max(230, ox)} y={Math.max(140, oy)} text="OPERATOR" p={a * (1 - seg(t, tFa + 0.6, tFa + 1))} bg="#a8473c" />
       <Pill x={qx} y={Math.max(140, qy)} text="FACTORY" p={b} bg="#463b72" />
     </Frame>
   );
@@ -387,10 +387,9 @@ const S13Ride: React.FC = () => {
 
 const S13Ask: React.FC = () => {
   const { t, word } = useShot();
-  const tE = tw(word("handover"), 0.5), tH = tw(word("much"), 2.4), tW = tw(word("when"), 3.4);
+  const tE = tw(word("handover"), 0.5);
   const cam = drift(camMix({ x: 2560, y: 540, z: 1.1 }, { x: 1505, y: 520, z: 0.62 }, seg(t, 0, 1.5, io)), t);
-  const m = (i: number) => seg(t, tE + 0.35 + i * 0.4, tE + 0.65 + i * 0.4, Easing.out(Easing.back(1.8)));
-  const [mx] = toScreen(cam, 1535, 0);
+  const m = (i: number) => seg(t, tE + 0.15 + i * 0.28, tE + 0.45 + i * 0.28, Easing.out(Easing.back(1.8)));
   return (
     <Frame vignette={0.36}>
       <Ground t={t} cam={cam} />
@@ -399,11 +398,9 @@ const S13Ask: React.FC = () => {
         <Consist x={mix(2670, 2420, seg(t, 0, 1.5, io))} y={TRUNK_Y - 4} s={1.25} />
         {/* tiga perpindahan tangan: sumber ke operator, operator ke pabrik, pabrik ke penumpang */}
         {[WESEL[0], 1555, 2310].map((x, i) => <g key={x}><path d={`M${x} ${TRUNK_Y - 30}V${330}`} stroke="#4a3458" strokeWidth={7} strokeDasharray="6 20" strokeLinecap="round" opacity={m(i)} /><AskMark x={x} y={235} p={m(i) * 1.18} t={t} /></g>)}
-        <g transform="translate(2920 800)"><ellipse cx={0} cy={4} rx={90} ry={14} fill="#2c1a4a" opacity={0.45} /><Enggang x={0} y={0} s={0.62} t={t} expr="neutral" /></g>
+        <g transform="translate(2790 830)"><ellipse cx={0} cy={4} rx={66} ry={11} fill="#2c1a4a" opacity={0.45} /><Enggang x={0} y={0} s={0.44} t={t} expr="neutral" /></g>
       </Layer>
       <Layer cam={cam} d={1.35}><Vendor t={t + 4} /></Layer>
-      <Pill x={mx - 190} y={796} text="HOW MUCH?" p={seg(t, tH - 0.05, tH + 0.25, Easing.out(Easing.back(1.7)))} bg="#e2682f" />
-      <Pill x={mx + 190} y={796} text="AND WHEN?" p={seg(t, tW - 0.05, tW + 0.25, Easing.out(Easing.back(1.7)))} bg="#2c8c86" />
     </Frame>
   );
 };

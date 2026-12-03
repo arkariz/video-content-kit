@@ -3440,10 +3440,42 @@
      "material": {
       "type": "concrete"
      }
+    },
+    {
+     "id": "gerobak",
+     "name": "tiga gerobak koin dari tiga asal uang",
+     "treatment": "metaphor",
+     "detail_level": "L2",
+     "anatomy": "gerobak tambang kayu trapesium beroda dua, bibir gelap, tumpukan koin emas di atas bak; gerobak kas operator jelas lebih kecil dari dua lainnya",
+     "scale_ref": "lebar 130 px terhadap depo 430 px; gerobak kas 62 persennya",
+     "silhouette": "trapesium terbalik dengan tiga tumpukan di atas dan dua roda bulat",
+     "material": {
+      "type": "matte",
+      "highlight": "sabit kiri atas pada bak kayu"
+     },
+     "claims": [
+      "C27"
+     ]
+    },
+    {
+     "id": "papan",
+     "name": "papan jumlah program di samping wesel",
+     "treatment": "metaphor",
+     "detail_level": "L2",
+     "anatomy": "papan teal membulat di atas dua tiang ungu, panel malam di tengah, deret lampu kecil di tepi atas, label angka menempel pada panel",
+     "scale_ref": "tinggi 290 px, setinggi depo",
+     "silhouette": "persegi lebar di atas dua kaki",
+     "material": {
+      "type": "matte",
+      "highlight": "sabit kiri atas"
+     },
+     "claims": [
+      "C27"
+     ]
     }
    ],
    "environment": {
-    "setting": "hamparan Jakarta yang disederhanakan dilihat miring dari atas sebagai alas peta jalur uang",
+    "setting": "satu bentang tetap jalur uang dilihat sedikit dari atas: kubah negara dan bank berpilar di kiri, brankas kecil di depan, tiga jalur rel bertemu di wesel, lalu depo operator, palang perlintasan, pabrik, dan kanopi peron (perumpamaan, bukan tata letak nyata)",
     "landmark": "palang teal di tengah peta",
     "types": [
      "awan gugus lobus",
@@ -3472,8 +3504,8 @@
    },
    "behavior": [
     {
-     "subject": "koin",
-     "action": "kabut tipis tersibak dari tiga sumber",
+     "subject": "jalur",
+     "action": "kamera mundur dan kabut tersibak dari kubah, bank, dan brankas",
      "trigger": "kata \"money\"",
      "result": "tiga asal uang muncul",
      "treatment": "metaphor",
@@ -3482,20 +3514,20 @@
      ]
     },
     {
-     "subject": "jalur",
-     "action": "satu garis cahaya berjalan sumber ke peron dan berhenti sebentar di tiap lembaga",
+     "subject": "gerobak",
+     "action": "tiga gerobak berangkat bergiliran menuju satu wesel; garis cahaya berjalan ke peron",
      "trigger": "kata \"institutions\"",
-     "result": "rute lengkap terbaca",
+     "result": "tiga arah satu tujuan, perhentian menyala",
      "treatment": "metaphor",
      "claims": [
       "C27"
      ]
     },
     {
-     "subject": "koin",
-     "action": "tiga aliran mengisi kolam, label RP9.18T",
+     "subject": "papan",
+     "action": "papan naik di samping wesel, lalu atap parlemen muncul",
      "trigger": "kata \"trillion\"",
-     "result": "nilai program yang lebih luas",
+     "result": "jumlah program yang lebih luas, disampaikan di DPR",
      "treatment": "metaphor",
      "claims": [
       "C27"
@@ -3504,21 +3536,21 @@
    ],
    "composition": {
     "camera": "miring dari atas, lebar",
-    "placement": "16:9: mulai di palang x 960, mundur ke tiga sumber: kubah x 260 y 470, bank x 260 y 700, brankas operator x 560 y 760; shot 3 tiga aliran bertemu di kolam x 520 y 620. 9:16: sumber di atas, kolam di tengah, peron bawah.",
+    "placement": "16:9: shot 1 mulai di palang lalu mundur ke tiga sumber; shot 2 gerobak dari kiri atas, kiri bawah, dan depan menuju wesel di x tengah, kamera mundur sampai peron; shot 3 gerobak berderet di wesel, papan di atasnya. 9:16: tidak dipakai di Short; bila dipakai, sumber di atas dan wesel di tengah.",
     "focal": "peta jalur uang (jangkar video): paling jenuh dan paling kontras",
     "negative_space": "bagian atas untuk label"
    },
    "animation": {
-    "initial": "palang di tengah, kiri tertutup kabut",
+    "initial": "palang dan depo, kamera dekat",
     "sequence": [
-     "[money] kabut tipis tersibak dari tiga sumber → tiga asal uang muncul",
-     "[institutions] satu garis cahaya berjalan sumber ke peron dan berhenti sebentar di tiap lembaga → rute lengkap terbaca",
-     "[trillion] tiga aliran mengisi kolam, label RP9.18T → nilai program yang lebih luas"
+     "[money] kamera mundur, kabut tersibak → tiga asal uang muncul",
+     "[institutions] gerobak berangkat bergiliran, garis cahaya ke peron → rute terbaca",
+     "[trillion] papan naik di wesel → jumlah program"
     ],
-    "camera_move": "pan mundur dari palang ke sumber, lalu mundur penuh sampai peron, lalu kembali ke kolam",
+    "camera_move": "mundur ke kiri, lalu mundur penuh, lalu dolly pelan ke wesel",
     "secondary": "kabut tersibak; kereta mini di rel ujung; burung dari kubah",
-    "transition": "cut | jembatan gagasan: kolam koin menyebar menjadi kisi seratus koin s11",
-    "final": "kolam terisi dari tiga sumber"
+    "transition": "cut | jembatan gagasan: isi gerobak menjadi seratus peti di halaman depo s11",
+    "final": "tiga gerobak di wesel di bawah papan"
    },
    "simplifications": [
     "Nilai Rp9,18 T adalah program yang lebih luas, bukan hanya kontrak 16 rangkaian."
@@ -3596,34 +3628,6 @@
    ],
    "subjects": [
     {
-     "id": "koin",
-     "name": "kisi seratus koin proporsi dana program",
-     "treatment": "simplified",
-     "detail_level": "L1",
-     "anatomy": "cakram emas tebal dengan tepi bergerigi halus, cincin dalam timbul tanpa gambar, sisi samping terlihat saat miring; dipakai tunggal, dalam kisi sepuluh kali sepuluh, atau tumpukan yang tingginya sebanding nilai",
-     "scale_ref": "diameter 52 px dalam kisi, 140 px saat tunggal",
-     "silhouette": "bulat pipih bersisi tebal; tumpukan berupa tabung bergaris",
-     "material": {
-      "type": "metal",
-      "highlight": "sabit kiri atas dan satu titik kilap"
-     },
-     "proportions": "tebal 15% diameter",
-     "details": [
-      "tepi gerigi",
-      "cincin dalam",
-      "sabit kilap",
-      "bayangan kontak"
-     ],
-     "claims": [
-      "C27"
-     ],
-     "must_not": [
-      "gambar tokoh",
-      "simbol mata uang nyata",
-      "koin melayang tanpa tujuan"
-     ]
-    },
-    {
      "id": "jalur",
      "name": "peta jalur uang (jangkar video)",
      "treatment": "metaphor",
@@ -3698,10 +3702,37 @@
      "material": {
       "type": "glossy"
      }
+    },
+    {
+     "id": "peti",
+     "name": "seratus peti bertanda koin sebagai porsi dana program",
+     "treatment": "simplified",
+     "detail_level": "L1",
+     "anatomy": "peti kubus rendah dengan tutup dan sisi kanan terlihat, satu cakram koin di muka depan; seratus peti sepuluh kali sepuluh berkedalaman; porsi dibedakan warna dan pola muka depan (negara bata polos, bank ungu bergaris miring, kas teal berbingkai putus)",
+     "scale_ref": "lebar 70 px di baris depan, mengecil ke belakang sampai 52 px",
+     "silhouette": "kubus rendah bersisi miring dengan titik emas di tengah",
+     "proportions": "tinggi 70 persen lebar; sisi miring 20 persen lebar",
+     "material": {
+      "type": "matte",
+      "highlight": "garis terang di bibir atas"
+     },
+     "details": [
+      "koin di muka",
+      "sisi gelap kanan",
+      "bayangan kontak",
+      "pola porsi"
+     ],
+     "claims": [
+      "C27"
+     ],
+     "must_not": [
+      "peti terbaca sebagai barang tanpa tanda koin",
+      "porsi kas diperbesar"
+     ]
     }
    ],
    "environment": {
-    "setting": "hamparan Jakarta yang disederhanakan dilihat miring dari atas sebagai alas peta jalur uang",
+    "setting": "halaman depo operator sebagai lantai berkedalaman; kubah negara di kiri, bank di kanan, depo di belakang (perumpamaan)",
     "landmark": "palang teal di tengah peta",
     "types": [
      "penanda dan titik peta",
@@ -3726,30 +3757,30 @@
    },
    "behavior": [
     {
-     "subject": "koin",
-     "action": "58 koin berubah emas penuh dari kiri atas dan garis menyambung ke kubah",
+     "subject": "peti",
+     "action": "58 peti berubah warna bata lalu bergeser ke kiri membentuk blok negara",
      "trigger": "kata \"capital\"",
-     "result": "porsi terbesar",
+     "result": "porsi terbesar bisa dihitung",
      "treatment": "simplified",
      "claims": [
       "C27"
      ]
     },
     {
-     "subject": "koin",
-     "action": "40 koin berubah emas pucat bergaris dan garis menyambung ke bank",
-     "trigger": "kata \"loans\"",
-     "result": "pinjaman",
+     "subject": "peti",
+     "action": "40 peti berubah ungu bergaris lalu bergeser ke kanan",
+     "trigger": "kata \"bank\"",
+     "result": "blok pinjaman bank",
      "treatment": "simplified",
      "claims": [
       "C27"
      ]
     },
     {
-     "subject": "koin",
-     "action": "2 koin berubah krem berbingkai dan garis menyambung ke brankas",
+     "subject": "peti",
+     "action": "2 peti tetap di tengah depan, terangkat di samping brankas kecil",
      "trigger": "kata \"cash\"",
-     "result": "porsi sangat kecil tetap kecil",
+     "result": "kas operator sangat kecil tetap kecil",
      "treatment": "simplified",
      "claims": [
       "C27"
@@ -3757,28 +3788,27 @@
     }
    ],
    "composition": {
-    "camera": "dari atas hampir tegak lurus",
-    "placement": "16:9: kisi 10x10 di x 720-1380 y 260-760; label PMN di kiri dekat kubah, bank di kanan bawah, kas operator pada dua koin pojok. 9:16: kisi di tengah, tiga label bertumpuk di bawahnya.",
-    "focal": "kisi seratus koin proporsi dana program: paling jenuh dan paling kontras",
+    "camera": "sedikit dari atas, menghadap lantai halaman",
+    "placement": "16:9: kisi peti di tengah lantai; blok negara geser kiri, blok bank geser kanan, dua peti kas di celah tengah depan di atas pita caption. 9:16: tidak dipakai di Short; bila dipakai, tiga blok bertumpuk.",
+    "focal": "seratus peti bertanda koin",
     "negative_space": "bagian atas untuk label"
    },
    "animation": {
-    "initial": "seratus koin abu hangat",
+    "initial": "seratus peti coklat netral di lantai halaman",
     "sequence": [
-     "[capital] 58 koin berubah emas penuh dari kiri atas dan garis menyambung ke kubah → porsi terbesar",
-     "[loans] 40 koin berubah emas pucat bergaris dan garis menyambung ke bank → pinjaman",
-     "[cash] 2 koin berubah krem berbingkai dan garis menyambung ke brankas → porsi sangat kecil tetap kecil"
+     "[capital] 58 peti berubah bata dan bergeser → blok negara",
+     "[bank] 40 peti berubah ungu dan bergeser → blok bank",
+     "[cash] 2 peti terangkat di tengah → porsi kas"
     ],
-    "camera_move": "diam; dolly kecil ke dua koin terakhir",
+    "camera_move": "mundur kecil, lalu dolly ke dua peti terakhir",
     "secondary": "kilap berjalan melintasi kisi; titik motor di jalan jauh",
-    "transition": "hold | jembatan gagasan: koin emas menumpuk menjadi tumpukan modal s12",
-    "final": "kisi tiga pola 58, 40, 2 dengan garis ke asalnya"
+    "transition": "cut | jembatan gagasan: porsi modal negara menjadi gerobak yang bergerak ke palang s12",
+    "final": "tiga blok terpisah dan terbaca"
    },
    "simplifications": [
     "58, 40, 2 adalah pembulatan dari Rp5,3 T, Rp3,69 T, dan sekitar Rp0,19 T."
    ],
    "assets": [
-    "koin: satu komponen dipakai ulang di semua scene",
     "jalur: satu komponen dipakai ulang di semua scene",
     "penanda-peta: satu komponen dipakai ulang di semua scene",
     "awan: satu komponen dipakai ulang di semua scene",
@@ -4011,10 +4041,45 @@
       "C49",
       "C51"
      ]
+    },
+    {
+     "id": "palang",
+     "name": "palang perlintasan di jalur menuju pabrik",
+     "treatment": "metaphor",
+     "detail_level": "L2",
+     "anatomy": "tiang teal membulat berlampu jingga, lengan putih bergaris merah pada engsel bulat, melintang di depan rel dan terangkat sedikit demi sedikit tanpa hitungan",
+     "scale_ref": "tinggi tiang 170 px, sedikit di atas gerobak",
+     "silhouette": "tiang tegak dengan lengan miring bergaris",
+     "material": {
+      "type": "matte",
+      "highlight": "sabit kiri atas"
+     },
+     "claims": [
+      "C28"
+     ]
+    },
+    {
+     "id": "map-termin",
+     "name": "map termin pembayaran tertutup bersegel",
+     "treatment": "metaphor",
+     "detail_level": "L2",
+     "anatomy": "map karton coklat muda tertutup dengan dua pita merah bersilang dan segel bulat di tengah, tergantung pada tali dari kait tiang palang",
+     "scale_ref": "selebar dua pertiga tinggi tiang palang pada skala dekat",
+     "silhouette": "persegi bertab di bawah segitiga tali",
+     "material": {
+      "type": "matte",
+      "highlight": "sabit kiri atas"
+     },
+     "claims": [
+      "C28"
+     ],
+     "must_not": [
+      "isi atau teks termin terlihat"
+     ]
     }
    ],
    "environment": {
-    "setting": "lantai dan gerbang pabrik kereta bergaya umum (tata letak asli belum diriset)",
+    "setting": "satu bentang tetap jalur uang dilihat sedikit dari atas: kubah negara dan bank berpilar di kiri, brankas kecil di depan, tiga jalur rel bertemu di wesel, lalu depo operator, palang perlintasan, pabrik, dan kanopi peron (perumpamaan, bukan tata letak nyata)",
     "landmark": "derek gantung kuning melintang di atas lantai",
     "types": [
      "derek gantung bergaris",
@@ -4043,9 +4108,9 @@
    "behavior": [
     {
      "subject": "koin",
-     "action": "tumpukan melompat satu anak tangga",
+     "action": "gerobak meluncur lalu berhenti di depan palang",
      "trigger": "kata \"steps\"",
-     "result": "uang bergerak bertahap",
+     "result": "uang menunggu di tiap tahap",
      "treatment": "simplified",
      "claims": [
       "C28"
@@ -4053,9 +4118,9 @@
     },
     {
      "subject": "koin",
-     "action": "tumpukan tiba di depo dengan penanda MAY, 41% tingginya terpisah dan masuk pabrik",
-     "trigger": "kata \"May\"",
-     "result": "diterima operator dan sebagian dibayarkan",
+     "action": "tumpukan 1,8 T tiba di depo dengan kalender Mei; irisan 41 persen tingginya melewati palang ke pabrik",
+     "trigger": "kata \"paid\"",
+     "result": "yang sudah dibayarkan terpisah dari sisanya",
      "treatment": "simplified",
      "claims": [
       "C28"
@@ -4063,10 +4128,20 @@
     },
     {
      "subject": "slot",
-     "action": "ruas tersambung satu per satu, satu koin turun hanya setelah ruas tersambung",
+     "action": "sembilan rangka bertambah ruas; koin sisa antre di palang yang terangkat sedikit",
      "trigger": "kata \"progress\"",
-     "result": "pembayaran mengikuti kemajuan",
+     "result": "pembayaran menunggu pekerjaan",
      "treatment": "simplified",
+     "claims": [
+      "C28"
+     ]
+    },
+    {
+     "subject": "map-termin",
+     "action": "map turun dan berayun tetap tertutup",
+     "trigger": "kata \"terms\"",
+     "result": "isi termin tidak ada di sumber",
+     "treatment": "metaphor",
      "claims": [
       "C28"
      ]
@@ -4074,24 +4149,27 @@
    ],
    "composition": {
     "camera": "sejajar, sedikit dari atas",
-    "placement": "16:9: tangga tiga pos: negara x 300, depo x 840, gerbang pabrik x 1440; tumpukan setinggi 360 px (1,8 T) di depo lalu irisan 149 px (744 B) pindah ke pabrik; shot 3 sembilan slot setengah jadi di y 520-760. 9:16: tangga tegak atas ke bawah; sembilan slot 3x3.",
+    "placement": "16:9: shot 1 gerobak berhenti kiri palang; shot 2 tumpukan di depan depo, irisan bergerak ke kanan; shot 3 sembilan rangka 3x3 di lantai pabrik, palang dan sisa uang di kiri; shot 4 tiang palang dekat di tengah, map tergantung di kanannya, enggang kanan bawah. 9:16: tidak dipakai di Short.",
     "focal": "tumpukan modal negara 2025: paling jenuh dan paling kontras",
     "negative_space": "bagian atas untuk label"
    },
    "animation": {
-    "initial": "tumpukan di anak tangga negara",
+    "initial": "jalur sore, gerobak berangkat dari wesel",
     "sequence": [
-     "[steps] tumpukan melompat satu anak tangga → uang bergerak bertahap",
-     "[May] tumpukan tiba di depo dengan penanda MAY, 41% tingginya terpisah dan masuk pabrik → diterima operator dan sebagian dibayarkan",
-     "[progress] ruas tersambung satu per satu, satu koin turun hanya setelah ruas tersambung → pembayaran mengikuti kemajuan"
+     "[steps] gerobak berhenti di palang → tahapan",
+     "[May] tumpukan tiba, kalender Mei → diterima operator",
+     "[paid] irisan 41 persen melewati palang → dibayarkan",
+     "[progress] rangka bertambah, palang terangkat sedikit → mengikuti kemajuan",
+     "[terms] map tertutup turun → batas pengetahuan"
     ],
-    "camera_move": "pan kiri ke kanan mengikuti tumpukan, lalu push ke lantai pabrik",
+    "camera_move": "ikut gerobak, geser ke pabrik, lalu dekat ke tiang palang",
     "secondary": "derek memindahkan rangka; percikan las; forklift lewat",
-    "transition": "wipe | jembatan gagasan: satu koin lepas dari antrean dan membesar untuk s13",
-    "final": "sisa tumpukan di depo, antrean koin menunggu di atas slot belum jadi"
+    "transition": "push | jembatan gagasan: kamera mendekat ke palang, lalu satu koin perumpamaan membuka s13",
+    "final": "map tertutup tergantung di palang"
    },
    "simplifications": [
-    "Termin kontrak tidak diketahui; sambungan ruas hanya menggambarkan pembayaran mengikuti kemajuan."
+    "Termin kontrak tidak diketahui; palang dan sambungan ruas hanya menggambarkan pembayaran mengikuti kemajuan, tanpa hitungan per kereta.",
+    "Posisi awal ruas tiap rangka bersifat ilustratif; sumber hanya menyebut sembilan rangkaian masih dikirim."
    ],
    "assets": [
     "koin: satu komponen dipakai ulang di semua scene",
@@ -4176,7 +4254,7 @@
      "name": "koin satuan uang",
      "treatment": "metaphor",
      "detail_level": "L1",
-     "anatomy": "cakram emas tebal dengan tepi bergerigi halus, cincin dalam timbul tanpa gambar, sisi samping terlihat saat miring; dipakai tunggal, dalam kisi sepuluh kali sepuluh, atau tumpukan yang tingginya sebanding nilai",
+     "anatomy": "satu cakram emas tebal bertepi gelap dengan cincin dalam, dikelilingi cincin garis putus berputar sebagai tanda perumpamaan, berkilau lembut di atas rel",
      "scale_ref": "diameter 52 px dalam kisi, 140 px saat tunggal",
      "silhouette": "bulat pipih bersisi tebal; tumpukan berupa tabung bergaris",
      "material": {
@@ -4191,9 +4269,8 @@
       "bayangan kontak"
      ],
      "must_not": [
-      "gambar tokoh",
-      "simbol mata uang nyata",
-      "koin melayang tanpa tujuan"
+      "koin tampak literal tanpa cincin putus",
+      "dana terpetakan ke komponen tertentu"
      ]
     },
     {
@@ -4374,7 +4451,7 @@
     }
    ],
    "environment": {
-    "setting": "hamparan Jakarta yang disederhanakan dilihat miring dari atas sebagai alas peta jalur uang",
+    "setting": "satu bentang tetap jalur uang dilihat sedikit dari atas: kubah negara dan bank berpilar di kiri, brankas kecil di depan, tiga jalur rel bertemu di wesel, lalu depo operator, palang perlintasan, pabrik, dan kanopi peron (perumpamaan, bukan tata letak nyata)",
     "landmark": "palang teal di tengah peta",
     "types": [
      "awan gugus lobus",
@@ -4403,9 +4480,9 @@
    "behavior": [
     {
      "subject": "koin",
-     "action": "koin membesar dan mulai menggelinding",
+     "action": "koin perumpamaan membesar di sumber negara",
      "trigger": "kata \"coin\"",
-     "result": "satu tokoh diikuti",
+     "result": "satu tokoh diikuti, jelas pengandaian",
      "treatment": "metaphor",
      "claims": [
       "C27",
@@ -4415,9 +4492,9 @@
     },
     {
      "subject": "koin",
-     "action": "koin melewati sumber dan depo, di pabrik pecah menjadi komponen yang menyatu menjadi kereta menuju peron",
+     "action": "satu perjalanan kamera ke depo dan pabrik; koin pecah menjadi roda, panel, jendela yang menyatu menjadi kereta menuju peron",
      "trigger": "kata \"factory\"",
-     "result": "uang menjadi kereta",
+     "result": "uang menjadi kereta sebagai perumpamaan",
      "treatment": "metaphor",
      "claims": [
       "C27",
@@ -4427,9 +4504,9 @@
     },
     {
      "subject": "jalur",
-     "action": "tanda tanya dan jam muncul berurutan di tiga perpindahan",
-     "trigger": "kata \"much\"",
-     "result": "titik pertanyaan publik",
+     "action": "jam dan tanda tanya berukuran sama muncul di tiga perpindahan",
+     "trigger": "kata \"handover\"",
+     "result": "pertanyaan publik tanpa menuduh satu pihak",
      "treatment": "metaphor",
      "claims": [
       "C27",
@@ -4440,25 +4517,28 @@
    ],
    "composition": {
     "camera": "miring dari atas mengikuti koin",
-    "placement": "16:9: koin 140 px mulai x 260, berjalan di posisi perhentian tetap sampai peron x 1660; tanda tanya dan jam kecil di atas tiap perpindahan. 9:16: jalur tegak; koin turun dari atas ke bawah.",
+    "placement": "16:9: koin mulai di kubah; kamera mengikuti ke peron; shot 3 mundur penuh dengan tiga penanda di atas wesel, palang, dan ruas pabrik-peron, enggang kanan. 9:16: tidak dipakai di Short.",
     "focal": "koin satuan uang: paling jenuh dan paling kontras",
     "negative_space": "bagian atas untuk label"
    },
    "animation": {
-    "initial": "peta redup, satu koin terang",
+    "initial": "seluruh dunia terlihat, koin kecil di sumber negara",
     "sequence": [
-     "[coin] koin membesar dan mulai menggelinding → satu tokoh diikuti",
-     "[factory] koin melewati sumber dan depo, di pabrik pecah menjadi komponen yang menyatu menjadi kereta menuju peron → uang menjadi kereta",
-     "[much] tanda tanya dan jam muncul berurutan di tiga perpindahan → titik pertanyaan publik"
+     "[coin] koin membesar bercincin putus → perumpamaan",
+     "[operator] koin sampai depo → perpindahan",
+     "[factory] koin masuk pabrik → perpindahan",
+     "[train] komponen menyatu menjadi kereta ke peron → tujuan",
+     "[handover] tiga penanda sama besar → wajar bertanya"
     ],
-    "camera_move": "tracking koin satu arah tanpa potongan",
+    "camera_move": "tracking tanpa lompatan antar-shot, lalu mundur penuh",
     "secondary": "tiap perhentian bereaksi saat dilewati: pintu, derek, lampu peron",
     "transition": "hold | jembatan gagasan: kereta hasil koin berhenti tepat di peron; pintunya menjadi sampul map tanggapan s14",
-    "final": "kereta di peron, tiga penanda tanya di jalur",
+    "final": "tiga penanda di atas tiga perpindahan",
     "deformation": "koin memipih sedikit saat berbelok; komponen menyatu dengan pantulan kecil"
    },
    "simplifications": [
-    "Satu koin adalah perumpamaan; dana nyata tidak bisa dilacak per keping."
+    "Satu koin adalah perumpamaan; dana nyata tidak bisa dilacak per keping.",
+    "Jalur bank tidak ditelusuri koin; narasi menyebut negara atau bank."
    ],
    "assets": [
     "koin: satu komponen dipakai ulang di semua scene",
