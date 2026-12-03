@@ -81,3 +81,11 @@ Hasil putaran 5: sel utama jadi fokus terang, bayangan ungu-biru dalam, tanpa be
 | --- | --- | --- | --- |
 | Isi sel utama terbaca seperti wajah tertidur | dua tumpukan lengkung berpasangan di atas satu butir bulat | tumpukan lengkung dipindah ke tepi, arah dan panjang berbeda | putaran 7 |
 | Toska dan zamrud pudar jadi biru; warna kurang terpisah | penggelapan tepi diterapkan di atas semua lapisan | penggelapan hanya untuk lapisan jauh; makrofag dan tabung dinaikkan cahayanya | putaran 7 |
+
+### Putaran 7 (still s14, thumb A, Short S1)
+
+Hasil putaran 6: wajah hilang, toska dan zamrud kembali terpisah; still s14 paling dekat dengan deskripsi sejauh ini.
+
+| Masalah yang terlihat | Penyebab di kode | Perbaikan | Hasil |
+| --- | --- | --- | --- |
+| Thumbnail: cahaya pusat tertelan latar gelap judul | sumber di belakang judul; gelap judul terlalu luas | sumber diturunkan ke antara judul dan inti; gelap judul dipersempit | putaran 8 |

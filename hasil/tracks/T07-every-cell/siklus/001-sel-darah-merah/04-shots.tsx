@@ -26,6 +26,8 @@ const Lontar: React.FC<{ teks: boolean }> = ({ teks }) => {
       <Buram b={7} o={0.5}><Jalinan S={S} seed={3} rMin={230} rMax={760} n={34} tebal={30} w={jauh} /></Buram>
       <Buram b={5} o={0.9}>{(vertical ? [[800, 330, 30], [1200, 300, 24], [770, 640, 22], [1230, 760, 34]] : [[700, 290, 34], [1190, 170, 40], [1580, 400, 30], [560, 520, 26], [1050, 850, 38], [830, 130, 22], [1470, 880, 26]]).map(([x, y, r], i) => <SelKaya key={i} x={x} y={y} r={r} jenis={(["inti", "cakram", "granul"] as const)[i % 3]} w={pudar([W.magenta, W.koral, W.sian][i % 3], "#7a2060", 0.3)} S={S} t={t} seed={i * 7 + 2} />)}</Buram>
       <Buram b={2.5}><Jalinan S={S} seed={21} rMin={640} rMax={1080} n={22} tebal={58} w={W.nila} /></Buram>
+      {/* lapisan jauh ditekan ke biru malam supaya struktur tengah dan fokus terpisah */}
+      <Gelap S={S} o={0.8} />
       {/* tengah jauh: dua pembuluh menyilang menuju cahaya (T28) */}
       <Buram b={3}>
         <Tabung p={vertical ? [[1500, 1000], [1330, 760], [1090, 800], [965, 540]] : [[2120, 800], [1760, 900], [1330, 330], [1000, 450]]} w0={vertical ? 90 : 170} w1={14} w={W.zamrud} S={S} t={t} seed={4} />
@@ -50,8 +52,6 @@ const Lontar: React.FC<{ teks: boolean }> = ({ teks }) => {
       <Tabung p={vertical ? [[620, 900], [760, 1010], [960, 990], [1180, 1180]] : [[-220, 720], [200, 640], [330, 1070], [1010, 1190]]} w0={vertical ? 130 : teks ? 200 : 235} w1={vertical ? 90 : 130} w={W.anggur} S={S} t={t} seed={14} isi cincin={9} />
       {/* makrofag menunggu, juluran ke arah inti (C38, C39) */}
       {!vertical && <MakrofagKaya x={teks ? 105 : 185} y={teks ? 690 : 290} r={teks ? 150 : 168} S={S} t={t} lengan={teks ? [[-2, 2.1, 0.55], [44, 1.5, -0.6], [-62, 1.1, 0.6], [112, 1.3, -0.5], [182, 1.1, 0.4], [-128, 1.0, -0.5]] : [[46, 1.55, -0.55], [4, 1.35, 0.6], [95, 1.5, 0.5], [-48, 1.0, -0.6], [160, 1.1, 0.5], [-140, 0.9, -0.4]]} />}
-      {/* tepi bingkai ditekan ke biru malam supaya fokus di tengah */}
-      <Gelap S={S} />
       <HeroLontar x={g.x} y={g.y} r={g.r} ix={g.ix} iy={g.iy} S={S} t={t} />
       <Butir S={S} n={vertical ? 90 : 190} seed={5} t={t} r={[1.6, 7]} />
       {/* depan raksasa: membran dan cabang sebagian di luar bingkai (skala) */}

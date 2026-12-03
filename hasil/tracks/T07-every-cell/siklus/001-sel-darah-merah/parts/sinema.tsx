@@ -9,11 +9,11 @@ export type Warna = [string, string, string, string]; // dalam, bayang, dasar, s
 export const W = {
   koral: ["#33052f", "#9a1250", "#f2485a", "#ffc866"] as Warna,
   inti: ["#0f0640", "#33189e", "#7253ff", "#b6f1ff"] as Warna,
-  toska: ["#04182f", "#07576a", "#14b7ac", "#dcffa6"] as Warna,
-  zamrud: ["#04202c", "#0c5c4c", "#2db871", "#f4f98e"] as Warna,
+  toska: ["#042038", "#047a80", "#17d6bc", "#e6ffa0"] as Warna,
+  zamrud: ["#032a30", "#087a56", "#2fdc78", "#fbff8a"] as Warna,
   magenta: ["#22043a", "#6e0f74", "#dc3796", "#ffb978"] as Warna,
   nila: ["#080522", "#1b1156", "#46309c", "#ffae62"] as Warna,
-  sian: ["#041636", "#0b4780", "#1e9ed6", "#c8fff0"] as Warna,
+  sian: ["#041a40", "#0862a0", "#18c2ee", "#d4fff0"] as Warna,
   anggur: ["#16031c", "#450a38", "#8e1a52", "#ff8a5e"] as Warna,
 };
 const f = (n: number) => n.toFixed(1);
@@ -197,7 +197,7 @@ export const MakrofagKaya: React.FC<{ x: number; y: number; r: number; S: V2; t:
   const c = W.toska;
   return (
     <g>
-      <Cahaya x={x} y={y} r={r * 1.9} c="#18c8b4" o={0.34} />
+      <Cahaya x={x} y={y} r={r * 2.1} c="#18e8c4" o={0.5} />
       {lengan.map(([a, p, bk], i) => { const an = ((a + Math.sin(t * 0.8 + i * 1.9) * 3.5) * Math.PI) / 180, cs = Math.cos(an), sn = Math.sin(an), L = r * p;
         const awal: V2 = [x + cs * r * 0.55, y + sn * r * 0.55], ujung: V2 = [x + cs * (r * 0.6 + L), y + sn * (r * 0.6 + L)];
         const k1: V2 = [awal[0] + cs * L * 0.35 - sn * r * bk, awal[1] + sn * L * 0.35 + cs * r * bk], k2: V2 = [awal[0] + cs * L * 0.75 - sn * r * bk * 0.35, awal[1] + sn * L * 0.75 + cs * r * bk * 0.35];
@@ -206,7 +206,7 @@ export const MakrofagKaya: React.FC<{ x: number; y: number; r: number; S: V2; t:
           <Tabung p={[k2, [k2[0] + (cab[0] - k2[0]) * 0.4, k2[1] + (cab[1] - k2[1]) * 0.15], [cab[0] - cs * 20, cab[1] - sn * 20], cab]} w0={r * 0.17} w1={r * 0.05} w={c} S={S} t={t} seed={seed + i + 40} cincin={2} />
           <Tabung p={[awal, k1, k2, ujung]} w0={r * 0.46} w1={r * 0.08} w={c} S={S} t={t} seed={seed + i} cincin={5} />
         </g>; })}
-      <Organ d={gumpal(x, y, r, r * 0.9, seed, 0.15, 13, t)} x={x} y={y} r={r} w={c} S={S} tepi={0.04}>
+      <Organ d={gumpal(x, y, r, r * 0.9, seed, 0.15, 13, t)} x={x} y={y} r={r} w={c} S={S} tepi={0.04} terang>
         {Array.from({ length: 10 }, (_, i) => { const a = i * 2.4 + 0.5, q = r * Math.sqrt((i + 1.5) / 13) * 0.76, k = r * (0.09 + R(seed + i, 31) * 0.1), px = x + Math.cos(a) * q, py = y + Math.sin(a) * q;
           return <g key={i}><path d={gumpal(px, py, k, k * 0.9, seed + i, 0.09, 8, t)} fill={c[0]} opacity={0.92} /><path d={gumpal(px + k * 0.1, py + k * 0.08, k * 0.72, k * 0.62, seed + i + 3, 0.18, 7)} fill={[W.inti[2], W.zamrud[2], W.magenta[2], c[1]][i % 4]} /><circle cx={px + k * 0.3} cy={py - k * 0.3} r={k * 0.2} fill={c[3]} opacity={0.9} />{garis(bulat(px, py, k * 1.06, k), c[3], k * 0.07, 0.6, `${k * 1.4} ${k * 4}`)}</g>; })}
         <Organ d={gumpal(x - r * 0.22, y + r * 0.1, r * 0.3, r * 0.24, seed + 77, 0.12, 8, t)} x={x - r * 0.22} y={y + r * 0.1} r={r * 0.3} w={W.inti} S={S} tepi={0.09} />
@@ -256,7 +256,8 @@ export const HeroLontar: React.FC<{ x: number; y: number; r: number; ix: number;
           return <g key={i}><circle cx={px} cy={py} r={k} fill={i % 3 ? "#ffc27a" : "#7a0840"} opacity={0.72} /><circle cx={px} cy={py} r={k} fill="none" stroke="#ffe2b0" strokeWidth={r * 0.006} opacity={0.8} /><circle cx={px + k * 0.34} cy={py - k * 0.34} r={k * 0.26} fill="#fff4d8" opacity={0.9} /></g>; })}
         {/* organel yang masih ada pada sel muda (C22) */}
         <Mito x={x - r * 0.08} y={y - r * 0.58} s={r * 0.145} rot={-18} S={S} w={W.zamrud} /><Mito x={x + r * 0.55} y={y - r * 0.08} s={r * 0.13} rot={64} S={S} w={W.magenta} /><Mito x={x + r * 0.16} y={y + r * 0.6} s={r * 0.12} rot={14} S={S} w={W.toska} />
-        {[[-0.55, -0.12, 0.3], [0.28, 0.2, 0.25], [0.08, -0.22, 0.2]].map(([a, b, k], i) => <g key={i}>{[0, 1, 2].map((j) => <g key={j}>{garis(`M${x + a * r} ${y + b * r + j * r * 0.052}q${k * r * 0.5} ${-k * r * 0.5 + j * 4} ${k * r} ${-k * r * 0.12 + j * 7}`, j === 1 ? "#ffc07a" : W.koral[0], r * 0.021, 0.8)}</g>)}</g>)}
+        {/* lipatan membran dalam di tepi, arah dan panjang berbeda (hindari susunan mirip wajah) */}
+        {([[-0.66, -0.16, 0.46, 104, 3], [0.2, 0.34, 0.34, -38, 2], [-0.26, 0.58, 0.26, 12, 3]] as number[][]).map(([a, b, k, rot, m], i) => <g key={i} transform={`translate(${x + a * r} ${y + b * r}) rotate(${rot})`}>{Array.from({ length: m }, (_, j) => <g key={j}>{garis(`M${-k * r * (0.5 - j * 0.06)} ${j * r * 0.055}c${k * r * 0.28} ${-r * 0.09} ${k * r * 0.42} ${r * 0.075} ${k * r * (0.86 - j * 0.1)} ${-r * 0.012}`, j % 2 ? "#ffc07a" : W.koral[0], r * 0.019, 0.75)}</g>)}</g>)}
         {Array.from({ length: 70 }, (_, i) => { const a = R(i, 101) * 6.283, q = Math.sqrt(R(i, 102)) * r * 0.86; return <circle key={i} cx={x + Math.cos(a) * q} cy={y + Math.sin(a) * q} r={r * (0.004 + R(i, 103) * 0.011)} fill={i % 3 ? "#ffd08a" : W.koral[0]} opacity={0.75} />; })}
         {/* membran berlapis */}
         {Array.from({ length: nb }, (_, i) => { const a = (i / nb) * 6.283; return <circle key={i} cx={x + Math.cos(a) * r * 0.9} cy={y + Math.sin(a) * r * 0.845} r={r * (0.006 + R(i, 121) * 0.01)} fill="#ffd9a0" opacity={0.6} />; })}
