@@ -2,8 +2,7 @@
 
 Tujuan: memastikan video tidak terasa seperti konten AI massal. Ini penting untuk penonton, dan juga syarat monetisasi, karena YouTube tidak memonetisasi "inauthentic content" (generik, repetitif, atau berbasis template).
 
-**Waktu: sebelum render penuh** (keputusan kreator 2026-11-27), setelah audio, caption, dan still. Gerak, irama, dan campuran musik tidak diperiksa di sini; kreator mengeceknya manual setelah render. `05-qa.md` memuat baris `Sidik isi:` (lihat `produksi/PIPELINE.md` bagian "Gate QA sebelum render"). Pada tabel di bawah, "Render master + Shorts" dibaca sebagai still per scene.
-
+**Waktu: sebelum render penuh** (keputusan kreator 2026-11-27), setelah audio, caption, dan still. Gerak, irama, dan campuran musik tidak diperiksa di sini; kreator mengeceknya manual setelah render. `05-qa.md` memuat baris `Sidik isi:` (lihat `produksi/PIPELINE.md` bagian "Gate QA sebelum render").
 Jalankan skill `video-anti-slop` pada keempat lapisan, lalu tulis `05-qa.md` dengan template `qa-report.md`.
 
 ## Lapisan dan ambang lulus
@@ -11,7 +10,7 @@ Jalankan skill `video-anti-slop` pada keempat lapisan, lalu tulis `05-qa.md` den
 | Lapisan | Yang diperiksa | Lulus bila |
 | --- | --- | --- |
 | Teks | Narasi EN + ID, judul, deskripsi | Skor stop-slop minimal 35/50, tanpa pola kritis dari humanizer |
-| Visual | Render master + Shorts | Semua item wajib di checklist visual terpenuhi |
+| Visual | Still per scene (master + Shorts) | Semua item wajib di checklist visual terpenuhi |
 | Audio | Suara + caption | Tanpa salah ucap istilah teknis, caption cocok dengan naskah |
 | Channel | Video ini dibandingkan 3 video sebelumnya | Lulus uji orisinalitas dan variasi template |
 

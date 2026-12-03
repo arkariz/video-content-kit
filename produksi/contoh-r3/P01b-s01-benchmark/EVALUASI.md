@@ -1,6 +1,6 @@
 # P01b s01: contoh kerja lengkap produksi visual (wajib dibaca)
 
-**Status:** acuan untuk semua produksi, disetujui kreator (still 2026-11-26, animasi 2026-11-27). Agent mana pun yang menulis brief, naskah, `03-visual.json`, `04-shots.tsx`, atau menilai still **membaca bagian yang relevan dengan tahapnya** sebelum mulai.
+**Status:** acuan untuk semua produksi, disetujui kreator (still 2026-11-26, animasi 2026-11-27). **Disetujui dengan pengecualian:** pada still putaran 6, material dan polesan dinilai agent 3, di bawah ambang gate (`pengecualian_kreator` di `04-still.json`). Yang ditiru prosesnya; skor 3 bukan standar lulus. Agent mana pun yang menulis brief, naskah, `03-visual.json`, `04-shots.tsx`, atau menilai still **membaca bagian yang relevan dengan tahapnya** sebelum mulai.
 
 ## Urutan baca
 

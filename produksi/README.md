@@ -11,7 +11,19 @@ Engine Remotion bersama untuk semua track. Data dan output dipisah per `<ID>/<si
 - Dokumen: `PIPELINE.md` (tahap dan gate), `CONTRACT.md` (kontrak visual), `STYLE.md` (gambar dan pemeran), `REFERENSI-GAYA.md`.
 - `audio/ captions/ footage/ render/`: di-gitignore (captions di-commit). Caption disusun dari alignment TTS; speech-to-text hanya untuk cek salah ucap (PIPELINE.md, "Narasi dan caption").
 
-Urutan (dari root repo, `--env-file` dibaca Node, bukan agent):
+## Jalur utama
+
+Dari root repo (`--env-file` dibaca Node, bukan agent):
+
+```
+node --env-file=.env scripts/pipeline/run.mjs --track T01 --siklus 001 [--dry]
+```
+
+`run.mjs` menjalankan tahap berurutan dan memegang gate: audio dan caption, still (`still.mjs`), QA anti-slop (`05-qa.md` harus `LULUS`), baru render. Rinciannya di `PIPELINE.md`.
+
+## Perintah per tahap (diagnostik dan preview)
+
+Untuk mengulang satu tahap atau melihat hasil sementara. **`render.mjs` yang dipanggil langsung tidak memeriksa gate still maupun QA**, jadi jangan dipakai untuk menggantikan jalur utama.
 
 ```
 node --env-file=.env scripts/produksi/tts.mjs --track T01 --siklus 001 --lang en [--scenes s01,s02]
@@ -26,7 +38,7 @@ Track audio bahasa lain seukuran master (untuk YouTube Studio > Languages): `ren
 
 Suara per bahasa diatur di `produksi/voices.json` (EN boleh dari `ELEVENLABS_VOICE_ID`). Ejaan fonetik `pronunciations` hanya dipakai untuk EN.
 
-Catatan: caption dibuat per scene (waktu relatif scene), bukan dari audio gabungan. Preview satu scene: `--still s10,s19` (PNG di `render/<ID>/<siklus>/stills/`; scene R3 mendapat satu PNG per shot). Render pendek: `--scenes s05,s06`.
+Catatan: caption dibuat per scene (waktu relatif scene), bukan dari audio gabungan. Preview satu scene: `render.mjs ... --still s10,s19` (PNG di `render/<ID>/<siklus>/stills/`; scene R3 mendapat satu PNG per shot). Itu hanya preview: putaran still yang dinilai dijalankan `scripts/pipeline/still.mjs`. Render pendek: `--scenes s05,s06`.
 
 ## Gaya visual
 

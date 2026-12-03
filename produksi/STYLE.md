@@ -2,6 +2,8 @@
 
 Sumber kebenaran untuk **tampilan**: identitas visual, bentuk dan rendering, hierarki detail, material, warna, cahaya, kedalaman, lingkungan, komposisi, tipografi, palet dan pemeran per track. Dokumen lain hanya menautkan ke sini.
 
+**Bila berbeda dengan `03-visual.json`:** arah visual scene memilih di dalam aturan dokumen ini, dan hanya nilai yang di sini disebut default (misalnya arah cahaya kunci) yang boleh diganti per scene. Selain itu dokumen ini yang berlaku: perbaiki spesifikasi scene, atau minta keputusan kreator. Bentuk dan perilaku faktual tetap dikunci klaim riset (`claims`).
+
 - Cara menulis spesifikasi scene dan pola komposisi (untuk penulis): `instruksi/referensi/gaya-visual.md`.
 - Cara menggerakkan dan merender (kamera, gerak, transisi, cahaya, 2D/2.5D/3D di Remotion): `produksi/PIPELINE.md` bagian "Mesin R3".
 - Analisis video referensi dan palet terukurnya: `produksi/REFERENSI-GAYA.md` (bahan belajar, bukan palet track).

@@ -31,7 +31,7 @@ Riset niche ─► usulan track ─► Validasi (V1 riset, V2 pasar) ─► akti
                                         ▼                                  ▼
                                    drop / pivot           Review portfolio 2 mingguan: scale / lanjut / pivot / jeda / drop
 
-Siklus per track: Riset viral ─► Naskah ─► Produksi ─► QA anti-slop ─► Publish ─► Analitik ─► learnings + backlog track
+Siklus per track: Riset viral ─► Naskah ─► Produksi (audio, caption, still) ─► QA anti-slop ─► Render ─► Publish ─► Analitik ─► learnings + backlog track
 ```
 
 Agent berhenti di setiap titik keputusan (pilih track untuk validasi, hasil validasi, pilih sudut video, setujui naskah, setujui klip, publish, review portfolio) kecuali kamu menyetel `mode_gate: otomatis` di STATE. Keputusan nasib track dan publish tetap selalu menunggu persetujuanmu.

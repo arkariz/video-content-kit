@@ -89,6 +89,7 @@ Wajib bila `03-script.json` menulis `"visual_spec": "03-visual.json"` (semua sik
 - Kunci `scenes` = id scene di `03-script.json`. Setiap scene yang punya `shots` harus punya entri.
 - `treatment`: `literal`, `simplified`, atau `metaphor`. `dimension`: `2d`, `2.5d`, atau `3d`. `pattern`: id dari `P01`–`P14` (`gaya-visual.md` bagian 6).
 - `claims`: id dari tabel riset. Subjek atau perilaku `literal` tidak boleh merujuk klaim berstatus `belum`.
+- `claims` dan `sources` berbeda cakupan: `sources` di `03-script.json` untuk klaim yang diucapkan atau ditulis di scene; klaim yang hanya mendukung gambar atau gerak cukup dirujuk lewat `claims` ke tabel riset (`claims_file`), tanpa menyalin URL ke `sources`.
 - `claims_file` (opsional, tingkat atas): path relatif ke file riset berisi tabel klaim; default `01-riset-viral.md` di folder siklus.
 - `palette` tingkat atas hanya untuk contoh di luar track; siklus track memakai palet track di `produksi/STYLE.md`.
 

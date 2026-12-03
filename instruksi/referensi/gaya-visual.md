@@ -78,7 +78,7 @@ Setiap scene di `03-visual.json` mengisi bidang di bawah. Tidak semua bidang waj
 | **A. Tujuan naratif** | `purpose` | informasi apa yang disampaikan, pertanyaan apa yang dijawab, kenapa di titik ini | ya |
 | **B. Narasi** | (dari `03-script.json`) + `emphasis` | kata atau frasa yang ditekankan; durasi diharapkan | `emphasis` bila ada istilah kunci |
 | **C. Subjek dan anatomi** | `subjects[]` | nama spesifik (bukan "sel darah putih" bila yang dimaksud neutrofil), bentuk dan proporsi, bagian yang relevan, ciri pembeda, ukuran relatif (`scale_ref`), detail yang wajib terlihat (`must_show`), yang tidak boleh digambar (`must_not`), `treatment` | ya, untuk setiap benda yang dijelaskan |
-| **D. Lingkungan** | `environment` | tempat, struktur sekitar, benda atau makhluk lain di sekitar, hubungan ruang; isi lima lapisan kedalaman; palet dan cahaya | ya |
+| **D. Lingkungan** | `environment` | tempat, struktur sekitar, benda atau makhluk lain di sekitar, hubungan ruang; isi lapisan kedalaman (versi 2: `bg`, `far`, `mid`, `subject`, `fg`, `atmos`, `STYLE.md` 4.2); palet dan cahaya | ya |
 | **E. Perilaku** | `behavior[]` | apa yang dilakukan subjek, bagaimana bergerak, pemicunya, berinteraksi dengan apa, apa yang berubah, hasilnya | ya, bila ada aksi |
 | **F. Komposisi** | `composition` | sudut kamera, letak subjek, latar depan/tengah/belakang, skala dan perspektif, ruang negatif, titik fokus, elemen pendukung | ya |
 | **G. Arah animasi** | `animation` | keadaan awal, urutan gerak (boleh terikat kata), gerak kamera, gerak sekunder, transisi keluar, keadaan akhir | ya |
@@ -167,7 +167,7 @@ Pola adalah alat bantu, bukan template wajib. Pilih menurut cerita dan subjek, t
 **P01 Pembuka lingkungan.**
 - Kapan: awal babak atau tempat baru.
 - Subjek: tempat (kota, pembuluh, stasiun).
-- Komposisi: lebar, lima lapisan, horizon atau arah aliran jelas.
+- Komposisi: lebar, semua lapisan kedalaman (`STYLE.md` 4.2), horizon atau arah aliran jelas.
 - Kamera: reveal atau dolly keluar pelan.
 - Animasi: lingkungan hidup (aliran, lalu lintas, partikel).
 - Kesalahan umum: terlalu banyak detail yang bersaing; tidak ada fokus.

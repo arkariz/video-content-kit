@@ -296,7 +296,8 @@ Engine tetap fokus pada waktu, kamera, dan render; ia tidak menjadi editor ilust
 0. **Prasyarat baku** (`AGENTS.md`, "Aturan baku sebelum still dan video"): contoh P01b dan file yang ditunjuk sudah dibaca di sesi ini, tabel Riset fakta ada, `03-visual.json` versi 2 ada. Naskah lama tanpa versi 2 dilengkapi dulu, termasuk saat produksi ulang.
 1. **Spesifikasi lengkap.** Scene lulus gate kesiapan (`gaya-visual.md` bagian 7, termasuk bidang versi 2). Validator: QA G7 (`validateVisualSpec`, aturan V-1 sampai V-14 di CONTRACT.md).
 2. **Still dulu.**
-   - Gambar komposisi utama sebagai satu frame diam, lalu render dengan `--still <scene> --at <detik>`.
+   - Gambar komposisi utama sebagai satu frame diam. Selama menggambar, preview dengan `render.mjs ... --still <scene> --at <detik>`.
+   - Putaran yang **dinilai** dijalankan dengan `scripts/pipeline/still.mjs` (memanggil `render.mjs`, menulis `04-still.json`, menyimpan riwayat). Preview langsung lewat `render.mjs` tidak dihitung sebagai putaran. Pengecualian: naskah tanpa `visual_spec` versi 2 dengan gate still manual (lihat "Riwayat dan jejak proses").
    - Tambahkan close-up subjek L1, detail lingkungan, dan, bila berguna, satu sudut kamera alternatif.
    - Still harus sudah tampak di-art-direct tanpa bantuan gerak, kamera, atau efek.
 3. **Nilai still** dengan rubrik di bawah, berdampingan dengan galeri acuan `produksi/acuan-visual/` (indeks di `STYLE.md` 10.1). Isi `04-still.json`: skor per dimensi, catatan, dan `lulus`. Minta kreator melihat still dan mengisi `kreator.disetujui`.

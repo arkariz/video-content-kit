@@ -19,11 +19,13 @@ Tujuan: dari `03-script.json` menghasilkan suara, caption, visual, dan render se
 3. Ukur durasi setiap file, lalu tulis ke `script.json` (`duration_ms` per scene per bahasa). Durasi audio menentukan durasi scene di Remotion.
 4. Dengarkan sampel atau minta kreator mendengarkan 2 scene. Salah ucap istilah teknis adalah tanda slop yang paling cepat ketahuan.
 
-## 3b. Caption (ElevenLabs Speech-to-Text)
+## 3b. Caption (alignment TTS)
 
-1. Kirim audio gabungan ke Speech-to-Text dengan `timestamps_granularity: "word"`.
-2. Konversi dengan `elevenLabsTranscriptToCaptions()` dari `@remotion/elevenlabs`, lalu simpan ke `produksi/captions/<ID>/<siklus>/<lang>.json`.
-3. Bandingkan dengan naskah, lalu perbaiki kata yang salah (terutama istilah teknis).
+Rinciannya di `produksi/PIPELINE.md` bagian "Narasi dan caption".
+
+1. `tts.mjs` menyimpan waktu per karakter (`<scene>.align.json`) di samping setiap mp3.
+2. `captions.mjs` menyusun `produksi/captions/<ID>/<siklus>/<lang>.json` per kata dari alignment itu, per scene, tanpa API.
+3. Speech-to-text hanya untuk cek salah ucap (scene EN yang memuat istilah `pronunciations`) dan sebagai cadangan bila alignment tidak ada atau tidak cocok.
 
 ## 3c. Footage B-roll
 
