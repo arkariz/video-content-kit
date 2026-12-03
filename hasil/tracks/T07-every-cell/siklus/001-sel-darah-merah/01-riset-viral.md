@@ -67,6 +67,18 @@ Batas: sudut "sel darah merah membuang inti" dan "kalau kamu sel darah merah" su
 
 **Dipilih: A** (mode gate `otomatis`, 2026-12-03).
 
+### Keputusan kreator: judul dari B (2026-12-03)
+
+Judul kerja video panjang menjadi **"Why Would a Cell Delete Its Own DNA?"**. Alur tetap sudut A (satu daur hidup, burung sebagai blok jujur, celah limpa sebagai klimaks). Pencarian YouTube dua kata kunci judul ini (2026-12-03, 20 hasil teratas per kata kunci, semua waktu) tidak menampilkan video berjudul sama.
+
+Akibatnya untuk brief dan naskah:
+
+- "Kenapa" menjadi pertanyaan utama. Yang boleh dijawab sebagai fakta: apa yang didapat (lebih banyak ruang di dalam sel untuk hemoglobin, C07; tidak ada mitokondria yang memakai oksigen angkutan, C08, akibat kehilangan organel dan bukan inti) dan apa yang dibayar (C23 sampai C29).
+- Alasan evolusinya tetap dugaan (C31, C32). Video harus mengatakannya terus terang dan tidak menjanjikan jawaban pasti.
+- "Delete" adalah bahasa ringkas: inti berisi DNA didorong keluar (C18, C36) lalu ditelan makrofag (C20). Gambar tidak memperlihatkan DNA "dihapus" dengan cara lain.
+- Hook tetap paradoks tentang "kamu" (terkunci di rencana V2). Draf: "Right now, your bone marrow is making cells that throw away their own DNA. About two million every second." (C13, C14, C18, C36)
+- Istilah "DNA" mengisi slot ke-8 anggaran konsep: tidak ada istilah baru lain.
+
 Bahan untuk 2 Shorts (dipastikan di brief): (1) saat inti didorong keluar lalu ditelan; (2) sel 8 µm menghadapi celah limpa di bawah 1 µm. Ide backlog "oxygen carrier that never uses its own cargo" tidak dihabiskan sebagai video terpisah di sini; hanya satu kalimat.
 
 ## Riset fakta
@@ -110,6 +122,7 @@ Catatan metode: kutipan diambil dari teks halaman yang dibuka di browser pada 20
 | C33 | Sel muda membawa protein permukaan yang mengikat reseptor penghambat pada makrofag, sehingga tidak dimakan | NBK26919 ; PMC3134284 (CD47) | "prevents their phagocytosis" | terverifikasi | "don't eat me" sebagai bahasa gambar; nama CD47 tidak diucapkan |
 | C34 | Mekanisme fisik retikulosit menembus dinding sinus sumsum | (pencarian tidak memberi sumber yang dibuka) | | belum | digambar sebagai perpindahan sederhana tanpa detail pori |
 | C35 | Sinyal mana yang paling menentukan kematian satu sel tua | | | belum | jangan menyebut satu penyebab tunggal |
+| C36 | DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti | https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication | "threads of chromatin composed of DNA" ; "Mature red blood cells lack a nucleus" | terverifikasi | DNA mitokondria tidak dibahas di video; mitokondria juga hilang (C01) |
 
 **Subjek yang akan digambar** (dengan id klaim):
 

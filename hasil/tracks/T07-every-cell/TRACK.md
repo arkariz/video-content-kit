@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
-langkah_berikutnya: "siklus 001 sudut A: tulis 02-brief.md dan naskah (instruksi/04-naskah.md); tayang paling cepat 2026-12-28"
+langkah_berikutnya: "siklus 001 (judul Why Would a Cell Delete Its Own DNA?, alur sudut A): tulis 02-brief.md dan naskah (instruksi/04-naskah.md); tayang paling cepat 2026-12-28"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
@@ -55,7 +55,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 
 | Siklus | Topik | Status | Tanggal tayang | Catatan |
 | --- | --- | --- | --- | --- |
-| 001 | Sel darah merah tanpa inti (V2 variasi A) | brief | - | Sudut A: satu daur hidup sekitar 120 hari |
+| 001 | Sel darah merah tanpa inti (V2 variasi A) | brief | - | Judul kerja: Why Would a Cell Delete Its Own DNA?; alur sudut A (daur hidup sekitar 120 hari) |
 
 ## Keputusan
 
@@ -66,6 +66,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-03 | Pakai kit ini; 8 sampai 10 menit; pilot sel darah merah lalu imun; master EN + audio ID; akurasi tanpa peninjau biologi; syarat V1 bukti kreator diganti | Keputusan kreator (P2 sampai P7: A) | idem |
 | 2026-12-03 | Identitas channel: maskot aksolotl (konsep A), foto profil satu sel menyala (konsep B) | Keputusan kreator | channel/channel.md |
 | 2026-12-03 | Aset channel disetujui: banner A senja, foto profil B, lembar aksolotl | Keputusan kreator | channel/channel.md |
+| 2026-12-03 | Judul kerja siklus 001: Why Would a Cell Delete Its Own DNA?; alur tetap satu daur hidup | Keputusan kreator: lebih menarik | siklus/001-sel-darah-merah/01-riset-viral.md |
 
 ## Log
 
