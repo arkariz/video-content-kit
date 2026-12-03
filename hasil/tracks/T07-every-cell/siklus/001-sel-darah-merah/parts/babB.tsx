@@ -176,7 +176,7 @@ const S13: React.FC = () => {
               {Array.from({ length: 22 }, (_, i) => { const a = i * 2.4, q = r * Math.sqrt((i + 0.5) / 23) * mix(0.86, 0.74, p), px = x + Math.cos(a + Math.sin(t * 0.8 + i) * 0.1) * q, py = y + Math.sin(a) * q, pj = mix(96, 20, p), tb = mix(13, 36, p);
                 return <path key={i} d={tirus([pj * 0.5, Math.sin(i + t) * 42 * (1 - p)], [pj, Math.cos(i * 2 + t * 0.7) * 30 * (1 - p)], tb, tb * 0.85)} transform={`translate(${px - pj / 2} ${py}) rotate(${R(i, 9) * 360} ${pj / 2} 0)`} fill={i % 3 ? W.inti[0] : W.inti[2]} />; })}
             </Organ>
-            {t > tenth - 0.2 && <g><Angka x={x + 420} y={y - 210} teks="1/10" s={120} p={pop(t, tenth - 0.2, 0.3)} c="#ffe24a" /><Angka x={x + 420} y={y - 148} teks="of its volume" s={40} p={pop(t, tenth - 0.1, 0.3)} /></g>}
+            {t > tenth - 0.2 && <g><Angka x={x + 420} y={y - 210} teks="1/10" s={120} p={pop(t, tenth - 0.2, 0.3)} c="#ffe24a" /><Angka x={x + 420} y={y - 148} teks="OF ITS VOLUME" s={40} p={pop(t, tenth - 0.1, 0.3)} /></g>}
           </Dalam>
         </Lapis>
         <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kiri", "kanan"]} jenis="gumpal" warna={MEMBRAN} tebal={200} blur={9} seed={13} /></Lapis>
@@ -280,7 +280,7 @@ const S15b: React.FC = () => {
         {/* penghitung tetap di layar, tidak ikut kamera */}
         <g><ellipse cx={960} cy={vertical ? 320 : 196} rx={vertical ? 290 : 400} ry={vertical ? 104 : 118} fill="#160a3c" opacity={0.7} />
           <Angka x={960} y={vertical ? 290 : 170} teks={n.toLocaleString("en-US")} s={vertical ? 82 : 112} c="#ffe24a" />
-          <Angka x={960} y={vertical ? 372 : 256} teks="every second" s={vertical ? 44 : 50} /></g>
+          <Angka x={960} y={vertical ? 372 : 256} teks="EVERY SECOND" s={vertical ? 44 : 50} /></g>
       </Frame>
     </Palet>
   );

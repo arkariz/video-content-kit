@@ -285,7 +285,7 @@ const S07b: React.FC = () => {
         <Lapis cam={cam} d={1}><Peta t={t} nyala={[1, 1, 1, 1]} pos={(0.75 + t * 0.12) % 1} hari={p} sorotHari={1} /><HangatPagi /></Lapis>
         <Lapis cam={cam} d={0.5}><SinarBesar x={180} y={-60} rx={300} ry={240} t={t} rot={20} warna={["#fffdf0", "#ffe8a0", "#ffa060"]} o={0.9} /></Lapis>
         <Lapis cam={cam} d={1.25}><Bingkai t={t} sisi={["bawah", "kanan"]} jenis="daun" warna={["#120a2a", "#24164a", "#4a2a6a"]} tebal={170} blur={7} seed={71} /></Lapis>
-        <Lapis cam={cam} d={1}>{t > h - 0.3 && <g><Angka x={960} y={575} teks={`~${Math.round(p * 120)}`} s={150} p={pop(t, h - 0.3, 0.3)} c="#ffe24a" /><Angka x={960} y={650} teks="days" s={56} p={pop(t, h - 0.2, 0.3)} /></g>}</Lapis>
+        <Lapis cam={cam} d={1}>{t > h - 0.3 && <g><Angka x={960} y={575} teks={`~${Math.round(p * 120)}`} s={150} p={pop(t, h - 0.3, 0.3)} c="#ffe24a" /><Angka x={960} y={650} teks="DAYS" s={56} p={pop(t, h - 0.2, 0.3)} /></g>}</Lapis>
       </Frame>
     </Palet>
   );
@@ -324,8 +324,8 @@ const S08b: React.FC = () => {
         </Lapis>
         <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["bawah"]} jenis="daun" warna={["#120826", "#24124a", "#4a2470"]} tebal={170} blur={8} seed={83} /></Lapis>
         <Lapis cam={cam} d={1}>
-          {t > tril - 0.3 && <g><Angka x={230} y={480} teks="25T" s={140} p={pop(t, tril - 0.3, 0.3)} /><Angka x={230} y={550} teks="red cells" s={44} /></g>}
-          {t > e - 0.5 && <g><Angka x={1700} y={570} teks={`${Math.round(p * 84)}%`} s={150} p={pop(t, e - 0.5, 0.3)} c="#ffe24a" /><Angka x={1700} y={640} teks="of your cells" s={42} /></g>}
+          {t > tril - 0.3 && <g><Angka x={230} y={480} teks="25T" s={140} p={pop(t, tril - 0.3, 0.3)} /><Angka x={230} y={550} teks="RED CELLS" s={44} /></g>}
+          {t > e - 0.5 && <g><Angka x={1700} y={570} teks={`${Math.round(p * 84)}%`} s={150} p={pop(t, e - 0.5, 0.3)} c="#ffe24a" /><Angka x={1700} y={640} teks="OF YOUR CELLS" s={42} /></g>}
         </Lapis>
       </Frame>
     </Palet>
