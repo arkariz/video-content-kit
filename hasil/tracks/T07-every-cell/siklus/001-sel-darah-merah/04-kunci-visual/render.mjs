@@ -9,6 +9,7 @@ const jobs = {
   thumbA: { ...A, name: "thumb-A-brain" }, thumbB: { ...B, name: "thumb-B-dna" },
   thumbS1: { ...S1, name: "short-S1", vertical: true }, thumbS2: { ...S2, name: "short-S2", vertical: true },
   kv14: { lines: [], name: "still-s14-lontar" }, kv37: { lines: [], name: "still-s37-celah" },
+  kv14label: { lines: [], name: "label-s14-lontar" }, kv37label: { lines: [], name: "label-s37-celah" },
 };
 const arg = process.argv[2] && !process.argv[2].startsWith("--") ? process.argv[2].split(",") : Object.keys(jobs);
 const i = process.argv.indexOf("--putaran"); const out = path.join(root, "produksi/render/T07/001/kunci"); fs.mkdirSync(out, { recursive: true });

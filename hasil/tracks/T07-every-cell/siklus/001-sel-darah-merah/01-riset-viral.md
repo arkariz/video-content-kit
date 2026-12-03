@@ -145,6 +145,7 @@ Catatan metode: kutipan diambil dari teks halaman yang dibuka di browser pada 20
 | C52 | Sekitar 95% sel darah merah sehat bisa melewati tabung berdiameter sampai sekitar 3,7 µm | https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/ | "estimated to be about 3.7 µm" | disederhanakan | angka tidak diucapkan |
 | C53 | Karena sel darah merah matang tidak punya sebagian besar organel, ada lebih banyak ruang di dalamnya untuk hemoglobin | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes | "there is more interior space for the presence of the hemoglobin molecules" | terverifikasi | akibat, bukan alasan evolusi (C31) |
 | C54 | Inti sel umumnya dianggap pusat kendali sel karena menyimpan semua petunjuk genetik untuk membuat protein | https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication | "generally considered the control center of the cell" | disederhanakan | julukan 'brain' adalah bahasa awam (metaphor), bukan klaim sumber |
+| C55 | Sel endotel sinus limpa memanjang sejajar sumbu sinus; celah antar-selnya terbentuk di antara juluran samping; serat retikuler mengikat sisi luar seperti simpai pada papan tong | https://www.jstage.jst.go.jp/article/jslrt1961/36/3/36_3_159/_article/-char/en | "elongated and lay parallel to the long axis of the sinus" ; "hoops embracing staves of a barrel" | terverifikasi | abstrak jurnal; juluran samping tidak digambar rinci. Darah masuk dari korda pulpa ke dalam sinus |
 
 **Subjek yang akan digambar** (dengan id klaim):
 

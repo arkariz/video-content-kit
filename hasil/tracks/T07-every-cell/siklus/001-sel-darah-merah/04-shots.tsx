@@ -1,122 +1,133 @@
-// T07 siklus 001. Tahap kunci visual: thumbnail A/B, thumbnail Shorts, dan dua still hero (kv14, kv37).
-// Adegan 43 scene BELUM ditulis. Klaim: C04, C17-C19, C28, C29, C36, C38, C44, C48 (01-riset-viral.md).
+// T07 siklus 001. Tahap kunci visual: thumbnail A/B, thumbnail Shorts, still hero s14 dan s37, dan versi berlabel.
+// Adegan 43 scene BELUM ditulis. Aturan: tiap benda di bingkai punya nama dan klaim (01-riset-viral.md):
+// C04 cakram cekung, C13/C43 sumsum di tulang spons, C16/C38/C39 makrofag dan pulau sel muda, C17-C19 pelontaran inti,
+// C26-C29 sel tua dan celah, C44 limpa, C55 dinding sinus (sel panjang sejajar bersimpai serat).
 // Render: node hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-kunci-visual/render.mjs
 import React from "react";
 import { Frame, defineShots, shot, useShot } from "@r3";
 import type { V2 } from "@r3/art";
-import { Arus, tirus } from "./parts/dunia";
-import { BibirKaya, Buram, Butir, Cahaya, Gelap, HeroLontar, Jalinan, Langit, MakrofagKaya, Membran, SelKaya, SelTerobosKaya, Tabung, Tekstur, W, pudar } from "./parts/sinema";
+import { DARAH, DindingSinus, Eritrosit, GADING, Pembuluh, Penanda, SelMuda, SelTua, TulangSpons } from "./parts/biologi";
+import { Arus } from "./parts/dunia";
+import { Buram, Butir, Cahaya, Gelap, HeroLontar, Langit, MakrofagKaya, SelTerobosKaya, Tekstur, pudar } from "./parts/sinema";
 
-/** Pelontaran inti di sumsum (C18, C43). Satu karya untuk thumbnail A dan B (hanya kata yang beda) dan still hero s14. */
-const Lontar: React.FC<{ teks: boolean }> = ({ teks }) => {
+/**
+ * Sumsum merah: sel muda melontarkan intinya (C18). Di sekelilingnya tulang spons, pembuluh berisi sel darah merah,
+ * dan makrofag dikelilingi sel muda. Satu karya untuk thumbnail A dan B (hanya kata yang beda) dan still s14.
+ */
+const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) => {
   const { t, vertical } = useShot();
-  const g = vertical ? { S: [955, 405] as V2, x: 1075, y: 550, r: 196, ix: 920, iy: 840 } : teks ? { S: [995, 655] as V2, x: 1380, y: 700, r: 308, ix: 745, iy: 862 } : { S: [965, 295] as V2, x: 1225, y: 505, r: 290, ix: 655, iy: 735 };
+  const g = vertical ? { S: [945, 400] as V2, x: 1085, y: 560, r: 188, ix: 925, iy: 832 } : teks ? { S: [1010, 610] as V2, x: 1430, y: 690, r: 285, ix: 880, iy: 790 } : { S: [1000, 270] as V2, x: 1285, y: 480, r: 258, ix: 765, iy: 640 };
   const S = g.S;
-  const jauh = pudar(W.nila, "#8a2468", 0.28);
+  const jauh = pudar(GADING, "#a83c58", 0.52);
   return (
-    <Frame vignette={0.55}>
-      <Langit S={S} t={t} />
-      {/* jauh: jalinan balok berpori sumsum (C43) dan sel kecil, pudar ke arah cahaya */}
-      <Buram b={7} o={0.5}><Jalinan S={S} seed={3} rMin={230} rMax={760} n={34} tebal={30} w={jauh} /></Buram>
-      <Buram b={5} o={0.9}>{(vertical ? [[800, 330, 30], [1200, 300, 24], [770, 640, 22], [1230, 760, 34]] : [[700, 290, 34], [1190, 170, 40], [1580, 400, 30], [560, 520, 26], [1050, 850, 38], [830, 130, 22], [1470, 880, 26]]).map(([x, y, r], i) => <SelKaya key={i} x={x} y={y} r={r} jenis={(["inti", "cakram", "granul"] as const)[i % 3]} w={pudar([W.magenta, W.koral, W.sian][i % 3], "#7a2060", 0.3)} S={S} t={t} seed={i * 7 + 2} />)}</Buram>
-      <Buram b={2.5}><Jalinan S={S} seed={21} rMin={640} rMax={1080} n={22} tebal={58} w={W.nila} /></Buram>
-      {/* lapisan jauh ditekan ke biru malam supaya struktur tengah dan fokus terpisah */}
-      <Gelap S={S} o={0.8} />
-      {vertical && <Gelap S={S} o={0.55} />}
-      {/* tengah jauh: dua pembuluh menyilang menuju cahaya (T28) */}
-      <Buram b={3}>
-        <Tabung p={vertical ? [[1500, 1000], [1330, 760], [1090, 800], [965, 540]] : [[2120, 800], [1760, 900], [1330, 330], [1000, 450]]} w0={vertical ? 90 : 170} w1={14} w={W.zamrud} S={S} t={t} seed={4} />
-        <Tabung p={vertical ? [[560, 300], [760, 270], [770, 520], [915, 505]] : [[-160, 150], [260, -40], [560, 560], [950, 470]]} w0={vertical ? 76 : 150} w1={12} w={W.sian} S={S} t={t} seed={9} />
+    <Frame vignette={0.5}>
+      <Langit S={S} t={t} kuat={0.65} />
+      {/* jauh: kisi tulang spons dan sel darah merah, pudar ke arah cahaya (C43) */}
+      <Buram b={7} o={0.85}>
+        <TulangSpons p={[[-80, 210], [300, 360], [520, -20], [900, -90]]} w0={96} w1={50} S={S} seed={31} w={jauh} pori={14} />
+        <TulangSpons p={[[420, -80], [520, 200], [470, 420], [200, 560]]} w0={46} w1={70} S={S} seed={33} w={jauh} pori={10} />
+        <TulangSpons p={[[1140, -80], [1250, 180], [1560, 150], [1720, 420]]} w0={58} w1={80} S={S} seed={35} w={jauh} pori={12} />
+        <TulangSpons p={[[780, 1150], [960, 900], [1300, 900], [1700, 640]]} w0={70} w1={66} S={S} seed={37} w={jauh} pori={13} />
       </Buram>
-      <Cahaya x={S[0]} y={S[1]} r={vertical ? 215 : 430} c="#ffb32a" o={0.82} />
-      <Cahaya x={S[0]} y={S[1]} r={vertical ? 92 : 185} c="#fff6c8" o={0.95} />
-      {/* tengah: sel beragam */}
-      {!vertical && <>
-        <SelKaya x={1775} y={215} r={165} jenis="lemak" w={pudar(W.magenta, "#40206c", 0.2)} S={S} t={t} seed={31} />
-        <SelKaya x={teks ? 560 : 455} y={teks ? 560 : 215} r={teks ? 66 : 108} jenis="granul" w={W.sian} S={S} t={t} seed={52} />
-        <SelKaya x={1760} y={teks ? 960 : 770} r={125} jenis="lobus" w={W.magenta} S={S} t={t} seed={66} />
-        <SelKaya x={1590} y={95} r={52} jenis="inti" w={W.koral} S={S} t={t} seed={80} />
-        {!teks && <SelKaya x={1010} y={915} r={96} jenis="inti" w={pudar(W.magenta, "#38186a", 0.15)} S={S} t={t} seed={93} />}
-      </>}
-      {vertical && <>
-        <SelKaya x={1250} y={250} r={80} jenis="lemak" w={pudar(W.magenta, "#40206c", 0.2)} S={S} t={t} seed={31} />
-        <SelKaya x={775} y={420} r={56} jenis="granul" w={W.sian} S={S} t={t} seed={52} />
-        <SelKaya x={1240} y={905} r={74} jenis="lobus" w={W.magenta} S={S} t={t} seed={66} />
-      </>}
-      {/* pembuluh sinus dekat berisi sel (isi terlihat lewat jendela) */}
-      <Tabung p={vertical ? [[620, 900], [760, 1010], [960, 990], [1180, 1180]] : [[-220, 720], [200, 640], [330, 1070], [1010, 1190]]} w0={vertical ? 130 : teks ? 200 : 235} w1={vertical ? 90 : 130} w={W.anggur} S={S} t={t} seed={14} isi cincin={9} />
-      {/* makrofag menunggu, juluran ke arah inti (C38, C39) */}
-      {!vertical && <MakrofagKaya x={teks ? 105 : 185} y={teks ? 690 : 290} r={teks ? 150 : 168} S={S} t={t} lengan={teks ? [[-2, 2.1, 0.55], [44, 1.5, -0.6], [-62, 1.1, 0.6], [112, 1.3, -0.5], [182, 1.1, 0.4], [-128, 1.0, -0.5]] : [[46, 1.55, -0.55], [4, 1.35, 0.6], [95, 1.5, 0.5], [-48, 1.0, -0.6], [160, 1.1, 0.5], [-140, 0.9, -0.4]]} />}
+      <Buram b={3.5}>{(vertical ? [[800, 300, 26, 0.2], [1230, 330, 30, 0.6], [790, 700, 22, 0.4]] : [[640, 200, 30, 0.2], [1620, 560, 34, 0.55], [1030, 110, 22, 0.75], [880, 930, 30, 0.35]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 47} S={S} w={pudar(DARAH, "#8e2c58", 0.35)} t={t} seed={i * 5 + 3} />)}</Buram>
+      <Cahaya x={S[0]} y={S[1]} r={vertical ? 230 : 440} c="#ffae2a" o={0.75} />
+      <Cahaya x={S[0]} y={S[1]} r={vertical ? 90 : 170} c="#fff2c0" o={0.9} />
+      <Gelap S={S} o={0.62} />
+      {/* tulang spons depan: bingkai kanan atas (tengara sumsum) */}
+      <TulangSpons p={vertical ? [[1110, -90], [1180, 120], [1320, 150], [1420, 430]] : [[1370, -170], [1530, 190], [1850, 110], [2080, 560]]} w0={vertical ? 105 : 170} w1={vertical ? 100 : 190} S={S} seed={4} pori={vertical ? 14 : 24} />
+      {!vertical && <TulangSpons p={[[1860, 330], [1770, 590], [1930, 800], [1800, 1180]]} w0={90} w1={150} S={S} seed={11} pori={16} />}
+      {/* pulau sel: makrofag dikelilingi sel muda pada tahap berbeda (C16, C38, C40) */}
+      {!vertical && !teks && <g>
+        <MakrofagKaya x={265} y={300} r={150} S={S} t={t} lengan={[[40, 1.25, -0.55], [-8, 1.1, 0.5], [96, 1.0, 0.5], [-70, 0.75, -0.6], [168, 0.9, 0.45], [-140, 0.75, -0.4]]} />
+        <SelMuda x={560} y={205} r={92} tahap={0} S={S} t={t} seed={3} />
+        <SelMuda x={505} y={440} r={78} tahap={1} S={S} t={t} seed={9} />
+        <SelMuda x={235} y={555} r={68} tahap={2} S={S} t={t} seed={15} />
+        <SelMuda x={55} y={130} r={84} tahap={1} S={S} t={t} seed={21} />
+      </g>}
+      {vertical && <g><SelMuda x={790} y={440} r={58} tahap={0} S={S} t={t} seed={3} /><SelMuda x={1255} y={880} r={62} tahap={2} S={S} t={t} seed={9} /></g>}
+      {/* pembuluh sumsum berisi sel darah merah yang sudah jadi (C13, C21) */}
+      <Pembuluh p={vertical ? [[560, 910], [800, 950], [960, 1110], [1420, 950]] : teks ? [[-180, 780], [230, 700], [520, 1130], [1160, 1150]] : [[-190, 800], [330, 700], [760, 1130], [2100, 860]]} lebar={vertical ? 170 : teks ? 290 : 285} S={S} t={t} seed={7} n={vertical ? 5 : teks ? 6 : 10} />
       <HeroLontar x={g.x} y={g.y} r={g.r} ix={g.ix} iy={g.iy} S={S} t={t} />
-      <Butir S={S} n={vertical ? 90 : 190} seed={5} t={t} r={[1.6, 7]} />
-      {/* depan raksasa: membran dan cabang sebagian di luar bingkai (skala) */}
-      <Buram b={1.6}>
-        {!vertical && <Membran p={[[1500, 1200], [1560, 960], [1900, 1010], [1990, 560]]} tutup="L2200 520L2200 1300L1500 1300" w={pudar(W.nila, "#2a0c52", 0.3)} S={S} seed={8} t={t} butir={19} />}
-        {!vertical && <Tabung p={[[1560, -230], [1690, 90], [1900, 130], [2150, 430]]} w0={250} w1={170} w={pudar(W.nila, "#12063a", 0.25)} S={S} t={t} seed={33} cincin={7} />}
-        {!vertical && <Membran p={[[-200, 850], [90, 840], [250, 1010], [660, 1130]]} tutup="L700 1300L-250 1300" w={pudar(W.nila, "#1c0844", 0.25)} S={S} seed={19} t={t} butir={16} />}
-        {vertical && <Membran p={[[600, 930], [760, 920], [830, 1030], [1060, 1120]]} tutup="L1060 1250L560 1250" w={pudar(W.nila, "#1c0844", 0.25)} S={S} seed={19} t={t} butir={11} />}
-        {vertical && <Tabung p={[[1180, -90], [1230, 90], [1330, 120], [1420, 300]]} w0={130} w1={90} w={pudar(W.nila, "#12063a", 0.25)} S={S} t={t} seed={33} cincin={4} />}
-      </Buram>
-      <Butir S={S} n={22} seed={61} t={t * 1.4} r={[9, 26]} bokeh o={0.75} />
-      {teks && <Cahaya x={vertical ? 1010 : 380} y={vertical ? 90 : 30} r={vertical ? 500 : 900} c="#02010f" o={1} layar={false} />}
-      {teks && !vertical && <Cahaya x={S[0]} y={S[1]} r={330} c="#ffb83a" o={0.8} />}
-      <Tekstur o={0.3} />
+      {/* sel darah merah jadi di dekat kamera: bentuk khasnya terbaca (C04) */}
+      {!vertical && !teks && <Eritrosit x={1650} y={850} r={150} tilt={0.3} rot={-22} S={S} t={t} seed={41} />}
+      {teks && !vertical && <g>
+        <Eritrosit x={285} y={690} r={205} tilt={0.28} rot={-20} S={S} t={t} seed={41} />
+        <Eritrosit x={590} y={560} r={72} tilt={0.68} rot={24} S={S} t={t} seed={43} />
+        <Eritrosit x={1815} y={330} r={90} tilt={0.5} rot={38} S={S} t={t} seed={45} />
+      </g>}
+      {vertical && <Eritrosit x={830} y={690} r={78} tilt={0.35} rot={-24} S={S} t={t} seed={41} />}
+      <Butir S={S} n={vertical ? 30 : 60} seed={5} t={t} r={[1.6, 5]} o={0.75} />
+      {teks && <Cahaya x={vertical ? 1010 : 380} y={vertical ? 90 : 20} r={vertical ? 500 : 900} c="#02010f" o={1} layar={false} />}
+      <Tekstur o={0.24} />
+      {label && <g>
+        <Penanda dari={[1655, 80]} ke={[1700, 205]} teks="SPONGY BONE" />
+        <Penanda dari={[330, 70]} ke={[265, 270]} teks="MACROPHAGE" />
+        <Penanda dari={[760, 140]} ke={[580, 200]} teks="YOUNG CELL" />
+        <Penanda dari={[640, 900]} ke={[300, 835]} teks="BLOOD VESSEL" />
+        <Penanda dari={[1600, 1010]} ke={[1640, 880]} teks="RED BLOOD CELL" />
+        <Penanda dari={[1000, 420]} ke={[800, 605]} teks="EJECTED NUCLEUS" />
+        <Penanda dari={[1480, 300]} ke={[1330, 380]} teks="YOUNG RED CELL" />
+      </g>}
     </Frame>
   );
 };
 
-/** Celah limpa (C28, C29, C44): cahaya emas menembus dari balik celah, jala serat, makrofag menunggu. */
-const Celah: React.FC<{ teks: boolean }> = ({ teks }) => {
+/**
+ * Celah limpa (C28, C29, C44, C55): dinding sinus dari sel panjang sejajar bersimpai serat. Sel darah merah datang dari
+ * kiri, satu menembus celah, satu yang tua tersangkut dan dijangkau makrofag.
+ */
+const Celah: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) => {
   const { t, vertical } = useShot();
-  const c = vertical ? { x: 1050, y: 660, r: 150, gap: 64, w: 118 } : teks ? { x: 1240, y: 680, r: 268, gap: 108, w: 188 } : { x: 1150, y: 520, r: 292, gap: 114, w: 202 };
-  const S: V2 = [c.x + c.w * 1.55, c.y - c.gap * 0.15];
-  const serat = pudar(W.anggur, "#7a2058", 0.2);
+  const c = vertical ? { x: 1060, y: 650, r: 132, gap: 62, h: 195, w: 105, vx: 260, vy: -150 } : teks ? { x: 1270, y: 680, r: 230, gap: 100, h: 300, w: 180, vx: 560, vy: -250 } : { x: 1130, y: 520, r: 232, gap: 104, h: 300, w: 190, vx: 640, vy: -230 };
+  const S: V2 = [c.x + c.vx * 0.62, c.y + c.vy * 0.3];
+  const celah2 = 42; // celah lain, lebih sempit
+  const a0 = c.y - c.gap / 2, b0 = c.y + c.gap / 2;
+  const baris: [number, number][] = [[a0 - c.h * 1.5 - celah2, c.h], [a0 - c.h / 2, c.h], [b0 + c.h / 2, c.h], [b0 + c.h * 1.5 + celah2, c.h]];
+  const tua: V2 = [c.x - c.w * 0.52, b0 + c.h + celah2 / 2];
   return (
-    <Frame vignette={0.55}>
-      <Langit S={S} t={t} />
-      <Buram b={8} o={0.6}><Jalinan S={S} seed={41} rMin={220} rMax={800} n={36} tebal={24} w={serat} /></Buram>
-      <Buram b={5} o={0.9}>{(vertical ? [[790, 300, 30], [1255, 450, 26], [800, 960, 34], [1250, 880, 22]] : [[420, 210, 42], [700, 880, 34], [1740, 640, 46], [1560, 170, 30], [250, 520, 26], [1850, 330, 24]]).map(([x, y, r], i) => <SelKaya key={i} x={x} y={y} r={r} jenis="cakram" w={pudar(W.koral, "#7a2060", 0.2)} S={S} t={t} seed={i * 11 + 3} rot={i * 37} />)}</Buram>
-      <Buram b={2.5}><Jalinan S={S} seed={77} rMin={620} rMax={1060} n={22} tebal={50} w={W.anggur} /></Buram>
-      <Gelap S={S} o={0.75} />
-      <Buram b={3}>
-        <Tabung p={vertical ? [[640, 120], [760, 330], [900, 330], [1000, 560]] : [[-180, 80], [300, 40], [620, 420], [980, 470]]} w0={vertical ? 70 : 140} w1={20} w={W.sian} S={S} t={t} seed={51} />
-        <Tabung p={vertical ? [[1420, 1120], [1280, 940], [1280, 820], [1180, 700]] : [[2120, 1080], [1800, 900], [1720, 700], [1430, 570]]} w0={vertical ? 100 : 190} w1={24} w={W.zamrud} S={S} t={t} seed={57} />
-      </Buram>
-      <Cahaya x={S[0]} y={S[1]} r={vertical ? 330 : 560} c="#ffb32a" o={0.85} />
-      <Cahaya x={S[0]} y={S[1]} r={vertical ? 130 : 220} c="#fff6c8" o={0.95} />
-      <Arus a={vertical ? [700, 780] : [-100, 720]} k={[c.x - c.r * 2, c.y]} b={[c.x, c.y]} n={230} seed={17} c={["#ff5fb0", "#ffa53c", "#ffe08a"]} lebar={vertical ? 150 : 250} t={t * 2} s={5} />
-      <MakrofagKaya x={vertical ? 1262 : 1760} y={vertical ? 350 : 200} r={vertical ? 70 : 138} S={S} t={t} seed={8} lengan={[[140, 1.5, 0.55], [196, 1.2, -0.6], [92, 1.3, 0.5], [45, 0.9, -0.5], [-70, 0.8, 0.5]]} />
-      <MakrofagKaya x={vertical ? 790 : 190} y={vertical ? 1000 : 930} r={vertical ? 84 : 160} S={S} t={t} seed={19} lengan={[[-18, 1.7, 0.55], [-74, 1.2, -0.6], [28, 1.0, 0.5], [-140, 1.0, -0.5], [180, 0.8, 0.4]]} />
-      <g transform={`translate(${c.x} ${c.y})`}>
-        {/* dinding belakang lalu celah depan: dua bibir berlapis (C28) */}
-        <g transform={`translate(${c.w * 1.0} 0)`} opacity={0.92}><BibirKaya gap={c.gap * 1.4} t={t + 2} lebar={c.w * 0.78} S={[c.w * 0.55, 0]} w={["#100320", "#2e0a48", "#66185e", "#e0687a"]} polos /></g>
-        <Cahaya x={c.w * 0.85} y={0} r={c.gap * 3.2} c="#ffd27a" o={0.95} />
-        <Cahaya x={c.w * 0.7} y={0} r={c.gap * 1.25} c="#fffbe6" o={0.95} />
-        {[-1.05, -0.62, -0.1, 0.55, 1.02].map((k, i) => <g key={i} transform={`translate(${-c.r * (1.85 + (i % 2) * 0.25)} ${k * c.r * 0.82})`}><path d={tirus([-c.r * 0.7, k * c.r * 0.1], [-c.r * (1.35 + (i % 3) * 0.4), k * c.r * 0.34], c.r * (0.09 - (i % 3) * 0.018), 1)} fill={i % 2 ? "#ff7a8a" : "#ffc27a"} opacity={0.7 - (i % 3) * 0.14} style={{ mixBlendMode: "screen" }} /></g>)}
-        <SelTerobosKaya r={c.r} gap={c.gap} p={0.78} t={t} S={[c.w * 1.55, -c.r * 1.1]} />
-        <BibirKaya gap={c.gap} t={t} lebar={c.w * 0.82} S={[c.w * 1.55, -c.gap * 0.15]} w={["#1c0428", "#5c0e56", "#b82470", "#ffb45e"]} />
+    <Frame vignette={0.5}>
+      <Langit S={S} t={t} kuat={0.6} />
+      {/* pulpa merah di sisi kiri: sel darah merah lain, pudar di kejauhan (C44) */}
+      <Buram b={5} o={0.9}>{(vertical ? [[790, 300, 34, 0.3], [810, 970, 30, 0.7], [900, 180, 22, 0.5]] : [[330, 180, 46, 0.3], [640, 990, 52, 0.65], [120, 520, 34, 0.5], [760, 130, 30, 0.2], [420, 870, 28, 0.4]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 53} S={S} w={pudar(DARAH, "#6e2458", 0.4)} t={t} seed={i * 9 + 2} />)}</Buram>
+      <Cahaya x={S[0]} y={S[1]} r={vertical ? 300 : 620} c="#ffae2a" o={0.8} />
+      <Cahaya x={c.x + c.w * 1.1} y={c.y} r={vertical ? 130 : 240} c="#fff2c0" o={0.9} />
+      <Gelap S={S} o={0.6} />
+      {/* sel darah merah antre menuju celah: bentuk cakram cekung terbaca (C04) */}
+      {(vertical ? [[815, 510, 78, 0.3, -18], [800, 815, 56, 0.62, 22]] : teks ? [[470, 640, 130, 0.28, -16], [670, 920, 80, 0.6, 24]] : [[330, 400, 150, 0.26, -18], [620, 255, 92, 0.64, 20], [150, 700, 92, 0.5, 34]]).map(([x, y, r, k, rot], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={rot} S={S} t={t} seed={i * 4 + 11} />)}
+      <Arus a={[c.x - c.r * 4.6, c.y + c.r * 0.5]} k={[c.x - c.r * 2, c.y]} b={[c.x - c.w * 0.4, c.y]} n={90} seed={17} c={["#ffa53c", "#ffe08a"]} lebar={c.r * 0.5} t={t * 2} s={4.5} />
+      <DindingSinus x={c.x} baris={baris} lebar={c.w} vx={c.vx} vy={c.vy} S={S} t={t} />
+      <Cahaya x={c.x + c.w * 0.42} y={c.y} r={c.gap * 1.7} c="#ffe08a" o={0.85} />
+      <g transform={`translate(${c.x - c.w * 0.08} ${c.y})`}>
+        <SelTerobosKaya r={c.r * 0.86} gap={c.gap} p={0.72} t={t} S={[S[0] - c.x, -c.r * 1.1]} />
       </g>
-      <Butir S={S} n={vertical ? 90 : 180} seed={29} t={t} r={[1.6, 7]} />
-      <Buram b={5}>
-        {!vertical && <Membran p={[[-220, 120], [40, 140], [190, -40], [520, -90]]} tutup="L520 -300L-260 -300" w={pudar(W.nila, "#12063a", 0.2)} S={S} seed={71} t={t} butir={14} />}
-        {!vertical && <Tabung p={[[520, 1210], [900, 960], [1500, 1180], [2150, 930]]} w0={150} w1={210} w={pudar(W.anggur, "#0c0222", 0.3)} S={S} t={t} seed={73} cincin={10} />}
-        {vertical && <Tabung p={[[640, 1180], [820, 1010], [1060, 1120], [1420, 1030]]} w0={100} w1={120} w={pudar(W.anggur, "#0c0222", 0.3)} S={S} t={t} seed={73} cincin={7} />}
-      </Buram>
-      <Butir S={S} n={20} seed={83} t={t * 1.4} r={[9, 24]} bokeh o={0.75} />
+      {/* sel tua tersangkut di celah bawah, makrofag menjangkaunya (C26, C27, C29) */}
+      <SelTua x={tua[0]} y={tua[1]} r={c.w * 0.48} S={S} t={t} rot={-8} />
+      <MakrofagKaya x={vertical ? 790 : teks ? 840 : 560} y={vertical ? 1010 : teks ? 1075 : 950} r={vertical ? 78 : teks ? 120 : 140} S={S} t={t} seed={19} lengan={[[vertical ? -20 : -12, vertical ? 1.5 : teks ? 1.5 : 2.1, -0.4], [-50, 1.2, 0.5], [24, 0.9, 0.5], [-130, 0.9, -0.5], [175, 0.8, 0.4]]} />
+      <Butir S={S} n={vertical ? 30 : 60} seed={29} t={t} r={[1.6, 5]} o={0.75} />
       {teks && <Cahaya x={vertical ? 1010 : 300} y={vertical ? 100 : -20} r={vertical ? 480 : 950} c="#02010f" o={0.95} layar={false} />}
-      <Tekstur o={0.3} />
+      <Tekstur o={0.24} />
+      {label && <g>
+        <Penanda dari={[300, 130]} ke={[330, 360]} teks="RED BLOOD CELL" />
+        <Penanda dari={[1620, 1000]} ke={[1370, 780]} teks="SPLEEN WALL CELLS" />
+        <Penanda dari={[820, 130]} ke={[c.x - 10, c.y - 40]} teks="SQUEEZING THROUGH" />
+        <Penanda dari={[1630, 90]} ke={[c.x + c.vx * 0.36 + 60, 190]} teks="FIBER HOOP" />
+        <Penanda dari={[1230, 1030]} ke={[tua[0] + 20, tua[1] + 10]} teks="OLD CELL, STUCK" />
+        <Penanda dari={[240, 1030]} ke={[520, 950]} teks="MACROPHAGE" />
+      </g>}
     </Frame>
   );
 };
 
 const A: React.FC = () => <Lontar teks />;
 const Kv14: React.FC = () => <Lontar teks={false} />;
+const Kv14L: React.FC = () => <Lontar teks={false} label />;
 const S1: React.FC = () => <Lontar teks />;
 const S2: React.FC = () => <Celah teks />;
 const Kv37: React.FC = () => <Celah teks={false} />;
+const Kv37L: React.FC = () => <Celah teks={false} label />;
 
 const satu = (C: React.FC, focus = 1010) => [shot(C, { labels: "own", drift: false, focus })];
 export default defineShots({
-  thumbA: satu(A), thumbB: satu(A), kv14: satu(Kv14), kv37: satu(Kv37),
+  thumbA: satu(A), thumbB: satu(A), kv14: satu(Kv14), kv14label: satu(Kv14L), kv37: satu(Kv37), kv37label: satu(Kv37L),
   thumbS1: satu(S1, 1010), thumbS2: satu(S2, 1010),
 });

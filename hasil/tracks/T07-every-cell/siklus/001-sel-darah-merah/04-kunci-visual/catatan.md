@@ -123,3 +123,24 @@ Cekungan sel terbaca sebagai lekukan (dinding dalam diterangi dari balik celah),
 | Thumbnail A dan B, Short S1 | judul putih terbaca di lebar 320 px, inti ungu berkontras dengan cahaya | huruf tanpa garis luar bergantung pada latar gelap di belakangnya |
 
 Render still ini berat (banyak buram dan campuran lapisan); kecepatan render video penuh belum diukur. Skor gate belum diisi.
+
+## Putaran 12: ditolak kreator, "terlalu abstrak" (2026-12-03)
+
+Kreator: gambar terlalu abstrak, kurang menggambarkan sel darah merah dan bagian biologis yang ada. Penilaian agent sebelumnya tidak menangkap ini.
+
+| Masalah | Penyebab | Perbaikan |
+| --- | --- | --- |
+| Tidak ada satu pun sel darah merah berbentuk khas (cakram cekung) di still s14 dan thumbnail | hanya sel muda bulat; cakram cuma titik kecil di dalam pembuluh | cakram bikonkaf besar dan jelas dari beberapa sudut hadir di tiap gambar |
+| Tempatnya tidak terbaca sumsum | balok ungu seperti selang, jalinan serat hias | tulang spons berwarna gading dengan pori, pembuluh sinus berdinding sel berisi cakram, sel lemak, pulau sel muda mengelilingi makrofag (C13, C16, C38, C43) |
+| Struktur hias tanpa arti (tabung warna-warni, membran bermanik, sel aneka jenis acak) | mengejar keramaian deskripsi gaya | dibuang; tiap benda di bingkai harus punya nama dan klaim |
+| Celah limpa seperti dua tiang | hanya dua bentuk tanpa konteks dinding | dinding sinus sebagai deretan sel panjang sejajar diikat serat melintang, dengan beberapa sel darah merah mengantre dan menembus |
+| Bloom, butir, dan buram melarutkan bentuk | lapisan efek terlalu banyak | butir dan buram dikurangi, subjek dan benda tengah tajam |
+
+### Hasil render putaran 12
+
+Sudah terbaca: sel darah merah cakram cekung (besar dan di dalam pembuluh), makrofag dikelilingi sel muda berinti, inti terlontar, tulang berpori, dinding limpa sebagai sel panjang sejajar bersimpai, sel tua tersangkut.
+
+| Masalah yang terlihat | Perbaikan | Hasil |
+| --- | --- | --- |
+| Tulang spons terbaca satu pita berpori, bukan kisi | balok penghubung yang membentuk rongga | putaran 13 |
+| Sisi kiri celah limpa kosong, tidak terbaca jaringan limpa | serat retikuler pulpa merah samar | putaran 13 |
