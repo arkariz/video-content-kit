@@ -1,0 +1,100 @@
+{
+ "_catatan": "Arahan kreator 2026-12-03: musik harus dramatis. Musik baru untuk T07/001 (ElevenLabs Music) mengikuti busur emosi: pembuka penuh misteri, pelontaran inti, perjalanan, keraguan jujur, ujian limpa, penutup. Efek khusus siklus di bawah; pop dan whoosh otomatis. Ekor hening music.mp3 dipotong di detik 109 (asli: music.asli.mp3) supaya ulangannya tidak membuat musik hilang.",
+ "target_lufs": -14,
+ "sfx": {
+  "dalam": { "seconds": 6.0, "prompt": "deep microscopic underwater cellular ambience, slow low fluid rumble with faint soft particles, wide, no voices, no music", "loop": true },
+  "detak": { "seconds": 2.0, "prompt": "two deep cinematic human heartbeats, warm sub bass thump, close and dramatic, no music" },
+  "lepas": { "seconds": 1.8, "prompt": "huge deep cinematic impact boom with a thick wet organic pop at the start, long dark tail, no music" },
+  "regang": { "seconds": 2.5, "prompt": "slow thick wet membrane stretching and creaking under tension, organic, rising pressure, no music" },
+  "telan": { "seconds": 1.2, "prompt": "one large soft deep wet gulp, organic engulfing swallow, low and round, no voice" },
+  "peras": { "seconds": 1.4, "prompt": "tight rubbery wet squeeze through a narrow slit, short strained slide then release" },
+  "gelembung": { "seconds": 1.2, "prompt": "small cluster of soft underwater bubbles releasing and drifting up, gentle" },
+  "tusuk": { "seconds": 0.8, "prompt": "sharp wooden splinter piercing, quick crisp stab with a low thud, close and dry" }
+ },
+ "music": {
+  "prompt": "Dramatic cinematic underscore for a journey inside the human body: dark pulsing low strings, a slow heartbeat percussion, shimmering glass harmonics, swelling warm brass and deep sub bass, sense of awe and mystery on a microscopic scale, builds and breathes, leaves room for narration, D minor, 84 bpm, instrumental, no vocals",
+  "length_ms": 120000,
+  "volume": 0.2
+ },
+ "mood_music": [
+  {
+   "name": "lontar",
+   "from": "s13",
+   "to": "s15",
+   "volume": 0.24,
+   "prompt": "Epic cinematic tension climax: tight ticking ostinato strings, low taiko drums and rising brass that keep building for thirty seconds, then one enormous orchestral impact and a wide awestruck release with soaring strings and deep pulses, D minor, 90 bpm, instrumental, no vocals",
+   "length_ms": 53000
+  },
+  {
+   "name": "perjalanan",
+   "from": "s22",
+   "to": "s27",
+   "volume": 0.22,
+   "prompt": "Driving heroic cinematic adventure: propulsive string ostinato, pounding heartbeat-like drums, bright rising horn theme, relentless forward motion through narrow passages, E minor to G major, 112 bpm, instrumental, no vocals",
+   "length_ms": 86000
+  },
+  {
+   "name": "misteri",
+   "from": "s28",
+   "to": "s32",
+   "volume": 0.16,
+   "prompt": "Suspenseful unsolved mystery cinematic cue: deep drone, sparse resonant piano notes, bowed glass textures, slow low pulses, questioning rising intervals that never resolve, dramatic but quiet, 70 bpm, instrumental, no vocals",
+   "length_ms": 72000
+  },
+  {
+   "name": "limpa",
+   "from": "s35",
+   "to": "s39",
+   "volume": 0.24,
+   "prompt": "Intense cinematic gauntlet thriller: accelerating ticking percussion, aggressive low string stabs, ominous brass swells, heavy drum hits, mounting danger as something is forced through a narrow gate, C minor, 126 bpm, instrumental, no vocals",
+   "length_ms": 69000
+  },
+  {
+   "name": "akhir",
+   "from": "s40",
+   "to": "s43",
+   "volume": 0.23,
+   "prompt": "Grand emotional cinematic resolution: slow sweeping strings and warm french horns recalling a life journey, swelling to a majestic hopeful peak, then ending on a sudden dark suspenseful pulse that promises a next chapter, D major to D minor, 80 bpm, instrumental, no vocals",
+   "length_ms": 62000
+  }
+ ],
+ "cues": [
+  { "scene": "s01", "offset": 0, "sfx": "dalam", "vol": 0.22 },
+  { "scene": "s01", "offset": 0.1, "sfx": "detak", "vol": 0.55 },
+  { "scene": "s02", "word": "threw", "offset": -0.1, "sfx": "lepas", "vol": 0.34 },
+  { "scene": "s03", "word": "Why", "offset": -0.6, "sfx": "riser", "vol": 0.3 },
+  { "scene": "s09", "word": "Crack", "offset": 0, "sfx": "crack", "vol": 0.4 },
+  { "scene": "s09", "offset": 7.5, "sfx": "dalam", "vol": 0.18 },
+  { "scene": "s11", "word": "reaches", "offset": 0, "sfx": "regang", "vol": 0.22 },
+  { "scene": "s12", "word": "iron", "offset": 0, "sfx": "ping", "vol": 0.22 },
+  { "scene": "s13", "word": "tighter", "offset": 0, "sfx": "regang", "vol": 0.34 },
+  { "scene": "s14", "offset": 0, "sfx": "detak", "vol": 0.5 },
+  { "scene": "s14", "word": "ring", "offset": 0, "sfx": "regang", "vol": 0.4 },
+  { "scene": "s14", "word": "breaks", "offset": -1.9, "sfx": "riser", "vol": 0.42 },
+  { "scene": "s14", "word": "breaks", "offset": 0, "sfx": "lepas", "vol": 0.62 },
+  { "scene": "s15", "word": "takes", "offset": 0.2, "sfx": "telan", "vol": 0.55 },
+  { "scene": "s15", "word": "million", "offset": -1.2, "sfx": "counter", "vol": 0.25 },
+  { "scene": "s21", "word": "million", "offset": -1.2, "sfx": "counter", "vol": 0.25 },
+  { "scene": "s22", "word": "locks", "offset": 0, "sfx": "chime", "vol": 0.28 },
+  { "scene": "s23", "word": "heart", "offset": -0.2, "sfx": "detak", "vol": 0.65 },
+  { "scene": "s24", "word": "narrower", "offset": 0, "sfx": "peras", "vol": 0.28 },
+  { "scene": "s25", "word": "fold", "offset": 0, "sfx": "peras", "vol": 0.42 },
+  { "scene": "s26", "word": "lets", "offset": 0, "sfx": "gelembung", "vol": 0.35 },
+  { "scene": "s28", "word": "why", "offset": -0.8, "sfx": "riser", "vol": 0.26 },
+  { "scene": "s33", "word": "price", "offset": 0, "sfx": "lepas", "vol": 0.26 },
+  { "scene": "s33", "word": "divide", "offset": 0.2, "sfx": "denied", "vol": 0.22 },
+  { "scene": "s35", "word": "bubbles", "offset": 0, "sfx": "gelembung", "vol": 0.32 },
+  { "scene": "s37", "offset": 0, "sfx": "detak", "vol": 0.55 },
+  { "scene": "s37", "word": "spleen", "offset": -1.6, "sfx": "riser", "vol": 0.38 },
+  { "scene": "s37", "word": "slits", "offset": 0, "sfx": "thud", "vol": 0.4 },
+  { "scene": "s38", "word": "pours", "offset": 0, "sfx": "peras", "vol": 0.55 },
+  { "scene": "s38", "word": "pops", "offset": 0, "sfx": "lepas", "vol": 0.4 },
+  { "scene": "s38", "word": "stiffened", "offset": 0.3, "sfx": "thud", "vol": 0.55 },
+  { "scene": "s39", "word": "swallowed", "offset": 0, "sfx": "telan", "vol": 0.55 },
+  { "scene": "s40", "word": "swallowed", "offset": 0, "sfx": "telan", "vol": 0.34 },
+  { "scene": "s42", "word": "why", "offset": -0.6, "sfx": "riser", "vol": 0.3 },
+  { "scene": "s42", "word": "months", "offset": 0, "sfx": "chime", "vol": 0.28 },
+  { "scene": "s43", "word": "splinter", "offset": 0.3, "sfx": "tusuk", "vol": 0.62 },
+  { "scene": "s43", "word": "bacteria", "offset": 0.2, "sfx": "detak", "vol": 0.55 }
+ ]
+}
