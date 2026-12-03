@@ -27,7 +27,7 @@ const shotsFile = path.join(path.dirname(scriptPath), "04-shots.tsx");
 const tsxFiles = (d) => fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap((x) => x.isDirectory() ? tsxFiles(path.join(d, x.name)) : x.name.endsWith(".tsx") ? [path.join(d, x.name)] : []) : [];
 const gl = fs.existsSync(shotsFile) && tsxFiles(path.dirname(shotsFile)).some((f) => /@r3\/three|r3\/soft\//.test(fs.readFileSync(f, "utf8"))) ? ["--gl=angle"] : [];
 // Gaya transisi: "halus" untuk semua siklus baru; siklus yang sudah dirender dengan gaya lama tetap "klasik" (--transisi mengganti).
-const KLASIK = new Set(["T01/001", "T01/002", "T01/004", "T01/005", "T02/001", "T02/002", "T02/003", "T02/004", "T02/005", "T07/001"]);
+const KLASIK = new Set(["T01/001", "T01/002", "T01/004", "T01/005", "T02/001", "T02/002", "T02/003", "T02/004", "T02/005"]); // T07/001 dikeluarkan 2026-12-03: diproduksi ulang gaya sinema
 const transisi = o.transisi || (!contoh && KLASIK.has(`${o.track}/${o.siklus}`) ? "klasik" : "halus");
 const FPS = 30; const PAUSE = Math.round(parseFloat(o.pause ?? "0.9") * FPS); // jeda akhir scene (detik)
 const cutDef = cut && script.shorts_cuts.find((c) => c.name === cut);

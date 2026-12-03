@@ -28,3 +28,7 @@ Isi, fakta, dan gambar subjek tidak dipersoalkan: QA `LULUS` (Sidik isi b410d56a
 Rekomendasi: **B**. A memperbaiki transisi dan caption tetapi R1 sampai R3 (yang paling terasa dibanding video acuan) tetap. C memakan waktu sebanyak satu video baru; lebih baik waktunya dipakai untuk siklus 002 dengan gaya baru sejak naskah.
 
 Catatan: keputusan kreator sebelumnya untuk siklus ini adalah "Tidak, video berikutnya" (transisi baru hanya untuk video berikutnya). Opsi A sampai C mengubah keputusan itu, jadi butuh jawaban kreator. Rencana rilis (`06-rilis.json`) tetap berlaku untuk render apa pun yang dipilih; thumbnail tidak berubah.
+
+## Keputusan
+
+2026-12-03, kreator: "C" (tulis ulang penuh). Rencana: `04-rencana-sinema.md`.
