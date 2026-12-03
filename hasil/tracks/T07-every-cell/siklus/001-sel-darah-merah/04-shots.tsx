@@ -8,6 +8,7 @@ import { bab1 } from "./parts/bab1";
 import { babA } from "./parts/babA";
 import { babB } from "./parts/babB";
 import { babCD } from "./parts/babCD";
+import { babEF } from "./parts/babEF";
 import { bab2 } from "./parts/bab2";
 import { bab3 } from "./parts/bab3";
 import { bab4 } from "./parts/bab4";
@@ -179,8 +180,8 @@ export default defineShots({
   // bab A ditulis ulang gaya sinema (04-rencana-sinema.md); bab lain menyusul
   s01: babA.s01, s02: babA.s02, s03: babA.s03, s04: babA.s04, s05: babA.s05, s06: babA.s06, s07: babA.s07, s08: babA.s08, s09: babB.s09,
   s10: babB.s10, s11: babB.s11, s12: babB.s12, s13: babB.s13, s14: babB.s14, s15: babB.s15, s16: babB.s16, s17: babCD.s17, s18: babCD.s18, s19: babCD.s19, s20: babCD.s20, s21: babCD.s21,
-  s22: babCD.s22, s23: babCD.s23, s24: babCD.s24, s25: babCD.s25, s26: babCD.s26, s27: babCD.s27, s28: bab3.s28, s29: bab3.s29, s30: bab3.s30, s31: bab3.s31, s32: bab3.s32,
-  s33: bab4.s33, s34: bab4.s34, s35: bab4.s35, s36: bab4.s36, s37: bab4.s37, s38: bab4.s38, s39: bab4.s39, s40: bab4.s40, s41: bab4.s41, s42: bab4.s42, s43: bab4.s43,
+  s22: babCD.s22, s23: babCD.s23, s24: babCD.s24, s25: babCD.s25, s26: babCD.s26, s27: babCD.s27, s28: babEF.s28, s29: babEF.s29, s30: babEF.s30, s31: babEF.s31, s32: babEF.s32,
+  s33: babEF.s33, s34: babEF.s34, s35: babEF.s35, s36: babEF.s36, s37: bab4.s37, s38: bab4.s38, s39: bab4.s39, s40: bab4.s40, s41: bab4.s41, s42: bab4.s42, s43: bab4.s43,
   thumbA: satu(A), thumbB: satu(A), kv14: satu(Kv14), kv14label: satu(Kv14L), kv37: satu(Kv37), kv37label: satu(Kv37L),
   thumbS1: satu(S1, 1010), thumbS2: satu(S2, 1010),
 });

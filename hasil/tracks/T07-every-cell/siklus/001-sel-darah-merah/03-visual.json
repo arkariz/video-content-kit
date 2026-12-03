@@ -5917,8 +5917,8 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "lampu butir kuning kiri atas"
+     "kerucut sorot krem di atas tiap alas",
+     "pendar nila malam dari langit museum"
     ],
     "contact_shadows": [
      "elips gelap di bawah tiap benda pada alas"
@@ -6075,10 +6075,10 @@
      "far": "gerbang dan bukit jaringan pucat; gerbang",
      "mid": "alas dan rak batu; rak buku kiri, dua alas bertutup kanan",
      "subject": "maskot di rak",
-     "fg": "daun serat gelap di sudut; serat gelap",
+     "fg": "tirai dan rak gelap nila kiri bawah",
      "atmos": "debu cahaya miring"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
+    "palette": "museum malam nila-biru dengan kerucut sorot krem per alas; aksen kuning tanda tanya",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -6092,7 +6092,7 @@
     }
    ],
    "composition": {
-    "camera": "iris masuk, diam",
+    "camera": "dekat ke maskot dan buku, menoleh ikut cakram yang lewat, lalu panel ke dua alas bertutup yang naik di bawah sorot",
     "placement": "16:9: maskot x 0,35 y 0,62; buku x 0,22; alas x 0,68 dan 0,84. 9:16: maskot y 0,58; buku y 0,40; alas y 0,30 berdampingan",
     "focal": "mata maskot ke buku",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -6103,7 +6103,7 @@
      "mascot tilts head, disc drifts by (kata: why)",
      "plinths rise, drapes stir but stay on (kata: suspicions)"
     ],
-    "camera_move": "push kecil",
+    "camera_move": "dekat ke maskot dan buku, menoleh ikut cakram yang lewat, lalu panel ke dua alas bertutup yang naik di bawah sorot",
     "secondary": "kain penutup berdesir",
     "transition": "hold | jembatan gagasan: alas pertama dibuka",
     "final": "dua alas masih bertutup, setengah terang",
@@ -6138,8 +6138,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "lampu butir kuning kiri atas"
+     "sorot krem bergantian per alas"
     ],
     "contact_shadows": [
      "elips gelap di bawah tiap benda pada alas"
@@ -6220,10 +6219,10 @@
      "far": "gerbang dan bukit jaringan pucat; gerbang",
      "mid": "alas dan rak batu; dua alas dengan model",
      "subject": "model pipa lalu model sel kaca",
-     "fg": "daun serat gelap di sudut; kain penutup jatuh",
+     "fg": "rak gelap nila di bawah",
      "atmos": "debu cahaya miring"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
+    "palette": "museum malam nila-biru dengan kerucut sorot krem per alas; aksen kuning tanda tanya",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -6249,7 +6248,7 @@
     }
    ],
    "composition": {
-    "camera": "frontal, pan dari alas satu ke dua",
+    "camera": "dekat ke alas satu (dugaan pipa), lalu panel ke alas dua dan dolly saat kata room",
     "placement": "16:9: alas 1 x 0,30; alas 2 x 0,70. 9:16: alas 1 y 0,32; alas 2 y 0,62",
     "focal": "model yang sedang dibahas",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -6260,7 +6259,7 @@
      "the snagged model bumps, the other slides through (kata: bends)",
      "nucleus rises, shapes tumble into the space (kata: room)"
     ],
-    "camera_move": "pan",
+    "camera_move": "dekat ke alas satu (dugaan pipa), lalu panel ke alas dua dan dolly saat kata room",
     "secondary": "garis putus berjalan",
     "transition": "push | jembatan gagasan: alas kedua tetap terang menuju timbangan",
     "final": "dua model bergaris putus berdiri",
@@ -6295,8 +6294,8 @@
      "side": "kiri"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "matahari senja kanan"
+     "bulan pucat kanan atas",
+     "sorot krem kecil per siluet hewan"
     ],
     "contact_shadows": [
      "bayangan burung di cabang",
@@ -6422,10 +6421,10 @@
      "far": "pohon karang jauh; pohon karang",
      "mid": "cabang dan rak; burung di cabang, rak siluet hewan",
      "subject": "jendela tetes berisi sel",
-     "fg": "daun gelap di sudut atas; daun atas",
+     "fg": "dedaunan gelap kiri bawah, lalu rak gelap",
      "atmos": "bintik cahaya"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; jingga, plum, toska daun, koral sel",
+    "palette": "museum malam nila-biru dengan kerucut sorot krem per alas; aksen kuning tanda tanya",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #ffe24a sisi kiri"
    },
    "behavior": [
@@ -6451,7 +6450,7 @@
     }
    ],
    "composition": {
-    "camera": "lebar ke jendela lalu rak",
+    "camera": "ikut tetes darah membesar dari burung, hampir diam di dua jendela, lalu panel sepanjang rak hewan ke mamalia",
     "placement": "16:9: burung x 0,25; jendela x 0,60 tinggi 60%; manusia jendela x 0,84. 9:16: burung y 0,22; jendela burung y 0,45; manusia y 0,66",
     "focal": "inti lonjong",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -6463,7 +6462,7 @@
      "ovals drift in one window, discs in the other (kata: keep)",
      "tokens light one by one, the mammal token stays dark (kata: mammals)"
     ],
-    "camera_move": "push ke jendela, pull ke rak",
+    "camera_move": "ikut tetes darah membesar dari burung, hampir diam di dua jendela, lalu panel sepanjang rak hewan ke mamalia",
     "secondary": "sel hanyut di jendela",
     "transition": "push | jembatan gagasan: siluet burung naik ke timbangan",
     "final": "rak: empat token menyala, token mamalia kosong",
@@ -6498,8 +6497,8 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "lampu butir kuning kiri atas"
+     "sorot krem dari atas timbangan",
+     "pendar nila di sekitar sel"
     ],
     "contact_shadows": [
      "elips gelap di bawah tiap benda pada alas"
@@ -6620,10 +6619,10 @@
      "far": "gerbang dan bukit jaringan pucat; gerbang",
      "mid": "alas dan rak batu; timbangan di alas",
      "subject": "dua piring lalu potongan sel burung",
-     "fg": "daun serat gelap di sudut; serat",
+     "fg": "rak gelap kiri dan kanan",
      "atmos": "debu cahaya miring"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
+    "palette": "museum malam nila-biru dengan kerucut sorot krem per alas; aksen kuning tanda tanya",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -6649,7 +6648,7 @@
     }
    ],
    "composition": {
-    "camera": "frontal lalu iris",
+    "camera": "dolly mundur dari alas bergoyang ke timbangan, lalu dorong pelan ke potongan sel burung",
     "placement": "16:9: timbangan x 0,50 y 0,55; sel burung shot 3 x 0,50 tinggi 55%. 9:16: timbangan y 0,45; sel y 0,45",
     "focal": "dua piring sejajar",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -6661,7 +6660,7 @@
      "both pans fill and settle level (kata: similar)",
      "shapes slip through the nucleus wall one at a time (kata: possible)"
     ],
-    "camera_move": "diam lalu masuk",
+    "camera_move": "dolly mundur dari alas bergoyang ke timbangan, lalu dorong pelan ke potongan sel burung",
     "secondary": "piring berayun",
     "transition": "push | jembatan gagasan: sel burung menuju cincin hari",
     "final": "hemoglobin dalam inti bergaris putus",
@@ -6697,8 +6696,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "lampu butir kuning kiri atas"
+     "dua sorot krem di atas cincin hari"
     ],
     "contact_shadows": [
      "elips gelap di bawah tiap benda pada alas"
@@ -6856,10 +6854,10 @@
      "far": "gerbang dan bukit jaringan pucat; gerbang",
      "mid": "alas dan rak batu; dua cincin di lantai",
      "subject": "cincin pendek dan panjang",
-     "fg": "daun serat gelap di sudut; serat",
+     "fg": "rak gelap nila di bawah dan kiri",
      "atmos": "debu cahaya miring"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
+    "palette": "museum malam nila-biru dengan kerucut sorot krem per alas; aksen kuning tanda tanya",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -6876,7 +6874,7 @@
     }
    ],
    "composition": {
-    "camera": "atas miring",
+    "camera": "tarik mundur dari dua cincin hari, lalu ke maskot yang menutup buku catatan",
     "placement": "16:9: cincin burung x 0,30; cincin manusia x 0,66 lebih besar; shot 3 alas bertutup x 0,60 dan maskot x 0,30. 9:16: cincin burung y 0,30; manusia y 0,60",
     "focal": "penanda yang berhenti",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -6888,7 +6886,7 @@
      "tokens of different shapes orbit each ring",
      "drapes fall, mascot shrugs gently (kata: open)"
     ],
-    "camera_move": "crane naik",
+    "camera_move": "tarik mundur dari dua cincin hari, lalu ke maskot yang menutup buku catatan",
     "secondary": "token berputar",
     "transition": "cut | jembatan gagasan: kain menutup, peta harga dimulai",
     "final": "alas bertutup, maskot menutup catatan",
@@ -6923,8 +6921,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar hangat dari ujung lorong"
+     "matahari senja rendah redup kanan atas"
     ],
     "contact_shadows": [
      "bayangan cakram pada dinding bawah"
@@ -7086,10 +7083,10 @@
      "far": "cabang pembuluh pucat; sumsum jauh di bawah",
      "mid": "dinding pembuluh atas dan bawah bergelombang; rak buku tertinggal di tepi",
      "subject": "cakram yang mencoba menjepit",
-     "fg": "dua cakram blur besar melintas cepat; cakram blur",
+     "fg": "dinding pembuluh ungu kelabu atas dan bawah, lalu kiri kanan; di sumsum dinding sel plum gelap",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "palette": "senja mauve kelabu, matahari rendah redup kanan atas; dinding pembuluh ungu kelabu",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -7116,7 +7113,7 @@
     }
    ],
    "composition": {
-    "camera": "mundur, dekat, lalu turun",
+    "camera": "tarik mundur panjang dari buku yang tertinggal di alas, dorong ke sel yang gagal membelah, lalu ikut sel muda naik keluar sumsum",
     "placement": "16:9: buku x 0,15 mundur; cakram x 0,52; sumsum bawah di shot 3. 9:16: buku atas; cakram y 0,42; sumsum bawah",
     "focal": "pinggang yang gagal",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -7128,7 +7125,7 @@
      "waist squeezes, fails, rebounds (kata: divide)",
      "parent splits, daughter rises (kata: marrow)"
     ],
-    "camera_move": "push lalu tilt turun",
+    "camera_move": "tarik mundur panjang dari buku yang tertinggal di alas, dorong ke sel yang gagal membelah, lalu ikut sel muda naik keluar sumsum",
     "secondary": "aliran",
     "transition": "wipe | jembatan gagasan: turun ke sumsum lalu kembali ke dalam sel",
     "final": "sel anak naik dari sumsum",
@@ -7163,8 +7160,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar dari pusat sel"
+     "pendar persik redup di dalam sel"
     ],
     "contact_shadows": [
      "bayangan lembut benda di bangku kerja"
@@ -7307,10 +7303,10 @@
      "far": "bentuk organel jauh sebagai siluet; hemoglobin",
      "mid": "serat rangka dan kantong; rak kosong dan bangku kosong",
      "subject": "alat protein yang retak",
-     "fg": "lengkung membran gelap dekat kamera; membran",
+     "fg": "dinding gumpal mawar gelap kanan bawah; debu jatuh redup",
      "atmos": "partikel dalam"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; indigo, magenta, toska membran, koral isi",
+    "palette": "senja mauve kelabu, matahari rendah redup kanan atas; dinding pembuluh ungu kelabu",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -7328,7 +7324,7 @@
     }
    ],
    "composition": {
-    "camera": "iris masuk, pan bangku",
+    "camera": "panel dari rak kosong ke bangku perakit kosong lalu ke alat yang retak; shot 3 panel sepanjang rak alat aus",
     "placement": "16:9: rak x 0,25; alat retak x 0,55; deret alat x 0,70. 9:16: rak y 0,28; alat y 0,48; deret y 0,66",
     "focal": "retakan",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -7340,7 +7336,7 @@
      "tool cracks, an empty delivery path stays dark (kata: proteins)",
      "wear marks creep across the tools"
     ],
-    "camera_move": "pan pelan",
+    "camera_move": "panel dari rak kosong ke bangku perakit kosong lalu ke alat yang retak; shot 3 panel sepanjang rak alat aus",
     "secondary": "debu",
     "transition": "cut | jembatan gagasan: alat aus menuju permukaan sel",
     "final": "deret alat dengan tanda aus",
@@ -7375,8 +7371,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar hangat dari ujung lorong"
+     "matahari senja pudar"
     ],
     "contact_shadows": [
      "bayangan cakram pada dinding bawah"
@@ -7488,10 +7483,10 @@
      "far": "cabang pembuluh pucat; cabang",
      "mid": "dinding pembuluh atas dan bawah bergelombang; belokan pembuluh",
      "subject": "cakram terbentur",
-     "fg": "dua cakram blur besar melintas cepat; cakram blur cepat",
+     "fg": "dinding pembuluh ungu kelabu atas dan bawah",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "palette": "senja makin pudar ke kelabu mauve; kontras turun",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -7517,7 +7512,7 @@
     }
    ],
    "composition": {
-    "camera": "ikut aliran lalu diam",
+    "camera": "terguncang ikut aliran di tikungan (rotasi kecil bergantian), lalu diam di dua cakram",
     "placement": "16:9: belokan kanan; shot 3 dua cakram x 0,35 dan 0,65. 9:16: belokan bawah; dua cakram y 0,32 dan 0,60",
     "focal": "gelembung lepas",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -7529,14 +7524,15 @@
      "bubbles bud and detach, outline tightens (kata: fifth)",
      "young folds deep, old barely bends (kata: bendy)"
     ],
-    "camera_move": "shake halus lalu diam",
+    "camera_move": "terguncang ikut aliran di tikungan (rotasi kecil bergantian), lalu diam di dua cakram",
     "secondary": "gelembung melayang",
     "transition": "cut | jembatan gagasan: penanda hari hampir penuh",
     "final": "muda melipat dalam, tua kaku",
     "deformation": "bentur, lepas gelembung, lipat dangkal"
    },
    "simplifications": [
-    "Perubahan berbulan-bulan dipadatkan."
+    "Perubahan berbulan-bulan dipadatkan.",
+    "Label YOUNG dan OLD ditulis huruf besar (aturan R8); isi klaim tidak berubah."
    ],
    "assets": [
     "PRIORITAS: standar",
@@ -7564,9 +7560,7 @@
      "side": "kiri"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pasak hari menyala",
-     "matahari senja rendah"
+     "matahari senja rendah kanan atas"
     ],
     "contact_shadows": [
      "bayangan tiap tengara di daratan"
@@ -7705,10 +7699,10 @@
      "far": "bukit jaringan jauh; bukit",
      "mid": "daratan antar tengara dengan semak serat; daratan malam",
      "subject": "penanda dan outline sel",
-     "fg": "tepi batu gelap melengkung; tepi batu",
+     "fg": "dedaunan gelap kiri bawah, lalu dinding kiri kanan",
      "atmos": "kabut tipis di atas saluran"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, toska air, koral penanda, kuning pasak",
+    "palette": "senja mauve kelabu, matahari rendah redup kanan atas; dinding pembuluh ungu kelabu",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #ffe24a sisi kiri"
    },
    "behavior": [
@@ -7734,7 +7728,7 @@
     }
    ],
    "composition": {
-    "camera": "push ke limpa",
+    "camera": "peta senja, dorong ke cincin hari dekat 120, lalu garis luar di atas sel tua",
     "placement": "16:9: peta pusat; shot 2 dua outline besar x 0,50. 9:16: peta y 0,45; outline y 0,45",
     "focal": "celah membran yang hilang",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -7745,7 +7739,7 @@
      "marker clicks forward, light turns violet (kata: twenty)",
      "outlines slide together, a gap of lost rim glows (kata: spare)"
     ],
-    "camera_move": "push",
+    "camera_move": "peta senja, dorong ke cincin hari dekat 120, lalu garis luar di atas sel tua",
     "secondary": "cahaya meredup",
     "transition": "cut | jembatan gagasan: push masuk ke limpa",
     "final": "outline tua lebih kecil, selisihnya menyala",

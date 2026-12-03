@@ -227,13 +227,13 @@ const S28: React.FC = () => {
 };
 
 /* s29: dua dugaan sebagai model bergaris putus */
-const Ide: React.FC<{ x: number; y: number; w: number; h: number; t: number; children: React.ReactNode }> = ({ x, y, w, h, t, children }) => (
+export const Ide: React.FC<{ x: number; y: number; w: number; h: number; t: number; children: React.ReactNode }> = ({ x, y, w, h, t, children }) => (
   <g>
     <path d={kotak(x - w / 2, y - h / 2, w, h, 44)} fill="#dcefff" opacity={0.1} />
     <path d={kotak(x - w / 2, y - h / 2, w, h, 44)} fill="none" stroke="#fff3d0" strokeWidth={6} strokeDasharray="30 24" strokeDashoffset={-t * 36} strokeLinecap="round" opacity={0.85} />
     {children}
   </g>);
-const PipaIde: React.FC<{ t: number; S: V2; x: number; y: number }> = ({ t, S, x, y }) => {
+export const PipaIde: React.FC<{ t: number; S: V2; x: number; y: number }> = ({ t, S, x, y }) => {
   const u = (t * 0.45) % 1;
   return (
     <g>
@@ -242,7 +242,7 @@ const PipaIde: React.FC<{ t: number; S: V2; x: number; y: number }> = ({ t, S, x
       <Eritrosit x={x - 220 + u * 440} y={y + 92} r={46} tilt={0.72} rot={90} S={S} t={t} seed={5} />
     </g>);
 };
-const GelasIde: React.FC<{ t: number; S: V2; x: number; y: number; tuang: number }> = ({ t, S, x, y, tuang }) => (
+export const GelasIde: React.FC<{ t: number; S: V2; x: number; y: number; tuang: number }> = ({ t, S, x, y, tuang }) => (
   <g>
     {[-140, 140].map((dx, i) => <g key={i}><circle cx={x + dx} cy={y} r={120} fill="#ff8a9a" opacity={0.25} /><circle cx={x + dx} cy={y} r={120} fill="none" stroke="#ffd0d8" strokeWidth={6} strokeDasharray="22 18" strokeLinecap="round" />
       {Array.from({ length: i === 0 ? 8 : 8 + Math.floor(tuang * 8) }, (_, j) => { const a = j * 2.4, q = 18 + Math.sqrt(j) * 23; if (i === 0 && q < 52) return null; return <Hemoglobin key={j} x={x + dx + Math.cos(a) * q} y={y + Math.sin(a) * q} s={15} S={S} t={t} seed={j + i * 30} />; })}</g>)}
@@ -274,7 +274,7 @@ const S29b: React.FC = () => {
 };
 
 /* s30: burung */
-const Cabang: React.FC<{ S: V2 }> = ({ S }) => (
+export const Cabang: React.FC<{ S: V2 }> = ({ S }) => (
   <g><Organ d="M-420 820C0 760 220 720 460 740S760 660 900 560L930 600C800 720 640 800 480 810S60 860 -420 960Z" x={300} y={780} r={90} w={["#3c1040", "#741c58", "#b83c70", "#ff9a80"]} S={S} />
     {[[850, 590, 170, -62], [900, 560, 190, -18], [880, 585, 130, 34], [210, 790, 200, -112], [190, 800, 170, -160], [230, 780, 150, -70]].map(([x, y, l, a], i) => <g key={i} transform={`translate(${x} ${y}) rotate(${a})`}><path d={`M0 0C${l * 0.22} ${-l * 0.34} ${l * 0.7} ${-l * 0.3} ${l} 0C${l * 0.7} ${l * 0.3} ${l * 0.22} ${l * 0.34} 0 0Z`} fill={i % 2 ? "#0e7458" : "#13885f"} /><path d={`M0 0C${l * 0.22} ${-l * 0.34} ${l * 0.7} ${-l * 0.3} ${l} 0C${l * 0.6} ${-l * 0.06} ${l * 0.3} ${-l * 0.04} 0 0Z`} fill={i % 2 ? "#2cc27c" : "#46d68a"} /></g>)}</g>);
 const S30a: React.FC = () => {

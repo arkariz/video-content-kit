@@ -29,7 +29,7 @@ const S33a: React.FC = () => {
     </Layar>
   );
 };
-const Jepit: React.FC<{ x: number; y: number; r: number; k: number; S: V2 }> = ({ x, y, r, k, S }) => {
+export const Jepit: React.FC<{ x: number; y: number; r: number; k: number; S: V2 }> = ({ x, y, r, k, S }) => {
   const h = r * 0.82, p = h * (1 - k * 0.72);
   const d = `M${x - r * (1 + k * 0.24)} ${y}C${x - r * (1 + k * 0.24)} ${y - h} ${x - r * 0.35} ${y - h * 1.02} ${x} ${y - p}C${x + r * 0.35} ${y - h * 1.02} ${x + r * (1 + k * 0.24)} ${y - h} ${x + r * (1 + k * 0.24)} ${y}C${x + r * (1 + k * 0.24)} ${y + h} ${x + r * 0.35} ${y + h * 1.02} ${x} ${y + p}C${x - r * 0.35} ${y + h * 1.02} ${x - r * (1 + k * 0.24)} ${y + h} ${x - r * (1 + k * 0.24)} ${y}Z`;
   return <g><Organ d={d} x={x} y={y} r={r} w={DARAH} S={S} terang>{[-1, 1].map((s) => <path key={s} d={bulat(x + s * r * (0.32 + k * 0.24), y, r * (0.42 - k * 0.1), r * 0.34)} fill={DARAH[1]} opacity={0.65} />)}</Organ><path d={sabit(x, y, r * 0.85, r * 0.7, -120, -64, 0.07)} fill="#ffdcc4" opacity={0.85} /><path d={sabit(x, y, r * 1.03, r * 0.84, 22, 72, 0.045)} fill="#ffe24a" /></g>;
@@ -93,7 +93,7 @@ const S34b: React.FC = () => {
 };
 
 /* s35: keausan */
-const Gelembung: React.FC<{ x: number; y: number; r: number; S: V2 }> = ({ x, y, r, S }) => <Organ d={bulat(x, y, r)} x={x} y={y} r={r} w={DARAH} S={S} terang />;
+export const Gelembung: React.FC<{ x: number; y: number; r: number; S: V2 }> = ({ x, y, r, S }) => <Organ d={bulat(x, y, r)} x={x} y={y} r={r} w={DARAH} S={S} terang />;
 const S35a: React.FC = () => {
   const { t, dur, word } = useShot(); const S: V2 = [1300, 300]; const fifth = kata(word, "fifth", 7.4), bub = kata(word, "bubbles", 3.2);
   const p = seg(t, bub - 0.4, fifth + 0.8);
@@ -108,7 +108,7 @@ const S35a: React.FC = () => {
     </Layar>
   );
 };
-const Banding: React.FC<{ x: number; y: number; r: number; tekuk: number; S: V2; tua?: boolean }> = ({ x, y, r, tekuk, S, tua }) => {
+export const Banding: React.FC<{ x: number; y: number; r: number; tekuk: number; S: V2; tua?: boolean }> = ({ x, y, r, tekuk, S, tua }) => {
   const w = r * (1 - tekuk * 0.42), h = r * (0.72 + tekuk * 0.28);
   const d = `M${x - w} ${y}C${x - w} ${y - h} ${x - w * 0.4} ${y - h} ${x} ${y - h * (1 - tekuk * 0.5)}C${x + w * 0.4} ${y - h} ${x + w} ${y - h} ${x + w} ${y}C${x + w} ${y + h} ${x + w * 0.4} ${y + h * 1.04} ${x} ${y + h}C${x - w * 0.4} ${y + h * 1.04} ${x - w} ${y + h} ${x - w} ${y}Z`;
   return <g><Organ d={d} x={x} y={y} r={r} w={tua ? GELAP_DARAH : DARAH} S={S} terang><path d={bulat(x, y + tekuk * h * 0.14, w * 0.46, h * 0.4)} fill={(tua ? GELAP_DARAH : DARAH)[1]} opacity={0.65} /></Organ><path d={sabit(x, y, w * 0.82, h * 0.8, -150, -100, 0.07)} fill="#ffdcc4" opacity={0.8} /></g>;
