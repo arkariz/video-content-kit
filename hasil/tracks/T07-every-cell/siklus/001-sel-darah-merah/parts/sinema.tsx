@@ -21,20 +21,27 @@ const arahKe = (x: number, y: number, S: V2): V2 => { const dx = S[0] - x, dy = 
 export const pudar = (w: Warna, c: string, k: number): Warna => w.map((v) => lerpColor(v, c, k)) as Warna;
 export const Buram: React.FC<{ b: number; children: React.ReactNode; o?: number; layar?: boolean }> = ({ b, children, o = 1, layar }) => { const id = useSid(); return (
   <g opacity={o} style={layar ? { mixBlendMode: "screen" } : undefined}><defs><filter id={`b${id}`} x="-80%" y="-80%" width="260%" height="260%" filterUnits="objectBoundingBox"><feGaussianBlur stdDeviation={b} /></filter></defs><g filter={`url(#b${id})`}>{children}</g></g>); };
-export const Cahaya: React.FC<{ x: number; y: number; r: number; c: string; o?: number; layar?: boolean }> = ({ x, y, r, c, o = 0.8, layar = true }) => { const id = useSid(); return (
+export const Cahaya: React.FC<{ x: number; y: number; r: number; c: string; o?: number; layar?: boolean }> = ({ x, y, r, c, o = 0.8, layar = false }) => { const id = useSid(); return (
   <g style={layar ? { mixBlendMode: "screen" } : undefined}><defs><radialGradient id={`c${id}`}><stop offset={0} stopColor={c} stopOpacity={o} /><stop offset={0.3} stopColor={c} stopOpacity={o * 0.55} /><stop offset={0.65} stopColor={c} stopOpacity={o * 0.16} /><stop offset={1} stopColor={c} stopOpacity={0} /></radialGradient></defs><circle cx={x} cy={y} r={r} fill={`url(#c${id})`} /></g>); };
 
 /**
- * Badan datar bertingkat seperti contoh P01b: nada dasar, sabit bayangan, inti bayangan, sabit highlight menghadap sumber S,
- * ditambah peralihan cahaya lembut. Tidak ada stroke di tepi. r = jari-jari setempat untuk lebar sabit.
+ * Badan datar bertingkat seperti contoh P01b: inti bayangan, bayangan, dasar, lalu peralihan highlight lembut menghadap
+ * sumber S. Tanpa stroke, tanpa masker, dan tanpa campuran lapisan (supaya render video ringan). r = jari-jari setempat.
  */
 export const Organ: React.FC<{ d: string; x: number; y: number; r: number; w: Warna; S: V2; children?: React.ReactNode; op?: number; terang?: boolean }> = ({ d, x, y, r, w, S, children, op = 1, terang }) => {
-  const L = arahKe(x, y, S);
+  const id = useSid(), L = arahKe(x, y, S), s0 = r * (terang ? 0.055 : 0.085), s1 = r * (terang ? 0.19 : 0.28);
   return (
-    <Shade d={d} tones={w} L={L} s={[r * (terang ? 0.055 : 0.085), r * (terang ? 0.19 : 0.28), r * 0.075]} op={op} lightOp={0.9}>
-      <Cahaya x={x + L[0] * r * 0.62} y={y + L[1] * r * 0.62} r={r * 0.95} c={w[3]} o={terang ? 0.5 : 0.3} />
-      {children}
-    </Shade>);
+    <g opacity={op}>
+      <clipPath id={`o${id}`}><path d={d} /></clipPath>
+      <path d={d} fill={w[0]} />
+      <g clipPath={`url(#o${id})`}>
+        <path d={d} transform={`translate(${f(L[0] * s0)} ${f(L[1] * s0)})`} fill={w[1]} />
+        <path d={d} transform={`translate(${f(L[0] * s1)} ${f(L[1] * s1)})`} fill={w[2]} />
+        <radialGradient id={`h${id}`} gradientUnits="userSpaceOnUse" cx={x + L[0] * r * 0.72} cy={y + L[1] * r * 0.72} r={r}><stop offset={0} stopColor={w[3]} stopOpacity={terang ? 0.85 : 0.6} /><stop offset={0.55} stopColor={w[3]} stopOpacity={terang ? 0.3 : 0.18} /><stop offset={1} stopColor={w[3]} stopOpacity={0} /></radialGradient>
+        <path d={d} fill={`url(#h${id})`} />
+        {children}
+      </g>
+    </g>);
 };
 /** sabit highlight terisi (pengganti garis highlight): busur dari sudut a ke b (derajat) pada elips rx, ry, tebal k */
 export const sabit = (x: number, y: number, rx: number, ry: number, a: number, b: number, k: number) => {
@@ -52,25 +59,24 @@ export const Langit: React.FC<{ S: V2; t: number; kuat?: number }> = ({ S, t, ku
       </radialGradient>
     </defs>
     <rect x={-1200} y={-700} width={4320} height={2480} fill={`url(#l${id})`} />
-    <Buram b={26} layar o={kuat * 0.8}>
+    <g opacity={kuat * 0.55}>
       <g transform={`translate(${S[0]} ${S[1]}) rotate(${t * 1.4})`}>{Array.from({ length: 13 }, (_, i) => { const a = (i / 13) * 6.283 + R(i, 3) * 0.3, h = 0.03 + R(i, 4) * 0.08;
-        return <path key={i} d={`M0 0L${f(Math.cos(a - h) * 1700)} ${f(Math.sin(a - h) * 1700)}L${f(Math.cos(a + h) * 1700)} ${f(Math.sin(a + h) * 1700)}Z`} fill="#ffd27a" opacity={0.06 + R(i, 5) * 0.11} />; })}</g>
-    </Buram>
+        return <path key={i} d={`M0 0L${f(Math.cos(a - h) * 1700)} ${f(Math.sin(a - h) * 1700)}L${f(Math.cos(a + h) * 1700)} ${f(Math.sin(a + h) * 1700)}Z`} fill="#ffd27a" opacity={0.04 + R(i, 5) * 0.07} />; })}</g>
+    </g>
   </g>); };
 
 /** butir bercahaya kecil, sedikit saja */
 export const Butir: React.FC<{ S: V2; n: number; seed: number; t: number; r?: [number, number]; o?: number }> = ({ S, n, seed, t, r = [2, 7], o = 1 }) => (
-  <g style={{ mixBlendMode: "screen" }}>{Array.from({ length: n }, (_, i) => { const x = R(seed + i, 2) * 2100 - 90 + Math.sin(t * 0.5 + i) * 14, y = ((R(seed + i, 3) * 1250 - 90 - t * (8 + R(seed + i, 4) * 20)) % 1250 + 1250) % 1250 - 90;
+  <g>{Array.from({ length: n }, (_, i) => { const x = R(seed + i, 2) * 2100 - 90 + Math.sin(t * 0.5 + i) * 14, y = ((R(seed + i, 3) * 1250 - 90 - t * (8 + R(seed + i, 4) * 20)) % 1250 + 1250) % 1250 - 90;
     const jauh = Math.min(1, Math.hypot(x - S[0], y - S[1]) / 900), c = jauh < 0.45 ? "#ffe08a" : i % 3 ? "#8fe8e4" : "#ff8fbe", k = r[0] + (r[1] - r[0]) * R(seed + i, 5) ** 2;
     return <g key={i} opacity={(0.35 + R(seed + i, 6) * 0.45) * o}><circle cx={x} cy={y} r={k * 2.6} fill={c} opacity={0.14} /><circle cx={x} cy={y} r={k} fill={c} /></g>; })}</g>);
 
-/** butiran kertas yang sangat halus */
-export const Tekstur: React.FC<{ o?: number }> = ({ o = 0.1 }) => { const id = useSid(); return (
-  <g style={{ mixBlendMode: "soft-light" }} opacity={o}><defs><filter id={`t${id}`} x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves={2} seed={7} /><feColorMatrix type="saturate" values="0" /></filter></defs><rect x={-400} y={-200} width={2720} height={1480} filter={`url(#t${id})`} /></g>); };
+/** butiran kertas dimatikan: terlalu mahal per frame untuk video */
+export const Tekstur: React.FC<{ o?: number }> = () => null;
 
 /** tekan tepi bingkai ke biru malam di sekitar sumber (bayangan dalam) */
 export const Gelap: React.FC<{ S: V2; o?: number }> = ({ S, o = 0.88 }) => { const id = useSid(); return (
-  <g style={{ mixBlendMode: "multiply" }}><defs><radialGradient id={`g${id}`} gradientUnits="userSpaceOnUse" cx={S[0] + 90} cy={S[1] + 80} r={1250}><stop offset={0.2} stopColor="#ffffff" /><stop offset={0.55} stopColor="#8c6cc8" /><stop offset={1} stopColor="#241a68" /></radialGradient></defs><rect x={-1200} y={-700} width={4320} height={2480} fill={`url(#g${id})`} opacity={o} /></g>); };
+  <g><radialGradient id={`g${id}`} gradientUnits="userSpaceOnUse" cx={S[0] + 90} cy={S[1] + 80} r={1250}><stop offset={0.2} stopColor="#120a46" stopOpacity={0} /><stop offset={0.55} stopColor="#1a0e52" stopOpacity={0.34} /><stop offset={1} stopColor="#0a0630" stopOpacity={0.82} /></radialGradient><rect x={-1200} y={-700} width={4320} height={2480} fill={`url(#g${id})`} opacity={o} /></g>); };
 
 /** makrofag: badan besar tak beraturan, juluran meruncing, vakuola berisi (C38, C39); bidang datar bertingkat */
 export const MakrofagKaya: React.FC<{ x: number; y: number; r: number; S: V2; t: number; seed?: number; redam?: number; lengan: [number, number, number][] }> = ({ x, y, r, S, t, seed = 5, redam = 0.34, lengan }) => {

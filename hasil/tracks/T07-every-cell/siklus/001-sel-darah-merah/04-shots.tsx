@@ -1,9 +1,13 @@
 // T07 siklus 001. Tahap kunci visual: thumbnail A/B, thumbnail Shorts, still hero s14 dan s37, dan versi berlabel.
-// Adegan 43 scene BELUM ditulis. Aturan: tiap benda di bingkai punya nama dan klaim (01-riset-viral.md):
+// Adegan 43 scene di parts/bab1-4.tsx; Aturan: tiap benda di bingkai punya nama dan klaim (01-riset-viral.md):
 // C04 cakram cekung, C13/C43 sumsum di tulang spons, C16/C38/C39 makrofag dan pulau sel muda, C17-C19 pelontaran inti,
 // C26-C29 sel tua dan celah, C44 limpa, C55 dinding sinus (sel panjang sejajar bersimpai serat).
 // Render: node hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-kunci-visual/render.mjs
 import React from "react";
+import { bab1 } from "./parts/bab1";
+import { bab2 } from "./parts/bab2";
+import { bab3 } from "./parts/bab3";
+import { bab4 } from "./parts/bab4";
 import { Frame, R, defineShots, shot, useShot } from "@r3";
 import { Hamparan, Keping, Limfosit, Megakariosit, PutihMuda } from "./parts/penghuni";
 import type { V2 } from "@r3/art";
@@ -25,15 +29,15 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
     <Frame vignette={0.5}>
       <Langit S={S} t={t} kuat={0.65} />
       {/* paling jauh: sel sumsum berdesakan (C13, C43), lega di sekitar cahaya dan subjek */}
-      <Buram b={1.5} o={teks ? 0.8 : 1}><Hamparan S={S} t={t} seed={5} n={vertical ? 90 : 200} box={vertical ? [640, -40, 640, 1160] : [-80, -60, 2080, 1200]} kosong={[[S[0], S[1], vertical ? 150 : 250], [g.x, g.y, g.r * 1.1], [g.ix, g.iy, g.r * 0.7]]} k={0.46} r={vertical ? [15, 32] : [20, 46]} /></Buram>
+      <g opacity={teks ? 0.8 : 1}><Hamparan S={S} t={t} seed={5} n={vertical ? 90 : 200} box={vertical ? [640, -40, 640, 1160] : [-80, -60, 2080, 1200]} kosong={[[S[0], S[1], vertical ? 150 : 250], [g.x, g.y, g.r * 1.1], [g.ix, g.iy, g.r * 0.7]]} k={0.46} r={vertical ? [15, 32] : [20, 46]} /></g>
       {/* jauh: kisi tulang spons dan sel darah merah, pudar ke arah cahaya (C43) */}
-      <Buram b={2.5} o={0.82}>
+      <g opacity={0.82}>
         <TulangSpons p={[[-80, 210], [300, 360], [520, -20], [900, -90]]} w0={96} w1={50} S={S} seed={31} w={jauh} pori={14} />
         <TulangSpons p={[[420, -80], [520, 200], [470, 420], [200, 560]]} w0={46} w1={70} S={S} seed={33} w={jauh} pori={10} />
         <TulangSpons p={[[1140, -80], [1250, 180], [1560, 150], [1720, 420]]} w0={58} w1={80} S={S} seed={35} w={jauh} pori={12} />
         <TulangSpons p={[[780, 1150], [960, 900], [1300, 900], [1700, 640]]} w0={70} w1={66} S={S} seed={37} w={jauh} pori={13} />
-      </Buram>
-      <Buram b={1.5}>{(vertical ? [[800, 300, 26, 0.2], [1230, 330, 30, 0.6], [790, 700, 22, 0.4]] : [[640, 200, 30, 0.2], [1620, 560, 34, 0.55], [1030, 110, 22, 0.75], [880, 930, 30, 0.35]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 47} S={S} w={pudar(DARAH, "#8e2c58", 0.35)} t={t} seed={i * 5 + 3} />)}</Buram>
+      </g>
+      <g>{(vertical ? [[800, 300, 26, 0.2], [1230, 330, 30, 0.6], [790, 700, 22, 0.4]] : [[640, 200, 30, 0.2], [1620, 560, 34, 0.55], [1030, 110, 22, 0.75], [880, 930, 30, 0.35]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 47} S={S} w={pudar(DARAH, "#8e2c58", 0.35)} t={t} seed={i * 5 + 3} />)}</g>
       <Cahaya x={S[0]} y={S[1]} r={vertical ? 230 : 440} c="#ffae2a" o={0.75} />
       <Cahaya x={S[0]} y={S[1]} r={vertical ? 90 : 170} c="#fff2c0" o={0.9} />
       <Gelap S={S} o={0.62} />
@@ -113,12 +117,12 @@ const Celah: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =>
     <Frame vignette={0.5}>
       <Langit S={S} t={t} kuat={0.6} />
       {/* pulpa merah di sisi kiri: sel darah merah lain, pudar di kejauhan (C44) */}
-      <Buram b={2} o={0.85}>{(vertical ? [[790, 300, 34, 0.3], [810, 970, 30, 0.7], [900, 180, 22, 0.5]] : [[330, 180, 46, 0.3], [640, 990, 52, 0.65], [120, 520, 34, 0.5], [760, 130, 30, 0.2], [420, 870, 28, 0.4]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 53} S={S} w={pudar(DARAH, "#6e2458", 0.4)} t={t} seed={i * 9 + 2} />)}</Buram>
+      <g opacity={0.85}>{(vertical ? [[790, 300, 34, 0.3], [810, 970, 30, 0.7], [900, 180, 22, 0.5]] : [[330, 180, 46, 0.3], [640, 990, 52, 0.65], [120, 520, 34, 0.5], [760, 130, 30, 0.2], [420, 870, 28, 0.4]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 53} S={S} w={pudar(DARAH, "#6e2458", 0.4)} t={t} seed={i * 9 + 2} />)}</g>
       {/* paling jauh: sel darah merah dan sel lain berdesakan di pulpa merah (C44, C57) */}
-      <Buram b={2.5} o={0.9}>{Array.from({ length: vertical ? 22 : 46 }, (_, i) => { const x = (vertical ? 660 : -60) + R(i, 301) * (vertical ? 320 : 1060), y = -40 + R(i, 302) * 1160, r = 16 + R(i, 303) * 24;
-        return i % 7 === 3 ? <Limfosit key={i} x={x} y={y} r={r * 0.9} S={S} t={t} seed={i + 5} k={0.66} /> : <Eritrosit key={i} x={x} y={y} r={r} tilt={0.15 + R(i, 304) * 0.65} rot={R(i, 305) * 360} S={S} w={pudar(DARAH, "#3a1458", 0.58 + R(i, 306) * 0.14)} t={t} seed={i + 40} />; })}</Buram>
+      <g opacity={0.9}>{Array.from({ length: vertical ? 22 : 46 }, (_, i) => { const x = (vertical ? 660 : -60) + R(i, 301) * (vertical ? 320 : 1060), y = -40 + R(i, 302) * 1160, r = 16 + R(i, 303) * 24;
+        return i % 7 === 3 ? <Limfosit key={i} x={x} y={y} r={r * 0.9} S={S} t={t} seed={i + 5} k={0.66} /> : <Eritrosit key={i} x={x} y={y} r={r} tilt={0.15 + R(i, 304) * 0.65} rot={R(i, 305) * 360} S={S} w={pudar(DARAH, "#3a1458", 0.58 + R(i, 306) * 0.14)} t={t} seed={i + 40} />; })}</g>
       {/* jala serat retikuler pulpa merah (C44) */}
-      <Buram b={1.5} o={0.8}><Serat S={S} seed={7} vertical={vertical} /></Buram>
+      <g opacity={0.8}><Serat S={S} seed={7} vertical={vertical} /></g>
       <Cahaya x={S[0]} y={S[1]} r={vertical ? 300 : 620} c="#ffae2a" o={0.8} />
       <Cahaya x={c.x + c.w * 1.1} y={c.y} r={vertical ? 130 : 240} c="#fff2c0" o={0.9} />
       <Gelap S={S} o={0.6} />
@@ -169,6 +173,10 @@ const Kv37L: React.FC = () => <Celah teks={false} label />;
 
 const satu = (C: React.FC, focus = 1010) => [shot(C, { labels: "own", drift: false, focus })];
 export default defineShots({
+  s01: bab1.s01, s02: bab1.s02, s03: bab1.s03, s04: bab1.s04, s05: bab1.s05, s06: bab1.s06, s07: bab1.s07, s08: bab1.s08, s09: bab1.s09,
+  s10: bab2.s10, s11: bab2.s11, s12: bab2.s12, s13: bab2.s13, s14: bab2.s14, s15: bab2.s15, s16: bab2.s16, s17: bab2.s17, s18: bab2.s18, s19: bab2.s19, s20: bab2.s20, s21: bab2.s21,
+  s22: bab3.s22, s23: bab3.s23, s24: bab3.s24, s25: bab3.s25, s26: bab3.s26, s27: bab3.s27, s28: bab3.s28, s29: bab3.s29, s30: bab3.s30, s31: bab3.s31, s32: bab3.s32,
+  s33: bab4.s33, s34: bab4.s34, s35: bab4.s35, s36: bab4.s36, s37: bab4.s37, s38: bab4.s38, s39: bab4.s39, s40: bab4.s40, s41: bab4.s41, s42: bab4.s42, s43: bab4.s43,
   thumbA: satu(A), thumbB: satu(A), kv14: satu(Kv14), kv14label: satu(Kv14L), kv37: satu(Kv37), kv37label: satu(Kv37L),
   thumbS1: satu(S1, 1010), thumbS2: satu(S2, 1010),
 });

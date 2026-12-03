@@ -22,12 +22,13 @@ export const Hamparan: React.FC<{ S: V2; t: number; seed: number; n: number; kos
     const x = gx + (R(seed + i, 4) - 0.5) * 190, y = gy + (R(seed + i, 5) - 0.5) * 150, q = r[0] + (r[1] - r[0]) * R(seed + i, 6);
     if (kosong.some(([a, b, c]) => Math.hypot(x - a, y - b) < c + q)) continue;
     const w = jauh(SUMSUM[i % SUMSUM.length], k + R(seed + i, 7) * 0.14), inti = jauh(W.inti, k + 0.06), jenis = i % 3, dy = Math.sin(t * 0.6 + i) * 3;
-    sel.push(<g key={i} transform={`rotate(${R(seed + i, 8) * 360} ${x} ${y + dy})`}>
-      <Organ d={gumpal(x, y + dy, q, q * 0.9, seed + i, 0.06, 8)} x={x} y={y + dy} r={q} w={w} S={S}>
-        {jenis === 0 && <path d={bulat(x - q * 0.1, y + dy + q * 0.08, q * 0.52, q * 0.48)} fill={inti[1]} />}
-        {jenis === 1 && <path d={tirus([q * 0.1, -q * 0.85], [q * 0.75, -q * 0.15], q * 0.42, q * 0.34)} transform={`translate(${x - q * 0.4} ${y + dy + q * 0.28})`} fill={inti[1]} />}
-        {jenis === 2 && <><path d={bulat(x - q * 0.2, y + dy, q * 0.3)} fill={inti[1]} />{[0, 1, 2, 3].map((j) => <circle key={j} cx={x + q * (0.2 + R(i, j + 9) * 0.4)} cy={y + dy + (R(i, j + 14) - 0.5) * q} r={q * 0.09} fill={w[3]} opacity={0.7} />)}</>}
-      </Organ>
+    const Y = y + dy, ix = x - q * 0.1, iy = Y + q * 0.08;
+    sel.push(<g key={i} transform={`rotate(${R(seed + i, 8) * 360} ${x} ${Y})`}>
+      <ellipse cx={x} cy={Y} rx={q} ry={q * 0.9} fill={w[1]} />
+      <ellipse cx={x + q * 0.1} cy={Y - q * 0.12} rx={q * 0.84} ry={q * 0.74} fill={w[2]} />
+      {jenis === 0 && <circle cx={ix} cy={iy} r={q * 0.5} fill={inti[1]} />}
+      {jenis === 1 && <path d={tirus([q * 0.1, -q * 0.85], [q * 0.75, -q * 0.15], q * 0.42, q * 0.34)} transform={`translate(${x - q * 0.4} ${Y + q * 0.28})`} fill={inti[1]} />}
+      {jenis === 2 && <><circle cx={x - q * 0.2} cy={Y} r={q * 0.3} fill={inti[1]} />{[0, 1, 2].map((j) => <circle key={j} cx={x + q * (0.2 + R(i, j + 9) * 0.4)} cy={Y + (R(i, j + 14) - 0.5) * q} r={q * 0.09} fill={w[3]} opacity={0.7} />)}</>}
     </g>);
   }
   return <g>{sel}</g>;
