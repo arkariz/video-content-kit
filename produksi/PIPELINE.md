@@ -10,7 +10,7 @@ node --env-file=.env scripts/pipeline/approve.mjs --track T01 --siklus 001    # 
 node scripts/pipeline/approve.mjs --track T01 --siklus 001 --revisi "catatan" # minta revisi
 ```
 
-Gaya wajib: ilustrasi gerak penjelas R3 (`instruksi/referensi/gaya-visual.md`); QA menandai kritis bila scene siklus baru tidak punya `shots` (kecuali scene footage). Scene dengan `shots` dirender mesin R3 (bagian "Mesin R3" di bawah). T01-001 tetap dirender dengan mesin lama; T02-001 diproduksi ulang dengan R3 3D tetapi bukan acuan gaya.
+Gaya wajib: ilustrasi gerak penjelas R3 (`instruksi/referensi/gaya-visual.md`); QA menandai kritis bila scene siklus baru tidak punya `shots`. Scene dengan `shots` dirender mesin R3 (bagian "Mesin R3" di bawah). T01-001 tetap dirender dengan mesin lama; T02-001 diproduksi ulang dengan R3 3D tetapi bukan acuan gaya.
 
 ## Tahap
 
@@ -18,12 +18,10 @@ Gaya wajib: ilustrasi gerak penjelas R3 (`instruksi/referensi/gaya-visual.md`); 
 | --- | --- | --- | --- |
 | riset-brief | LLM | `01-riset-viral.md`, `02-brief.md` | ya |
 | naskah | LLM | `03-script.json`, `03-naskah.md` (sumber per klaim, stop-slop ≥ 35) | ya |
-| visual | LLM | `anchor`, `cast`, dan `shots` per kalimat di `03-script.json`, arah visual per scene di `03-visual.json`, `broll` untuk scene dunia nyata, dan komponen adegan `04-shots.tsx` | ya |
+| visual | LLM | `anchor`, `cast`, dan `shots` per kalimat di `03-script.json`, arah visual per scene di `03-visual.json`, dan komponen adegan `04-shots.tsx` | ya |
 | kontrak | skrip | `build-visual.mjs --check`: shots, anchor, cast, dan komponen tiap scene di `04-shots.tsx` | ya |
 | tts-en, caption-en | skrip | audio + waktu per karakter, caption berejaan naskah, transkrip balik scene berpronunciations (bagian "Narasi dan caption") | ya |
 | still | skrip + gate | `scripts/pipeline/still.mjs`: still per scene R3 → `04-still.json` dinilai rubrik (agent) lalu disetujui kreator. Hanya naskah `visual_spec` versi 2; berhenti kode 3 sampai lulus. Berlaku juga di mode `otomatis`. | ya |
-| footage | skrip | pilih otomatis footage nyata berlisensi (skor tag + durasi, tanpa duplikat), unduh, catat lisensi | ya |
-| adegan | skrip | scene footage jadi latar nyata | ya |
 | qa-pra | skrip | `qa.mjs --pra`: `05-qa.pra.json/.md` tanpa pemeriksaan hasil render; **kritis = berhenti** | sampai master dirender |
 | qa-anti-slop | agen (prompt `qa-pra`) | `05-qa.md` dengan keputusan dan `Sidik isi:`; **harus LULUS sebelum render** | sampai laporan LULUS untuk isi sekarang |
 | render | skrip | Master16x9 + semua Shorts di `shorts_cuts` | ya |
@@ -66,7 +64,7 @@ Logika waktu dan validasi di Node ada di `scripts/produksi/r3.mjs`, dipakai oleh
 2. Agent menulis `04-shots.tsx` di folder siklus (di samping `03-script.json`): satu komponen React per shot.
    - Gambar dan geraknya mengikuti `show`/`motion` shot dan entri `03-visual.json` scene itu (subjek, anatomi, lingkungan, perilaku, komposisi, animasi).
    - Mesin mengurus waktu, transisi, label, efek suara, dan Shorts.
-3. `build-visual.mjs` memvalidasi kontrak dan memastikan tiap scene punya komponen. Scene R3 ditulis ke `04-stage.base.json` sebagai `{ "engine": "r3" }`.
+3. `build-visual.mjs` memvalidasi kontrak dan memastikan tiap scene punya komponen. Scene R3 ditulis ke `04-stage.json` sebagai `{ "engine": "r3" }`.
 4. Setelah TTS dan caption, `render.mjs` menghitung waktu tiap shot dan label dari caption per kata, lalu mengirimnya ke komposisi. `Video.tsx` memakai mesin R3 untuk scene yang punya `shots`.
 
 ### 1. Waktu (dikunci ke caption per kata)
@@ -260,7 +258,7 @@ Contoh pemakaian lengkap: `produksi/contoh-r3/P01b-s01-benchmark/04-shots.tsx`. 
    - Boleh dibuat di editor vektor lalu disalin sebagai data path, asalkan semua warnanya diambil dari keluarga palet.
 2. **Aset parametrik (L2, L3).** Satu komponen per tipe (`Building type="pelana"`, `Tree lobes={5}`) dengan variasi ber-seed `R()` dan irama yang terencana.
 3. **3D** (`soft`, `three`) hanya bila nilai penjelasannya nyata (bagian 7). 3D tidak dipakai untuk "menambah detail".
-4. **Raster tidak dipakai** untuk ilustrasi, karena tidak bisa diwarnai ulang, dideformasi, atau dianimasikan per bagian. Pengecualian hanya untuk footage nyata (`broll`).
+4. **Raster tidak dipakai** untuk ilustrasi, karena tidak bisa diwarnai ulang, dideformasi, atau dianimasikan per bagian.
 
 **Teknik rendering datar bertingkat di SVG** (`produksi/STYLE.md` 2.2, resep `REFERENSI-GAYA.md`):
 
@@ -339,7 +337,7 @@ Engine tetap fokus pada waktu, kamera, dan render; ia tidak menjadi editor ilust
 - Saat putaran ditutup, skor dan kritik dipindah ke `scenes.<id>.riwayat`, dan still disalin sebagai JPEG kecil ke `04-still/putaran-N/` supaya ikut di-commit.
 
 **Gate di pipeline:**
-- Tahap `still` di `run.mjs` (setelah caption, sebelum footage dan render) hanya lolos bila `04-still.json` memenuhi semua syarat berikut:
+- Tahap `still` di `run.mjs` (setelah caption, sebelum render) hanya lolos bila `04-still.json` memenuhi semua syarat berikut:
   - setiap scene R3 punya skor minimal 4 pada dimensi wajib;
   - setiap scene bernilai `lulus: true`;
   - `kreator.disetujui: true`;
@@ -548,11 +546,10 @@ Status uji (2026-11-27): riset, login T02, dan `analitik.mjs` jalan dengan akun 
 Keputusan kreator 2026-11-27: QA anti-slop pindah ke sebelum render penuh agar kegagalan tidak memaksa render ulang. `qa-gate.mjs` membaca baris `Keputusan:` (`LULUS`, `GAGAL`, atau `DILEWATI` atas permintaan kreator) dan `Sidik isi:` di `05-qa.md`. Sidik dihitung dari naskah (tanpa durasi) dan semua `.tsx` siklus; mengubah salah satunya membuat laporan kedaluwarsa. `GAGAL` menghentikan pipeline (kode 2), belum diperiksa berhenti dengan kode 3. Tahap `render` memeriksa gate lagi, juga untuk `--only` dan `--from`; memanggil `render.mjs` langsung tidak diperiksa dan tidak boleh dipakai untuk render penuh sebelum gate lulus. Lapisan visual memakai still; gerak, irama, dan campuran musik dicek manual kreator. Siklus yang sudah punya master tidak terkena gate. QA otomatis sesudah render tetap jalan.
 
 ## Yang dicek QA otomatis
-Durasi ≥ 8:00 (jeda variabel: 0,65 dtk, 1,4 dtk sebelum re-hook/payoff/CTA), jarak re-hook, gaya R3 (G1 scene tanpa shots, G2 shot kurang dari kalimat, G3 shot tanpa show/motion, G4 label tidak di kalimatnya, G5 tanpa anchor, G6 kontrak atau komponen adegan bermasalah, G7 arah visual `03-visual.json` belum siap), footage ≤ ⅓ dan tidak lebih dari 2 scene berurutan, file dan lisensi footage, kelengkapan adegan, pola slop (em dash, kontras palsu, pembuka basa-basi, frasa slop ID), bubble yang mengulang narasi, jumlah sumber, salah ucap lewat transkrip balik (A2, dan A6 bila transkripnya belum ada atau basi), catatan suara, musik latar (berbeda tiap konten, musik mood), thumbnail. Kemasan (lapisan "Kemasan", selalu saran, tidak pernah kritis; `scripts/pipeline/kemasan.mjs`): pasangan judul dan teks thumbnail dilint dengan `title.py` (youtube-agent-skill, MIT, `scripts/vendor/`): terpotong di 40/60 karakter, kata kabur, thumbnail mengulang judul. Chapter dicek terhadap aturan YouTube: mulai 00:00, minimal 3, masing-masing minimal 10 dtk. Analitik retensi setelah tayang: `scripts/pipeline/retensi.mjs` (`instruksi/08`).
+Durasi ≥ 8:00 (jeda variabel: 0,65 dtk, 1,4 dtk sebelum re-hook/payoff/CTA), jarak re-hook, gaya R3 (G1 scene tanpa shots, G2 shot kurang dari kalimat, G3 shot tanpa show/motion, G4 label tidak di kalimatnya, G5 tanpa anchor, G6 kontrak atau komponen adegan bermasalah, G7 arah visual `03-visual.json` belum siap), kelengkapan adegan, pola slop (em dash, kontras palsu, pembuka basa-basi, frasa slop ID), bubble yang mengulang narasi, jumlah sumber, salah ucap lewat transkrip balik (A2, dan A6 bila transkripnya belum ada atau basi), catatan suara, musik latar (berbeda tiap konten, musik mood), thumbnail. Kemasan (lapisan "Kemasan", selalu saran, tidak pernah kritis; `scripts/pipeline/kemasan.mjs`): pasangan judul dan teks thumbnail dilint dengan `title.py` (youtube-agent-skill, MIT, `scripts/vendor/`): terpotong di 40/60 karakter, kata kabur, thumbnail mengulang judul. Chapter dicek terhadap aturan YouTube: mulai 00:00, minimal 3, masing-masing minimal 10 dtk. Analitik retensi setelah tayang: `scripts/pipeline/retensi.mjs` (`instruksi/08`).
 
 ## Kebutuhan agar benar-benar tanpa tangan
 1. CLI `claude` terpasang (tahap LLM), atau tetap pakai sesi Claude Code.
-2. `PEXELS_API_KEY` (gratis). Pencarian Pixabay saja kurang relevan, sehingga footage baru 11% dari durasi dan 3 scene harus tetap kartun.
-3. `YOUTUBE_API_KEY` untuk angka outlier, dan OAuth per track untuk analitik (bagian Data YouTube).
-4. Paket ElevenLabs berbayar, dan catatan jenis suara di `04-assets.json` (`voice.type`).
-5. Penjadwalan mingguan (launchd/cron atau scheduled task) yang memanggil `run.mjs` sesuai jadwal di `validasi/rencana.md`.
+2. `YOUTUBE_API_KEY` untuk angka outlier, dan OAuth per track untuk analitik (bagian Data YouTube).
+3. Paket ElevenLabs berbayar, dan catatan jenis suara di `04-assets.json` (`voice.type`).
+4. Penjadwalan mingguan (launchd/cron atau scheduled task) yang memanggil `run.mjs` sesuai jadwal di `validasi/rencana.md`.

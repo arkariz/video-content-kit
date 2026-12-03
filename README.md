@@ -20,7 +20,7 @@ Lalu buka folder ini di agent pilihanmu dan ketik **`mulai`**. Agent membaca `ha
 | `instruksi/` | Instruksi per fase, referensi aturan platform, template | Kreator |
 | `skills/` | `video-portfolio`, `video-content-cycle`, `video-niche-research`, `video-anti-slop`, plus `humanizer` dan `stop-slop` (pihak ketiga, MIT) | Kreator |
 | `hasil/` | Semua hasil kerja: `STATE.md` portfolio, `tracks/<ID>/` per track, `review/` | Agent |
-| `produksi/` | Mesin Remotion bersama, caption, footage, dokumen pipeline (`PIPELINE.md`) | Agent |
+| `produksi/` | Mesin Remotion bersama, caption, dokumen pipeline (`PIPELINE.md`) | Agent |
 | `scripts/` | Pemasang skill, validator, pipeline produksi dan publish | Kreator |
 
 ## Alur
@@ -34,6 +34,6 @@ Riset niche ─► usulan track ─► Validasi (V1 riset, V2 pasar) ─► akti
 Siklus per track: Riset viral ─► Naskah ─► Produksi (audio, caption, still) ─► QA anti-slop ─► Render ─► Publish ─► Analitik ─► learnings + backlog track
 ```
 
-Agent berhenti di setiap titik keputusan (pilih track untuk validasi, hasil validasi, pilih sudut video, setujui naskah, setujui klip, publish, review portfolio) kecuali kamu menyetel `mode_gate: otomatis` di STATE. Keputusan nasib track dan publish tetap selalu menunggu persetujuanmu.
+Agent berhenti di setiap titik keputusan (pilih track untuk validasi, hasil validasi, pilih sudut video, setujui naskah, setujui still, publish, review portfolio) kecuali kamu menyetel `mode_gate: otomatis` di STATE. Keputusan nasib track dan publish tetap selalu menunggu persetujuanmu.
 
 Panduan lengkap ada di `instruksi/00-cara-pakai.md`.

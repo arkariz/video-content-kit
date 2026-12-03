@@ -24,7 +24,7 @@ Alat utama: **alat rilis** (`scripts/rilis/`, dashboard). Cara pakai dan batasan
 ## Label AI
 
 - Keputusan kreator 2026-11-27: "Penggunaan AI" YouTube dibiarkan kosong (alat tidak mengirimnya) dan `is_ai_generated` Facebook tidak dikirim.
-- Konten realistis yang dibuat atau diubah AI tetap wajib diungkapkan sesuai kebijakan platform; isi di Studio atau Business Suite bila suatu video memuatnya. Motion graphics, diagram, dan footage asli umumnya tidak perlu label.
+- Konten realistis yang dibuat atau diubah AI tetap wajib diungkapkan sesuai kebijakan platform; isi di Studio atau Business Suite bila suatu video memuatnya. Motion graphics dan diagram umumnya tidak perlu label.
 
 ## Jadwal default
 

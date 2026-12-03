@@ -4,12 +4,9 @@ Engine Remotion bersama untuk semua track. Data dan output dipisah per `<ID>/<si
 
 - `remotion/`: engine (komposisi, `src/themes/<ID>`, mesin R3 di `src/r3/`). Sesi track hanya mengubah tema track-nya sendiri; adegan R3 per siklus ditulis di `04-shots.tsx` folder siklus.
 - `contoh-r3/`: contoh naskah dan adegan R3 di luar siklus (dirender dengan `--script`).
-- `footage-cache/index.json`: katalog global klip (lisensi, tanggal unduh, dipakai di mana). Di-commit.
-- `footage-lisensi/<ID>/sources.json`: sumber dan atribusi klip berlisensi pihak lain. Di-commit.
-- `preview/`: pilihan footage (`*.picks.json`, di-commit); halaman pratinjau dan kandidat dibuat ulang oleh `footage.mjs search`.
 - `sfx/`, `voices.json`: efek suara orisinal dan suara per bahasa.
 - Dokumen: `PIPELINE.md` (tahap dan gate), `CONTRACT.md` (kontrak visual), `STYLE.md` (gambar dan pemeran), `REFERENSI-GAYA.md`.
-- `audio/ captions/ footage/ render/`: di-gitignore (captions di-commit). Caption disusun dari alignment TTS; speech-to-text hanya untuk cek salah ucap (PIPELINE.md, "Narasi dan caption").
+- `audio/ captions/ render/`: di-gitignore (captions di-commit). Caption disusun dari alignment TTS; speech-to-text hanya untuk cek salah ucap (PIPELINE.md, "Narasi dan caption").
 
 ## Jalur utama
 
@@ -28,8 +25,6 @@ Untuk mengulang satu tahap atau melihat hasil sementara. **`render.mjs` yang dip
 ```
 node --env-file=.env scripts/produksi/tts.mjs --track T01 --siklus 001 --lang en [--scenes s01,s02]
 node --env-file=.env scripts/produksi/captions.mjs --track T01 --siklus 001 --lang en
-node --env-file=.env scripts/produksi/footage.mjs search   --track T01 --siklus 001
-node --env-file=.env scripts/produksi/footage.mjs download --track T01 --siklus 001   # setelah picks.json diisi kreator
 node scripts/produksi/render.mjs --track T01 --siklus 001 --comp Master16x9 --lang en
 node scripts/produksi/render.mjs --track T01 --siklus 001 --comp Short9x16 --cut A1-zero-dollars-moved
 ```

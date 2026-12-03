@@ -1,17 +1,17 @@
 // Gabungkan script.json + durasi + captions + assets -> props, lalu render komposisi. Satu render per waktu.
 // Opsi: --still s06[,s07] (gambar diam; scene R3: satu per shot, atau --at 1.2,5) · --scenes s06 (render pendek beberapa scene)
 //       --script <path> (naskah lain, mis. produksi/contoh-r3/...; hasil ke render/_contoh/, 04-assets.json tidak diubah)
-import path from "node:path"; import { execFileSync as ef } from "node:child_process"; import fs from "node:fs"; import { execFileSync } from "node:child_process";
+import path from "node:path"; import fs from "node:fs"; import { execFileSync } from "node:child_process";
 import { ROOT, args, resolveCycle, readJson, writeJson, pauseSec } from "./lib.mjs"; import { timeShots } from "./r3.mjs"; import { fileHash, logProses } from "./proses.mjs";
 const o = args(); const lang = o.lang || "en"; const comp = o.comp || "Master16x9"; const cut = o.cut; // --cut A1-zero-dollars-moved
 const cyc = resolveCycle(o.track, o.siklus); const scriptPath = o.script ? path.resolve(ROOT, o.script) : cyc.scriptPath; const { assetsPath } = cyc; const script = readJson(scriptPath);
 const contoh = !!o.script; const outBase = contoh ? `render/_contoh/${path.basename(path.dirname(scriptPath))}` : `render/${o.track}/${o.siklus}`;
 const specs = readJson(path.join(path.dirname(scriptPath), "04-visual-spec.json"), {});
 const stages = readJson(path.join(path.dirname(scriptPath), "04-stage.json"), {});
-const caps = readJson(path.join(ROOT, "produksi/captions", o.track, o.siklus, `${lang}.json`), {}); const assets = readJson(assetsPath, { footage: [], renders: [] });
+const caps = readJson(path.join(ROOT, "produksi/captions", o.track, o.siklus, `${lang}.json`), {}); const assets = readJson(assetsPath, { renders: [] });
 if (o.thumb) { // thumbnail dari script.thumbnails -> Thumbnail-A.png, Thumbnail-B.png, ...
   const list = script.thumbnails || []; if (!list.length) throw new Error("script.thumbnails kosong");
-  const outDir = path.join(ROOT, "produksi/render", o.track, o.siklus); fs.mkdirSync(outDir, { recursive: true }); const tp = path.join(ROOT, "produksi/render", `.props-${o.track}-${o.siklus}-thumb.json`); const a = readJson(assetsPath, { footage: [], renders: [] });
+  const outDir = path.join(ROOT, "produksi/render", o.track, o.siklus); fs.mkdirSync(outDir, { recursive: true }); const tp = path.join(ROOT, "produksi/render", `.props-${o.track}-${o.siklus}-thumb.json`); const a = readJson(assetsPath, { renders: [] });
   const jobs = list.map((th, i) => ({ th, comp: "Thumbnail", name: `Thumbnail-${String.fromCharCode(65 + i)}.png` }));
   for (const c of script.shorts_cuts || []) { // satu thumbnail tegak 1080x1920 per Short
     if (c.thumbnail) jobs.push({ th: c.thumbnail, comp: "ThumbnailShort", name: `Thumbnail-Short-${c.name}.png` });
@@ -32,12 +32,11 @@ const cutDef = cut && script.shorts_cuts.find((c) => c.name === cut);
 const ids = o.still ? o.still.split(",") : o.scenes ? o.scenes.split(",") : cutDef ? cutDef.scene_ids : script.scenes.map((s) => s.id);
 const shotsModule = path.relative(ROOT, path.join(path.dirname(scriptPath), "04-shots.tsx")).split(path.sep).join("/");
 const scenes = ids.map((id, idx) => { const s = script.scenes.find((x) => x.id === id); if (!s) throw new Error(`${id}: scene tidak ada di ${path.relative(ROOT, scriptPath)}`); const ms = s.duration_ms?.[lang]; if (!ms) throw new Error(`${id}: belum ada duration_ms (${lang}); jalankan tts.mjs`);
-  const f = s.shots?.length ? null : assets.footage.find((x) => x.scene_id === id);
   const audioFrames = Math.ceil((ms / 1000) * FPS), durationFrames = audioFrames + Math.round((o.pause !== undefined ? parseFloat(o.pause) : pauseSec(script.scenes.find((x) => x.id === ids[idx + 1]))) * FPS);
   let r3; if (s.shots?.length) { // mesin R3: waktu shot dan label dari caption per kata (scripts/produksi/r3.mjs)
     const tm = timeShots(s, caps[id] || [], (durationFrames / FPS) * 1000); for (const w of tm.warn) console.log("  peringatan R3:", w);
     r3 = { module: shotsModule, track: o.track, shots: tm.shots }; }
-  return { id, type: s.visual?.type ?? (r3 ? "r3" : ""), text: s.visual?.on_screen_text || "", description: s.visual?.description ?? "", audio: `audio/${o.track}/${o.siklus}/${lang}/${id}.mp3`, spec: specs[id], stage: r3 ? undefined : stages[id]?.engine === "diorama" ? { ...stages[id], world: script.world } : stages[id], r3, audioFrames, durationFrames, clip: f?.file, clipFrames: f ? Math.floor(parseFloat(ef("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path.join(ROOT, "produksi", f.file)]).toString()) * FPS) : undefined, captions: caps[id] || [] }; });
+  return { id, type: s.visual?.type ?? (r3 ? "r3" : ""), text: s.visual?.on_screen_text || "", description: s.visual?.description ?? "", audio: `audio/${o.track}/${o.siklus}/${lang}/${id}.mp3`, spec: specs[id], stage: r3 ? undefined : stages[id]?.engine === "diorama" ? { ...stages[id], world: script.world } : stages[id], r3, audioFrames, durationFrames, captions: caps[id] || [] }; });
 // --dub id : track audio bahasa lain dengan timing persis video `lang` (efek suara ikut). Hanya audio yang dirender.
 const dubbed = [];
 if (o.dub) for (const s of scenes) { const ms = script.scenes.find((x) => x.id === s.id).duration_ms?.[o.dub]; if (!ms) throw new Error(`${s.id}: belum ada audio ${o.dub}`);

@@ -45,7 +45,7 @@ riset niche ─► usulan track ─► validasi (V1 riset, V2 pasar) ─► akti
 | Riset konten viral | Track | `instruksi/03-riset-konten-viral.md` | `video-content-cycle` | `siklus/NNN-*/01-riset-viral.md` | Memilih sudut video |
 | Naskah | Track | `instruksi/04-naskah.md` | `video-content-cycle`, `video-anti-slop` | `02-brief.md`, `03-script.json`, `03-naskah.md` | Menyetujui naskah |
 | QA anti-slop (sebelum render penuh) | Track | `instruksi/06-qa-anti-slop.md` | `video-anti-slop` | `05-qa.md` | Harus `LULUS` sebelum render |
-| Produksi (render) | Track | `instruksi/05-produksi.md`, dijalankan lewat pipeline (bagian Produksi otomatis) | `video-content-cycle` | `04-assets.json`, render | Menyetujui klip footage |
+| Produksi (render) | Track | `instruksi/05-produksi.md`, dijalankan lewat pipeline (bagian Produksi otomatis) | `video-content-cycle` | `04-assets.json`, render | Menyetujui still |
 | Publish | Track | `instruksi/07-publish.md` | `video-content-cycle` | `06-rilis.json` (alat rilis) | Selalu minta persetujuan |
 | Analitik + loop | Track | `instruksi/08-analitik-dan-loop.md` | `video-content-cycle` | `tracks/<ID>/analitik/`, `learnings.md` | Tidak ada (keputusan besar lewat review) |
 | Review portfolio | Portfolio | `instruksi/09-review-portfolio.md` | `video-portfolio` | `hasil/review/` | Kreator memutuskan per track |
@@ -89,7 +89,7 @@ Langkah riset sampai naskah (00 sampai 04) bisa dikerjakan di chat Claude Projec
 node --env-file=.env scripts/pipeline/run.mjs --track <ID> --siklus <NNN> [--dry]
 ```
 
-- Syarat input: `01-riset-viral.md`, `02-brief.md`, `03-script.json` (dengan bidang visual sesuai `produksi/CONTRACT.md`), `03-naskah.md`. Pipeline memvalidasi kontrak, lalu TTS, caption, footage, render, QA otomatis, dan paket review di `hasil/review/`.
+- Syarat input: `01-riset-viral.md`, `02-brief.md`, `03-script.json` (dengan bidang visual sesuai `produksi/CONTRACT.md`), `03-naskah.md`. Pipeline memvalidasi kontrak, lalu TTS, caption, still, QA anti-slop, render, QA otomatis, dan paket review di `hasil/review/`.
 - Dokumentasi: `produksi/PIPELINE.md` (tahap, gate, kebutuhan), `produksi/CONTRACT.md` (kontrak visual), `produksi/STYLE.md` (bahasa bentuk, palet, pemeran).
 - **QA anti-slop dijalankan sebelum render penuh** (keputusan kreator 2026-11-27, mengganti urutan di `instruksi/05` dan `06`): setelah audio, caption, dan still; `run.mjs` tidak merender sebelum `05-qa.md` `LULUS` untuk isi yang sekarang. Gerak, irama, dan campuran musik tidak diperiksa gate ini; kreator mengeceknya manual setelah render.
 - Pipeline berhenti pada QA kritis (kode 2), pada tahap LLM yang file-nya belum ada (kode 3), dan menunggu kreator. **QA otomatis tidak pernah menyatakan LULUS final**; pemeriksaan manual tetap wajib. Perbaikan mekanis: `scripts/pipeline/autofix.mjs`.

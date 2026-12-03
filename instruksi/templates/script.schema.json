@@ -217,9 +217,6 @@
               }
             }
           },
-          "broll": {
-            "description": "Footage nyata untuk scene dunia nyata: {keywords, avoid} atau {own} atau {lic}"
-          },
           "sources": {
             "type": "array",
             "items": {

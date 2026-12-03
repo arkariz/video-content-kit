@@ -120,7 +120,6 @@ export function validateR3(script, { track, scriptPath } = {}) {
       if (x.three_d !== undefined && typeof x.three_d !== "boolean") e(id, "three_d harus true/false");
     });
     if (s.shots.length < longSentences(s.narration?.en)) w(s.id, `${s.shots.length} shot untuk ${longSentences(s.narration?.en)} kalimat (≥4 kata)`);
-    if (s.broll) w(s.id, "scene punya shots dan broll; broll diabaikan oleh mesin R3");
   }
   if (scriptPath) {
     const f = shotsFileFor(scriptPath), rel = path.relative(ROOT, f).split(path.sep).join("/");

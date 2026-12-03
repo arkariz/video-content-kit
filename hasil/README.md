@@ -54,7 +54,7 @@ Tidak semua file ada di setiap siklus; siklus lama memakai sebagian saja.
 | --- | --- |
 | `04-still.json`, `04-still/` | skor, kritik, persetujuan, dan riwayat putaran still |
 | `04-proses.jsonl` | jejak setiap render still dan video |
-| `04-assets.json` | footage, lisensi, dan hasil render |
+| `04-assets.json` | hasil render dan catatan suara |
 | `06-rilis.json` (alat rilis), `06-publish.json` + `06-publish.md` (Upload-Post) | rencana, persetujuan, dan status publish. Satu siklus memakai satu jalur |
 | `publish/` | bahan rilis, misalnya subtitle `.srt` (file yang sudah ada tidak ditimpa) |
 
@@ -62,8 +62,7 @@ Tidak semua file ada di setiap siklus; siklus lama memakai sebagian saja.
 
 | File | Dibuat oleh |
 | --- | --- |
-| `04-visual-spec.json`, `04-stage.base.json`, `04-broll-plan.json` | `scripts/produksi/build-visual.mjs` |
-| `04-stage.json` | `scripts/produksi/apply-footage.mjs` |
+| `04-visual-spec.json`, `04-stage.json` | `scripts/produksi/build-visual.mjs` |
 | `05-qa.pra.json/.md`, `05-qa.auto.json/.md` | `scripts/pipeline/qa.mjs` |
 
 File lain di folder siklus adalah catatan tambahan siklus itu.

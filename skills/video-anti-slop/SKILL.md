@@ -28,9 +28,7 @@ Catatan untuk naskah lisan: beberapa aturan tulisan tidak berlaku. Pengulangan k
 
 Periksa render atau frame per scene dengan `references/video-slop-checklist.md` bagian Visual. Item wajib:
 
-- Footage stok maksimal sekitar sepertiga dari total durasi.
 - Tidak ada citra AI dengan teks rusak, anatomi aneh, atau fisika yang mustahil.
-- Tidak ada B-roll klise teknologi (sirkuit menyala, kode Matrix, hacker berkerudung, dan sejenisnya) kecuali kontennya memang membahas itu.
 - Kode di layar bisa dikompilasi dan diambil dari file sumber, bukan dikarang.
 - Caption terbaca di layar HP dan cocok dengan audio.
 

@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, Loop, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { themeFor } from "../themes";
 import type { SceneProps, VideoProps } from "../lib/types";
 import { Diagram } from "../components/Diagram";
@@ -43,13 +43,6 @@ const Scene: React.FC<{ s: SceneProps; prev?: SceneProps; trackId: string; verti
   const stage = s.stage;
   return (
     <AbsoluteFill style={{ background: t.bg, color: t.fg, fontFamily: t.font }}>
-      {s.clip && (
-        <AbsoluteFill style={{ transform: `scale(${1 + 0.06 * p})` }}>
-          <Loop durationInFrames={Math.max(1, s.clipFrames ?? s.durationFrames)} layout="none">
-            <OffthreadVideo src={staticFile(s.clip)} muted style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
-          </Loop>
-        </AbsoluteFill>
-      )}
       {s.r3 ? (
         <R3Scene s={s} prev={prev} vertical={vertical} />
       ) : stage?.engine === "diorama" ? (

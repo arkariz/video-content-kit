@@ -45,7 +45,7 @@ Why Southeast Asia works the way it does, explained from Indonesia.
 
 Second-hand Tokyo trains still running in Jakarta. One island holding more than half a country. The rails, rules and old decisions behind what you see on the street today.
 
-Geography, infrastructure and history, with sources in every description (many of them in Indonesian). Footage is filmed on location; narration uses a synthetic voice.
+Geography, infrastructure and history, with sources in every description (many of them in Indonesian). Explained with original animation; narration uses a synthetic voice.
 
 New videos every week. Indonesian audio track available on selected videos.
 

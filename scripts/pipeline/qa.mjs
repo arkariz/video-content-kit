@@ -4,7 +4,7 @@
 import fs from "node:fs"; import path from "node:path";
 import { ROOT, args, resolveCycle, readJson, pauseSec } from "../produksi/lib.mjs"; import { cekR3 } from "./qa-r3.mjs"; import { cekKemasan } from "./kemasan.mjs"; import { hashFile, bacaSidecar } from "../produksi/alignment.mjs";
 const o = args(); const pra = !!o.pra; const akhiran = pra ? "pra" : "auto"; const { dir, scriptPath, assetsPath } = resolveCycle(o.track, o.siklus);
-const script = readJson(scriptPath), stage = readJson(path.join(dir, "04-stage.json"), {}), vspec = readJson(path.join(dir, "04-visual-spec.json"), {}), assets = readJson(assetsPath, { footage: [] });
+const script = readJson(scriptPath), stage = readJson(path.join(dir, "04-stage.json"), {}), vspec = readJson(path.join(dir, "04-visual-spec.json"), {}), assets = readJson(assetsPath, { renders: [] });
 const trackDir = path.dirname(path.dirname(dir)); const trackMd = fs.readFileSync(path.join(trackDir, "TRACK.md"), "utf8");
 const exceptions = (trackMd.match(/^pengecualian_qa:\s*\[(.*)\]/m)?.[1] || "").split(",").map((s) => s.replace(/["'\s]/g, "")).filter(Boolean);
 const F = []; const add = (layer, level, id, msg, fix) => F.push({ layer, level, id, msg, fix });
@@ -22,22 +22,13 @@ const marks = [0, ...sc.filter((s) => s.role === "rehook").map((s) => start[s.id
 for (let i = 1; i < marks.length; i++) if (marks[i] - marks[i - 1] > worst) { worst = marks[i] - marks[i - 1]; at = marks[i - 1]; }
 if (worst > 100) add("Struktur", "sedang", "S2", `jarak re-hook terpanjang ${Math.round(worst)} dtk mulai ${mm(at)} (target 60-90)`, "ubah satu scene di rentang itu jadi re-hook");
 
-// footage
-const fset = new Set(assets.footage.map((f) => f.scene_id)); const fsec = sc.filter((s) => fset.has(s.id)).reduce((a, s) => a + s.duration_ms.en / 1000, 0); const share = fsec / total;
-if (share > 0.34) add("Visual", "kritis", "V1", `footage stok ${(share * 100).toFixed(0)}% > sepertiga`, "kurangi scene footage");
-let run = 0, maxRun = 0; sc.forEach((s) => { run = fset.has(s.id) ? run + 1 : 0; maxRun = Math.max(maxRun, run); });
-if (maxRun > 2) add("Visual", "sedang", "V2", `${maxRun} scene footage berurutan`, "selang-seling dengan adegan kartun");
-if (share < 0.1 && assets.footage.length) add("Visual", "kecil", "V3", `footage hanya ${(share * 100).toFixed(0)}% (target komposisi 20-30%)`, "tambah kunci PEXELS_API_KEY atau kata kunci b-roll");
-for (const f of assets.footage) if (!fs.existsSync(path.join(ROOT, "produksi", f.file))) add("Visual", "kritis", "V4", `file footage hilang: ${f.file}`, "jalankan footage.mjs download");
-const noLic = assets.footage.filter((f) => !f.catalog_key); if (noLic.length) add("Visual", "kritis", "V5", "footage tanpa catatan lisensi", "unduh lewat footage.mjs");
-
 // stage/spec lengkap
 for (const s of sc) { if (!stage[s.id]) add("Visual", "kritis", "V6", `scene ${s.id} tanpa adegan`, "isi 04-stage.json"); else if (stage[s.id].insert && !vspec[s.id]) add("Visual", "kritis", "V6", `scene ${s.id} insert tanpa spec`, "isi 04-visual-spec.json"); }
 
 // gaya wajib: ilustrasi gerak penjelas R3 (instruksi/referensi/gaya-visual.md, sejak 2026-11-26).
 // Siklus yang dirender sebelum aturan ini memakai mesin lama: T01-001 kartun datar, T02-001 diorama.
 const mesinLama = { T01: ["001"], T02: ["001"] }[o.track]?.includes(o.siklus);
-if (!mesinLama) for (const f of cekR3(script, { footageIds: fset, captions: readJson(path.join(ROOT, "produksi/captions", o.track, o.siklus, "en.json"), {}), scriptPath, track: o.track })) add(f.layer, f.level, f.id, f.msg, f.fix);
+if (!mesinLama) for (const f of cekR3(script, { captions: readJson(path.join(ROOT, "produksi/captions", o.track, o.siklus, "en.json"), {}), scriptPath, track: o.track })) add(f.layer, f.level, f.id, f.msg, f.fix);
 
 // teks: pola
 for (const l of ["en", "id"]) for (const s of sc) { const x = s.narration[l]; if (/—|–/.test(x)) add("Teks " + l.toUpperCase(), "sedang", "T-em", `${s.id}: em dash`, "ganti titik/koma"); if (l === "en" && /\b(it.s|it is|this is) not\b[^.]*\b(it.s|but)\b|\bnot just\b/i.test(x)) add("Teks EN", "sedang", "T-neg", `${s.id}: kontras "bukan X tapi Y"`, "tulis langsung hal yang benar"); }
@@ -88,10 +79,10 @@ for (const f of cekKemasan(script)) F.push(f);
 const manual = ["Dengarkan audio: nada, artefak TTS, pengucapan istilah (kemunculan pertama)", "Tonton master dan Shorts: irama, kecepatan animasi, bubble tidak menutup isi", "Periksa fakta tiap klaim terhadap sumber", "Setujui thumbnail dan judul"];
 
 const crit = F.filter((f) => f.level === "kritis"); const verdict = crit.length ? "GAGAL" : "LULUS-OTOMATIS (menunggu pemeriksaan manual)";
-const out = { track: o.track, siklus: o.siklus, tanggal: new Date().toISOString().slice(0, 10), durasi: mm(total), footage_pct: +(share * 100).toFixed(1), verdict, temuan: F, manual };
+const out = { track: o.track, siklus: o.siklus, tanggal: new Date().toISOString().slice(0, 10), durasi: mm(total), verdict, temuan: F, manual };
 fs.writeFileSync(path.join(dir, `05-qa.${akhiran}.json`), JSON.stringify(out, null, 2) + "\n");
-const md = `# QA otomatis: siklus ${o.siklus}\n\nTanggal: ${out.tanggal} · Durasi ${out.durasi} · Footage ${out.footage_pct}%\n\n## Keputusan otomatis: ${verdict}\n\nQA otomatis tidak pernah menyatakan LULUS final. Item manual di bawah wajib dicek kreator.\n\n| # | Lapisan | Tingkat | Temuan | Perbaikan |\n| --- | --- | --- | --- | --- |\n${F.map((f) => `| ${f.id} | ${f.layer} | ${f.level} | ${f.msg} | ${f.fix} |`).join("\n") || "| - | - | - | tidak ada | - |"}\n\n## Pemeriksaan manual\n\n${manual.map((m) => `- [ ] ${m}`).join("\n")}\n`;
+const md = `# QA otomatis: siklus ${o.siklus}\n\nTanggal: ${out.tanggal} · Durasi ${out.durasi}\n\n## Keputusan otomatis: ${verdict}\n\nQA otomatis tidak pernah menyatakan LULUS final. Item manual di bawah wajib dicek kreator.\n\n| # | Lapisan | Tingkat | Temuan | Perbaikan |\n| --- | --- | --- | --- | --- |\n${F.map((f) => `| ${f.id} | ${f.layer} | ${f.level} | ${f.msg} | ${f.fix} |`).join("\n") || "| - | - | - | tidak ada | - |"}\n\n## Pemeriksaan manual\n\n${manual.map((m) => `- [ ] ${m}`).join("\n")}\n`;
 fs.writeFileSync(path.join(dir, `05-qa.${akhiran}.md`), md);
-console.log(`QA otomatis${pra ? " pra-render" : ""} ${o.track}/${o.siklus}: ${verdict} | durasi ${out.durasi} | footage ${out.footage_pct}% | temuan: kritis ${crit.length}, sedang ${F.filter((f) => f.level === "sedang").length}, kecil ${F.filter((f) => f.level === "kecil").length}`);
+console.log(`QA otomatis${pra ? " pra-render" : ""} ${o.track}/${o.siklus}: ${verdict} | durasi ${out.durasi} | temuan: kritis ${crit.length}, sedang ${F.filter((f) => f.level === "sedang").length}, kecil ${F.filter((f) => f.level === "kecil").length}`);
 for (const f of F) console.log(` [${f.level}] ${f.id} ${f.layer}: ${f.msg}`);
 process.exit(crit.length ? 2 : 0);

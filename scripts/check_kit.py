@@ -157,9 +157,6 @@ def check_script(path: Path) -> None:
         for sid in cut.get("scene_ids", []):
             if sid not in ids:
                 err(f"{path}: shorts_cut '{cut.get('name')}' merujuk scene yang tidak ada: {sid}")
-    broll = [s for s in scenes if s.get("visual", {}).get("type") == "broll"]
-    if scenes and len(broll) / len(scenes) > 0.4:
-        err(f"{path}: {len(broll)}/{len(scenes)} scene berupa B-roll (batas sekitar sepertiga)")
 
 
 if __name__ == "__main__":

@@ -56,7 +56,6 @@ Informasi tidak disalin antar lapisan: narasi hanya di `03-script.json`; klaim h
   - `count` (opsional): `{ "value": 72, "as": "dots|items|timeline|split" }`.
   - `faces`, `mood`, `bubble` (maksimal 6 kata, sikap atau lelucon).
   - `three_d` (opsional): penanda informatif saja; 3D dipilih lewat import di `04-shots.tsx`.
-- `broll` hanya untuk scene dunia nyata yang bisa dicari: `{ "keywords": [...], "avoid": [...] }`, `{ "own": "krl-01.mp4" }` untuk footage milik kreator (di `produksi/footage-own/<ID>/`), atau klip berlisensi lewat `lic:`. Jangan untuk konsep abstrak.
 - `sources` untuk setiap scene yang memuat klaim fakta (angka, aturan, tanggal): `[{ "url", "claim", "id"? }]`, dengan `id` = id klaim riset bila ada. URL polos (string) hanya diterima di siklus lama. Klaim tanpa sumber dilunakkan atau dibuang. Daftar tingkat atas `sources: [{ "scene", "url", "claim" }]` boleh sebagai ringkasan (dipakai QA untuk menghitung sumber).
 
 ## Arah visual (`03-visual.json`)
@@ -159,11 +158,10 @@ Keputusan kreator 2026-11-26: caption tampil **per kalimat** (satu kalimat utuh 
 2. **Label** di kata yang diucapkan (QA G4), maksimal 3 kata atau satu angka. Tanpa papan teks.
 3. **Bubble** hanya sikap atau lelucon, jarang (sekitar satu per menit), bukan pengulang narasi. Maksimal 6 kata, tanpa klaim fakta baru.
 4. **Jangkar** (`anchor`) wajib (QA G5), muncul di fondasi, tengah, dan penutup.
-5. **Footage nyata (`broll`)**: sekitar 20 sampai 30% durasi, tersebar merata, maksimal 2 scene berurutan, tidak pernah lebih dari sepertiga.
-6. **Variasi**: jangkar, palet suasana, dan susunan pembuka tidak sama tiga video berturut-turut.
-7. **Re-hook** tiap 60 sampai 90 detik (`role: "rehook"`). Jeda otomatis lebih panjang sebelum re-hook, payoff, dan CTA.
-8. **Durasi**: long-form ≥ 8:00 setelah TTS. Tambah scene isi, jangan memanjangkan jeda.
-9. **Pemeran tetap per track** (`produksi/STYLE.md`) supaya penonton mengenalinya.
+5. **Variasi**: jangkar, palet suasana, dan susunan pembuka tidak sama tiga video berturut-turut.
+6. **Re-hook** tiap 60 sampai 90 detik (`role: "rehook"`). Jeda otomatis lebih panjang sebelum re-hook, payoff, dan CTA.
+7. **Durasi**: long-form ≥ 8:00 setelah TTS. Tambah scene isi, jangan memanjangkan jeda.
+8. **Pemeran tetap per track** (`produksi/STYLE.md`) supaya penonton mengenalinya.
 
 ## Alur
 Scene dengan `shots` dirender mesin R3: agent repo menulis komponen adegan per shot di `04-shots.tsx` (folder siklus), mesin mengatur waktu dari caption per kata, label, transisi, dan efek suara. Cara menulisnya, kamera, gerak, transisi, dan perintah cek ada di `produksi/PIPELINE.md`, bagian "Mesin R3"; tampilan di `produksi/STYLE.md`. Kontrak yang salah ditolak `build-visual.mjs` dan dilaporkan QA (G1–G6, dan G7 untuk `03-visual.json`) per scene.

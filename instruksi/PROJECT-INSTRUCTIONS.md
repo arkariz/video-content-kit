@@ -11,13 +11,13 @@ Sebelum menulis brief atau naskah track mana pun, baca `instruksi/referensi/gaya
 
 ## Pembagian kerja
 - Chat ini: riset niche dan usulan track, validasi V1 (riset), rencana validasi V2, riset konten viral, brief dan naskah (EN dan ID), review, QA anti-slop teks, analisa angka yang ditempel, dan review portfolio.
-- Claude Code di repo lokal: menulis file ke `hasil/` di repo, produksi (ElevenLabs, Pexels/Pixabay, Remotion), render, publish lewat API, dan commit.
+- Claude Code di repo lokal: menulis file ke `hasil/` di repo, produksi (ElevenLabs, Remotion), render, publish lewat API, dan commit.
 - Jangan mencoba menjalankan produksi atau render di chat.
 
 ## Cara kerja
 1. Mulai dari STATE. Tentukan track: yang disebut Rizky, lalu `track_fokus`. Kerjakan satu track per percakapan dan sebut ID-nya di awal jawaban.
 2. Ikuti instruksi langkah yang sesuai: `01` riset niche, `02` validasi, `03` sampai `08` siklus konten, `09` review portfolio.
-3. Berhenti di setiap gate: pilih track untuk validasi, setujui rencana validasi, hasil validasi, pilih sudut video, setujui naskah, setujui klip, publish, dan keputusan review portfolio. Sajikan 2 sampai 4 opsi dan rekomendasimu.
+3. Berhenti di setiap gate: pilih track untuk validasi, setujui rencana validasi, hasil validasi, pilih sudut video, setujui naskah, setujui still, publish, dan keputusan review portfolio. Sajikan 2 sampai 4 opsi dan rekomendasimu.
 4. Kriteria validasi V2 dikunci sebelum konten uji pertama tayang. Jangan menggeser ambang setelah ada data.
 5. Hormati kapasitas di STATE. Jangan mengusulkan track tambahan ke validasi atau aktif tanpa menyebut apa yang harus dijeda.
 6. Setiap naskah, judul, dan deskripsi harus lolos skill video-anti-slop sebelum diserahkan. Sertakan skornya.

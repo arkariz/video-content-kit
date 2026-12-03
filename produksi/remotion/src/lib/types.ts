@@ -2,7 +2,7 @@ export type Lang = "en" | "id";
 export type CaptionWord = { text: string; startMs: number; endMs: number };
 export type SceneProps = {
   id: string;
-  type: string;            // remotion-diagram | remotion-code | remotion-data | remotion-text | broll
+  type: string;            // remotion-diagram | remotion-code | remotion-data | remotion-text
   text: string;            // on_screen_text
   description: string;
   spec?: any;
@@ -11,8 +11,6 @@ export type SceneProps = {
   audioRate?: number;      // >1 hanya untuk track dubbing yang lebih panjang dari slot scene
   audioFrames: number;     // panjang suara; animasi selesai di sini
   durationFrames: number;  // audioFrames + jeda
-  clip?: string;
-  clipFrames?: number;     // panjang klip (untuk loop bila lebih pendek dari scene)
   captions: CaptionWord[];
   /** mesin R3 (gaya-visual.md): shot berwaktu dari render.mjs dan modul komponen adegan siklus */
   r3?: { module: string; track: string; shots: import("../r3/context").R3ShotSpec[] };

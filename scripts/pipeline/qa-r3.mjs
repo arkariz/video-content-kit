@@ -7,11 +7,11 @@ import { longSentences, sentences, timeShots, validateR3, validateVisualSpec } f
 
 const daftar = (a) => a.slice(0, 6).join(", ") + (a.length > 6 ? "…" : "");
 
-/** Temuan G1-G6 untuk naskah. footageIds = scene yang memakai footage nyata (tidak butuh shots). */
-export function cekR3(script, { footageIds = new Set(), captions = {}, scriptPath, track, only } = {}) {
+/** Temuan G1-G6 untuk naskah. */
+export function cekR3(script, { captions = {}, scriptPath, track, only } = {}) {
   const F = []; const add = (level, id, msg, fix) => F.push({ layer: "Visual", level, id, msg, fix });
   const sc = (script.scenes || []).filter((s) => !only || only.includes(s.id));
-  const tanpa = sc.filter((s) => !footageIds.has(s.id) && !(Array.isArray(s.shots) && s.shots.length)).map((s) => s.id);
+  const tanpa = sc.filter((s) => !(Array.isArray(s.shots) && s.shots.length)).map((s) => s.id);
   if (tanpa.length) add("kritis", "G1", `gaya wajib R3: ${tanpa.length} scene tanpa shots (${daftar(tanpa)})`, "tulis shots satu per kalimat sesuai instruksi/referensi/gaya-visual.md");
   const r3 = sc.filter((s) => Array.isArray(s.shots) && s.shots.length);
   const kurang = r3.filter((s) => s.shots.length < longSentences(s.narration.en)).map((s) => s.id);
@@ -46,11 +46,10 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const a = process.argv.slice(2), o = {}; for (let i = 0; i < a.length; i++) if (a[i].startsWith("--")) o[a[i].slice(2)] = a[i + 1] && !a[i + 1].startsWith("--") ? a[++i] : true;
   if (!o.track || !o.siklus) throw new Error("Wajib: --track T02 --siklus 001");
   const cyc = resolveCycle(o.track, o.siklus); const scriptPath = o.script ? path.resolve(ROOT, o.script) : cyc.scriptPath;
-  const script = readJson(scriptPath); const assets = readJson(cyc.assetsPath, { footage: [] });
+  const script = readJson(scriptPath);
   const captions = readJson(path.join(ROOT, "produksi/captions", o.track, o.siklus, "en.json"), {});
   const only = o.scene ? String(o.scene).split(",") : null;
-  const footageIds = o.script ? new Set() : new Set(assets.footage.map((f) => f.scene_id));
-  const F = cekR3(script, { footageIds, captions, scriptPath, track: o.track, only });
+  const F = cekR3(script, { captions, scriptPath, track: o.track, only });
   const ids = ["G1", "G2", "G3", "G4", "G5", "G6", "G7"];
   console.log(`QA R3 ${o.track}/${o.siklus}${o.script ? ` (${path.relative(ROOT, scriptPath)})` : ""}${only ? ` scene ${only.join(",")}` : ""}`);
   for (const id of ids) { const f = F.find((x) => x.id === id); console.log(f ? `  ${id} ${f.level.toUpperCase()}: ${f.msg}` : `  ${id} lolos`); }

@@ -39,9 +39,6 @@
 | Fakta | Sumber |
 | --- | --- |
 | ElevenLabs paket gratis tidak boleh dipakai komersial. Semua paket berbayar menyertakan lisensi komersial | https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform |
-| Pexels: gratis untuk komersial tanpa atribusi | https://help.pexels.com/hc/en-us/articles/360042295174 |
-| Pixabay: gratis untuk komersial, tetapi merek dagang, hak publisitas, dan privasi tetap bisa berlaku | https://pixabay.com/service/faq/ |
-| Klip Pexels bisa tetap terkena Content ID dari kontributor | https://coverr.co/it/blog/no-copyright-stock-video-for-youtube |
 
 ## Sinyal algoritma
 

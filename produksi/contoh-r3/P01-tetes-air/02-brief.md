@@ -14,4 +14,4 @@ Prototipe Fase 3 sistem visual storytelling (bukan siklus track).
 - **Peluang visual:** transisi skala atap ke pipa (iris dari titik jatuh), kamera mengikuti tetes (P09), potongan melintang jalur (P04), tetes berubah warna keruh ke jernih di tiap tahap (P10).
 - **Warna bermakna:** biru jernih = air bersih; cokelat keruh = air yang membawa kotoran.
 - **Penutup:** tetes kembali ke sungai dengan pantulan kota yang sama, sedikit lebih jernih; Short vertikal memuat keempat scene.
-- **Batas:** 4 scene, sekitar 52 kata Inggris, 18 sampai 22 detik. Tanpa pemeran, tanpa bubble, tanpa footage nyata.
+- **Batas:** 4 scene, sekitar 52 kata Inggris, 18 sampai 22 detik. Tanpa pemeran, tanpa bubble.

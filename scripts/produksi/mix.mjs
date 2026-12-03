@@ -81,6 +81,6 @@ for (const t of targets) {
   fs.renameSync(loud, final); report.push({ file: t.file, sfx: cues.length, mood: spans.map((x) => `${x.mood.name} ${x.from.toFixed(0)}-${x.to.toFixed(0)}`), lufs: measured }); console.log("campur", t.file, `${dur.toFixed(1)} dtk, ${cues.length} efek suara, ${measured} LUFS`);
 }
 if (missing.size) console.log("efek suara BELUM ADA (dilewati):", [...missing].join(", "));
-const assets = readJson(assetsPath, { footage: [], renders: [] });
+const assets = readJson(assetsPath, { renders: [] });
 assets.audio_extra = { sumber: "ElevenLabs (Music API, Sound Generation)", musik: spec.music.prompt, musik_mood: moods.map((x) => ({ name: x.name, from: x.from, to: x.to ?? x.from, prompt: x.prompt })), tercampur: report, sfx_belum_ada: [...missing] };
 writeJson(assetsPath, assets);

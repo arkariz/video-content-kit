@@ -11,9 +11,7 @@ Tandai setiap item: OK / TEMUAN (dengan timestamp) / N/A.
 
 ## Visual
 
-- [ ] Footage stok sekitar sepertiga durasi atau kurang (wajib)
 - [ ] Tidak ada citra AI dengan teks rusak, tangan atau wajah aneh, atau pantulan yang salah (wajib)
-- [ ] Tidak ada B-roll klise teknologi yang tidak relevan (wajib)
 - [ ] Kode di layar berasal dari file nyata dan bisa jalan (wajib bila ada kode)
 - [ ] Setiap diagram menjelaskan sesuatu yang dikatakan narasi, bukan hiasan
 - [ ] Layout 9:16 dirancang untuk vertikal, bukan hasil crop
