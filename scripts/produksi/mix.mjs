@@ -23,8 +23,8 @@ const moods = (spec.mood_music ?? []).map((m) => {
 });
 // encoder AudioToolbox bila ada (encoder aac bawaan ffmpeg pernah menghasilkan lonjakan puncak di master 004)
 const AAC = spawnSync("ffmpeg", ["-hide_banner", "-encoders"], { encoding: "utf8" }).stdout.includes(" aac_at ") ? "aac_at" : "aac";
-const peak = (f) => parseFloat(spawnSync("ffmpeg", ["-nostats", "-i", f, "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"], { encoding: "utf8" }).stderr.match(/Peak:\s+(-?[\d.]+) dBFS/g).at(-1).split(/\s+/)[1]);
-const lufs = (f) => parseFloat(spawnSync("ffmpeg", ["-nostats", "-i", f, "-vn", "-af", "ebur128", "-f", "null", "-"], { encoding: "utf8" }).stderr.match(/I:\s+(-?[\d.]+) LUFS/g).at(-1).split(/\s+/)[1]);
+const peak = (f) => parseFloat(spawnSync("ffmpeg", ["-nostats", "-i", f, "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"], { encoding: "utf8", maxBuffer: 256 * 1024 * 1024 }).stderr.match(/Peak:\s+(-?[\d.]+) dBFS/g).at(-1).split(/\s+/)[1]);
+const lufs = (f) => parseFloat(spawnSync("ffmpeg", ["-nostats", "-i", f, "-vn", "-af", "ebur128", "-f", "null", "-"], { encoding: "utf8", maxBuffer: 256 * 1024 * 1024 }).stderr.match(/I:\s+(-?[\d.]+) LUFS/g).at(-1).split(/\s+/)[1]);
 for (const t of targets) {
   const final = path.join(outDir, t.file), raw = final.replace(/\.mp4$/, ".raw.mp4");
   if (!fs.existsSync(final)) { console.log("lewati (belum dirender):", t.file); continue; }
