@@ -45,7 +45,7 @@ const S10Reveal: React.FC = () => {
 
 const CARTS: { path: Bez; delay: number }[] = [{ path: FEED.state, delay: 0 }, { path: FEED.bank, delay: 0.55 }, { path: FEED.cash, delay: 1.1 }];
 /** Posisi gerobak: u 0..1 di jalur umpan. Tiga gerobak berhenti berderet di wesel, tidak menumpuk. */
-const cartAt = (i: number, u: number) => bez(CARTS[i].path, u * [0.74, 0.6, 0.56][i]);
+const cartAt = (i: number, u: number) => bez(CARTS[i].path, u * [0.4, 0.52, 0.22][i]);
 
 const S10Carts: React.FC = () => {
   const { t, word, dur } = useShot();
@@ -133,6 +133,15 @@ const CrateYard: React.FC<{ t: number; lit: number; split: number; bank: number;
       {Array.from({ length: 11 }, (_, i) => <path key={i} d={`M${560 + i * 80} 384L${150 + i * 162} 874`} stroke="#e2c096" strokeWidth={3} />)}
       <g transform="translate(262 520) scale(0.8)"><Dome x={0} base={0} t={t} /></g>
       <g transform="translate(1658 520) scale(0.8)"><BankHouse x={0} base={0} /></g>
+      {[470, 566, 672, 790].map((y) => { const k = (y - 372) / 514; return <g key={y}><path d={`M${520 - 460 * k} ${y}H${1400 + 460 * k}`} stroke="#d9b38c" strokeWidth={4} /><path d={`M${520 - 460 * k} ${y + 5}H${1400 + 460 * k}`} stroke="#fff6dc" strokeWidth={2.5} /></g>; })}
+      {Array.from({ length: 70 }, (_, i) => { const k = R(i, 31); return <ellipse key={i} cx={520 - 460 * k + R(i, 32) * (880 + 920 * k)} cy={380 + 500 * k} rx={3 + R(i, 33) * 6} ry={2} fill="#caa084" opacity={0.7} />; })}
+      {/* perabot tepi halaman: lampu, palet, dan tong */}
+      {[[100, 842, 1], [1822, 842, -1]].map(([x, y, d]) => <g key={x} transform={`translate(${x} ${y})`}>
+        <path d="M-10 2L110 34" stroke="#3a2258" strokeWidth={14} opacity={0.2} />
+        <path d={`M0 0V-250q0 -22 ${26 * d} -22h${20 * d}`} stroke="#463b72" strokeWidth={13} fill="none" strokeLinecap="round" /><circle cx={50 * d} cy={-262} r={14} fill="#fff0c0" />
+        {[0, 1, 2].map((k) => <g key={k} transform={`translate(${70 * d} ${-k * 24})`}><path d={rr(-46, -20, 92, 22, 5)} fill="#84502f" /><path d="M-38 -15h76" stroke="#f0c284" strokeWidth={4} /><path d="M-28 -9v9M0 -9v9M28 -9v9" stroke="#5a3424" strokeWidth={9} /></g>)}
+        <Shade d={rr(-24 * d - 22, -64, 44, 66, 12)} tones={TEAL} L={L} s={[3, 9, 5]} />
+      </g>)}
       {/* garis penghubung ke asal uang */}
       {split > 0 && <path d="M270 548Q300 640 400 660" stroke="#c4624e" strokeWidth={11} strokeLinecap="round" fill="none" strokeDasharray="4 24" strokeDashoffset={-t * 60} opacity={split} />}
       {bank > 0 && <path d="M1650 548Q1620 640 1520 660" stroke="#6a5e98" strokeWidth={11} strokeLinecap="round" fill="none" strokeDasharray="4 24" strokeDashoffset={-t * 60} opacity={bank} />}
@@ -149,7 +158,7 @@ const CrateYard: React.FC<{ t: number; lit: number; split: number; bank: number;
         return <Crate key={k} x={960 + (c - 4.5) * 76 * s + dx} y={y} s={s} lift={lift} kind={on > 0.5 ? 1 : bk > 0.5 ? 2 : ck > 0.5 ? 3 : 0} />;
       }))}
     </Layer>
-    <Layer cam={cam} d={1.4}><g filter="url(#r3b6)"><Coin x={36} y={1010 + Math.sin(t) * 5} r={120} tilt={0.9} /><Coin x={1900} y={1040 + Math.cos(t) * 5} r={105} tilt={0.9} /></g></Layer>
+    <Layer cam={cam} d={1.4}><g filter="url(#r3b3)"><Coin x={120} y={975 + Math.sin(t) * 5} r={112} tilt={0.9} /><Coin x={1815} y={1000 + Math.cos(t) * 5} r={96} tilt={0.9} /></g></Layer>
   </>
 );
 
@@ -264,13 +273,14 @@ const S12Progress: React.FC = () => {
       <Ground t={t} cam={cam} dusk />
       <Layer cam={cam} d={0.6}><g transform="translate(1190 418) scale(1.15)"><Factory x={0} base={0} t={t} /></g>{[90, 360, 1860].map((x, i) => <Tree key={x} x={x} base={430} s={0.8} seed={i + 80} t={t} />)}</Layer>
       <Layer cam={cam} d={1}>
-        <path d="M470 432H1850L1990 862H410Z" fill="#c79a9a" /><path d="M410 862H1990V900H410Z" fill="#6a4264" /><path d="M470 432H1850" stroke="#ffe0c0" strokeWidth={6} />
+        <path d="M470 418H1860L2060 862H380Z" fill="#c79a9a" /><path d="M380 862H2060V900H380Z" fill="#6a4264" /><path d="M470 418H1860" stroke="#ffe0c0" strokeWidth={6} />
         {/* derek gantung kuning */}
         <path d="M500 450V252M1840 450V252" stroke="#463b72" strokeWidth={18} /><Shade d={rr(486, 236, 1368, 30, 12)} tones={["#8a5410", "#c9861c", "#ffb532", "#ffe08a"]} L={L} s={[2, 7, 4]} />
         {(() => { const x = 760 + Math.sin(t * 0.6) * 300 + 300; return <g><path d={`M${x} 266V340`} stroke="#2c2456" strokeWidth={5} /><path d={rr(x - 22, 262, 44, 20, 6)} fill="#2c2456" /><path d={`M${x - 14} 340q14 22 28 0`} stroke="#2c2456" strokeWidth={7} fill="none" /></g>; })()}
-        {Array.from({ length: 9 }, (_, i) => { const row = Math.floor(i / 3), col = i % 3, s = 0.9 + row * 0.12; return <Frame3 key={i} x={1160 + (col - 1) * (330 + row * 46)} y={500 + row * 152} s={s} p={Math.min(3, p(i))} />; })}
+        {[0, 1, 2].map((row) => { const y = [506, 640, 808][row]; return <g key={row}><path d={`M${505 - row * 30} ${y + 8}H${1850 + row * 40}`} stroke="#8a5a6a" strokeWidth={22 + row * 5} /><path d={`M${505 - row * 30} ${y + 8}H${1850 + row * 40}`} stroke="#ead3ab" strokeWidth={14 + row * 4} strokeDasharray="9 17" /><path d={`M${505 - row * 30} ${y + 8}H${1850 + row * 40}`} stroke="#fff2d8" strokeWidth={4} /></g>; })}
+        {Array.from({ length: 9 }, (_, i) => { const row = Math.floor(i / 3), col = i % 3, s = [1.12, 1.34, 1.6][row], x = 1190 + (col - 1) * [370, 425, 495][row], y = [506, 640, 808][row]; return <g key={i}><Frame3 x={x} y={y} s={s} p={Math.min(3, p(i))} /><g transform={`translate(${x + 146 * s} ${y}) scale(${s * 0.8})`}><path d="M0 4V-58h-16" stroke="#463b72" strokeWidth={8} fill="none" strokeLinecap="round" /><circle cx={-18} cy={-58} r={7} fill="#fff0a8" opacity={p(i) < 3 ? 0.45 + 0.55 * Math.abs(Math.sin(t * 7 + i * 2)) : 0.3} /></g></g>; })}
         {/* percikan las */}
-        {[[1010, 480], [1560, 780]].map(([x, y], i) => { const k = (t * 2.4 + i * 0.5) % 1; return <g key={i} opacity={1 - k} transform={`translate(${x} ${y}) scale(${0.5 + k})`}>{[0, 60, 120, 200, 290].map((a) => <path key={a} d="M10 0H34" stroke="#fff0a8" strokeWidth={5} strokeLinecap="round" transform={`rotate(${a + i * 31})`} />)}</g>; })}
+        {[[1000, 450], [1600, 720]].map(([x, y], i) => { const k = (t * 2.4 + i * 0.5) % 1; return <g key={i} opacity={1 - k} transform={`translate(${x} ${y}) scale(${0.5 + k})`}>{[0, 60, 120, 200, 290].map((a) => <path key={a} d="M10 0H34" stroke="#fff0a8" strokeWidth={5} strokeLinecap="round" transform={`rotate(${a + i * 31})`} />)}</g>; })}
         {/* palang dan sisa uang yang menunggu */}
         <path d="M-60 750H520" stroke="#4a3458" strokeWidth={30} /><path d="M-60 744H520" stroke="#fff2d8" strokeWidth={5} />
         <Cart x={175} y={742} s={1.35} t={0} load={3} />
@@ -321,7 +331,9 @@ const StandIn: React.FC<{ x: number; y: number; r: number; t: number }> = ({ x, 
 );
 
 const Vendor: React.FC<{ t: number }> = ({ t }) => (
-  <g filter="url(#r3b6)" transform={`translate(${1850 + Math.sin(t * 0.7) * 8} 1085)`}>
+  <g transform={`translate(${1800 + Math.sin(t * 0.7) * 6} 1030)`}>
+    {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${-420 + i * 74} 76v-92`} stroke="#4a2c52" strokeWidth={17} strokeLinecap="round" />)}<path d="M-440 8H200" stroke="#6a4264" strokeWidth={13} />
+    <g transform="translate(-170 -6)"><path d="M-30 70V-30Q-30 -66 0 -66Q30 -66 30 -30V70Z" fill="#6a5e98" /><circle cy={-92} r={27} fill="#a8694c" /><path d="M-34 -98Q-26 -134 4 -126Q34 -122 32 -98Z" fill="#ff9f43" /></g>
     <path d={rr(-110, -90, 220, 110, 22)} fill="#2c8c86" /><path d="M-130 -90Q0 -200 130 -90Z" fill="#ff9f43" /><path d="M0 -140V-92" stroke="#3b1f5e" strokeWidth={10} />
     {[-64, 64].map((a) => <circle key={a} cx={a} cy={34} r={30} fill="#3b1f5e" />)}
   </g>
@@ -398,9 +410,9 @@ const S13Ask: React.FC = () => {
         <Consist x={mix(2670, 2420, seg(t, 0, 1.5, io))} y={TRUNK_Y - 4} s={1.25} />
         {/* tiga perpindahan tangan: sumber ke operator, operator ke pabrik, pabrik ke penumpang */}
         {[WESEL[0], 1555, 2310].map((x, i) => <g key={x}><path d={`M${x} ${TRUNK_Y - 30}V${330}`} stroke="#4a3458" strokeWidth={7} strokeDasharray="6 20" strokeLinecap="round" opacity={m(i)} /><AskMark x={x} y={235} p={m(i) * 1.18} t={t} /></g>)}
-        <g transform="translate(2790 830)"><ellipse cx={0} cy={4} rx={66} ry={11} fill="#2c1a4a" opacity={0.45} /><Enggang x={0} y={0} s={0.44} t={t} expr="neutral" /></g>
+        <g transform="translate(2880 622)"><ellipse cx={0} cy={4} rx={66} ry={11} fill="#2c1a4a" opacity={0.45} /><Enggang x={0} y={0} s={0.42} t={t} expr="neutral" /></g>
       </Layer>
-      <Layer cam={cam} d={1.35}><Vendor t={t + 4} /></Layer>
+      <Layer cam={cam} d={1.2}><g filter="url(#r3b3)"><Tree x={-250} base={1330} s={2.1} seed={141} t={t} /><Tree x={2240} base={1360} s={1.9} seed={143} t={t} /></g></Layer>
     </Frame>
   );
 };

@@ -128,7 +128,7 @@ Dirinci di `03-visual.json` versi 2 setelah naskah. Cerita yang disetujui tidak 
 
 ## Uji "visualkan mekanisme": s10 sampai s13 (2026-12-03, disetujui kreator untuk diuji; narasi boleh diubah)
 
-Status: **alternatif dan beda narasi disetujui kreator 2026-12-03**. Naskah, spec, dan kode s10-s13 sudah diubah; still uji putaran 2 belum lulus (`04-still.json`). Klip uji belum dirender.
+Status: **alternatif dan beda narasi disetujui kreator 2026-12-03**. Naskah, spec, dan kode s10-s13 sudah diubah; still uji putaran 3 belum lulus (`04-still.json`). Klip uji belum dirender.
 
 ### Peta sebab-akibat
 

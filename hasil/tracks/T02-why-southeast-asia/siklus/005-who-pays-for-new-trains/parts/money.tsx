@@ -87,7 +87,69 @@ export const Cart: React.FC<{ x: number; y: number; s?: number; load?: number; t
   </g>
 );
 
-const Shadow: React.FC<{ x: number; y: number; w: number }> = ({ x, y, w }) => <ellipse cx={x + w * 0.1} cy={y + 4} rx={w * 0.62} ry={w * 0.09} fill="#3a2258" opacity={0.35} />;
+const Shadow: React.FC<{ x: number; y: number; w: number }> = ({ x, y, w }) => (
+  <g fill="#3a2258"><path d={`M${x - w * 0.46} ${y}H${x + w * 0.46}L${x + w * 0.82} ${y + w * 0.16}H${x - w * 0.1}Z`} opacity={0.2} /><ellipse cx={x + w * 0.04} cy={y + 3} rx={w * 0.56} ry={w * 0.055} opacity={0.34} /></g>
+);
+
+const NEUTRAL: Tones = ["#5f5272", "#83758c", "#bdb0b4", "#ebe2dc"];
+
+/** Rumah kampung tiga tipe (L2 latar bawah): pelana, limas, atap datar dengan tandon. */
+const House: React.FC<{ x: number; y: number; s: number; kind: number; t: number }> = ({ x, y, s, kind, t }) => {
+  const wall = [CREAM, TEAL, BRICK, SLATE][kind % 4], roof = [BRICK, SLATE, TEAL, BRICK][kind % 4];
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <path d="M-84 0H84L170 40H4Z" fill="#3a2258" opacity={0.22} />
+      <path d="M72 -82L104 -102V-18L72 0Z" fill={wall[0]} />
+      <Shade d={rr(-74, -84, 148, 84, 5, 3)} tones={wall} L={L} s={[3, 10, 6]} />
+      <path d={rr(-18, -52, 34, 52, 8, 1)} fill="#2c2456" />
+      {[-56, 28].map((a) => <g key={a}><path d={rr(a, -62, 28, 26, 5)} fill="#ffd98f" opacity={0.75 + 0.2 * Math.sin(t * 1.3 + x + a)} /><path d={`M${a + 14} -62v26M${a} -49h28`} stroke="#8a5a34" strokeWidth={3} /></g>)}
+      {kind % 3 === 0 && <><Shade d="M-92 -80L0 -140L92 -80Z" tones={roof} L={L} s={[4, 12, 7]} /><path d="M92 -80L122 -100L30 -160L0 -140Z" fill={roof[0]} /></>}
+      {kind % 3 === 1 && <><Shade d="M-92 -80L-48 -128H50L92 -80Z" tones={roof} L={L} s={[4, 12, 7]} /><path d="M92 -80L122 -100L80 -146L50 -128Z" fill={roof[0]} />{[-40, -10, 20].map((a) => <path key={a} d={`M${a} -126l-12 44`} stroke={roof[1]} strokeWidth={4} />)}</>}
+      {kind % 3 === 2 && <><Shade d={rr(-84, -102, 168, 22, 7)} tones={roof} L={L} s={[3, 8, 5]} /><Shade d={rr(10, -146, 46, 44, 12, 4)} tones={STEEL} L={L} s={[3, 9, 5]} /><path d="M-54 -102v-34" stroke="#4a3458" strokeWidth={5} /></>}
+    </g>
+  );
+};
+
+/** Bidang tanah berbeda bahan: pelat batu, petak rumput, dan kerikil. */
+const Patches: React.FC = () => (
+  <g>
+    {[[1170, 612, 520, "#d7a98e"], [1990, 612, 560, "#c7a0a0"], [2680, 615, 520, "#e4c4a0"], [270, 566, 330, "#efd5ae"]].map(([x, y, w, c]) => (
+      <g key={String(x)}>
+        <path d={`M${Number(x) - Number(w) / 2} ${Number(y) - 34}h${w}l54 64h${-Number(w) - 108}Z`} fill={String(c)} />
+        {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${Number(x) - Number(w) / 2 + (i * Number(w)) / 8} ${Number(y) - 34}l${(i - 4) * 13} 64`} stroke="#b9877e" strokeWidth={2.5} />)}
+      </g>
+    ))}
+    {[[40, 700, 170], [1180, 800, 260], [1760, 770, 200], [2260, 840, 240], [-380, 880, 220], [900, 990, 300], [2900, 760, 220]].map(([x, y, w], i) => (
+      <g key={i}>
+        <path d={`M${x - w} ${y}Q${x - w * 0.6} ${y - w * 0.26} ${x} ${y - w * 0.2}Q${x + w * 0.8} ${y - w * 0.28} ${x + w} ${y + 8}Q${x + w * 0.3} ${y + w * 0.22} ${x - w * 0.4} ${y + w * 0.18}Z`} fill="#a9a878" />
+        {Array.from({ length: 16 }, (_, k) => { const a = x - w * 0.75 + R(k, i + 3) * w * 1.5, b = y - w * 0.12 + R(k, i + 9) * w * 0.24; return <path key={k} d={`M${a - 10} ${b}q4 -15 8 -2q3 -18 8 0q5 -11 7 2Z`} fill={k % 3 ? "#6f8f66" : "#d8d29a"} />; })}
+      </g>
+    ))}
+  </g>
+);
+
+/** Perabot sisi jalur: sinyal, lampu, tumpukan bantalan, dan tong. */
+const Trackside: React.FC<{ t: number }> = ({ t }) => (
+  <g>
+    {[1405, 1760, 2330].map((x, i) => <g key={x} transform={`translate(${x} 622)`}><path d="M0 0L52 22" stroke="#3a2258" strokeWidth={8} opacity={0.22} /><path d="M0 0V-96" stroke="#4a3458" strokeWidth={9} strokeLinecap="round" /><path d={rr(-15, -136, 30, 48, 12)} fill="#2c2456" /><circle cy={-124} r={7} fill="#ff9f43" opacity={0.6 + 0.4 * Math.sin(t * 3 + i * 2)} /><circle cy={-103} r={7} fill="#7fd0c8" opacity={0.5} /></g>)}
+    {[760, 1420, 2140, 2960].map((x, i) => <g key={x} transform={`translate(${x} ${735 + (i % 2) * 14})`}><path d="M-52 8H52L94 28H-10Z" fill="#3a2258" opacity={0.22} />{[0, 1, 2].map((k) => <g key={k} transform={`translate(${k * 3} ${-k * 17})`}><path d={rr(-52 + k * 8, -13, 100 - k * 16, 17, 5)} fill="#84502f" /><path d={`M${-46 + k * 8} -10h${86 - k * 16}`} stroke="#f0c284" strokeWidth={3} strokeLinecap="round" /></g>)}</g>)}
+    {[[1075, 760], [1118, 772], [2480, 752]].map(([x, y]) => <g key={x} transform={`translate(${x} ${y})`}><ellipse cx={14} cy={4} rx={30} ry={7} fill="#3a2258" opacity={0.3} /><Shade d={rr(-20, -50, 40, 52, 11)} tones={TEAL} L={L} s={[3, 9, 5]} /><path d="M-20 -34h40M-20 -14h40" stroke="#0f3f44" strokeWidth={4} /></g>)}
+  </g>
+);
+
+/** Deret kampung di depan jalur: mengisi sepertiga bawah saat kamera mundur. */
+const Kampung: React.FC<{ t: number }> = ({ t }) => (
+  <g>
+    <path d="M-1200 985Q300 950 1200 990T3000 968T4200 985" stroke="#a87a86" strokeWidth={34} fill="none" />
+    <path d="M-1200 985Q300 950 1200 990T3000 968T4200 985" stroke="#fff2d8" strokeWidth={4} fill="none" strokeDasharray="26 30" />
+    {Array.from({ length: 22 }, (_, i) => { const x = -620 + i * 190 + (R(i, 2) - 0.5) * 70; return <House key={i} x={x} y={1110 + (i % 3) * 22} s={0.82 + R(i, 4) * 0.3} kind={i} t={t} />; })}
+    {Array.from({ length: 12 }, (_, i) => <Tree key={i} x={-520 + i * 355} base={1165 + (i % 2) * 40} s={0.7 + R(i, 6) * 0.4} seed={i + 120} t={t} />)}
+    {Array.from({ length: 20 }, (_, i) => <House key={i} x={-540 + i * 215} y={1330 + (i % 2) * 24} s={1.15} kind={i + 2} t={t} />)}
+    {/* pagar rendah di tepi jalur */}
+    <path d="M1250 905H2500" stroke="#6a4264" strokeWidth={7} />{Array.from({ length: 22 }, (_, i) => <path key={i} d={`M${1260 + i * 58} 928v-42`} stroke="#6a4264" strokeWidth={9} strokeLinecap="round" />)}
+  </g>
+);
+
 
 /** Asal uang 1: gedung berkubah (negara). */
 export const Dome: React.FC<{ x: number; base: number; t: number }> = ({ x, base, t }) => (
@@ -204,6 +266,7 @@ export const Ground: React.FC<{ t: number; cam: Cam; dusk?: boolean }> = ({ t, c
 /** Seluruh jalur uang: rel, perhentian, pohon, tiang listrik. gate 0..1 = bukaan palang. */
 export const MoneyWorld: React.FC<{ t: number; gate?: number }> = ({ t, gate = 0 }) => (
   <g>
+    <Patches />
     {[-60, 40, 530, 700, 1450, 1650, 1700, 2290, 2380, 2900, 3000].map((x, i) => <Tree key={x} x={x} base={500 + (i % 3) * 22} s={0.6 + R(i, 5) * 0.45} seed={i + 4} t={t} />)}
     <Dome x={270} base={548} t={t} />
     <Depot x={1170} base={590} t={t} />
@@ -215,16 +278,20 @@ export const MoneyWorld: React.FC<{ t: number; gate?: number }> = ({ t, gate = 0
     <Track d={bd(FEED.state)} /><Track d={bd(FEED.bank)} /><Track d={bd(FEED.cash)} />
     <Track d={`M${WESEL[0]} ${TRUNK_Y}H3500`} />
     <circle cx={WESEL[0]} cy={TRUNK_Y} r={17} fill="#ff9f43" stroke="#4a3458" strokeWidth={6} /><path d={`M${WESEL[0] + 14} ${TRUNK_Y + 26}l22 30`} stroke="#4a3458" strokeWidth={9} strokeLinecap="round" /><circle cx={WESEL[0] + 40} cy={TRUNK_Y + 62} r={13} fill="#dc4430" />
+    {/* lempeng peron di bawah kanopi */}
+    <path d="M2430 596H2935L2962 626H2410Z" fill="#ead3ab" /><path d="M2410 626H2962V642H2410Z" fill="#8a5a6a" /><path d="M2420 620H2952" stroke="#ff9f43" strokeWidth={6} strokeDasharray="22 12" />
+    <Trackside t={t} />
+    <Kampung t={t} />
     <BankHouse x={225} base={812} />
     <Safe x={560} base={900} />
     <Gate x={1535} y={600} open={gate} t={t} />
-    {[[20, 960, 1.2], [880, 880, 0.85], [1330, 880, 0.75], [1780, 905, 1.1], [2450, 890, 0.9]].map(([x, y, s], i) => <Tree key={i} x={x} base={y} s={s} seed={i + 31} t={t} />)}
+    {[[20, 940, 1.1], [880, 880, 0.85], [1330, 875, 0.75], [1850, 875, 0.9], [2560, 880, 0.9]].map(([x, y, s], i) => <Tree key={i} x={x} base={y} s={s} seed={i + 31} t={t} />)}
   </g>
 );
 
 /** Peti bertanda koin (satuan 1 persen). tone: netral, negara, bank, kas. */
 export const Crate: React.FC<{ x: number; y: number; s: number; kind: 0 | 1 | 2 | 3; lift?: number }> = ({ x, y, s, kind, lift = 0 }) => {
-  const T: Tones = [WOOD, BRICK, SLATE, TEAL][kind];
+  const T: Tones = [NEUTRAL, BRICK, SLATE, TEAL][kind];
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       <path d="M-30 6H38L46 -2V8L36 16H-26Z" fill="#3a2258" opacity={0.35} />
