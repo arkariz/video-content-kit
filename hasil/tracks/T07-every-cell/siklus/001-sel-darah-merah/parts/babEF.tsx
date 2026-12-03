@@ -402,7 +402,10 @@ const S36a: React.FC = () => {
   return (
     <Palet p={SENJA}>
       <Frame vignette={0.45}>
-        <Lapis cam={cam} d={1}><Peta t={t * 0.6} nyala={[0.2, 0.2, 0.2, seg(t, tw - 0.4, tw + 0.6)]} pos={mix(0.48, 0.7, seg(t, 0, dur))} hari={h} sorotHari={0.6} malam={0.45} /></Lapis>
+        <Lapis cam={cam} d={1}><Peta t={t * 0.6} nyala={[0.2, 0.2, 0.2, seg(t, tw - 0.4, tw + 0.6)]} pos={mix(0.48, 0.7, seg(t, 0, dur))} hari={h} sorotHari={0.6} malam={0.45} />
+          {/* bayang senja menutup sisi kanan peta (otot) agar fokus ke cincin hari */}
+          <defs><radialGradient id="bayangSenja36"><stop offset="0" stopColor="#0e0a1a" stopOpacity={0.94} /><stop offset="0.6" stopColor="#120e20" stopOpacity={0.8} /><stop offset="1" stopColor="#120e20" stopOpacity={0} /></radialGradient></defs>
+          <ellipse cx={1720} cy={540} rx={470} ry={430} fill="url(#bayangSenja36)" /></Lapis>
         <Lapis cam={cam} d={0.5}><SinarBesar x={2000} y={-60} rx={260} ry={200} t={t} rot={0} o={0.75} warna={["#fff0d8", "#f8b888", "#c86a7a"]} /></Lapis>
         <Lapis cam={cam} d={1.25}><Bingkai t={t} sisi={["kiri"]} jenis="daun" warna={["#0e0a1a", "#1e1630", "#3a2a4a"]} tebal={120} blur={7} seed={155} /></Lapis>
       </Frame>

@@ -38,3 +38,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Kreator menyetujui still bab B (s09-s16, putaran 11): "Setuju, lanjut bab C+D".
 - 2026-12-03: Bab C dan D gaya sinema (s17-s27): palet fajar, paru dingin, jantung merah tua, otot tembaga, peta siang; teks huruf kecil s20 dan s21 dihapus (R8). Still putaran 12 sampai 13 (label s17, kedalaman barisan s21, cahaya paru s22). Menunggu persetujuan still kreator.
 - 2026-12-03: Kreator menyetujui still bab C dan D (s17-s27, putaran 13): "Setuju, lanjut bab E+F".
+- 2026-12-03: Bab E dan F gaya sinema (s28-s36): museum malam nila dengan sorot per alas dan maskot berakting, senja mauve kelabu yang makin pudar di bab F; label young/old jadi YOUNG/OLD (R8). Still putaran 14 sampai 17 (bingkai menutup subjek s28 dan s34, senja tidak terbaca s33 dan s35, silau matahari dan bayangan otot di peta s36). Menunggu persetujuan still kreator.
