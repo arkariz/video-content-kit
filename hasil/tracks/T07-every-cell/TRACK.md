@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
-langkah_berikutnya: "siklus 001 produksi ulang gaya sinema: bab A s01-s08 selesai (still putaran 9, semua lulus agent), menunggu persetujuan still kreator; lalu bab B s09-s16 di sesi baru (ganti juga bab1.s09); belum publish"
-menunggu_keputusan: "Setujui still bab A (s01-s08, putaran 9, 04-still.json)? Opsi: setuju lanjut bab B / revisi scene tertentu"
+langkah_berikutnya: "siklus 001 produksi ulang gaya sinema: bab A s01-s08 disetujui kreator (putaran 9, 2026-12-03); berikutnya bab B s09-s16 (03-visual.json, parts/babB.tsx, ganti juga bab1.s09; still putaran, lembar gerak), satu bab per sesi; kreator.disetujui di 04-still.json diisi setelah semua bab disetujui; belum publish"
+menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
