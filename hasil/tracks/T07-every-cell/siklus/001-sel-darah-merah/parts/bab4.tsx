@@ -120,7 +120,7 @@ const S35b: React.FC = () => {
       <Panggung S={S} t={t} lantai={820}>
         <ellipse cx={590} cy={830} rx={260} ry={38} fill="#08021e" opacity={0.5} /><ellipse cx={1350} cy={830} rx={220} ry={32} fill="#08021e" opacity={0.5} />
         <Banding x={590} y={540} r={260} tekuk={k * 0.9} S={S} /><Banding x={1350} y={560} r={215} tekuk={k * 0.2} S={S} tua />
-        <Angka x={590} y={920} teks="young" s={54} /><Angka x={1350} y={920} teks="old" s={54} />
+        <Angka x={590} y={275} teks="young" s={60} /><Angka x={1350} y={305} teks="old" s={60} />
       </Panggung>
     </Layar>
   );
@@ -365,7 +365,7 @@ const S43b: React.FC = () => {
       <Kulit S={S} t={t}>
         <Serpih y={90} S={S} />
         {Array.from({ length: 9 }, (_, i) => <Bakteri key={i} x={975 + Math.cos(i * 2.4) * (90 + (i % 3) * 70)} y={700 + Math.abs(Math.sin(i * 2.4)) * 120} r={26} t={t} i={i} />)}
-        <g opacity={0.92}><Cahaya x={mix(1640, 1360, keluar)} y={mix(920, 770, keluar)} r={200} c="#c8d8ff" o={0.35} /><Organ d={gumpal(mix(1640, 1360, keluar), mix(920, 770, keluar), 118, 108, 88, 0.12, 11, t)} x={1500} y={850} r={110} w={["#1c1440", "#34285c", "#5c4c88", "#a898d0"]} S={[600, 200]} /></g>
+        {(() => { const x = mix(1690, 1330, keluar), y = mix(850, 680, keluar); return <g><Cahaya x={x} y={y} r={300} c="#dfe8ff" o={0.55} /><Organ d={gumpal(x, y, 138, 128, 88, 0.1, 11, t)} x={x} y={y} r={130} w={["#6a5a9c", "#a99cd2", "#e6defa", "#ffffff"]} S={[600, 200]} terang>{Array.from({ length: 22 }, (_, i) => <path key={i} d={gumpal(x + Math.cos(i * 2.4) * Math.sqrt((i + 1) / 24) * 104, y + Math.sin(i * 2.4) * Math.sqrt((i + 1) / 24) * 96, 9 + (i % 3) * 3, 8 + (i % 3) * 2, i + 5, 0.2, 6, t)} fill="#8d7cc0" opacity={0.5} />)}</Organ><path d={sabit(x, y, 118, 110, -140, -70, 0.07)} fill="#ffffff" opacity={0.9} /></g>; })()}
         <Aksolotl x={430} y={900} s={1.1} t={t} expr="happy" />
       </Kulit>
     </Layar>
@@ -377,7 +377,7 @@ const tegak = { focus: 1010 };
 export const bab4 = {
   s33: [o(S33a), o(S33b, { "CAN'T DIVIDE": [960, 150, "none"] }), o(S33c, { "MARROW ONLY": [700, 380] })],
   s34: [o(S34a, { "NO BUILDERS": [1500, 480], "NO NEW PROTEINS": [920, 270] }), null, o(S34b)],
-  s35: [o(S35a, { "UP TO 20%": [1550, 220, "none"] }), null, o(S35b, { "LESS BENDY": [1350, 250] })],
+  s35: [o(S35a, { "UP TO 20%": [1550, 220, "none"] }), null, o(S35b, { "LESS BENDY": [1350, 200] })],
   s36: [o(S36a, { "NEAR DAY 120": [960, 600, "none"] }), o(S36b, { "LESS SPARE": [960, 160, "none"] })],
   s37: [o(S37a, { "YOUR SPLEEN": [960, 160, "none"] }, tegak), o(S37b, { "UNDER 1 MICRON": [960, 170, "none"], SLIT: [1260, 380, "none"], "7-8 MICRONS": [620, 250, "none"] }, tegak), null],
   s38: [o(S38a, { PASSES: [960, 180, "none"] }, { focus: 1070 }), o(S38b, { STUCK: [960, 180, "none"] }, { focus: 1070 })],
