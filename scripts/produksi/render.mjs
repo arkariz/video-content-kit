@@ -6,8 +6,6 @@ import { ROOT, args, resolveCycle, readJson, writeJson, pauseSec } from "./lib.m
 const o = args(); const lang = o.lang || "en"; const comp = o.comp || "Master16x9"; const cut = o.cut; // --cut A1-zero-dollars-moved
 const cyc = resolveCycle(o.track, o.siklus); const scriptPath = o.script ? path.resolve(ROOT, o.script) : cyc.scriptPath; const { assetsPath } = cyc; const script = readJson(scriptPath);
 const contoh = !!o.script; const outBase = contoh ? `render/_contoh/${path.basename(path.dirname(scriptPath))}` : `render/${o.track}/${o.siklus}`;
-const specs = readJson(path.join(path.dirname(scriptPath), "04-visual-spec.json"), {});
-const stages = readJson(path.join(path.dirname(scriptPath), "04-stage.json"), {});
 const caps = readJson(path.join(ROOT, "produksi/captions", o.track, o.siklus, `${lang}.json`), {}); const assets = readJson(assetsPath, { renders: [] });
 if (o.thumb) { // thumbnail dari script.thumbnails -> Thumbnail-A.png, Thumbnail-B.png, ...
   const list = script.thumbnails || []; if (!list.length) throw new Error("script.thumbnails kosong");
@@ -17,6 +15,7 @@ if (o.thumb) { // thumbnail dari script.thumbnails -> Thumbnail-A.png, Thumbnail
     if (c.thumbnail) jobs.push({ th: c.thumbnail, comp: "ThumbnailShort", name: `Thumbnail-Short-${c.name}.png` });
     else console.log(`  peringatan: Short ${c.name} belum punya "thumbnail" di shorts_cuts`);
   }
+  if (jobs.some((j) => j.th.stage?.engine !== "r3")) throw new Error("thumbnail tanpa stage r3; mesin lama sudah dihapus (pulihkan dari git, commit 410b8ab)");
   for (const { th, comp: tc, name } of jobs) { writeJson(tp, { trackId: o.track, vertical: tc === "ThumbnailShort", ...th });
     execFileSync("npx", ["remotion", "still", "src/index.ts", tc, path.join(outDir, name), `--props=${tp}`, `--public-dir=${path.join(ROOT, "produksi")}`, "--frame=89", ...(th.stage?.engine === "r3" ? ["--gl=angle"] : [])], { cwd: path.join(ROOT, "produksi/remotion"), stdio: "ignore" });
     const rel = `render/${o.track}/${o.siklus}/${name}`; a.renders = [...a.renders.filter((r) => r.file !== rel), { file: rel, comp: tc }]; console.log("thumbnail", rel); }
@@ -33,10 +32,11 @@ const ids = o.still ? o.still.split(",") : o.scenes ? o.scenes.split(",") : cutD
 const shotsModule = path.relative(ROOT, path.join(path.dirname(scriptPath), "04-shots.tsx")).split(path.sep).join("/");
 const scenes = ids.map((id, idx) => { const s = script.scenes.find((x) => x.id === id); if (!s) throw new Error(`${id}: scene tidak ada di ${path.relative(ROOT, scriptPath)}`); const ms = s.duration_ms?.[lang]; if (!ms) throw new Error(`${id}: belum ada duration_ms (${lang}); jalankan tts.mjs`);
   const audioFrames = Math.ceil((ms / 1000) * FPS), durationFrames = audioFrames + Math.round((o.pause !== undefined ? parseFloat(o.pause) : pauseSec(script.scenes.find((x) => x.id === ids[idx + 1]))) * FPS);
-  let r3; if (s.shots?.length) { // mesin R3: waktu shot dan label dari caption per kata (scripts/produksi/r3.mjs)
+  if (!s.shots?.length) throw new Error(`${id}: scene tanpa shots; mesin lama sudah dihapus (pulihkan dari git, commit 410b8ab)`);
+  let r3; { // mesin R3: waktu shot dan label dari caption per kata (scripts/produksi/r3.mjs)
     const tm = timeShots(s, caps[id] || [], (durationFrames / FPS) * 1000); for (const w of tm.warn) console.log("  peringatan R3:", w);
     r3 = { module: shotsModule, track: o.track, shots: tm.shots }; }
-  return { id, type: s.visual?.type ?? (r3 ? "r3" : ""), text: s.visual?.on_screen_text || "", description: s.visual?.description ?? "", audio: `audio/${o.track}/${o.siklus}/${lang}/${id}.mp3`, spec: specs[id], stage: r3 ? undefined : stages[id]?.engine === "diorama" ? { ...stages[id], world: script.world } : stages[id], r3, audioFrames, durationFrames, captions: caps[id] || [] }; });
+  return { id, type: s.visual?.type ?? (r3 ? "r3" : ""), text: s.visual?.on_screen_text || "", description: s.visual?.description ?? "", audio: `audio/${o.track}/${o.siklus}/${lang}/${id}.mp3`, r3, audioFrames, durationFrames, captions: caps[id] || [] }; });
 // --dub id : track audio bahasa lain dengan timing persis video `lang` (efek suara ikut). Hanya audio yang dirender.
 const dubbed = [];
 if (o.dub) for (const s of scenes) { const ms = script.scenes.find((x) => x.id === s.id).duration_ms?.[o.dub]; if (!ms) throw new Error(`${s.id}: belum ada audio ${o.dub}`);

@@ -6,11 +6,10 @@ Satu perintah menjalankan satu siklus dari riset sampai paket review. Pipeline b
 node --env-file=.env scripts/pipeline/run.mjs --track T01 --siklus 001        # jalankan / lanjutkan
 node --env-file=.env scripts/pipeline/run.mjs --track T01 --siklus 001 --dry  # lihat status tahap
 node scripts/pipeline/autofix.mjs --track T01 --siklus 001                    # perbaikan mekanis (salah ucap)
-node scripts/pipeline/approve.mjs --track T01 --siklus 001 --revisi "catatan" # catat permintaan revisi
 node --env-file-if-exists=.env scripts/rilis/dashboard.mjs                    # periksa, setujui, kirim (atau Rilis.command)
 ```
 
-Gaya wajib: ilustrasi gerak penjelas R3 (`instruksi/referensi/gaya-visual.md`); QA menandai kritis bila scene siklus baru tidak punya `shots`. Scene dengan `shots` dirender mesin R3 (bagian "Mesin R3" di bawah). T01-001 tetap dirender dengan mesin lama; T02-001 diproduksi ulang dengan R3 3D tetapi bukan acuan gaya.
+Gaya wajib: ilustrasi gerak penjelas R3 (`instruksi/referensi/gaya-visual.md`); QA menandai kritis bila scene siklus baru tidak punya `shots`. Scene dengan `shots` dirender mesin R3 (bagian "Mesin R3" di bawah). Mesin lama (kartun datar dan diorama) dihapus 2026-12-03, sehingga T01-001 dan 5 scene tanpa `shots` di T02-001 tidak bisa dirender ulang tanpa memulihkan kode dari git (commit `410b8ab`).
 
 ## Tahap
 
@@ -408,7 +407,7 @@ node scripts/pipeline/still.mjs --track T02 --siklus 005 [--cek]                
   - Caption siklus baru tampil per kalimat (`src/lib/SentenceCaptions.tsx`).
 
 ### Suara: efek ElevenLabs (wajib untuk semua konten, keputusan kreator 2026-11-27)
-- **Pustaka bersama** `produksi/sfx/el/<nama>.mp3`, daftar dan prompt di `produksi/sfx/el.json`. Pakai ulang dulu; efek sintesis `produksi/sfx/*.wav` hanya untuk mesin lama.
+- **Pustaka bersama** `produksi/sfx/el/<nama>.mp3`, daftar dan prompt di `produksi/sfx/el.json`. Pakai ulang dulu; efek sintesis `produksi/sfx/*.wav` tidak dipakai untuk siklus baru.
 - **Menambah efek:** tulis entri di `el.json` (urutan = prioritas, 40 kredit per detik, minimal 0,5 dtk), lalu `node --env-file=.env scripts/produksi/audio-extra.mjs --library`. Hening awal dibuang dan puncak disamakan ke -3 dBFS.
 - **Per siklus** (`04-audio.json`, wajib): `music`, `mood_music`, dan `cues` = `{ "scene", "word"?, "offset"?, "sfx", "vol" }`. Efek dipasang di kejadian yang terlihat (pindai, berhasil, ditolak, kirim, buka/tutup) dan ambience di adegan tempat. `pop` dan `whoosh` sudah otomatis, jangan diulang di cues.
 - **Musik utama berbeda tiap konten** (keputusan kreator 2026-11-27): `music` = `{ "prompt", "length_ms", "volume" }`. Tulis prompt baru yang mengikuti topik dan tempat video (alat musik, tempo, suasana), jangan menyalin `music.mp3` atau prompt siklus lain.
@@ -419,22 +418,6 @@ node scripts/pipeline/still.mjs --track T02 --siklus 005 [--cek]                
 ### Belum ada
 - Shorts versi 2D masih memotong bagian tengah 16:9 di titik `focus`.
 - `dissolve` belum menjadi jenis transisi kontrak.
-
-## Publish (Upload-Post)
-
-Jalur lama, dipertahankan sebagai cadangan; jalur utama adalah bagian "Alat rilis" di bawah. Satu siklus hanya memakai satu jalur.
-
-Adaptor: `scripts/pipeline/publish.mjs`. Alur: `plan` menulis `06-publish.json` dan `06-publish.md` (judul, deskripsi dengan chapter dari `script.chapters`, tag, jadwal, label AI per platform; edit sebelum approve) → kreator menonton dan mengetik SETUJU di `approve.mjs` → `send` mengunggah terjadwal lewat `POST /api/upload` dengan `Idempotency-Key` sehingga tidak ganda. `status` mengambil status dan URL tayang.
-
-```
-node scripts/pipeline/publish.mjs plan   --track T01 --siklus 001
-node --env-file=.env scripts/pipeline/publish.mjs send --track T01 --siklus 001 --dry   # tampilkan payload, tidak mengirim
-node --env-file=.env scripts/pipeline/publish.mjs status --track T01 --siklus 001
-```
-
-**Profil per track.** Satu akun Upload-Post bisa berisi beberapa profil (satu profil = satu set channel). Tiap track menunjuk profilnya di frontmatter TRACK.md: `profil_publish: "nama-profil"`. Tidak ada profil default: track tanpa profil ditolak, dan profil yang dipakai dua track berbeda niche juga ditolak (track seniche boleh berbagi). Siklus yang sudah terkirim ke satu profil tidak bisa dikirim ulang ke profil lain tanpa diperiksa. Cek dengan `node --env-file=.env scripts/pipeline/publish.mjs akun`.
-
-Isi `.env` (nama variabel saja): `UPLOADPOST_API_KEY` (`UPLOADPOST_PROFILE` tidak dipakai lagi). Akun, profil, dan koneksi channel dibuat kreator sendiri di Upload-Post. Aktif: YouTube, Instagram, Facebook (`platformAktif`); TikTok mati karena butuh paket berbayar. Master dikirim ke YouTube dan Facebook (video Page, `facebook_media_type: VIDEO`); Shorts ke YouTube, Instagram, dan Facebook (Reels). Master tidak dikirim ke Instagram (16:9, dan file bisa melewati 300 MB). `send` menolak jalan bila siklus belum disetujui. **Mode uji** (`send --test`, lalu `status --uji`) mengirim hanya Short pertama ke YouTube sebagai privat dan ke Facebook sebagai draf, tanpa jadwal dan tanpa Instagram/TikTok, sehingga tidak ada yang tampil publik (Instagram tidak punya mode privat atau draf lewat API ini). Facebook mengembalikan URL Reel walaupun berstatus draf (dikonfirmasi 2026-11-25). Hapus video uji di YouTube Studio dan draf Facebook setelah dicek. Label AI default konservatif (suara sintetis): `containsSyntheticMedia`, `is_aigc`, `is_ai_generated`. Teruji ke API sungguhan hanya lewat mode uji (YouTube privat dan Facebook draf, 2026-11-25); kirim terjadwal dan Instagram belum diuji. Yang tidak terdokumentasi di Upload-Post dan perlu dicek saat uji pertama: penanda Shorts di YouTube (setahu dokumennya tidak ada; Shorts dikenali dari rasio dan durasi), apakah `tags[]` atau `tags` yang diterima, dan nama bidang respons sukses. Track audio Indonesia tetap manual di YouTube Studio.
 
 ## Alat rilis (dashboard, YouTube dan Facebook)
 
@@ -537,7 +520,7 @@ Status uji (2026-11-27): riset, login T02, dan `analitik.mjs` jalan dengan akun 
 - Rencana validasi terkunci, jadwal tayang, dan batas kapasitas dibaca dari file, tidak diubah.
 - Salah ucap (A2) yang sudah didengar dan diterima kreator dicatat per siklus di `04-assets.json` `ucapan_diterima` (`tanggal`, `scenes`); QA menurunkannya ke sedang dan tetap menampilkannya. Hanya diisi atas jawaban kreator.
 - QA kritis menghentikan pipeline (kode 2). QA otomatis tidak pernah menyatakan LULUS final; ada pemeriksaan manual (dengar audio, tonton, cek fakta, thumbnail).
-- Publish hanya setelah kreator mengetik `SETUJU` untuk siklus itu. Alat publish: alat rilis (YouTube dan Facebook, lihat bagian Alat rilis) atau Upload-Post (lihat bagian Publish).
+- Publish hanya setelah kreator mengetik `SETUJU` untuk siklus itu. Alat publish: alat rilis (YouTube dan Facebook, lihat bagian Alat rilis).
 - Pengecualian QA dari kreator dicatat di TRACK.md (`pengecualian_qa`) dan tetap tampil sebagai temuan.
 
 ## Gate QA sebelum render

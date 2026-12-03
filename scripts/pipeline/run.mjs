@@ -11,7 +11,7 @@ const allDur = () => script().scenes.length > 0 && script().scenes.every((s) => 
 const stages = [
   { id: "riset-brief", llm: "riset-brief", done: () => E("01-riset-viral.md") && E("02-brief.md") },
   { id: "naskah", llm: "naskah", done: () => E("03-script.json") && E("03-naskah.md") },
-  { id: "visual", llm: "visual", build: () => script().scenes.length > 0 && script().scenes.every((s) => s.stage || s.shots?.length), done: () => E("04-visual-spec.json") && E("04-stage.json") && fs.statSync(path.join(dir, "04-visual-spec.json")).mtimeMs >= fs.statSync(path.join(dir, "03-script.json")).mtimeMs },
+  { id: "visual", llm: "visual", build: () => script().scenes.length > 0 && script().scenes.every((s) => s.shots?.length), done: () => E("04-visual-spec.json") && E("04-stage.json") && fs.statSync(path.join(dir, "04-visual-spec.json")).mtimeMs >= fs.statSync(path.join(dir, "03-script.json")).mtimeMs },
   { id: "kontrak", done: () => false, run: () => node("produksi/build-visual.mjs", ["--check"]) },
   { id: "tts-en", done: allDur, run: () => node("produksi/tts.mjs", ["--lang", "en"]) },
   { id: "caption-en", done: () => { const c = readJson(path.join(ROOT, "produksi/captions", o.track, o.siklus, "en.json"), {}); return script().scenes.length > 0 && script().scenes.every((s) => c[s.id]); }, run: () => node("produksi/captions.mjs", ["--lang", "en"]) },
@@ -25,7 +25,6 @@ const stages = [
   { id: "campur-audio", done: () => !E("04-audio.json"), run: () => node("produksi/mix.mjs") },
   { id: "thumbnail", done: () => ["Thumbnail-A.png", ...(script().shorts_cuts || []).map((c) => `Thumbnail-Short-${c.name}.png`)].every((f) => fs.existsSync(path.join(ROOT, "produksi/render", o.track, o.siklus, f))), run: () => node("produksi/render.mjs", ["--thumb"]) },
   { id: "qa", done: () => false, run: () => spawnSync("node", ["scripts/pipeline/qa.mjs", "--track", o.track, "--siklus", o.siklus], { cwd: ROOT, stdio: "inherit" }).status },
-  { id: "publish-plan", done: () => E("06-publish.json"), run: () => spawnSync("node", ["scripts/pipeline/publish.mjs", "plan", "--track", o.track, "--siklus", o.siklus], { cwd: ROOT, stdio: "inherit" }).status },
   { id: "paket-review", done: () => false, run: () => spawnSync("node", ["scripts/pipeline/review.mjs", "--track", o.track, "--siklus", o.siklus], { cwd: ROOT, stdio: "inherit" }).status },
   // persiapan alat rilis: subtitle dan rencana, lalu teks (komentar, terjemahan) dari agen, lalu diterapkan
   { id: "rilis", done: () => E("06-rilis.json"), run: () => node("rilis/siapkan.mjs") },

@@ -1,4 +1,4 @@
-// Paket review: satu halaman HTML berisi video, hasil QA otomatis, daftar manual, dan sumber. Persetujuan lewat approve.mjs.
+// Paket review: satu halaman HTML berisi video, hasil QA otomatis, daftar manual, dan sumber. Persetujuan lewat alat rilis.
 import fs from "node:fs"; import path from "node:path";
 import { ROOT, args, resolveCycle, readJson } from "../produksi/lib.mjs";
 const o = args(); const { dir, cycleId, scriptPath } = resolveCycle(o.track, o.siklus); const qa = readJson(path.join(dir, "05-qa.auto.json"), null); const script = readJson(scriptPath);
@@ -12,5 +12,5 @@ ${vids.map((f) => `<h3>${f}</h3><video src="${rel(f)}" controls style="max-width
 <h2>Pemeriksaan manual (wajib)</h2><ul>${(qa?.manual ?? []).map((m) => `<li>${m}`).join("")}</ul>
 <h2>Judul dan thumbnail</h2><ol>${script.title_options.map((t) => `<li>${t}`).join("")}</ol><p>Teks thumbnail: ${script.thumbnail_text.join(" / ")}</p>
 <p>${(fs.existsSync(rd) ? fs.readdirSync(rd) : []).filter((f) => /^Thumbnail-.*\.png$/.test(f)).map((f) => `<figure style="display:inline-block;margin:4px"><img src="${rel(f)}" width=420><figcaption>${f}</figcaption></figure>`).join("")}</p>
-<h2>Setujui atau revisi</h2><p>Setujui dan kirim lewat dashboard rilis (Rilis.command). Revisi:</p><pre>node scripts/pipeline/approve.mjs --track ${o.track} --siklus ${o.siklus} --revisi "catatan"</pre></body>`;
+<h2>Setujui atau revisi</h2><p>Setujui dan kirim lewat dashboard rilis (Rilis.command). Revisi: sampaikan catatannya di sesi agent.</p></body>`;
 fs.writeFileSync(path.join(outDir, "index.html"), html); console.log("Paket review:", path.relative(ROOT, path.join(outDir, "index.html")));

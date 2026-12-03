@@ -57,7 +57,7 @@ Tidak semua file ada di setiap siklus; siklus lama memakai sebagian saja.
 | `04-still.json`, `04-still/` | skor, kritik, persetujuan, dan riwayat putaran still |
 | `04-proses.jsonl` | jejak setiap render still dan video |
 | `04-assets.json` | hasil render dan catatan suara |
-| `06-rilis.json` (alat rilis), `06-publish.json` + `06-publish.md` (Upload-Post) | rencana, persetujuan, dan status publish. Satu siklus memakai satu jalur |
+| `06-rilis.json` | rencana, persetujuan, dan status publish (alat rilis). `06-publish.*` di siklus lama adalah arsip Upload-Post |
 | `publish/` | bahan rilis, misalnya subtitle `.srt` (file yang sudah ada tidak ditimpa) |
 
 **Keluaran turunan pipeline** (dibuat ulang oleh skrip, jangan diedit tangan; tetap di-commit karena `render.mjs` dan QA membacanya):

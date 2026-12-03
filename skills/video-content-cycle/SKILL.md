@@ -24,7 +24,7 @@ Orkestrator untuk satu siklus konten di **satu track**: satu video master, poton
 | 3 | Produksi (sebelum render) | `instruksi/05-produksi.md` | audio, caption, `04-still.json`, `04-assets.json` | Setujui still |
 | 4 | QA | `instruksi/06-qa-anti-slop.md` + skill `video-anti-slop` | `05-qa.md` | Harus LULUS |
 | 5 | Render | `instruksi/05-produksi.md` bagian 3d, lewat `scripts/pipeline/run.mjs` | render, paket review | Hanya setelah QA LULUS |
-| 6 | Publish | `instruksi/07-publish.md` | `06-rilis.json` (alat rilis) atau `06-publish.json` (Upload-Post) | Selalu minta persetujuan |
+| 6 | Publish | `instruksi/07-publish.md` | `06-rilis.json` (alat rilis) | Selalu minta persetujuan |
 | 7 | Analitik | `instruksi/08-analitik-dan-loop.md` | `hasil/tracks/<ID>/analitik/*.md`, `learnings.md`, `backlog.md` | Keputusan besar lewat review portfolio |
 
 Sebelum naskah, arah visual, kode adegan, still, dan video, ikuti `AGENTS.md` bagian "Aturan baku sebelum still dan video".

@@ -62,7 +62,7 @@ Berlaku untuk **semua track dan semua siklus**, untuk agent chat maupun agent di
 4. `hasil/learnings-global.md`: aturan agar isi tidak padat dan prosesnya terlihat.
 5. **`produksi/contoh-r3/P01b-s01-benchmark/EVALUASI.md`**: cara membuat naskah dan gambar seperti contoh P01b, dari klaim fakta sampai putaran still, dengan gambar target dan kerangka kode. Baca **sebelum** mulai, setiap sesi. Tiru prosesnya, jangan isinya.
 
-Naskah siklus baru tanpa `shots` per kalimat tidak boleh lanjut ke produksi; QA otomatis menandainya kritis. T01 siklus 001 (mesin lama) dan T02 siklus 001 (R3 3D, masih terlihat kaku) tidak dijadikan acuan. Lapisan 3D (`@remotion/three`) disetujui kreator dan sudah dibangun di `produksi/remotion/src/r3/three` (opsional per siklus). Scene dengan `shots` dirender mesin R3 (`produksi/remotion/src/r3`); gambar tiap shot ditulis agent repo sebagai komponen di `04-shots.tsx` folder siklus (cara di `produksi/PIPELINE.md`, bagian "Mesin R3").
+Naskah siklus baru tanpa `shots` per kalimat tidak boleh lanjut ke produksi; QA otomatis menandainya kritis. T01 siklus 001 (mesin lama, sudah dihapus) dan T02 siklus 001 (R3 3D, masih terlihat kaku) tidak dijadikan acuan. Lapisan 3D (`@remotion/three`) disetujui kreator dan sudah dibangun di `produksi/remotion/src/r3/three` (opsional per siklus). Scene dengan `shots` dirender mesin R3 (`produksi/remotion/src/r3`); gambar tiap shot ditulis agent repo sebagai komponen di `04-shots.tsx` folder siklus (cara di `produksi/PIPELINE.md`, bagian "Mesin R3").
 
 ### Aturan baku sebelum still dan video (keputusan kreator 2026-11-28)
 
@@ -97,7 +97,7 @@ node --env-file=.env scripts/pipeline/run.mjs --track <ID> --siklus <NNN> [--dry
 - Dokumentasi: `produksi/PIPELINE.md` (tahap, gate, kebutuhan), `produksi/CONTRACT.md` (kontrak visual), `produksi/STYLE.md` (bahasa bentuk, palet, pemeran).
 - **QA anti-slop dijalankan sebelum render penuh** (keputusan kreator 2026-11-27, mengganti urutan di `instruksi/05` dan `06`): setelah audio, caption, dan still; `run.mjs` tidak merender sebelum `05-qa.md` `LULUS` untuk isi yang sekarang. Gerak, irama, dan campuran musik tidak diperiksa gate ini; kreator mengeceknya manual setelah render.
 - Pipeline berhenti pada QA kritis (kode 2), pada tahap LLM yang file-nya belum ada (kode 3), dan menunggu kreator. **QA otomatis tidak pernah menyatakan LULUS final**; pemeriksaan manual tetap wajib. Perbaikan mekanis: `scripts/pipeline/autofix.mjs`.
-- Publish hanya lewat dua jalur, masing-masing setelah kreator mengetik SETUJU untuk siklus itu: `scripts/pipeline/approve.mjs` (Upload-Post) atau alat rilis `scripts/rilis/` (dashboard atau `rilis.mjs setuju`, YouTube dan Facebook; lihat `produksi/PIPELINE.md` bagian "Alat rilis"). Agent tidak boleh mengetik atau mengisi SETUJU maupun BUKA. Satu siklus hanya memakai satu jalur. Jangan memanggil API platform dengan jalur lain.
+- Publish hanya lewat alat rilis `scripts/rilis/` (dashboard atau `rilis.mjs setuju`, YouTube dan Facebook; lihat `produksi/PIPELINE.md` bagian "Alat rilis"), setelah kreator mengetik SETUJU untuk siklus itu. Agent tidak boleh mengetik atau mengisi SETUJU maupun BUKA. Jangan memanggil API platform dengan jalur lain; unggahan manual dilakukan kreator.
 - Mesin visual dipakai bersama semua track: ubah komponen bersama (`produksi/remotion/src`) hanya di sesi terpisah dan jangan merusak track lain.
 - Pengecualian QA dari kreator ditulis di TRACK.md (`pengecualian_qa`) dan tetap muncul sebagai temuan.
 

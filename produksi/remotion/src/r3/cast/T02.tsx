@@ -1,5 +1,5 @@
 // Pemeran T02 "Why Southeast Asia" (produksi/STYLE.md). Bahasa bentuk: badan = satu bentuk dasar, tangan/kaki selang karet, mata titik, satu aksesori.
-// Rendering R3: tanpa garis tinta, isian datar + satu bayangan + satu kilap. Dipindahkan dari experiment/cast.tsx (2026-11-26).
+// Rendering R3: tanpa garis tinta, isian datar + satu bayangan + satu kilap.
 import React from "react";
 import { R, SANS, fade, mix, pick, shade } from "../kit";
 export type Expr = "neutral" | "happy" | "sad" | "shock" | "tired" | "angry" | "smug";

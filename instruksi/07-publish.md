@@ -2,7 +2,7 @@
 
 Tujuan: satu video master dan potongannya tayang dengan metadata yang sesuai tiap platform. **Selalu minta persetujuan eksplisit kreator sebelum mengirim apa pun ke platform**, di mode gate apa pun. Agent tidak pernah mengetik `SETUJU` atau `BUKA`.
 
-Alat utama: **alat rilis** (`scripts/rilis/`, dashboard). Cara pakai dan batasannya ada di `produksi/PIPELINE.md` bagian "Alat rilis". Upload-Post (`scripts/pipeline/publish.mjs`) adalah jalur lama; satu siklus hanya memakai satu jalur.
+Alat utama: **alat rilis** (`scripts/rilis/`, dashboard). Cara pakai dan batasannya ada di `produksi/PIPELINE.md` bagian "Alat rilis".
 
 ## Pembagian per platform
 

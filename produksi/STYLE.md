@@ -253,7 +253,7 @@ Digambar dengan `produksi/remotion/src/r3/soft/kit.tsx` di `04-shots.tsx` siklus
 | Cicak | pengamat kecil yang menempel di mana saja | usulan |
 | Enggang | **maskot channel** (disetujui 2026-11-28; nama belum ditentukan) | balung merah di atas paruh kuning, badan indigo, dada krem, ekor putih berpita gelap, lingkar mata koral; berkostum sesuai topik. Makna budaya enggang belum diriset: cek sebelum dipakai publik |
 
-Kode: 2D di `produksi/remotion/src/r3/cast/T02.tsx` (Komo, Sepuh, Pak Aturan, Cicak, figuran `Warga`, benda T02 seperti `Gerbong`); 3D di `r3/three/cast/T02.tsx`. Lembar karakter: `produksi/remotion/src/experiment/castIndex.tsx`, hasil di `produksi/render/_eksperimen/T02-pemeran-lembar.png`.
+Kode: 2D di `produksi/remotion/src/r3/cast/T02.tsx` (Komo, Sepuh, Pak Aturan, Cicak, figuran `Warga`, benda T02 seperti `Gerbong`); 3D di `r3/three/cast/T02.tsx`.
 
 ## 10. Galeri acuan dan contoh visual
 
@@ -298,8 +298,6 @@ Ada 11 still pihak ketiga yang dikirim kreator pada 2026-11-26 sebagai acuan tin
 
 | Yang diperlihatkan | File |
 | --- | --- |
-| Reproduksi teknik referensi (label di kata, iris, wipe, blur kedalaman) | `produksi/render/_eksperimen/banding-asd.mp4`, `banding-asddd.mp4` |
-| Lembar pemeran T02 | `produksi/render/_eksperimen/T02-pemeran-lembar.png` |
 | Scene R3 lengkap per kalimat | `produksi/contoh-r3/T02-001-s06/` (render ke `produksi/render/_contoh/`) |
 | Prototipe pertama (sebelum standar ini; contoh jebakan primitif) | `produksi/contoh-r3/P01-tetes-air/` |
 | Benchmark standar ini (s01 tetes di atas kota) | `produksi/contoh-r3/P01b-s01-benchmark/` (Fase 3.5) |

@@ -72,12 +72,12 @@ Bahan: rekaman layar dari kreator, `asddd.mov` (20 detik, R3 3:45–4:05) dan `a
 
 ### Reproduksi uji
 
-`produksi/remotion/src/experiment/repAsd.tsx` membangun ulang seluruh klip asd (13,6 detik) dengan waktu dikunci ke kata narasi. Perbandingan atas-bawah dengan suara asli ada di `produksi/render/_eksperimen/banding-asd.mp4`.
+Kode reproduksi dua klip (`repAsd.tsx`, `repAsddd.tsx`) dihapus 2026-12-03; ada di riwayat git (commit `410b8ab`). Hasil pembandingan klip asd (13,6 detik, waktu dikunci ke kata narasi):
 
 - Yang sudah cocok: urutan adegan, waktu label, bubble, wipe, aktivasi enzim, gergaji, jalur terbang, aliran kalsium, kedalaman blur, dan warna latar (selisih kurang dari ±15 per kanal di titik ukur).
 - Yang belum sama: bentuk rantai struktur ungu (masih tampak berulang), detail ion (perspektif 3D hanya ditiru lewat warna lengan), huruf label (aslinya huruf khusus; kita memakai Avenir Next), dan gerak kamera (aslinya melayang dan berputar halus, kita linier).
 
-`produksi/remotion/src/experiment/repAsddd.tsx` membangun ulang klip asddd (20 detik). Perbandingan ada di `produksi/render/_eksperimen/banding-asddd.mp4`.
+Hasil pembandingan klip asddd (20 detik):
 
 - Yang sudah cocok:
   - empat adegan dan urutannya: neuron, potongan sel, permukaan membran, potongan membran;

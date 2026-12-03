@@ -4,11 +4,11 @@
 import fs from "node:fs"; import path from "node:path";
 import { ROOT, args, resolveCycle, readJson, pauseSec } from "../produksi/lib.mjs"; import { cekR3 } from "./qa-r3.mjs"; import { cekKemasan } from "./kemasan.mjs"; import { hashFile, bacaSidecar } from "../produksi/alignment.mjs";
 const o = args(); const pra = !!o.pra; const akhiran = pra ? "pra" : "auto"; const { dir, scriptPath, assetsPath } = resolveCycle(o.track, o.siklus);
-const script = readJson(scriptPath), stage = readJson(path.join(dir, "04-stage.json"), {}), vspec = readJson(path.join(dir, "04-visual-spec.json"), {}), assets = readJson(assetsPath, { renders: [] });
+const script = readJson(scriptPath), assets = readJson(assetsPath, { renders: [] });
 const trackDir = path.dirname(path.dirname(dir)); const trackMd = fs.readFileSync(path.join(trackDir, "TRACK.md"), "utf8");
 const exceptions = (trackMd.match(/^pengecualian_qa:\s*\[(.*)\]/m)?.[1] || "").split(",").map((s) => s.replace(/["'\s]/g, "")).filter(Boolean);
 const F = []; const add = (layer, level, id, msg, fix) => F.push({ layer, level, id, msg, fix });
-const sc = script.scenes; const norm = (s) => s.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
+const sc = script.scenes;
 
 // timeline
 let t = 0; const start = {}; sc.forEach((s, i) => { start[s.id] = t; t += (s.duration_ms?.en || 0) / 1000 + pauseSec(sc[i + 1]); });
@@ -22,11 +22,8 @@ const marks = [0, ...sc.filter((s) => s.role === "rehook").map((s) => start[s.id
 for (let i = 1; i < marks.length; i++) if (marks[i] - marks[i - 1] > worst) { worst = marks[i] - marks[i - 1]; at = marks[i - 1]; }
 if (worst > 100) add("Struktur", "sedang", "S2", `jarak re-hook terpanjang ${Math.round(worst)} dtk mulai ${mm(at)} (target 60-90)`, "ubah satu scene di rentang itu jadi re-hook");
 
-// stage/spec lengkap
-for (const s of sc) { if (!stage[s.id]) add("Visual", "kritis", "V6", `scene ${s.id} tanpa adegan`, "isi 04-stage.json"); else if (stage[s.id].insert && !vspec[s.id]) add("Visual", "kritis", "V6", `scene ${s.id} insert tanpa spec`, "isi 04-visual-spec.json"); }
-
 // gaya wajib: ilustrasi gerak penjelas R3 (instruksi/referensi/gaya-visual.md, sejak 2026-11-26).
-// Siklus yang dirender sebelum aturan ini memakai mesin lama: T01-001 kartun datar, T02-001 diorama.
+// T01-001 dan T02-001 dirender sebelum aturan ini.
 const mesinLama = { T01: ["001"], T02: ["001"] }[o.track]?.includes(o.siklus);
 if (!mesinLama) for (const f of cekR3(script, { captions: readJson(path.join(ROOT, "produksi/captions", o.track, o.siklus, "en.json"), {}), scriptPath, track: o.track })) add(f.layer, f.level, f.id, f.msg, f.fix);
 
@@ -34,12 +31,6 @@ if (!mesinLama) for (const f of cekR3(script, { captions: readJson(path.join(ROO
 for (const l of ["en", "id"]) for (const s of sc) { const x = s.narration[l]; if (/—|–/.test(x)) add("Teks " + l.toUpperCase(), "sedang", "T-em", `${s.id}: em dash`, "ganti titik/koma"); if (l === "en" && /\b(it.s|it is|this is) not\b[^.]*\b(it.s|but)\b|\bnot just\b/i.test(x)) add("Teks EN", "sedang", "T-neg", `${s.id}: kontras "bukan X tapi Y"`, "tulis langsung hal yang benar"); }
 const idp = /di era|tidak dapat dipungkiri|perlu diingat|penting untuk dicatat|mari kita|yuk,|tanpa basa-basi|hal ini menunjukkan|memainkan peran|menjadi kunci|semoga bermanfaat|tak hanya itu|lebih lanjut|bukan hanya/i; for (const s of sc) if (idp.test(s.narration.id)) add("Teks ID", "sedang", "T-id", `${s.id}: frasa slop ID`, "tulis ulang santai");
 const open = sc[0]?.narration.en || ""; if (/in today|let's dive|have you ever wondered|welcome/i.test(open)) add("Teks EN", "kritis", "T-open", "pembuka basa-basi", "mulai dari hasil/masalah");
-
-// bubble
-let bang = 0, echo = 0; const echoIds = [];
-for (const [id, st] of Object.entries(stage)) for (const a of st.actors || []) if (a.say) { bang += (a.say.text.match(/[!?]/g) || []).length; const b = new Set(norm(a.say.text)), n = new Set(norm(sc.find((x) => x.id === id)?.narration.en || "")); const inter = [...b].filter((w) => n.has(w)).length; if (b.size >= 3 && inter / b.size >= 0.6) { echo++; echoIds.push(id); } }
-if (echo > 8) add("Teks (bubble)", "sedang", "B1", `${echo} bubble mengulang narasi: ${echoIds.slice(0, 8).join(", ")}…`, "ganti jadi candaan/reaksi atau hapus");
-if (bang > 24) add("Teks (bubble)", "kecil", "B2", `${bang} tanda seru/tanya di bubble`, "kurangi");
 
 // sumber
 const nSrc = (script.sources || []).length; if (nSrc < Math.ceil(sc.length / 10)) add("Teks", "sedang", "T-src", `sumber di 03-script.json ${nSrc}, perlu minimal ${Math.ceil(sc.length / 10)} (satu klaim fakta = satu tautan)`, "tambah `sources:[{scene,url,claim}]`");

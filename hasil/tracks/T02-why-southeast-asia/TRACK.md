@@ -10,7 +10,6 @@ jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
 langkah_berikutnya: "006 (Short C1, 10 Des): draf di branch T02-006 (belum digabung ke main), menunggu persetujuan naskah; C2 14 Des perlu riset dan naskah. 005 tayang 3 Des"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
-profil_publish: "default"     # nama API profil Upload-Post yang tampil sebagai "equatorlogic" (channel Asia Tenggara)
 menunggu_keputusan: "005: jadwal tayang dan SETUJU di dashboard rilis"
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
