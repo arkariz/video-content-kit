@@ -1,7 +1,6 @@
 .env
 produksi/audio/
 produksi/render/
-produksi/footage/
 node_modules/
 .claude/skills/
 .claude/settings.local.json
@@ -10,8 +9,6 @@ CLAUDE.local.md
 .github/skills/
 .gemini/skills/
 produksi/render/.props-*.json
-produksi/preview/*.candidates.json
-produksi/preview/*.html
 produksi/render/_preview/
 .DS_Store
 __pycache__/
