@@ -212,16 +212,17 @@ Krem hangat #fff6dc, senja #f3a15f → #6d3f7a, malam #1c1f4a → #3b1f5e; teal 
 ### T07 (sel manusia)
 Plum dan indigo senja (latar, mis. #2a1240), koral #ff6b6b (sel yang dibahas), toska #3ed6c4, kuning judul #ffe24a, magenta insang #e8488c. Sumber: identitas channel disetujui kreator 2026-12-03 (`hasil/tracks/T07-every-cell/channel/channel.md`).
 
-**Arah video dan thumbnail: dramatis dan sinematik** (keputusan kreator 2026-12-03, acuan R12 sampai R14, resep T21 sampai T24). Banner dan foto profil tidak diubah.
+**Arah video dan thumbnail: dramatis dan sinematik** (keputusan kreator 2026-12-03, acuan R12 sampai R14 dan deskripsi gaya tertulis; resep T21 sampai T28). Sasarannya terasa seperti bingkai dokumenter sains animasi beranggaran besar. Banner dan foto profil tidak diubah. **Untuk video dan thumbnail T07, tabel ini mengalahkan aturan 2.2 soal gradien, garis tepi, dan satu arah cahaya tetap.**
 
 | Hal | Aturan |
 | --- | --- |
-| Latar | hampir hitam kebiruan #05030f → #150a30, menggantikan plum senja terang di dalam video |
-| Warna | subjek jenuh menyala: koral #ff6b6b ke jingga #ffa53c (sel yang dibahas), ungu-biru berpendar #7b5cff → #8fe3ff (inti), toska #3ed6c4 (makrofag), magenta #e8488c; kuning #ffe24a hanya untuk penanda dan judul |
-| Cahaya | satu sumber kunci hangat, rim dingin di sisi berlawanan, glow di belakang subjek; sisanya jatuh ke gelap |
-| Kedalaman | tiga tingkat nilai: bingkai depan gelap besar sebagian keluar, subjek penuh, populasi belakang diredupkan (T21, T22) |
-| Sinema | satu subjek dominan per frame; sudut dekat (makro) bergantian dengan lebar; susunan diagonal; momen besar diberi tahan sejenak, gelombang kejut, dan percikan |
-| Thumbnail | T24: kata di kiri atau atas, subjek raksasa, boleh bermata (metafora emosi, `STYLE.md` 9.1) hanya di thumbnail |
+| Perspektif | sudut lebar yang menyelam ke dalam dunia mikro: struktur raksasa di depan, benda sedang di tengah, jalinan rumit di belakang; komposisi diagonal, tabung dan membran melengkung mengantar mata ke satu fokus |
+| Cahaya | sumber emas-jingga terang di dekat pusat lingkungan; sorot tiap benda menghadap sumber itu, bayangan ungu, nila, dan biru; hamburan cahaya, tepi menyala, bloom lembut, butir bercahaya |
+| Warna | bayangan ungu tua dan biru malam; cahaya pusat jingga dan emas; struktur toska, sian, zamrud; aksen magenta dan koral |
+| Rendering | 2D lukisan tangan: bayangan berlapis, peralihan warna halus, garis tepi bersih berwarna gelap sewarna (bukan hitam), tekstur halus, bagian dalam yang dirancang |
+| Bentuk | tiap jenis struktur punya siluet, lapisan permukaan, dan isi sendiri; tidak ada bentuk generik yang diulang |
+| Hindari | foto realistis, model 3D generik, infografik datar, kartun sederhana (termasuk sel bermata), keramaian berlebihan |
+| Thumbnail | T24: judul besar di sisi gelap, satu subjek raksasa di depan cahaya pusat |
 
 ### Contoh (`produksi/contoh-r3/`)
 Contoh di luar track boleh punya palet sendiri, ditulis di `03-visual.json` contoh itu.

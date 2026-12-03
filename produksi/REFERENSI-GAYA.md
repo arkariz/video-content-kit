@@ -149,6 +149,10 @@ Prototipe P01 melakukan kebalikannya: gradien lembut dan blur pada bentuk dasar 
 | T22 | **Massa bingkai dan arus butir** | Dua massa jaringan besar sebagian keluar bingkai di sudut berseberangan, diisi cincin dan kapsul berlapis; di antaranya arus bintik rapat yang menipis mengantar mata ke subjek, susunan diagonal (R12) | path massa + sel bercincin; sebaran ber-seed sepanjang kurva dengan ukuran mengecil |
 | T23 | **Cakrawala lengkung raksasa** | Potongan benda sangat besar naik dari bawah bingkai sebagai cakrawala melengkung, berlapis pita warna jenuh; di atasnya ruang gelap luas untuk judul (R13) | busur tebal bertingkat, garis dalam sejajar (T13), satu rim terang di tepi atas |
 | T24 | **Thumbnail satu subjek** | Judul huruf kapital sangat besar (maks. 4 kata) di sisi bersih; satu subjek memenuhi sekitar separuh lebih bingkai dengan emosi yang terbaca; sinar menyebar dan busur konsentris dari belakang subjek; warna subjek berkomplemen dengan latar (R14) | `Thumbnail` + shot khusus; sinar baji ber-opasitas rendah; cek pada lebar 320 px |
+| T25 | **Cahaya pusat** | Satu sumber emas-jingga di dalam dunia; semua benda disorot dari arah sumber itu dan jatuh ke ungu-biru di sisi jauh | arah sorot dihitung per benda (`menuju sumber`); gradien radial berpusat di sisi sumber; rim hangat |
+| T26 | **Bloom dan hamburan** | Inti cahaya hampir putih, sinar lebar lembut, kabut berpendar, butir bercahaya beragam ukuran | salinan bentuk terang yang diburamkan dengan `mix-blend-mode: screen`; baji bergradien |
+| T27 | **Garis tepi bersih sewarna** | Kontur gelap dari hue benda itu sendiri, ditambah garis terang di dalam sisi cahaya; membran berlapis dan bergerigi | `stroke` warna inti bayangan; stroke kedua di-inset; deret kepala lipid sebagai butir |
+| T28 | **Tabung dan membran penuntun** | Pembuluh bercabang dan lembaran membran menyilang diagonal, makin kecil dan pudar mendekati cahaya | path bertingkat lebar meruncing; cincin segmen; kedalaman lewat warna dan blur |
 
 **Untuk tetes air (benchmark s01):**
 - Tetes digambar dengan T1, T2, T9, dan T10:

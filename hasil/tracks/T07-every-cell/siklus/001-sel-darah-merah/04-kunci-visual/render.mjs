@@ -6,7 +6,7 @@ const module = path.relative(root, path.join(siklus, "04-shots.tsx")).split(path
 const script = JSON.parse(fs.readFileSync(path.join(siklus, "03-script.json"), "utf8"));
 const [A, B] = script.thumbnails; const [S1, S2] = script.shorts_cuts.map((c) => c.thumbnail);
 const jobs = {
-  thumbA: { lines: A.lines, name: "thumb-A-brain" }, thumbB: { lines: B.lines, name: "thumb-B-dna" }, thumbAlt: { lines: A.lines, name: "thumb-alt-tanpa-mata" },
+  thumbA: { lines: A.lines, name: "thumb-A-brain" }, thumbB: { lines: B.lines, name: "thumb-B-dna" },
   thumbS1: { lines: S1.lines, name: "short-S1", vertical: true }, thumbS2: { lines: S2.lines, name: "short-S2", vertical: true },
   kv14: { lines: [], name: "still-s14-lontar" }, kv37: { lines: [], name: "still-s37-celah" },
 };

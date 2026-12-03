@@ -48,3 +48,27 @@ Hasil putaran 3: s14 kini punya tengara (balok tulang), pembuluh sinus, dan sel 
 | Short S1 | subjek terbaca di layar HP | inti dekat wilayah antarmuka Shorts; cek di HP |
 
 Skor gate (minimum 4) belum diisi: gate still resmi dijalankan setelah audio dan 43 scene ada, dan butuh persetujuan kreator.
+
+## Putaran 5: ditolak kreator, arah diperjelas (2026-12-03)
+
+Kreator menilai putaran 4 **masih belum sesuai** dan menempelkan deskripsi gaya (bingkai dokumenter sains animasi beranggaran besar).
+
+| Masalah terhadap deskripsi | Penyebab di kode | Perbaikan |
+| --- | --- | --- |
+| Tidak ada sumber cahaya pusat; sel diterangi dari satu arah tetap | `KUNCI` tetap untuk semua benda | cahaya emas-jingga di dekat pusat; arah sorot tiap benda dihitung menuju sumber itu |
+| Terasa ruang angkasa kosong, bukan dunia mikro yang dijelajahi | sedikit struktur, busur konsentris | depan raksasa, tengah, dan latar berjalin; tabung bercabang dan membran menyilang diagonal menuju fokus |
+| Bentuk kartun sederhana dan berulang (sel bermata, bola polos) | satu bentuk bulat dipakai ulang | mata dibuang; tiap jenis struktur punya siluet, lapisan membran, dan isi sendiri |
+| Bidang datar, kurang peralihan warna dan bloom | isian datar bertingkat saja | gradien melukis, garis tepi warna gelap sewarna, rim terang, bloom, hamburan cahaya, butir bercahaya |
+| Palet sempit (ungu dan koral) | tanpa toska, zamrud, emas | bayangan ungu dan biru malam; struktur toska, sian, zamrud; aksen magenta dan koral |
+
+### Hasil render putaran 5 (still s14, thumb A) terhadap deskripsi
+
+Sudah cocok: cahaya emas di pusat, tabung dan membran menyilang diagonal, struktur beragam bergaris tepi, butir bercahaya, kedalaman tiga tingkat.
+
+| Masalah yang terlihat | Penyebab di kode | Perbaikan | Hasil |
+| --- | --- | --- | --- |
+| Sel utama gelap marun, kalah oleh latar | gradien badan cepat jatuh ke nada bayang; cahaya di samping, bukan di belakang | gradien hero ditahan terang lebih lama, tembus cahaya, sumber digeser ke belakang tepi sel | putaran 6 |
+| Latar pucat susu, bayangan ungu-biru kurang dalam | kabut buram dan bloom terlalu kuat | tepi didorong ke biru malam, opasitas jalinan dan bloom diturunkan | putaran 6 |
+| Sel kecil bertonjolan terbaca virus corona | jenis `granul` punya 13 paku berbutir | paku dibuang, siluet tak beraturan | putaran 6 |
+| Gumpalan hemoglobin seperti bunga berulang; titik tepi seperti manik | satu pola diulang 15 kali; deret manik di semua tepi | bercak lembut beragam ukuran, manik dikurangi | putaran 6 |
+| Thumbnail: judul menutup sel dan cahaya | sel tinggi | sel dan sumber diturunkan, latar judul digelapkan | putaran 6 |
