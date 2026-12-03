@@ -119,11 +119,11 @@ const S03b: React.FC = () => {
   return (
     <Palet p={PLUM}>
       <Frame vignette={0.6}>
-        <Lapis cam={cam} d={0.3}><rect x={-2000} y={-1500} width={6000} height={4000} fill="#0c0620" /><Cahaya x={960} y={300} r={900} c="#5a3a9a" o={0.6} /><Debu t={t} x={960} y={-200} n={40} arah={90} sebar={50} warna="#d8c8ff" /></Lapis>
+        <Lapis cam={cam} d={0.3}><rect x={-2000} y={-1500} width={6000} height={4000} fill="#2a1650" /><Cahaya x={960} y={380} r={1100} c="#8a5ab8" o={0.75} /><Cahaya x={960} y={360} r={560} c="#d88ab0" o={0.45} /><Debu t={t} x={960} y={-200} n={40} arah={90} sebar={50} warna="#d8c8ff" /></Lapis>
         <Lapis cam={cam} d={0.7}><Cahaya x={960} y={400} r={520} c="#ff9a6a" o={0.32} /></Lapis>
         <Lapis cam={cam} d={1}><TulangUtuh x={960} y={760} s={1.25} S={S} buka={1}><Cahaya x={-10} y={-330} r={190} c="#ff3050" o={0.75} /></TulangUtuh></Lapis>
         <Lapis cam={cam} d={1.15}><Debu t={t} x={960} y={480} n={30} arah={100} sebar={160} jauh={900} warna="#ffd0e0" /></Lapis>
-        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kiri", "bawah"]} jenis="gumpal" warna={["#0a0418", "#1c0c36", "#3a1c5a"]} tebal={190} blur={9} seed={33} /></Lapis>
+        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kiri", "bawah"]} jenis="gumpal" warna={["#06020e", "#120626", "#2a1248"]} tebal={230} blur={9} seed={33} /></Lapis>
       </Frame>
     </Palet>
   );

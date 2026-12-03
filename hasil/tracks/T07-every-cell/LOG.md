@@ -32,3 +32,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Kreator: T07/001 tidak dirender ulang (transisi klasik dan inti tertutup caption di Short S1 diterima); transisi halus berlaku mulai video berikutnya.
 - 2026-12-03: Review gaya sinema siklus 001 (04-review-sinema.md): 8 temuan, antara lain palet seragam, tepi bernilai tengah, kamera kecil, transisi klasik, caption terbakar. Menunggu keputusan tingkat enhance.
 - 2026-12-03: Kreator memilih C: siklus 001 ditulis ulang penuh dengan gaya sinema sebelum publish (rencana di 04-rencana-sinema.md). T07/001 dikeluarkan dari daftar KLASIK.
+- 2026-12-03: Bab A gaya sinema (s01-s08): palet sore, anggur, mawar, plum, pagi, senja; kamera berkunci, iris, panel geser, zoom tembus. Still putaran 7 sampai 9 (perbaikan label dan cahaya s05, rasa pagi dan label limpa s07, latar depan s03). Menunggu persetujuan still kreator.
