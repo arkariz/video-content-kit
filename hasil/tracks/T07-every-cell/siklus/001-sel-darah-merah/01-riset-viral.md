@@ -81,6 +81,10 @@ Akibatnya untuk brief dan naskah:
 
 Bahan untuk 2 Shorts (dipastikan di brief): (1) saat inti didorong keluar lalu ditelan; (2) sel 8 µm menghadapi celah limpa di bawah 1 µm. Ide backlog "oxygen carrier that never uses its own cargo" tidak dihabiskan sebagai video terpisah di sini; hanya satu kalimat.
 
+### Revisi opening dan uji A/B judul (kreator, 2026-12-03)
+
+Berdasarkan review yang ditempel kreator: pintu masuk diubah ke darah dan oksigen, nukleus diperkenalkan sebagai pusat kendali sebelum DNA. Judul diuji A/B: "The Cell That Throws Away Its Brain" (awam, diunggah pertama) melawan "Why Would a Cell Delete Its Own DNA?" (biologi). Pencarian YouTube dua kata kunci judul "brain" (2026-12-03, hasil teratas) tidak menampilkan video berjudul sama. Tautan gambar contoh di review tidak dibuka. Rincian di `02-brief.md`.
+
 ## Riset fakta
 
 Catatan metode: kutipan diambil dari teks halaman yang dibuka di browser pada 2026-12-03, kecuali disebut lain. Studi yang dirujuk di dalam sumber tidak dibuka satu per satu. Tidak ada peninjau berlatar biologi (risiko diterima kreator).
@@ -140,6 +144,7 @@ Catatan metode: kutipan diambil dari teks halaman yang dibuka di browser pada 20
 | C51 | Di pembuluh yang lebih lebar, sel darah merah bisa bertumpuk seperti gulungan koin | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes | "stack up much like a roll of coins" | terverifikasi | |
 | C52 | Sekitar 95% sel darah merah sehat bisa melewati tabung berdiameter sampai sekitar 3,7 µm | https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/ | "estimated to be about 3.7 µm" | disederhanakan | angka tidak diucapkan |
 | C53 | Karena sel darah merah matang tidak punya sebagian besar organel, ada lebih banyak ruang di dalamnya untuk hemoglobin | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes | "there is more interior space for the presence of the hemoglobin molecules" | terverifikasi | akibat, bukan alasan evolusi (C31) |
+| C54 | Inti sel umumnya dianggap pusat kendali sel karena menyimpan semua petunjuk genetik untuk membuat protein | https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication | "generally considered the control center of the cell" | disederhanakan | julukan 'brain' adalah bahasa awam (metaphor), bukan klaim sumber |
 
 **Subjek yang akan digambar** (dengan id klaim):
 

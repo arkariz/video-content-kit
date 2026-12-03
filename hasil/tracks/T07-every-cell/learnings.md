@@ -15,3 +15,6 @@ Diisi oleh langkah analitik dan hasil validasi track ini. Setiap siklus baru di 
 ## Per platform
 
 ## Aturan yang sedang diuji
+
+- Arahan kreator 2026-12-03 (siklus 001, belum ada data): opening mulai dari fenomena yang dikenal penonton, istilah ilmiah menyusul setelah analoginya (pusat kendali → nukleus → DNA).
+- Uji A/B siklus 001: judul dan thumbnail bahasa awam ("brain") melawan bahasa biologi ("DNA"). Ukur porsi watch time dari A/B testing YouTube.

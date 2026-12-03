@@ -48,14 +48,223 @@
  },
  "scenes": {
   "s01": {
-   "purpose": "Menjawab hook: memperlihatkan sel di sumsum membuang inti berisi DNA, lalu skalanya, sejak detik pertama.",
+   "purpose": "Mulai dari yang dikenal (darah mengantar oksigen), lalu memilih satu sel protagonis dan menunjukkan ada yang hilang.",
    "emphasis": [
-    "DNA",
-    "million"
+    "oxygen",
+    "missing"
    ],
    "pattern": [
+    "P01",
     "P02",
-    "P13"
+    "P07"
+   ],
+   "dimension": "2.5d",
+   "light": {
+    "key": "kiri atas",
+    "key_color": "#ffc7a0",
+    "shadow_color": "#35205e",
+    "rim": {
+     "color": "#3ed6c4",
+     "side": "kanan"
+    },
+    "sources": [
+     "pendar hangat dari ujung lorong"
+    ],
+    "contact_shadows": [
+     "bayangan cakram pada dinding bawah"
+    ]
+   },
+   "art_refs": [
+    {
+     "ref": "T1",
+     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+    },
+    {
+     "ref": "T9",
+     "want": "plasma bertingkat dengan garis riak pendek yang bergerak"
+    },
+    {
+     "ref": "T5",
+     "want": "lapisan jauh digeser ke plum latar, tanpa detail kecil"
+    },
+    {
+     "ref": "T6",
+     "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
+    }
+   ],
+   "subjects": [
+    {
+     "id": "rbc",
+     "name": "sel darah merah manusia matang",
+     "detail_level": "L1",
+     "treatment": "simplified",
+     "anatomy": "cakram bikonkaf koral tanpa inti dan tanpa organel, tepi gemuk, tengah cekung tipis yang tetap utuh, isi butiran hemoglobin samar",
+     "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
+     "must_show": [
+      "dua cekungan",
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
+     ],
+     "must_not": [
+      "lubang di tengah seperti donat",
+      "inti",
+      "wajah",
+      "warna biru"
+     ],
+     "claims": [
+      "C01",
+      "C04",
+      "C06",
+      "C11"
+     ],
+     "silhouette": "tampak muka: lingkaran sedikit tak sempurna; tampak samping: bentuk halter gemuk di ujung dan pipih di tengah",
+     "proportions": "diameter sekitar 4 kali tebal tepi; tengah setipis sekitar setengah tepi",
+     "material": {
+      "type": "translucent",
+      "surface": "halus dengan butiran hemoglobin samar",
+      "transparency": 0.9,
+      "highlight": "sabit koral muda kiri atas, rim toska putus di kanan",
+      "notes": "beroksigen #ff6b6b terang; sesudah melepas oksigen #8e2f4a"
+     },
+     "details": [
+      "cekungan tengah dengan bayangan sabit",
+      "tepi gemuk",
+      "butiran hemoglobin samar",
+      "rim toska sebagian"
+     ]
+    },
+    {
+     "id": "textbook",
+     "name": "bayangan sel buku sekolah dengan inti di tengah",
+     "detail_level": "L2",
+     "treatment": "metaphor",
+     "anatomy": "sel bulat pudar bergaris putus dengan satu inti bulat di tengah sebagai pembanding yang diingat penonton dari buku sekolah",
+     "scale_ref": "sedikit lebih besar dari sel darah merah",
+     "must_show": [
+      "garis putus, pudar"
+     ],
+     "must_not": [
+      "tampil sepadat sel nyata"
+     ],
+     "claims": [
+      "C54"
+     ]
+    },
+    {
+     "id": "lung",
+     "name": "kantong udara paru dengan kapiler",
+     "detail_level": "L2",
+     "treatment": "simplified",
+     "anatomy": "rumpun kantong bulat berdinding tipis merah muda dibungkus kapiler halus, mengembang dan mengempis pelan seperti napas",
+     "scale_ref": "satu kantong jauh lebih besar dari sel",
+     "must_show": [
+      "dinding tipis antara udara dan darah"
+     ],
+     "must_not": [
+      "bronkus berteks"
+     ],
+     "claims": [
+      "C45"
+     ]
+    },
+    {
+     "id": "o2",
+     "name": "butir oksigen",
+     "detail_level": "L3",
+     "treatment": "metaphor",
+     "anatomy": "butir bulat toska terang kecil yang mengalir, menempel di kursi besi hemoglobin, dan lepas kembali di jaringan",
+     "scale_ref": "sepersekian ukuran hemoglobin, tidak berskala",
+     "must_show": [],
+     "must_not": [],
+     "claims": [
+      "C45",
+      "C46"
+     ]
+    }
+   ],
+   "environment": {
+    "setting": "lorong pembuluh darah lebar tampak samping, plasma mengalir dari kiri ke kanan",
+    "landmark": "lengkung besar dinding pembuluh dengan sambungan sel seperti ubin",
+    "types": [
+     "dinding sel pipih",
+     "cabang pembuluh kecil",
+     "cakram darah beragam kedalaman"
+    ],
+    "life": [
+     "cakram lain berputar melintas di tiga kedalaman",
+     "riak plasma bergerak"
+    ],
+    "layers": {
+     "bg": "indigo senja ke plum",
+     "far": "cabang pembuluh pucat; cabang pembuluh",
+     "mid": "dinding pembuluh atas dan bawah bergelombang; kantong paru di kiri, tepi jaringan di kanan",
+     "subject": "aliran sel dengan satu protagonis berim kuning",
+     "fg": "dua cakram blur besar melintas cepat; dua cakram blur",
+     "atmos": "butir plasma mengalir"
+    },
+    "palette": "plum, koral, toska rim",
+    "lighting": "kunci kiri atas #ffc7a0, bayangan #35205e, rim #3ed6c4 sisi kanan"
+   },
+   "behavior": [
+    {
+     "subject": "rbc",
+     "action": "mengambil butir di kantong paru dan melepasnya di jaringan",
+     "trigger": "aliran darah",
+     "result": "fungsi terbaca tanpa narasi",
+     "treatment": "simplified",
+     "claims": [
+      "C45",
+      "C46"
+     ]
+    },
+    {
+     "subject": "textbook",
+     "action": "menimpa sel protagonis dan memperlihatkan inti yang tidak ada padanannya",
+     "trigger": "kata 'missing'",
+     "result": "keanehan terbaca",
+     "treatment": "metaphor",
+     "claims": [
+      "C54"
+     ]
+    }
+   ],
+   "composition": {
+    "camera": "tracking lebar lalu push ke satu sel",
+    "placement": "16:9: aliran penuh; protagonis x 0,45 y 0,48; shot 2 protagonis tinggi 45%, bayangan sel buku sekolah menimpa. 9:16: protagonis y 0,42; paru atas, jaringan bawah",
+    "focal": "protagonis lalu pusatnya yang kosong",
+    "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
+   },
+   "animation": {
+    "initial": "a stream of red cells through a broad vessel past rounded air sacs into tissue, one cell with a thin yellow rim leading as the protagonist, oxygen beads loading and unloading",
+    "sequence": [
+     "cells already flowing on the first frame, beads load at the sacs and unload at the tissue (kata: oxygen)",
+     "other cells fall back, camera pushes in, the ghost overlay appears and the empty centre pulses (kata: missing)"
+    ],
+    "camera_move": "tracking sejak frame pertama, push di kalimat kedua",
+    "secondary": "butir menempel dan lepas",
+    "transition": "push | jembatan gagasan: pusat yang kosong memutar balik waktu ke sumsum",
+    "final": "protagonis besar, bayangan inti buku sekolah berdenyut di atas pusat kosong",
+    "deformation": "cakram bergoyang dalam aliran"
+   },
+   "simplifications": [
+    "Paru dan jaringan ditaruh dalam satu bingkai.",
+    "Rim kuning adalah penanda cerita."
+   ],
+   "assets": [
+    "PRIORITAS: hero",
+    "RIG: protagonis, rim kuning, bayangan pembanding terpisah",
+    "SUARA: desir aliran sejak detik 0, nada tahan saat bayangan muncul"
+   ]
+  },
+  "s02": {
+   "purpose": "Reveal utama: sel yang sama membuang pusat kendalinya sebelum masuk darah.",
+   "emphasis": [
+    "control",
+    "brain"
+   ],
+   "pattern": [
+    "P13",
+    "P05"
    ],
    "dimension": "2.5d",
    "light": {
@@ -216,10 +425,10 @@
     ],
     "layers": {
      "bg": "plum gelap #2a1240 ke magenta redup",
-     "far": "kisi balok tulang sebagai siluet dua nada; balok tulang dengan celah cahaya kiri",
-     "mid": "gugus sel sumsum beragam ukuran; tiga gugus sel muda beda ukuran; satu makrofag samar di kanan belakang",
-     "subject": "satu sel muda besar sedang melontarkan inti",
-     "fg": "sudut balok tulang gelap di kiri bawah; satu balok tulang gelap kiri bawah",
+     "far": "kisi balok tulang sebagai siluet dua nada; kisi tulang",
+     "mid": "gugus sel sumsum beragam ukuran; cincin sel muda dan makrofag samar",
+     "subject": "sel protagonis muda melontarkan pusatnya",
+     "fg": "sudut balok tulang gelap di kiri bawah; balok gelap kiri bawah",
      "atmos": "partikel plasma halus naik pelan"
     },
     "palette": "plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
@@ -228,129 +437,122 @@
    "behavior": [
     {
      "subject": "nucleus",
-     "action": "menonjol dari satu sisi sel, memanjang, lalu terlepas",
-     "trigger": "sel muda mencapai tahap akhir",
-     "result": "sel tertinggal tanpa inti",
+     "action": "menonjol dari satu sisi sel lalu terlepas",
+     "trigger": "sel muda belum masuk darah",
+     "result": "sel kehilangan pusat kendalinya",
      "treatment": "simplified",
      "claims": [
       "C18",
+      "C21",
       "C36"
-     ]
-    },
-    {
-     "subject": "young",
-     "action": "melontarkan inti serentak di banyak kedalaman",
-     "trigger": "produksi berlangsung terus",
-     "result": "penghitung naik cepat",
-     "treatment": "simplified",
-     "claims": [
-      "C14"
      ]
     }
    ],
    "composition": {
-    "camera": "dekat sejajar sel lalu mundur lebar",
-    "placement": "16:9: sel hero x 0,40 y 0,46 tinggi 42%; inti keluar ke kiri; penghitung di balok kanan x 0,76 y 0,30. 9:16: sel hero x 0,50 y 0,42; inti keluar ke bawah kiri; penghitung di balok atas y 0,18",
-    "focal": "leher tempat inti keluar",
+    "camera": "putar balik lalu dekat sejajar",
+    "placement": "16:9: sel x 0,45 y 0,46 tinggi 45%; pusat keluar ke kiri. 9:16: sel y 0,40; pusat keluar ke bawah kiri",
+    "focal": "pusat ungu yang keluar",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "close view inside red marrow: one coral young cell squeezes a dark violet nucleus out of its side while neighbouring young cells jostle around it",
+    "initial": "the same yellow-rimmed cell, earlier, inside red marrow and still holding a dark violet control center, pushes it out of its side",
     "sequence": [
-     "the nucleus bulges out, the neck pinches, the package breaks free and tumbles (kata: DNA)",
-     "ejections ripple from front to back while the counter races upward (kata: million)"
+     "the picture rewinds into the marrow, the dark centre bulges out, the neck pinches and it breaks free (kata: control, brain)"
     ],
-    "camera_move": "mulai menempel, mundur besar di kalimat kedua",
-    "secondary": "sel lain bernapas, aliran pembuluh jauh",
-    "transition": "push | jembatan gagasan: sel kosong yang baru terbentuk",
-    "final": "banyak titik inti melayang di rongga",
-    "deformation": "leher memanjang lalu putus dengan pantulan teredam"
+    "camera_move": "iris masuk, push pelan",
+    "secondary": "sel lain bernapas",
+    "transition": "iris | jembatan gagasan: pusat yang dibuang hanyut ke ruang gelap",
+    "final": "sel berlekuk dan pusat ungu terpisah",
+    "deformation": "leher mengencang lalu putus dengan pantulan"
    },
    "simplifications": [
-    "Pelontaran dipercepat dan dibuat serentak di layar; penghitung menyatakan laju rata-rata."
+    "Kilas balik adalah cara bercerita; julukan 'brain' bahasa awam, tidak digambar sebagai otak."
    ],
    "assets": [
     "PRIORITAS: hero",
-    "RIG: sel, leher, inti, bungkus membran sebagai lapisan terpisah",
-    "SUARA: denyut rendah, pop lunak saat inti lepas, gemerisik pop berlapis di kalimat kedua"
+    "RIG: reuse rig s14",
+    "SUARA: putar balik, denyut, pop lunak"
    ]
   },
-  "s02": {
-   "purpose": "Mengenalkan nama tokoh (sel darah merah muda) dan membuka pertanyaan apa yang dilepaskan.",
+  "s03": {
+   "purpose": "Pertanyaan utama dengan jeda, lalu masuk ke sumsum untuk memulai perjalanan.",
    "emphasis": [
-    "red"
+    "Why",
+    "bones"
    ],
    "pattern": [
-    "P02"
+    "P02",
+    "P03"
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd2a8",
-    "shadow_color": "#3a1a55",
+    "key": "atas",
+    "key_color": "#ffe24a",
+    "shadow_color": "#120722",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
-     "glow hangat dari celah tulang kiri atas"
+     "berkas kuning dari atas"
     ],
     "contact_shadows": [
-     "bayangan sel di permukaan balok"
+     "pendar lembut di bawah sel"
     ]
    },
    "art_refs": [
+    {
+     "ref": "T20",
+     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
+    },
     {
      "ref": "T1",
      "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
     },
     {
-     "ref": "T5",
-     "want": "lapisan jauh digeser ke plum latar, tanpa detail kecil"
-    },
-    {
-     "ref": "T6",
-     "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
-    },
-    {
-     "ref": "T3",
-     "want": "bintik dan kapsul permukaan lebih rapat di sisi bayangan"
+     "ref": "T19",
+     "want": "rim sebagian pada sel protagonis"
     }
    ],
    "subjects": [
     {
-     "id": "retic",
-     "name": "sel muda tanpa inti (retikulosit)",
+     "id": "rbc",
+     "name": "sel darah merah manusia matang",
      "detail_level": "L1",
      "treatment": "simplified",
-     "anatomy": "cakram agak benjol dan lebih besar tanpa inti, berisi sisa perakit protein berupa titik dan pembangkit tenaga berbentuk kacang",
-     "scale_ref": "sedikit lebih besar dari sel matang (7 sampai 10 µm)",
+     "anatomy": "cakram bikonkaf koral tanpa inti dan tanpa organel, tepi gemuk, tengah cekung tipis yang tetap utuh, isi butiran hemoglobin samar",
+     "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
+      "dua cekungan",
       "tanpa inti",
-      "sisa organel"
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
+      "lubang di tengah seperti donat",
       "inti",
-      "bentuk bikonkaf sempurna sebelum matang"
+      "wajah",
+      "warna biru"
      ],
      "claims": [
-      "C21",
-      "C22",
-      "C40"
+      "C01",
+      "C04",
+      "C06",
+      "C11"
      ],
-     "silhouette": "cakram benjol tak rata yang makin halus dan cekung",
-     "proportions": "permukaan berkurang 20 sampai 30% sampai akhir",
+     "silhouette": "tampak muka: lingkaran sedikit tak sempurna; tampak samping: bentuk halter gemuk di ujung dan pipih di tengah",
+     "proportions": "diameter sekitar 4 kali tebal tepi; tengah setipis sekitar setengah tepi",
      "material": {
       "type": "translucent",
-      "surface": "isi dalam terlihat",
-      "transparency": 0.8,
-      "highlight": "sabit kiri atas",
-      "notes": ""
+      "surface": "halus dengan butiran hemoglobin samar",
+      "transparency": 0.9,
+      "highlight": "sabit koral muda kiri atas, rim toska putus di kanan",
+      "notes": "beroksigen #ff6b6b terang; sesudah melepas oksigen #8e2f4a"
      },
      "details": [
-      "perakit protein sebagai titik",
-      "pembangkit berbentuk kacang toska",
-      "serpih membran lepas"
+      "cekungan tengah dengan bayangan sabit",
+      "tepi gemuk",
+      "butiran hemoglobin samar",
+      "rim toska sebagian"
      ]
     },
     {
@@ -391,257 +593,119 @@
      ]
     },
     {
-     "id": "mascot",
-     "name": "maskot aksolotl",
-     "detail_level": "L2",
-     "treatment": "metaphor",
-     "anatomy": "aksolotl merah muda pucat berkepala lebar dengan tiga pasang insang luar magenta berbulu, mata kecil berjauhan dan ekor bersirip",
-     "scale_ref": "sekitar 1,5 diameter sel di frame; bukan skala nyata",
-     "must_show": [
-      "tiga pasang insang"
-     ],
-     "must_not": [
-      "tampil di adegan mekanisme literal"
-     ],
-     "claims": []
-    }
-   ],
-   "environment": {
-    "setting": "rongga sumsum merah di dalam tulang spons, pulau sel mengelilingi makrofag di samping pembuluh berdinding tipis",
-    "landmark": "satu balok tulang spons gading melengkung di sepertiga kanan",
-    "types": [
-     "balok tulang berpori",
-     "pembuluh berdinding tipis",
-     "gugus sel muda berbagai ukuran",
-     "sel lemak pucat besar"
-    ],
-    "life": [
-     "sel muda bergoyang dan sesekali membelah di lapisan tengah",
-     "aliran sel di pembuluh jauh"
-    ],
-    "layers": {
-     "bg": "plum gelap #2a1240 ke magenta redup",
-     "far": "kisi balok tulang sebagai siluet dua nada; kisi tulang pucat",
-     "mid": "gugus sel sumsum beragam ukuran; celah dinding pembuluh di kanan yang membuka",
-     "subject": "sel tanpa inti menjauh, inti tertinggal",
-     "fg": "sudut balok tulang gelap di kiri bawah; ujung lengan makrofag gelap di atas kanan",
-     "atmos": "partikel plasma halus naik pelan"
-    },
-    "palette": "plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
-    "lighting": "kunci kiri atas #ffd2a8, bayangan #3a1a55, rim #3ed6c4 sisi kanan"
-   },
-   "behavior": [
-    {
-     "subject": "retic",
-     "action": "menggelinding menuju celah dinding pembuluh",
-     "trigger": "inti sudah lepas",
-     "result": "sel meninggalkan pulau sumsum",
-     "treatment": "simplified",
-     "claims": [
-      "C21"
-     ]
-    }
-   ],
-   "composition": {
-    "camera": "sedang, mengikuti sel lalu kembali ke inti",
-    "placement": "16:9: sel x 0,62 bergerak ke kanan; inti x 0,30 y 0,60; maskot x 0,48 y 0,55. 9:16: sel naik ke y 0,25; inti y 0,55; maskot y 0,70 di atas pita caption",
-    "focal": "inti yang tertinggal",
-    "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
-   },
-   "animation": {
-    "initial": "the freshly emptied coral cell rolls toward an opening in the marrow vessel wall while the cast-off nucleus stays behind",
-    "sequence": [
-     "cell drifts right and brightens, nucleus sinks left (kata: red)",
-     "mascot leans in, gills sway, the lens enlarges the nucleus"
-    ],
-    "camera_move": "geser kanan lalu push ke inti",
-    "secondary": "insang maskot bergoyang",
-    "transition": "cut | jembatan gagasan: inti yang ditinggalkan menjadi buku resep",
-    "final": "maskot mengamati inti menyala lewat kaca pembesar",
-    "deformation": "sel memantul kecil saat lepas"
-   },
-   "simplifications": [
-    "Jarak sel ke pembuluh dipendekkan."
-   ],
-   "assets": [
-    "PRIORITAS: standar",
-    "RIG: maskot: badan, insang, lensa terpisah",
-    "SUARA: gemericik, ting lembut saat lensa"
-   ]
-  },
-  "s03": {
-   "purpose": "Mematahkan tebakan bahwa setiap sel menyimpan DNA, dengan angka yang bisa dihitung.",
-   "emphasis": [
-    "every",
-    "nucleus",
-    "eighty-four"
-   ],
-   "pattern": [
-    "P07",
-    "P11"
-   ],
-   "dimension": "2.5d",
-   "light": {
-    "key": "kanan bawah",
-    "key_color": "#ffb36b",
-    "shadow_color": "#3a2066",
-    "rim": {
-     "color": "#3ed6c4",
-     "side": "kiri"
-    },
-    "sources": [
-     "matahari senja rendah kanan"
-    ],
-    "contact_shadows": [
-     "bayangan tiap sel di teras"
-    ]
-   },
-   "art_refs": [
-    {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
-    },
-    {
-     "ref": "T5",
-     "want": "lapisan jauh digeser ke plum latar, tanpa detail kecil"
-    },
-    {
-     "ref": "T6",
-     "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
-    },
-    {
-     "ref": "T8",
-     "want": "satu sumber glow hangat dengan rim sewarna pada subjek"
-    }
-   ],
-   "subjects": [
-    {
-     "id": "crowd",
-     "name": "kerumunan aneka sel tubuh",
+     "id": "canal",
+     "name": "peta putaran sebagai lanskap pembuluh melingkar (jangkar)",
      "detail_level": "L1",
-     "treatment": "simplified",
-     "anatomy": "sel berbagai siluet yaitu cakram, kotak membulat, sel berjulur, dan pecahan kecil, sebagian berinti menyala dan sebagian besar kosong",
-     "scale_ref": "ukuran relatif tidak nyata",
+     "treatment": "metaphor",
+     "anatomy": "saluran melingkar berisi plasma di atas daratan senja dengan empat tengara: tulang bersumsum merah, kantong paru, otot bergaris, limpa merah gelap",
+     "scale_ref": "peta tidak berskala; sel di saluran diperbesar sebagai penanda posisi",
      "must_show": [
-      "pecahan kecil dan cakram tanpa inti"
+      "empat tempat",
+      "cincin pasak hari"
      ],
      "must_not": [
-      "semua berinti"
+      "panel datar",
+      "teks panjang",
+      "peta anatomi tubuh utuh"
      ],
      "claims": [
-      "C02",
-      "C03"
+      "C13",
+      "C25",
+      "C43",
+      "C44"
      ],
-     "silhouette": "siluet khas dan berbeda dari benda pendukung, terbaca dalam satu warna",
-     "proportions": "ukuran relatif tidak nyata",
+     "silhouette": "cincin saluran dengan empat pulau beda siluet: tulang, rumpun bola, balok bergaris, bentuk kacang gelap",
+     "proportions": "saluran menempati sekitar 70% lebar frame 16:9",
      "material": {
-      "type": "matte",
-      "surface": "permukaan halus dengan bintik pelit",
-      "transparency": 1.0,
-      "highlight": "sabit kiri atas",
-      "notes": ""
+      "type": "liquid",
+      "surface": "aliran dengan riak pendek",
+      "transparency": 0.85,
+      "highlight": "garis putih putus di air",
+      "notes": "bibir saluran bertebal (T15)"
      },
      "details": [
-      "pecahan kecil dan cakram tanpa inti"
-     ]
-    },
-    {
-     "id": "token",
-     "name": "keping hitung sel",
-     "detail_level": "L2",
-     "treatment": "metaphor",
-     "anatomy": "keping sel kecil di lantai batu, delapan puluh empat koral dan sisanya aneka warna, tersusun berbaris berkedalaman",
-     "scale_ref": "satu keping mewakili satu persen",
-     "must_show": [
-      "84 keping koral dari 100"
-     ],
-     "must_not": [
-      "grafik datar"
-     ],
-     "claims": [
-      "C03"
+      "pasak hari yang menyala",
+      "sel koral penanda",
+      "bayangan kontak tiap tengara"
      ]
     }
    ],
    "environment": {
-    "setting": "teras senja bertingkat di dalam jaringan tempat aneka sel berkumpul seperti warga kota",
-    "landmark": "satu sel saraf menjulang bercabang seperti pohon di kanan",
+    "setting": "ruang plum gelap hampir kosong, satu sel protagonis di tengah sebagai jeda sebelum pertanyaan",
+    "landmark": "satu berkas cahaya kuning sempit dari atas menimpa sel protagonis",
     "types": [
-     "sel kotak epitel berjajar",
-     "sel saraf bercabang",
-     "cakram darah",
-     "pecahan keping kecil"
+     "siluet balok tulang jauh",
+     "serat jaringan samar",
+     "butir cahaya"
     ],
     "life": [
-     "pecahan kecil menggelinding",
-     "cabang sel saraf berpendar sesekali"
+     "butir cahaya naik sangat pelan",
+     "inti yang dibuang hanyut makin redup"
     ],
     "layers": {
-     "bg": "langit senja plum ke jingga redup",
-     "far": "bukit jaringan membulat; bukit jaringan dan sel saraf jauh",
-     "mid": "teras batu berisi gugus sel; teras bertingkat penuh aneka sel",
-     "subject": "kerumunan sel lalu seratus keping di lantai teras",
-     "fg": "semak serat jaringan gelap di tepi bawah; semak serat gelap kanan bawah",
-     "atmos": "debu cahaya"
+     "bg": "plum hampir hitam",
+     "far": "siluet kisi tulang nyaris tak terlihat; kisi tulang yang pelan muncul",
+     "mid": "ruang kosong luas; inti hanyut menjauh",
+     "subject": "protagonis sendirian",
+     "fg": "serat gelap tipis di sudut; serat tipis",
+     "atmos": "butir halus"
     },
-    "palette": "plum, jingga senja, koral, ungu inti",
-    "lighting": "kunci kanan bawah #ffb36b, bayangan #3a2066, rim #3ed6c4 sisi kiri"
+    "palette": "plum gelap, koral sel, kuning penanda",
+    "lighting": "kunci atas #ffe24a, bayangan #120722, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
-     "subject": "crowd",
-     "action": "memadamkan inti dari kiri ke kanan",
-     "trigger": "kata 'none/no nucleus'",
-     "result": "sebagian besar sel tampak tanpa inti",
+     "subject": "rbc",
+     "action": "mengapung sendirian sementara pusatnya hanyut",
+     "trigger": "pertanyaan diajukan",
+     "result": "misteri tertahan, tidak dijawab",
      "treatment": "simplified",
      "claims": [
-      "C02"
+      "C01"
      ]
     },
     {
-     "subject": "token",
-     "action": "menggelinding membentuk baris sepuluh",
-     "trigger": "kata 'eighty-four'",
-     "result": "84 keping koral terhitung",
-     "treatment": "simplified",
+     "subject": "canal",
+     "action": "membuka kisi tulang menuju rongga merah",
+     "trigger": "kata 'bones'",
+     "result": "perjalanan dimulai",
+     "treatment": "metaphor",
      "claims": [
-      "C03"
+      "C43"
      ]
     }
    ],
    "composition": {
-    "camera": "lebar, naik di shot ketiga",
-    "placement": "16:9: kerumunan memenuhi y 0,30 sampai 0,78; keping tersusun 10x10 miring di lantai tengah, 84 koral. 9:16: kerumunan dipadatkan tiga teras; keping 10x10 di y 0,45 sampai 0,70",
-    "focal": "inti yang padam, lalu blok koral",
+    "camera": "push pelan lalu menyelam",
+    "placement": "16:9: sel x 0,50 y 0,48; inti x 0,20 meredup; shot 2 kisi tulang memenuhi frame. 9:16: sel y 0,42; inti y 0,70",
+    "focal": "sel sendirian",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "a city-like crowd of assorted body cells on twilight terraces, every one first shown with a glowing violet nucleus",
+    "initial": "the yellow-rimmed cell alone in the middle of a dark plum space, the cast-off centre drifting away into shadow",
     "sequence": [
-     "nuclei light up across the crowd one wave at a time (kata: every)",
-     "lights go out in a sweep from left to right (kata: nucleus)",
-     "discs roll into rows and are counted as camera rises (kata: eighty-four)"
+     "slow push toward the cell, a held beat before the question label (kata: Why)",
+     "dive through the struts toward the red pocket (kata: bones)"
     ],
-    "camera_move": "pan pelan lalu crane naik",
-    "secondary": "pecahan kecil menggelinding",
-    "transition": "cut | jembatan gagasan: inti yang masih menyala menjadi halaman buku",
-    "final": "blok 84 keping koral berdiri jelas, 16 lainnya aneka warna",
-    "deformation": "keping memantul saat mendarat"
+    "camera_move": "push 6% lalu dive",
+    "secondary": "butir cahaya",
+    "transition": "push | jembatan gagasan: rongga merah di tulang membuka ke ruang kendali sel",
+    "final": "rongga sumsum hangat di depan kamera",
+    "deformation": "sel mengapung pelan"
    },
    "simplifications": [
-    "Sel tidak pernah kehilangan inti di depan mata; pemadaman adalah cara menghitung (metafora gerak).",
-    "Proporsi 84% adalah perkiraan untuk orang acuan."
+    "Ruang gelap adalah jeda dramatis, bukan tempat di tubuh."
    ],
    "assets": [
     "PRIORITAS: standar",
-    "RIG: inti tiap sel sebagai lapisan cahaya; keping instans",
-    "SUARA: klik padam beruntun, bunyi keping menumpuk"
+    "RIG: reuse protagonis",
+    "SUARA: hening pendek, lalu desir turun"
    ]
   },
   "s04": {
-   "purpose": "Fondasi: inti sebagai buku resep, DNA sebagai petunjuk protein, salinan yang keluar.",
+   "purpose": "Menamai pusat kendali (nukleus), lalu DNA sebagai petunjuk protein dan salinannya.",
    "emphasis": [
-    "recipe",
+    "nucleus",
     "DNA",
     "proteins",
     "Copies"
@@ -687,7 +751,7 @@
    "subjects": [
     {
      "id": "book",
-     "name": "buku resep (perumpamaan inti dan DNA)",
+     "name": "buku petunjuk (perumpamaan DNA di dalam inti)",
      "detail_level": "L1",
      "treatment": "metaphor",
      "anatomy": "buku tebal bersampul ungu tua dengan halaman berupa pita yang bisa terurai, berdiri di rak batu kecil sebagai perumpamaan inti sel",
@@ -753,8 +817,8 @@
     "layers": {
      "bg": "indigo dalam ke magenta redup",
      "far": "bentuk organel jauh sebagai siluet; organel jauh samar",
-     "mid": "serat rangka dan kantong; rak inti di tengah sel, bangku kerja di kanan",
-     "subject": "buku terbuka di dalam inti",
+     "mid": "serat rangka dan kantong; ruang inti menyala di tengah sel, bangku kerja di kanan",
+     "subject": "inti sebagai ruang kendali berisi buku",
      "fg": "lengkung membran gelap dekat kamera; membran gelap kiri",
      "atmos": "partikel dalam"
     },
@@ -770,21 +834,22 @@
      "treatment": "simplified",
      "claims": [
       "C37",
-      "C49"
+      "C49",
+      "C54"
      ]
     }
    ],
    "composition": {
     "camera": "push masuk lalu geser ke bangku kerja",
-    "placement": "16:9: buku x 0,35 y 0,48; bangku protein x 0,70 y 0,60. 9:16: buku y 0,32; bangku y 0,62",
+    "placement": "16:9: inti x 0,38 y 0,48; bangku protein x 0,72 y 0,60. 9:16: inti y 0,32; bangku y 0,62",
     "focal": "halaman yang terurai",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "cutaway of a large cell: the violet nucleus opens like a thick book resting on a ledge inside the cell, ribbon pages fanned",
+    "initial": "cutaway of a large cell with its violet nucleus at the centre drawn as a small lit control room",
     "sequence": [
-     "book cover swings open and pages riffle (kata: recipe)",
-     "ribbons uncoil, protein shapes assemble one by one (kata: DNA, proteins)",
+     "the cell membrane slides open and the nucleus lights up as the camera pushes in (kata: nucleus)",
+     "book cover swings open, ribbons uncoil, protein shapes assemble one by one (kata: DNA, proteins)",
      "copies glide along a curved path, builders click and release a tool (kata: Copies)"
     ],
     "camera_move": "push lalu tracking pita salinan",
@@ -794,23 +859,23 @@
     "deformation": "pita bergelombang"
    },
    "simplifications": [
-    "Transkripsi dan translasi digambar sebagai salinan kertas dan perakit; istilah molekul tidak diucapkan."
+    "Transkripsi dan translasi digambar sebagai salinan kertas dan perakit; 'ruang kendali' adalah perumpamaan."
    ],
    "assets": [
     "PRIORITAS: standar",
-    "RIG: sampul, halaman pita, salinan, perakit terpisah",
-    "SUARA: halaman terbuka, klik perakit"
+    "RIG: ruang inti, sampul, halaman pita, salinan, perakit terpisah",
+    "SUARA: lampu ruang menyala, halaman terbuka, klik perakit"
    ]
   },
   "s05": {
-   "purpose": "Memberi tugas tokoh: kurir oksigen, ikut membawa karbon dioksida.",
+   "purpose": "Membatasi julukan otak (sel tetap bekerja tanpanya) dan memberi tugas kurir.",
    "emphasis": [
-    "courier",
-    "oxygen",
+    "months",
+    "couriers",
     "carbon"
    ],
    "pattern": [
-    "P02",
+    "P08",
     "P09"
    ],
    "dimension": "2.5d",
@@ -857,7 +922,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -951,8 +1017,8 @@
     "layers": {
      "bg": "indigo senja ke plum",
      "far": "cabang pembuluh pucat; cabang pembuluh",
-     "mid": "dinding pembuluh atas dan bawah bergelombang; jalur bercabang: kantong paru kiri, serat otot kanan",
-     "subject": "satu cakram hero",
+     "mid": "dinding pembuluh atas dan bawah bergelombang; cincin pasak hari lalu jalur bercabang: kantong paru kiri, serat otot kanan",
+     "subject": "protagonis",
      "fg": "dua cakram blur besar melintas cepat; dua cakram blur",
      "atmos": "butir plasma mengalir"
     },
@@ -960,6 +1026,17 @@
     "lighting": "kunci kiri atas #ffc7a0, bayangan #35205e, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
+    {
+     "subject": "rbc",
+     "action": "terus berjalan melewati pasak hari dengan pusat tetap kosong",
+     "trigger": "berbulan-bulan tanpa inti",
+     "result": "julukan otak terbatas",
+     "treatment": "simplified",
+     "claims": [
+      "C01",
+      "C25"
+     ]
+    },
     {
      "subject": "rbc",
      "action": "menyerap butir terang di paru dan melepasnya dekat otot",
@@ -989,10 +1066,10 @@
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "one coral biconcave disc glides alone along a wide vessel seen from the side, plasma and soft wall layers around it",
+    "initial": "the yellow-rimmed disc with its empty centre glides past a ring of day pegs lighting one after another",
     "sequence": [
-     "disc rocks and rolls forward through three depths of plasma (kata: courier)",
-     "beads stream in on the word oxygen, stream out toward the muscle, grey beads ride back (kata: oxygen, carbon)"
+     "pegs tick by while the cell keeps travelling steadily (kata: months)",
+     "beads stream in on the word oxygen, stream out toward the muscle, grey beads ride back (kata: couriers, carbon)"
     ],
     "camera_move": "tracking ke kanan",
     "secondary": "butir mengambang",
@@ -1006,12 +1083,12 @@
    ],
    "assets": [
     "PRIORITAS: standar",
-    "RIG: cakram, butir O2, butir CO2 terpisah",
-    "SUARA: desir aliran, tik butir menempel"
+    "RIG: cakram, pasak, butir O2, butir CO2 terpisah",
+    "SUARA: tik pasak, desir aliran, tik butir"
    ]
   },
   "s06": {
-   "purpose": "Memperkenalkan hemoglobin sebagai tempat muatan dan menautkannya dengan buku resep.",
+   "purpose": "Memperkenalkan hemoglobin sebagai tempat muatan dan menautkannya dengan buku petunjuk.",
    "emphasis": [
     "hemoglobin"
    ],
@@ -1096,7 +1173,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -1128,7 +1206,7 @@
     },
     {
      "id": "book",
-     "name": "buku resep (perumpamaan inti dan DNA)",
+     "name": "buku petunjuk (perumpamaan DNA di dalam inti)",
      "detail_level": "L1",
      "treatment": "metaphor",
      "anatomy": "buku tebal bersampul ungu tua dengan halaman berupa pita yang bisa terurai, berdiri di rak batu kecil sebagai perumpamaan inti sel",
@@ -1214,7 +1292,7 @@
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "push into the coral disc: a dense field of small four-lobed hemoglobin shapes, one in the foreground with a warm iron center catching an oxygen bead",
+    "initial": "push into the coral disc: a dense field of small four-lobed hemoglobin shapes, one in the foreground with a warm iron centre catching an oxygen bead",
     "sequence": [
      "bead lands and the lobe lights up on the word grabs (kata: hemoglobin)",
      "shapes slide in and slots fill in a wave",
@@ -1329,7 +1407,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -1439,30 +1518,31 @@
    ]
   },
   "s08": {
-   "purpose": "Memberi rasa skala: jumlah kurir dan ukurannya.",
+   "purpose": "Tebakan dipatahkan: sel aneh ini bukan langka; jumlah dan ukurannya.",
    "emphasis": [
+    "rare",
+    "eighty-four",
     "trillion",
-    "millimeter",
     "hundred"
    ],
    "pattern": [
-    "P11",
-    "P03"
+    "P07",
+    "P11"
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffc7a0",
-    "shadow_color": "#35205e",
+    "key": "kanan bawah",
+    "key_color": "#ffb36b",
+    "shadow_color": "#3a2066",
     "rim": {
      "color": "#3ed6c4",
-     "side": "kanan"
+     "side": "kiri"
     },
     "sources": [
-     "pendar hangat dari ujung lorong"
+     "matahari senja rendah kanan"
     ],
     "contact_shadows": [
-     "bayangan cakram pada dinding bawah"
+     "bayangan tiap sel di teras"
     ]
    },
    "art_refs": [
@@ -1471,19 +1551,54 @@
      "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
     },
     {
-     "ref": "T9",
-     "want": "plasma bertingkat dengan garis riak pendek yang bergerak"
-    },
-    {
      "ref": "T5",
      "want": "lapisan jauh digeser ke plum latar, tanpa detail kecil"
     },
     {
      "ref": "T6",
      "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
+    },
+    {
+     "ref": "T8",
+     "want": "satu sumber glow hangat dengan rim sewarna pada subjek"
     }
    ],
    "subjects": [
+    {
+     "id": "crowd",
+     "name": "kerumunan aneka sel tubuh",
+     "detail_level": "L2",
+     "treatment": "simplified",
+     "anatomy": "sel berbagai siluet yaitu cakram, kotak membulat, sel berjulur, dan pecahan kecil, sebagian berinti menyala dan sebagian besar kosong",
+     "scale_ref": "ukuran relatif tidak nyata",
+     "must_show": [
+      "pecahan kecil dan cakram tanpa inti"
+     ],
+     "must_not": [
+      "semua berinti"
+     ],
+     "claims": [
+      "C02",
+      "C03"
+     ]
+    },
+    {
+     "id": "token",
+     "name": "keping hitung sel",
+     "detail_level": "L2",
+     "treatment": "metaphor",
+     "anatomy": "keping sel kecil di lantai batu, delapan puluh empat koral dan sisanya aneka warna, tersusun berbaris berkedalaman",
+     "scale_ref": "satu keping mewakili satu persen",
+     "must_show": [
+      "84 keping koral dari 100"
+     ],
+     "must_not": [
+      "grafik datar"
+     ],
+     "claims": [
+      "C03"
+     ]
+    },
     {
      "id": "rbc",
      "name": "sel darah merah manusia matang",
@@ -1493,7 +1608,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -1522,50 +1638,44 @@
       "butiran hemoglobin samar",
       "rim toska sebagian"
      ]
-    },
-    {
-     "id": "capil",
-     "name": "pembuluh lebar yang menyempit menjadi kapiler",
-     "detail_level": "L2",
-     "treatment": "simplified",
-     "anatomy": "pipa berdinding sel pipih dari lebar ke sangat sempit, diameter ujung sempit lebih kecil daripada diameter cakram",
-     "scale_ref": "ujung sempit sekitar 0,6 sampai 0,8 diameter sel",
-     "must_show": [
-      "lebih sempit dari sel"
-     ],
-     "must_not": [
-      "kapiler selebar dua sel"
-     ],
-     "claims": [
-      "C10",
-      "C51"
-     ]
     }
    ],
    "environment": {
-    "setting": "lorong pembuluh darah lebar tampak samping, plasma mengalir dari kiri ke kanan",
-    "landmark": "lengkung besar dinding pembuluh dengan sambungan sel seperti ubin",
+    "setting": "teras senja bertingkat di dalam jaringan tempat aneka sel berkumpul seperti warga kota",
+    "landmark": "satu sel saraf menjulang bercabang seperti pohon di kanan",
     "types": [
-     "dinding sel pipih",
-     "cabang pembuluh kecil",
-     "cakram darah beragam kedalaman"
+     "sel kotak epitel berjajar",
+     "sel saraf bercabang",
+     "cakram darah",
+     "pecahan keping kecil"
     ],
     "life": [
-     "cakram lain berputar melintas di tiga kedalaman",
-     "riak plasma bergerak"
+     "pecahan kecil menggelinding",
+     "cabang sel saraf berpendar sesekali"
     ],
     "layers": {
-     "bg": "indigo senja ke plum",
-     "far": "cabang pembuluh pucat; titik cakram sampai cakrawala",
-     "mid": "dinding pembuluh atas dan bawah bergelombang; sungai cakram berlapis",
-     "subject": "deret cakram di penggaris batu",
-     "fg": "dua cakram blur besar melintas cepat; tiga cakram besar",
-     "atmos": "butir plasma mengalir"
+     "bg": "langit senja plum ke jingga redup",
+     "far": "bukit jaringan membulat; bukit jaringan dan sel saraf jauh",
+     "mid": "teras batu berisi gugus sel; teras bertingkat penuh aneka sel berinti",
+     "subject": "protagonis menyendiri, lalu seratus keping, lalu deret di penggaris",
+     "fg": "semak serat jaringan gelap di tepi bawah; semak serat gelap kanan bawah",
+     "atmos": "debu cahaya"
     },
-    "palette": "plum, koral, toska rim",
-    "lighting": "kunci kiri atas #ffc7a0, bayangan #35205e, rim #3ed6c4 sisi kanan"
+    "palette": "plum, jingga senja, koral, ungu inti",
+    "lighting": "kunci kanan bawah #ffb36b, bayangan #3a2066, rim #3ed6c4 sisi kiri"
    },
    "behavior": [
+    {
+     "subject": "token",
+     "action": "menggelinding membentuk baris sepuluh",
+     "trigger": "kata 'eighty-four'",
+     "result": "84 keping koral terhitung",
+     "treatment": "simplified",
+     "claims": [
+      "C02",
+      "C03"
+     ]
+    },
     {
      "subject": "rbc",
      "action": "melompat satu per satu membentuk deret tepi ke tepi",
@@ -1578,30 +1688,31 @@
     }
    ],
    "composition": {
-    "camera": "mundur lebar lalu dekat sejajar penggaris",
-    "placement": "16:9: sungai penuh; penggaris batu melintang y 0,62 dengan deret cakram. 9:16: sungai penuh; penggaris menyilang diagonal y 0,55",
-    "focal": "tanda ke-100 di penggaris",
+    "camera": "lebar, naik, lalu sejajar penggaris",
+    "placement": "16:9: protagonis x 0,78; keping 10x10 miring di lantai tengah, 84 koral; penggaris melintang y 0,62. 9:16: protagonis y 0,60; keping 10x10 di y 0,45 sampai 0,70; penggaris diagonal y 0,55",
+    "focal": "blok koral, lalu tanda ke-100",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "a river of coral discs fills a broad vessel to the far horizon, layered from large foreground cells to specks",
+    "initial": "twilight terraces crowded with assorted body cells that have violet centres, the single yellow-rimmed red cell standing apart as if it were the odd one",
     "sequence": [
-     "discs stream past in depth while the view widens (kata: trillion)",
-     "discs land one by one and pass the hundredth mark (kata: millimeter, hundred)"
+     "assorted cells turn toward the lone red cell (kata: rare)",
+     "discs roll into rows and are counted as the camera rises (kata: eighty-four, trillion)",
+     "discs land one by one and pass the hundredth mark (kata: hundred, millimeter)"
     ],
-    "camera_move": "push-out lalu lateral",
-    "secondary": "cakram berputar",
-    "transition": "cut | jembatan gagasan: satu cakram jatuh dari penggaris menuju tulang",
+    "camera_move": "pan, crane naik, lateral",
+    "secondary": "pecahan kecil menggelinding",
+    "transition": "push | jembatan gagasan: satu cakram jatuh dari penggaris menuju tulang",
     "final": "deret melewati tanda seratus",
-    "deformation": "cakram memantul saat mendarat"
+    "deformation": "keping dan cakram memantul saat mendarat"
    },
    "simplifications": [
-    "Penghitung 25 triliun adalah perkiraan; deret dihitung dari diameter 7 sampai 8 µm."
+    "Proporsi 84% dan 25 triliun adalah perkiraan untuk orang acuan; deret dihitung dari diameter 7 sampai 8 µm."
    ],
    "assets": [
     "PRIORITAS: standar",
-    "RIG: instans cakram; penggaris sebagai benda bertebal",
-    "SUARA: gemuruh aliran lalu klik beruntun"
+    "RIG: keping instans; penggaris sebagai benda bertebal",
+    "SUARA: gumam kerumunan, bunyi keping menumpuk, klik beruntun"
    ]
   },
   "s09": {
@@ -1875,7 +1986,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -3563,7 +3675,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -3723,7 +3836,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -3881,7 +3995,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -4134,7 +4249,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -4291,7 +4407,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -4517,7 +4634,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -4715,7 +4833,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -4903,7 +5022,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -5082,7 +5202,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -5290,7 +5411,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -5493,7 +5615,7 @@
     },
     {
      "id": "book",
-     "name": "buku resep (perumpamaan inti dan DNA)",
+     "name": "buku petunjuk (perumpamaan DNA di dalam inti)",
      "detail_level": "L1",
      "treatment": "metaphor",
      "anatomy": "buku tebal bersampul ungu tua dengan halaman berupa pita yang bisa terurai, berdiri di rak batu kecil sebagai perumpamaan inti sel",
@@ -5533,7 +5655,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -5622,7 +5745,7 @@
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "the axolotl mascot sits on the shelf beside the closed recipe book, looking from the book to a passing coral disc",
+    "initial": "the axolotl mascot sits on the shelf beside the closed instruction book, looking from the book to a passing coral disc",
     "sequence": [
      "mascot tilts head, disc drifts by (kata: why)",
      "plinths rise, drapes stir but stay on (kata: suspicions)"
@@ -5874,7 +5997,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -6274,7 +6398,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -6439,7 +6564,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -6471,7 +6597,7 @@
     },
     {
      "id": "book",
-     "name": "buku resep (perumpamaan inti dan DNA)",
+     "name": "buku petunjuk (perumpamaan DNA di dalam inti)",
      "detail_level": "L1",
      "treatment": "metaphor",
      "anatomy": "buku tebal bersampul ungu tua dengan halaman berupa pita yang bisa terurai, berdiri di rak batu kecil sebagai perumpamaan inti sel",
@@ -6590,7 +6716,7 @@
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "the recipe book lies behind on its shelf, a gap growing between it and the departing disc",
+    "initial": "the instruction book lies behind on its shelf, a gap growing between it and the departing disc",
     "sequence": [
      "disc moves away, shelf recedes into shadow",
      "waist squeezes, fails, rebounds (kata: divide)",
@@ -6665,7 +6791,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -6697,7 +6824,7 @@
     },
     {
      "id": "book",
-     "name": "buku resep (perumpamaan inti dan DNA)",
+     "name": "buku petunjuk (perumpamaan DNA di dalam inti)",
      "detail_level": "L1",
      "treatment": "metaphor",
      "anatomy": "buku tebal bersampul ungu tua dengan halaman berupa pita yang bisa terurai, berdiri di rak batu kecil sebagai perumpamaan inti sel",
@@ -6867,7 +6994,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -7080,7 +7208,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -7243,7 +7372,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -7492,7 +7622,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -7724,7 +7855,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -7938,7 +8070,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",
@@ -8494,7 +8627,7 @@
     },
     {
      "id": "book",
-     "name": "buku resep (perumpamaan inti dan DNA)",
+     "name": "buku petunjuk (perumpamaan DNA di dalam inti)",
      "detail_level": "L1",
      "treatment": "metaphor",
      "anatomy": "buku tebal bersampul ungu tua dengan halaman berupa pita yang bisa terurai, berdiri di rak batu kecil sebagai perumpamaan inti sel",
@@ -8534,7 +8667,8 @@
      "scale_ref": "satuan acuan: diameter 1 (sekitar 7 sampai 8 µm)",
      "must_show": [
       "dua cekungan",
-      "tanpa inti"
+      "tanpa inti",
+      "sel protagonis ditandai rim kuning tipis yang sama di sepanjang video"
      ],
      "must_not": [
       "lubang di tengah seperti donat",

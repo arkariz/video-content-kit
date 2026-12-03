@@ -2,16 +2,16 @@
  "cycle": "001",
  "track": "T07",
  "title_options": [
+  "The Cell That Throws Away Its Brain",
   "Why Would a Cell Delete Its Own DNA?",
-  "The Cell That Throws Away Its Own Nucleus",
-  "120 Days Without DNA: The Life of a Red Blood Cell"
+  "The Cell That Throws Away Its Own Nucleus"
  ],
- "title_chosen": "Why Would a Cell Delete Its Own DNA?",
+ "title_chosen": "The Cell That Throws Away Its Brain",
  "thumbnail_text": [
-  "IT THREW OUT DNA",
-  "NO DNA LEFT"
+  "THREW OUT ITS BRAIN",
+  "THREW OUT ITS DNA"
  ],
- "promise": "Setelah menonton, penonton bisa menjelaskan kenapa sel darah merah tidak punya DNA inti, apa yang didapat dan dibayarnya, dan ke mana ia pergi setelah sekitar 120 hari.",
+ "promise": "Setelah menonton, penonton bisa menjelaskan bahwa sel darah merah membuang nukleus (pusat kendali berisi DNA), apa yang didapat dan dibayarnya, dan ke mana ia pergi setelah sekitar 120 hari.",
  "creator_evidence": [],
  "pronunciations": [
   {
@@ -39,41 +39,131 @@
   {
    "id": "s01",
    "role": "hook",
-   "chapter": "The deletion",
+   "chapter": "The missing piece",
    "narration": {
-    "en": "Right now, deep inside your bones, your body is making cells that throw away their own DNA. It does this about two million times every second.",
-    "id": "Saat ini, jauh di dalam tulangmu, tubuhmu sedang membuat sel yang membuang DNA-nya sendiri. Itu terjadi sekitar dua juta kali setiap detik."
+    "en": "Right now, your blood is carrying oxygen all over your body. The tiny cells doing that job are missing something.",
+    "id": "Saat ini darahmu sedang mengantarkan oksigen ke seluruh tubuh. Sel-sel kecil yang mengerjakan tugas itu kehilangan sesuatu."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "close view inside red marrow: one coral young cell squeezes a dark violet nucleus out of its side while neighbouring young cells jostle around it",
-     "scale": "inside",
-     "motion": "the nucleus bulges out, the neck pinches, the package breaks free and tumbles",
+     "show": "a stream of red cells through a broad vessel past rounded air sacs into tissue, one cell with a thin yellow rim leading as the protagonist, oxygen beads loading and unloading",
+     "scale": "place",
+     "motion": "cells already flowing on the first frame, beads load at the sacs and unload at the tissue",
      "transition": "cut",
      "labels": [
       {
-       "text": "OWN DNA",
-       "word": "DNA"
+       "text": "OXYGEN",
+       "word": "oxygen"
       }
      ]
     },
     {
      "sentence": 2,
-     "show": "camera pulls back through the marrow cavity: many young cells across several depths each popping a small dark nucleus, a day-glow counter of freed nuclei beside a bone strut",
-     "scale": "place",
-     "motion": "ejections ripple from front to back while the counter races upward",
+     "show": "the camera picks the yellow-rimmed cell out of the crowd and closes in; a faint textbook cell with a round central part is laid over it and the same spot on the red cell is empty",
+     "scale": "object",
+     "motion": "other cells fall back, camera pushes in, the ghost overlay appears and the empty centre pulses",
      "transition": "push",
      "labels": [
       {
-       "text": "2M PER SECOND",
-       "word": "million"
+       "text": "MISSING",
+       "word": "missing"
       }
-     ],
-     "count": {
-      "value": 2000000,
-      "as": "items"
-     }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah",
+     "id": "C04"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+     "claim": "Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi)",
+     "id": "C45"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+     "claim": "Jaringan yang sangat aktif seperti otot cepat memakai oksigen untuk membuat ATP, dan oksigen lepas dari hemoglobin",
+     "id": "C46"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "role": "context",
+   "chapter": "The missing piece",
+   "narration": {
+    "en": "Before they ever reached your blood, they threw away their control center, the cell's so-called brain.",
+    "id": "Sebelum sampai ke darahmu, mereka sudah membuang pusat kendalinya, yang sering dijuluki otak sel."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the same yellow-rimmed cell, earlier, inside red marrow and still holding a dark violet control center, pushes it out of its side",
+     "scale": "inside",
+     "motion": "the picture rewinds into the marrow, the dark centre bulges out, the neck pinches and it breaks free",
+     "transition": "iris",
+     "labels": [
+      {
+       "text": "CONTROL CENTER",
+       "word": "control"
+      },
+      {
+       "text": "THE 'BRAIN'",
+       "word": "brain"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti",
+     "id": "C36"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "claim": "Inti sel umumnya dianggap pusat kendali sel karena menyimpan semua petunjuk genetik untuk membuat protein",
+     "id": "C54"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "role": "context",
+   "chapter": "The missing piece",
+   "narration": {
+    "en": "Why would your body build a cell that gives up something that important? To find out, we will follow one of these cells from the start, deep inside your bones.",
+    "id": "Kenapa tubuhmu membuat sel yang melepas sesuatu sepenting itu? Untuk tahu jawabannya, kita ikuti satu sel dari awal, jauh di dalam tulangmu."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the yellow-rimmed cell alone in the middle of a dark plum space, the cast-off centre drifting away into shadow",
+     "scale": "object",
+     "motion": "slow push toward the cell, a held beat before the question label",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "WHY?",
+       "word": "Why"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the camera sinks out of the dark into the pale lattice of a bone, a warm red pocket opening ahead",
+     "scale": "place",
+     "motion": "dive through the struts toward the red pocket",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "INSIDE YOUR BONES",
+       "word": "bones"
+      }
+     ]
     }
    ],
    "sources": [
@@ -83,11 +173,6 @@
      "id": "C13"
     },
     {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
-     "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti",
-     "id": "C36"
-    },
-    {
      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
      "claim": "Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah",
      "id": "C43"
@@ -95,140 +180,32 @@
    ]
   },
   {
-   "id": "s02",
+   "id": "s04",
    "role": "context",
-   "chapter": "The deletion",
+   "chapter": "The control center",
    "narration": {
-    "en": "These are young red blood cells, and they push that DNA out just before a long working life of carrying your oxygen. To see why, you have to know what they are giving up.",
-    "id": "Ini sel darah merah muda, dan mereka mendorong DNA itu keluar tepat sebelum masa kerja panjang mengangkut oksigenmu. Untuk tahu alasannya, kamu perlu tahu apa yang mereka lepaskan."
+    "en": "That control center is called the nucleus. Inside it sits your DNA, a book of instructions for building proteins, the small tools that do much of a cell's work. Copies of those instructions travel out into the cell, where the building happens.",
+    "id": "Pusat kendali itu disebut nukleus, atau inti sel. Di dalamnya tersimpan DNA-mu, buku petunjuk untuk membuat protein, alat-alat kecil yang mengerjakan banyak tugas sel. Salinan petunjuk itu dikirim keluar ke badan sel, tempat protein dirakit."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "the freshly emptied coral cell rolls toward an opening in the marrow vessel wall while the cast-off nucleus stays behind",
-     "scale": "object",
-     "motion": "cell drifts right and brightens, nucleus sinks left",
-     "transition": "hold",
+     "show": "cutaway of a large cell with its violet nucleus at the centre drawn as a small lit control room",
+     "scale": "inside",
+     "motion": "the cell membrane slides open and the nucleus lights up as the camera pushes in",
+     "transition": "push",
      "labels": [
       {
-       "text": "RED BLOOD CELL",
-       "word": "red"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "the axolotl mascot floats beside the discarded violet nucleus with a magnifying glass, the nucleus lit from within",
-     "scale": "object",
-     "motion": "mascot leans in, gills sway, the lens enlarges the nucleus",
-     "transition": "cut",
-     "faces": {
-      "aksolotl": "happy"
-     }
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
-     "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti",
-     "id": "C36"
-    }
-   ]
-  },
-  {
-   "id": "s03",
-   "role": "context",
-   "chapter": "The recipe book",
-   "narration": {
-    "en": "You might picture a full set of DNA tucked inside every one of your cells. Counted one by one, most of your cells have no nucleus, the compartment where that DNA is kept. Red blood cells alone make up about eighty-four percent of them.",
-    "id": "Kamu mungkin membayangkan satu set DNA lengkap terselip di setiap selmu. Kalau dihitung satu per satu, sebagian besar selmu tidak punya inti, ruang tempat DNA itu disimpan. Sel darah merah saja sekitar delapan puluh empat persen dari jumlahnya."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "a city-like crowd of assorted body cells on twilight terraces, every one first shown with a glowing violet nucleus",
-     "scale": "place",
-     "motion": "nuclei light up across the crowd one wave at a time",
-     "transition": "wipe",
-     "labels": [
-      {
-       "text": "EVERY CELL?",
-       "word": "every"
-      }
-     ],
-     "mood": "dusk"
-    },
-    {
-     "sentence": 2,
-     "show": "the same crowd: most nuclei blink out, leaving small discs and fragments empty while a few large cells keep theirs",
-     "scale": "place",
-     "motion": "lights go out in a sweep from left to right",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "NO NUCLEUS",
+       "text": "NUCLEUS",
        "word": "nucleus"
       }
      ]
     },
     {
-     "sentence": 3,
-     "show": "a hundred cell tokens standing on a stone floor regroup so that eighty-four coral discs fill most of the floor",
-     "scale": "object",
-     "motion": "discs roll into rows and are counted as camera rises",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "ABOUT 84%",
-       "word": "eighty-four"
-      }
-     ],
-     "count": {
-      "value": 84,
-      "as": "dots"
-     }
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/",
-     "claim": "Hampir 90% sel manusia diperkirakan tidak berinti, terutama sel darah merah dan trombosit (sekitar 26 triliun lawan 3 triliun berinti)",
-     "id": "C02"
-    },
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
-     "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti",
-     "id": "C36"
-    }
-   ]
-  },
-  {
-   "id": "s04",
-   "role": "context",
-   "chapter": "The recipe book",
-   "narration": {
-    "en": "Think of the nucleus as the cell's recipe book. The DNA inside holds instructions for building proteins, the small tools that do much of a cell's work. Copies of those instructions travel out into the cell, where the building happens.",
-    "id": "Anggap inti sebagai buku resep milik sel. DNA di dalamnya menyimpan petunjuk untuk membuat protein, alat-alat kecil yang mengerjakan banyak tugas sel. Salinan petunjuk itu dikirim keluar ke badan sel, tempat protein dirakit."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "cutaway of a large cell: the violet nucleus opens like a thick book resting on a ledge inside the cell, ribbon pages fanned",
-     "scale": "inside",
-     "motion": "book cover swings open and pages riffle",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "RECIPE BOOK",
-       "word": "recipe"
-      }
-     ]
-    },
-    {
      "sentence": 2,
-     "show": "from the open pages, strands of DNA lift as ribbons and small protein shapes of different silhouettes stand on a workbench beside them",
+     "show": "inside the nucleus an instruction book opens into DNA ribbons, protein shapes of different silhouettes standing on a workbench beside it",
      "scale": "inside",
-     "motion": "ribbons uncoil, protein shapes assemble one by one",
+     "motion": "book cover swings open, ribbons uncoil, protein shapes assemble one by one",
      "transition": "hold",
      "labels": [
       {
@@ -265,28 +242,33 @@
      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
      "claim": "DNA memuat informasi untuk membuat protein; penerjemahan berlangsung di ribosom",
      "id": "C49"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "claim": "Inti sel umumnya dianggap pusat kendali sel karena menyimpan semua petunjuk genetik untuk membuat protein",
+     "id": "C54"
     }
    ]
   },
   {
    "id": "s05",
    "role": "context",
-   "chapter": "The recipe book",
+   "chapter": "The control center",
    "narration": {
-    "en": "A red blood cell has one main job, which is to work as a courier. It picks up oxygen in your lungs, hands it over to the rest of you, and helps carry carbon dioxide back.",
-    "id": "Sel darah merah punya satu tugas utama, yaitu menjadi kurir. Ia mengambil oksigen di paru-paru, menyerahkannya ke bagian tubuh lain, dan ikut membawa pulang karbon dioksida."
+    "en": "The brain nickname only goes so far, because your red cells keep working for months without it. Their job is to be couriers, picking up oxygen in your lungs, handing it over to the rest of you, and helping carry carbon dioxide back.",
+    "id": "Julukan otak itu ada batasnya, karena sel darah merahmu tetap bekerja berbulan-bulan tanpanya. Tugas mereka adalah menjadi kurir: mengambil oksigen di paru-paru, menyerahkannya ke bagian tubuh lain, dan ikut membawa pulang karbon dioksida."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "one coral biconcave disc glides alone along a wide vessel seen from the side, plasma and soft wall layers around it",
+     "show": "the yellow-rimmed disc with its empty centre glides past a ring of day pegs lighting one after another",
      "scale": "object",
-     "motion": "disc rocks and rolls forward through three depths of plasma",
+     "motion": "pegs tick by while the cell keeps travelling steadily",
      "transition": "wipe",
      "labels": [
       {
-       "text": "COURIER",
-       "word": "courier"
+       "text": "MONTHS WITHOUT IT",
+       "word": "months"
       }
      ]
     },
@@ -298,8 +280,8 @@
      "transition": "push",
      "labels": [
       {
-       "text": "OXYGEN",
-       "word": "oxygen"
+       "text": "COURIER",
+       "word": "couriers"
       },
       {
        "text": "CARBON DIOXIDE",
@@ -309,6 +291,11 @@
     }
    ],
    "sources": [
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK26919/",
+     "claim": "Sel darah merah matang mamalia dewasa tidak punya inti, retikulum endoplasma, mitokondria, atau ribosom; semuanya hilang selama perkembangan",
+     "id": "C01"
+    },
     {
      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
      "claim": "Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi)",
@@ -329,15 +316,15 @@
   {
    "id": "s06",
    "role": "context",
-   "chapter": "The recipe book",
+   "chapter": "The control center",
    "narration": {
-    "en": "Inside it, the cargo rides on hemoglobin, a protein with iron in it that grabs oxygen. The more of it a cell can hold, the more places there are for oxygen. Keep that in mind, along with the recipe book.",
-    "id": "Di dalamnya, muatan itu menumpang pada hemoglobin, protein berisi besi yang menangkap oksigen. Makin banyak yang muat di dalam sel, makin banyak tempat bagi oksigen. Ingat itu, bersama buku resepnya."
+    "en": "Inside each one, the cargo rides on hemoglobin, a protein with iron in it that grabs oxygen. The more of it a cell can hold, the more places there are for oxygen. Keep that in mind, along with the instruction book.",
+    "id": "Di dalam tiap sel, muatan itu menumpang pada hemoglobin, protein berisi besi yang menangkap oksigen. Makin banyak yang muat di dalam sel, makin banyak tempat bagi oksigen. Ingat itu, bersama buku petunjuknya."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "push into the coral disc: a dense field of small four-lobed hemoglobin shapes, one in the foreground with a warm iron center catching an oxygen bead",
+     "show": "push into the coral disc: a dense field of small four-lobed hemoglobin shapes, one in the foreground with a warm iron centre catching an oxygen bead",
      "scale": "inside",
      "motion": "bead lands and the lobe lights up on the word grabs",
      "transition": "iris",
@@ -357,7 +344,7 @@
     },
     {
      "sentence": 3,
-     "show": "the closed violet recipe book floats beside the packed cell on a small stone shelf, both lit from the same side",
+     "show": "the closed violet instruction book floats beside the packed cell on a small stone shelf, both lit from the same side",
      "scale": "object",
      "motion": "book settles onto the shelf, cell bobs beside it",
      "transition": "cut"
@@ -450,46 +437,69 @@
    "role": "context",
    "chapter": "The route",
    "narration": {
-    "en": "You carry about twenty-five trillion of these couriers. Each one is tiny enough that more than a hundred, lined up edge to edge, would fit across a single millimeter.",
-    "id": "Kamu membawa sekitar dua puluh lima triliun kurir ini. Masing-masing begitu kecil sampai lebih dari seratus, dijajarkan tepi ke tepi, muat di rentang satu milimeter."
+    "en": "You might think a cell this odd must be rare. You carry about twenty-five trillion of them, around eighty-four percent of all your cells by count. Each one is so tiny that more than a hundred, lined up edge to edge, would fit across a single millimeter.",
+    "id": "Kamu mungkin mengira sel seaneh ini pasti langka. Kamu membawa sekitar dua puluh lima triliun, kira-kira delapan puluh empat persen dari seluruh selmu menurut jumlah. Masing-masing begitu kecil sampai lebih dari seratus, dijajarkan tepi ke tepi, muat di rentang satu milimeter."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "a river of coral discs fills a broad vessel to the far horizon, layered from large foreground cells to specks",
+     "show": "twilight terraces crowded with assorted body cells that have violet centres, the single yellow-rimmed red cell standing apart as if it were the odd one",
      "scale": "place",
-     "motion": "discs stream past in depth while the view widens",
-     "transition": "push",
+     "motion": "assorted cells turn toward the lone red cell",
+     "transition": "wipe",
      "labels": [
+      {
+       "text": "RARE?",
+       "word": "rare"
+      }
+     ],
+     "mood": "dusk"
+    },
+    {
+     "sentence": 2,
+     "show": "a hundred cell tokens on a stone floor regroup so that eighty-four coral discs fill most of the floor",
+     "scale": "object",
+     "motion": "discs roll into rows and are counted as the camera rises",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "ABOUT 84%",
+       "word": "eighty-four"
+      },
       {
        "text": "25 TRILLION",
        "word": "trillion"
       }
      ],
      "count": {
-      "value": 25,
-      "as": "items"
+      "value": 84,
+      "as": "dots"
      }
     },
     {
-     "sentence": 2,
-     "show": "a ruler of carved stone marked one millimeter, discs hopping into a single edge-to-edge row along it",
+     "sentence": 3,
+     "show": "a ruler of carved stone marked one millimetre, discs hopping into a single edge-to-edge row along it",
      "scale": "object",
      "motion": "discs land one by one and pass the hundredth mark",
-     "transition": "cut",
+     "transition": "push",
      "labels": [
-      {
-       "text": "1 MILLIMETER",
-       "word": "millimeter"
-      },
       {
        "text": "100+",
        "word": "hundred"
+      },
+      {
+       "text": "1 MILLIMETER",
+       "word": "millimeter"
       }
      ]
     }
    ],
    "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/",
+     "claim": "Hampir 90% sel manusia diperkirakan tidak berinti, terutama sel darah merah dan trombosit (sekitar 26 triliun lawan 3 triliun berinti)",
+     "id": "C02"
+    },
     {
      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
      "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah",
@@ -743,8 +753,8 @@
    "role": "body",
    "chapter": "Day zero",
    "narration": {
-    "en": "Inside your bone marrow, a young red blood cell is about to push out its own DNA. The shrunken nucleus slides to one side, and a ring of protein threads tightens around the neck behind it. Then the nucleus is squeezed out in a bulge, wrapped in a little membrane, and breaks away.",
-    "id": "Di dalam sumsum tulangmu, sebuah sel darah merah muda akan mendorong keluar DNA-nya sendiri. Inti yang sudah menyusut bergeser ke satu sisi, lalu cincin benang protein mengencang di leher di belakangnya. Inti itu pun terperas keluar dalam sebuah tonjolan, terbungkus selaput kecil, lalu terlepas."
+    "en": "Inside your bone marrow, a young red blood cell is about to push out its own control center, DNA and all. The shrunken nucleus slides to one side, and a ring of protein threads tightens around the neck behind it. Then the nucleus is squeezed out in a bulge, wrapped in a little membrane, and breaks away.",
+    "id": "Di dalam sumsum tulangmu, sebuah sel darah merah muda akan mendorong keluar pusat kendalinya sendiri, beserta DNA di dalamnya. Inti yang sudah menyusut bergeser ke satu sisi, lalu cincin benang protein mengencang di leher di belakangnya. Inti itu pun terperas keluar dalam sebuah tonjolan, terbungkus selaput kecil, lalu terlepas."
    },
    "shots": [
     {
@@ -755,7 +765,7 @@
      "transition": "cut",
      "labels": [
       {
-       "text": "ITS OWN DNA",
+       "text": "DNA AND ALL",
        "word": "DNA"
       }
      ]
@@ -1469,7 +1479,7 @@
    "shots": [
     {
      "sentence": 1,
-     "show": "the axolotl mascot sits on the shelf beside the closed recipe book, looking from the book to a passing coral disc",
+     "show": "the axolotl mascot sits on the shelf beside the closed instruction book, looking from the book to a passing coral disc",
      "scale": "object",
      "motion": "mascot tilts head, disc drifts by",
      "transition": "iris",
@@ -1705,7 +1715,7 @@
    "shots": [
     {
      "sentence": 1,
-     "show": "the recipe book lies behind on its shelf, a gap growing between it and the departing disc",
+     "show": "the instruction book lies behind on its shelf, a gap growing between it and the departing disc",
      "scale": "place",
      "motion": "disc moves away, shelf recedes into shadow",
      "transition": "push"
@@ -1744,8 +1754,8 @@
    "role": "body",
    "chapter": "The price",
    "narration": {
-    "en": "The recipe book is gone, and so are the builders that read its copies. That means no new proteins. The tools it left the marrow with have to last.",
-    "id": "Buku resepnya hilang, begitu pula para perakit yang membaca salinannya. Artinya tidak ada protein baru. Alat yang dibawanya dari sumsum harus awet."
+    "en": "The instruction book is gone, and so are the builders that read its copies. That means no new proteins. The tools it left the marrow with have to last.",
+    "id": "Buku petunjuknya hilang, begitu pula para perakit yang membaca salinannya. Artinya tidak ada protein baru. Alat yang dibawanya dari sumsum harus awet."
    },
    "shots": [
     {
@@ -2144,8 +2154,8 @@
    "role": "payoff",
    "chapter": "The answer",
    "narration": {
-    "en": "So why would a cell delete its own DNA? The deepest reason is still being worked out. The trade is easier to see: the cell leaves its recipe book behind, makes more room inside, and goes to work for about four months with the tools it already has.",
-    "id": "Jadi kenapa sebuah sel menghapus DNA-nya sendiri? Alasan terdalamnya masih diteliti. Pertukarannya lebih mudah dilihat: sel itu meninggalkan buku resepnya, melegakan ruang di dalam, lalu bekerja sekitar empat bulan dengan alat yang sudah ada."
+    "en": "So why would a cell throw out its control center, DNA and all? The deepest reason is still being worked out. The trade is easier to see: the cell leaves its instruction book behind, makes more room inside, and goes to work for about four months with the tools it already has.",
+    "id": "Jadi kenapa sebuah sel membuang pusat kendalinya, beserta DNA-nya? Alasan terdalamnya masih diteliti. Pertukarannya lebih mudah dilihat: sel itu meninggalkan buku petunjuknya, melegakan ruang di dalam, lalu bekerja sekitar empat bulan dengan alat yang sudah ada."
    },
    "shots": [
     {
@@ -2176,7 +2186,7 @@
     },
     {
      "sentence": 3,
-     "show": "final composition on the canal map: the closed recipe book stays on the marrow bank while the coral disc loaded with oxygen sets off around the ring of day pegs",
+     "show": "final composition on the canal map: the closed instruction book stays on the marrow bank while the coral disc loaded with oxygen sets off around the ring of day pegs",
      "scale": "map",
      "motion": "camera rises as the disc circles and pegs light behind it",
      "transition": "push",
@@ -2293,14 +2303,14 @@
   {
    "lines": [
     {
-     "text": "IT THREW OUT",
+     "text": "THREW OUT",
      "color": "#ffffff",
-     "size": 130
+     "size": 150
     },
     {
-     "text": "DNA",
+     "text": "ITS BRAIN",
      "color": "#ffe24a",
-     "size": 240
+     "size": 180
     }
    ],
    "stage": {
@@ -2312,14 +2322,14 @@
   {
    "lines": [
     {
-     "text": "NO DNA",
+     "text": "THREW OUT",
      "color": "#ffffff",
-     "size": 170
+     "size": 150
     },
     {
-     "text": "LEFT",
+     "text": "ITS DNA",
      "color": "#ffe24a",
-     "size": 190
+     "size": 200
     }
    ],
    "stage": {
@@ -2344,11 +2354,11 @@
  "chapters": [
   {
    "scene": "s01",
-   "title": "The deletion"
+   "title": "The missing piece"
   },
   {
-   "scene": "s03",
-   "title": "The recipe book"
+   "scene": "s04",
+   "title": "The control center"
   },
   {
    "scene": "s07",
@@ -2386,18 +2396,18 @@
  "sources": [
   {
    "scene": "s01",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
-   "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah"
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+   "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah"
   },
   {
    "scene": "s01",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
-   "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti"
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+   "claim": "Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi)"
   },
   {
    "scene": "s01",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
-   "claim": "Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah"
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+   "claim": "Jaringan yang sangat aktif seperti otot cepat memakai oksigen untuk membuat ATP, dan oksigen lepas dari hemoglobin"
   },
   {
    "scene": "s02",
@@ -2405,14 +2415,19 @@
    "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti"
   },
   {
-   "scene": "s03",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/",
-   "claim": "Hampir 90% sel manusia diperkirakan tidak berinti, terutama sel darah merah dan trombosit (sekitar 26 triliun lawan 3 triliun berinti)"
+   "scene": "s02",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+   "claim": "Inti sel umumnya dianggap pusat kendali sel karena menyimpan semua petunjuk genetik untuk membuat protein"
   },
   {
    "scene": "s03",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
-   "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti"
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+   "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah"
+  },
+  {
+   "scene": "s03",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+   "claim": "Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah"
   },
   {
    "scene": "s04",
@@ -2423,6 +2438,16 @@
    "scene": "s04",
    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
    "claim": "DNA memuat informasi untuk membuat protein; penerjemahan berlangsung di ribosom"
+  },
+  {
+   "scene": "s04",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+   "claim": "Inti sel umumnya dianggap pusat kendali sel karena menyimpan semua petunjuk genetik untuk membuat protein"
+  },
+  {
+   "scene": "s05",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK26919/",
+   "claim": "Sel darah merah matang mamalia dewasa tidak punya inti, retikulum endoplasma, mitokondria, atau ribosom; semuanya hilang selama perkembangan"
   },
   {
    "scene": "s05",
@@ -2463,6 +2488,11 @@
    "scene": "s07",
    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
    "claim": "Limpa merah gelap karena banyak pembuluh, disebut penyaring darah, membuang sel darah merah yang sekarat; pulpa merah berisi serat retikuler dengan makrofag"
+  },
+  {
+   "scene": "s08",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/",
+   "claim": "Hampir 90% sel manusia diperkirakan tidak berinti, terutama sel darah merah dan trombosit (sekitar 26 triliun lawan 3 triliun berinti)"
   },
   {
    "scene": "s08",

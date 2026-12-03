@@ -1,29 +1,33 @@
 # Naskah: T07 siklus 001
 
-**Why Would a Cell Delete Its Own DNA?**
+**The Cell That Throws Away Its Brain** (uji A/B dengan "Why Would a Cell Delete Its Own DNA?", rencana di `02-brief.md`)
 
-43 scene, 109 shot, 1498 kata Inggris. Perkiraan durasi 9 sampai 11 menit (belum diukur; sasaran 8 sampai 10, dipastikan setelah TTS). Sumber data mesin: `03-script.json`; arah visual: `03-visual.json`; klaim: `01-riset-viral.md`.
+43 scene, 108 shot, 1496 kata Inggris. Perkiraan durasi 9 sampai 11 menit (belum diukur; sasaran 8 sampai 10, dipastikan setelah TTS). Sumber data mesin: `03-script.json`; arah visual: `03-visual.json`; klaim: `01-riset-viral.md`.
 
 ## Ringkasan
 
-- **Janji:** Setelah menonton, penonton bisa menjelaskan kenapa sel darah merah tidak punya DNA inti, apa yang didapat dan dibayarnya, dan ke mana ia pergi setelah sekitar 120 hari.
-- **Hook:** "Right now, deep inside your bones, your body is making cells that throw away their own DNA. It does this about two million times every second."
-- **Alur:** hook, buku resep (fondasi), hari nol di sumsum, kurir yang jadi, putaran, kenapa (jujur), harga, celah limpa, jawaban dan ajakan.
-- **Judul:** Why Would a Cell Delete Its Own DNA? / The Cell That Throws Away Its Own Nucleus / 120 Days Without DNA: The Life of a Red Blood Cell
-- **Teks thumbnail:** IT THREW OUT DNA / NO DNA LEFT
-- **Shorts:** S1-throws-out-dna (s14, s15, 89 kata); S2-spleen-gap (s37, s38, s39, 114 kata)
+- **Janji:** Setelah menonton, penonton bisa menjelaskan bahwa sel darah merah membuang nukleus (pusat kendali berisi DNA), apa yang didapat dan dibayarnya, dan ke mana ia pergi setelah sekitar 120 hari.
+- **Opening (s01 sampai s03):** "Right now, your blood is carrying oxygen all over your body. The tiny cells doing that job are missing something. Before they ever reached your blood, they threw away their control center, the cell's so-called brain. Why would your body build a cell that gives up something that important? To find out, we will follow one of these cells from the start, deep inside your bones."
+- **Alur:** darah dan oksigen, sesuatu yang hilang, pusat kendali dibuang, pertanyaan, nukleus dan DNA, kurir, hari nol di sumsum, putaran, kenapa (jujur), harga, celah limpa, jawaban dan ajakan.
+- **Judul:** The Cell That Throws Away Its Brain / Why Would a Cell Delete Its Own DNA? / The Cell That Throws Away Its Own Nucleus
+- **Teks thumbnail:** THREW OUT ITS BRAIN / THREW OUT ITS DNA
+- **Shorts:** S1-throws-out-dna (s14, s15, 93 kata); S2-spleen-gap (s37, s38, s39, 114 kata)
 
 ## Checklist cerita (`gaya-cerita.md`)
 
-- [x] Scene 1: "your" di momen kunci, 2 kalimat; paradoks tentang "kamu" (kunci rencana V2 variasi A).
-- [x] Metafora "buku resep" di fondasi (s04, s06) dan penutup (s42).
-- [x] Tebakan dipatahkan: s03 (tiap sel menyimpan DNA), s20 (memakai oksigen), s27 (biru).
+- [x] Scene 1: "your" di momen kunci, 2 kalimat; paradoks tentang "kamu" (rencana V2 variasi A) selesai di s02.
+- [x] Metafora "pusat kendali berisi buku petunjuk" di fondasi (s02, s04, s06) dan penutup (s42).
+- [x] Tebakan dipatahkan: s08 (sel seaneh ini pasti langka), s20 (memakai oksigen), s27 (biru).
 - [x] Mesin insentif: aturan makrofag (s15, s16).
 - [x] Callback dengan twist: inti ditelan (s15) kembali sebagai nasib seluruh sel (s40).
 - [x] Momen jujur: s28 sampai s32 dan s42 (alasan evolusi belum pasti).
 - [x] Penutup membingkai ulang (s42) dan ajakan spesifik ke video serpihan kayu (s43).
-- [x] Klaim narasi dan label bersumber (`sources` per scene, C01 sampai C53).
+- [x] Klaim narasi dan label bersumber (`sources` per scene, C01 sampai C54).
 - [x] Subtipe disebut spesifik: sel darah merah mamalia, eritroblas, retikulosit ("young cell"), makrofag.
+
+## Judul terbayar
+
+Pembuangan "pusat kendali / brain" selesai diucapkan pada sekitar kata ke-36 (perkiraan 12 sampai 15 detik). Ambang skill anti-slop adalah 10 detik; gambarnya sudah memperlihatkan keanehan sejak kalimat kedua. Diukur setelah TTS; bila lewat jauh, kalimat s01 dipendekkan. Judul versi DNA terbayar di s02 (gambar) dan s04 (kata "DNA", perkiraan sekitar detik 30).
 
 ## Anti-slop teks (dinilai agent, 2026-12-03)
 
@@ -36,7 +40,7 @@
 | Density | 8 | 8 |
 | **Total (ambang 35)** | **38** | **37** |
 
-Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis yang sama; ini bukan QA `LULUS`. Yang masih bisa dipoles: beberapa kalimat pengantar ("Here is the route we will follow", "To see why ...").
+Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis yang sama; ini bukan QA `LULUS`.
 
 ## Gate kesiapan visual
 
@@ -48,6 +52,7 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 ## Penyederhanaan yang perlu kamu tahu
 
+- "Pusat kendali" disederhanakan dari buku ajar (C54); "brain" adalah julukan awam, dibatasi di s05. Tidak ada otak yang digambar.
 - "Sekitar satu menit per putaran" dihitung dari curah jantung dan volume darah (C12).
 - "Tidak ada protein baru" adalah inferensi dari hilangnya inti dan ribosom (C24).
 - "Tanda makan aku" mewakili fosfatidilserin; "tanda jangan" mewakili protein permukaan (C20, C33).
@@ -56,50 +61,50 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 ## Naskah
 
-### The deletion
+### The missing piece
 
 **s01** (hook)
 
-- EN: Right now, deep inside your bones, your body is making cells that throw away their own DNA. It does this about two million times every second.
-- ID: Saat ini, jauh di dalam tulangmu, tubuhmu sedang membuat sel yang membuang DNA-nya sendiri. Itu terjadi sekitar dua juta kali setiap detik.
-- Gambar: close view inside red marrow: one coral young cell squeezes a dark violet nucleus out of its side while neighbouring young cells jostle around it
-- Klaim: C13, C36, C43
+- EN: Right now, your blood is carrying oxygen all over your body. The tiny cells doing that job are missing something.
+- ID: Saat ini darahmu sedang mengantarkan oksigen ke seluruh tubuh. Sel-sel kecil yang mengerjakan tugas itu kehilangan sesuatu.
+- Gambar: a stream of red cells through a broad vessel past rounded air sacs into tissue, one cell with a thin yellow rim leading as the protagonist, oxygen beads loading and unloading
+- Klaim: C04, C45, C46
 
 **s02** (context)
 
-- EN: These are young red blood cells, and they push that DNA out just before a long working life of carrying your oxygen. To see why, you have to know what they are giving up.
-- ID: Ini sel darah merah muda, dan mereka mendorong DNA itu keluar tepat sebelum masa kerja panjang mengangkut oksigenmu. Untuk tahu alasannya, kamu perlu tahu apa yang mereka lepaskan.
-- Gambar: the freshly emptied coral cell rolls toward an opening in the marrow vessel wall while the cast-off nucleus stays behind
-- Klaim: C36
-
-### The recipe book
+- EN: Before they ever reached your blood, they threw away their control center, the cell's so-called brain.
+- ID: Sebelum sampai ke darahmu, mereka sudah membuang pusat kendalinya, yang sering dijuluki otak sel.
+- Gambar: the same yellow-rimmed cell, earlier, inside red marrow and still holding a dark violet control center, pushes it out of its side
+- Klaim: C36, C54
 
 **s03** (context)
 
-- EN: You might picture a full set of DNA tucked inside every one of your cells. Counted one by one, most of your cells have no nucleus, the compartment where that DNA is kept. Red blood cells alone make up about eighty-four percent of them.
-- ID: Kamu mungkin membayangkan satu set DNA lengkap terselip di setiap selmu. Kalau dihitung satu per satu, sebagian besar selmu tidak punya inti, ruang tempat DNA itu disimpan. Sel darah merah saja sekitar delapan puluh empat persen dari jumlahnya.
-- Gambar: a city-like crowd of assorted body cells on twilight terraces, every one first shown with a glowing violet nucleus
-- Klaim: C02, C36
+- EN: Why would your body build a cell that gives up something that important? To find out, we will follow one of these cells from the start, deep inside your bones.
+- ID: Kenapa tubuhmu membuat sel yang melepas sesuatu sepenting itu? Untuk tahu jawabannya, kita ikuti satu sel dari awal, jauh di dalam tulangmu.
+- Gambar: the yellow-rimmed cell alone in the middle of a dark plum space, the cast-off centre drifting away into shadow
+- Klaim: C13, C43
+
+### The control center
 
 **s04** (context)
 
-- EN: Think of the nucleus as the cell's recipe book. The DNA inside holds instructions for building proteins, the small tools that do much of a cell's work. Copies of those instructions travel out into the cell, where the building happens.
-- ID: Anggap inti sebagai buku resep milik sel. DNA di dalamnya menyimpan petunjuk untuk membuat protein, alat-alat kecil yang mengerjakan banyak tugas sel. Salinan petunjuk itu dikirim keluar ke badan sel, tempat protein dirakit.
-- Gambar: cutaway of a large cell: the violet nucleus opens like a thick book resting on a ledge inside the cell, ribbon pages fanned
-- Klaim: C37, C49
+- EN: That control center is called the nucleus. Inside it sits your DNA, a book of instructions for building proteins, the small tools that do much of a cell's work. Copies of those instructions travel out into the cell, where the building happens.
+- ID: Pusat kendali itu disebut nukleus, atau inti sel. Di dalamnya tersimpan DNA-mu, buku petunjuk untuk membuat protein, alat-alat kecil yang mengerjakan banyak tugas sel. Salinan petunjuk itu dikirim keluar ke badan sel, tempat protein dirakit.
+- Gambar: cutaway of a large cell with its violet nucleus at the centre drawn as a small lit control room
+- Klaim: C37, C49, C54
 
 **s05** (context)
 
-- EN: A red blood cell has one main job, which is to work as a courier. It picks up oxygen in your lungs, hands it over to the rest of you, and helps carry carbon dioxide back.
-- ID: Sel darah merah punya satu tugas utama, yaitu menjadi kurir. Ia mengambil oksigen di paru-paru, menyerahkannya ke bagian tubuh lain, dan ikut membawa pulang karbon dioksida.
-- Gambar: one coral biconcave disc glides alone along a wide vessel seen from the side, plasma and soft wall layers around it
-- Klaim: C45, C46, C50
+- EN: The brain nickname only goes so far, because your red cells keep working for months without it. Their job is to be couriers, picking up oxygen in your lungs, handing it over to the rest of you, and helping carry carbon dioxide back.
+- ID: Julukan otak itu ada batasnya, karena sel darah merahmu tetap bekerja berbulan-bulan tanpanya. Tugas mereka adalah menjadi kurir: mengambil oksigen di paru-paru, menyerahkannya ke bagian tubuh lain, dan ikut membawa pulang karbon dioksida.
+- Gambar: the yellow-rimmed disc with its empty centre glides past a ring of day pegs lighting one after another
+- Klaim: C01, C45, C46, C50
 
 **s06** (context)
 
-- EN: Inside it, the cargo rides on hemoglobin, a protein with iron in it that grabs oxygen. The more of it a cell can hold, the more places there are for oxygen. Keep that in mind, along with the recipe book.
-- ID: Di dalamnya, muatan itu menumpang pada hemoglobin, protein berisi besi yang menangkap oksigen. Makin banyak yang muat di dalam sel, makin banyak tempat bagi oksigen. Ingat itu, bersama buku resepnya.
-- Gambar: push into the coral disc: a dense field of small four-lobed hemoglobin shapes, one in the foreground with a warm iron center catching an oxygen bead
+- EN: Inside each one, the cargo rides on hemoglobin, a protein with iron in it that grabs oxygen. The more of it a cell can hold, the more places there are for oxygen. Keep that in mind, along with the instruction book.
+- ID: Di dalam tiap sel, muatan itu menumpang pada hemoglobin, protein berisi besi yang menangkap oksigen. Makin banyak yang muat di dalam sel, makin banyak tempat bagi oksigen. Ingat itu, bersama buku petunjuknya.
+- Gambar: push into the coral disc: a dense field of small four-lobed hemoglobin shapes, one in the foreground with a warm iron centre catching an oxygen bead
 - Klaim: C45, C53
 
 ### The route
@@ -113,10 +118,10 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 **s08** (context)
 
-- EN: You carry about twenty-five trillion of these couriers. Each one is tiny enough that more than a hundred, lined up edge to edge, would fit across a single millimeter.
-- ID: Kamu membawa sekitar dua puluh lima triliun kurir ini. Masing-masing begitu kecil sampai lebih dari seratus, dijajarkan tepi ke tepi, muat di rentang satu milimeter.
-- Gambar: a river of coral discs fills a broad vessel to the far horizon, layered from large foreground cells to specks
-- Klaim: C04
+- EN: You might think a cell this odd must be rare. You carry about twenty-five trillion of them, around eighty-four percent of all your cells by count. Each one is so tiny that more than a hundred, lined up edge to edge, would fit across a single millimeter.
+- ID: Kamu mungkin mengira sel seaneh ini pasti langka. Kamu membawa sekitar dua puluh lima triliun, kira-kira delapan puluh empat persen dari seluruh selmu menurut jumlah. Masing-masing begitu kecil sampai lebih dari seratus, dijajarkan tepi ke tepi, muat di rentang satu milimeter.
+- Gambar: twilight terraces crowded with assorted body cells that have violet centres, the single yellow-rimmed red cell standing apart as if it were the odd one
+- Klaim: C02, C04
 
 ### Day zero
 
@@ -157,8 +162,8 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 **s14** (body, Short S1-throws-out-dna)
 
-- EN: Inside your bone marrow, a young red blood cell is about to push out its own DNA. The shrunken nucleus slides to one side, and a ring of protein threads tightens around the neck behind it. Then the nucleus is squeezed out in a bulge, wrapped in a little membrane, and breaks away.
-- ID: Di dalam sumsum tulangmu, sebuah sel darah merah muda akan mendorong keluar DNA-nya sendiri. Inti yang sudah menyusut bergeser ke satu sisi, lalu cincin benang protein mengencang di leher di belakangnya. Inti itu pun terperas keluar dalam sebuah tonjolan, terbungkus selaput kecil, lalu terlepas.
+- EN: Inside your bone marrow, a young red blood cell is about to push out its own control center, DNA and all. The shrunken nucleus slides to one side, and a ring of protein threads tightens around the neck behind it. Then the nucleus is squeezed out in a bulge, wrapped in a little membrane, and breaks away.
+- ID: Di dalam sumsum tulangmu, sebuah sel darah merah muda akan mendorong keluar pusat kendalinya sendiri, beserta DNA di dalamnya. Inti yang sudah menyusut bergeser ke satu sisi, lalu cincin benang protein mengencang di leher di belakangnya. Inti itu pun terperas keluar dalam sebuah tonjolan, terbungkus selaput kecil, lalu terlepas.
 - Gambar: hero shot: one young coral cell large in frame inside the marrow ring, its dark nucleus glowing at the center and already drifting
 - Klaim: C36
 
@@ -263,7 +268,7 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 - EN: Now back to the question from the start: why give up the DNA at all? Scientists have good suspicions about this, and no proof that settles it.
 - ID: Sekarang kembali ke pertanyaan awal: kenapa DNA itu harus dilepas? Ilmuwan punya dugaan yang masuk akal soal ini, tanpa bukti yang menuntaskannya.
-- Gambar: the axolotl mascot sits on the shelf beside the closed recipe book, looking from the book to a passing coral disc
+- Gambar: the axolotl mascot sits on the shelf beside the closed instruction book, looking from the book to a passing coral disc
 - Klaim: tanpa klaim (ajakan)
 
 **s29** (body)
@@ -300,13 +305,13 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 - EN: What is certain is the price. Without a nucleus, a red blood cell can never divide. When you need more, the only source is new cells made from the parent cells in your marrow.
 - ID: Yang pasti adalah harganya. Tanpa inti, sel darah merah tidak akan pernah bisa membelah. Kalau kamu butuh lebih banyak, sumbernya hanya sel baru yang dibuat dari sel induk di sumsummu.
-- Gambar: the recipe book lies behind on its shelf, a gap growing between it and the departing disc
+- Gambar: the instruction book lies behind on its shelf, a gap growing between it and the departing disc
 - Klaim: tanpa klaim (ajakan)
 
 **s34** (body)
 
-- EN: The recipe book is gone, and so are the builders that read its copies. That means no new proteins. The tools it left the marrow with have to last.
-- ID: Buku resepnya hilang, begitu pula para perakit yang membaca salinannya. Artinya tidak ada protein baru. Alat yang dibawanya dari sumsum harus awet.
+- EN: The instruction book is gone, and so are the builders that read its copies. That means no new proteins. The tools it left the marrow with have to last.
+- ID: Buku petunjuknya hilang, begitu pula para perakit yang membaca salinannya. Artinya tidak ada protein baru. Alat yang dibawanya dari sumsum harus awet.
 - Gambar: inside the disc: an empty shelf where the book stood and empty benches where builders worked
 - Klaim: C49
 
@@ -365,8 +370,8 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 **s42** (payoff)
 
-- EN: So why would a cell delete its own DNA? The deepest reason is still being worked out. The trade is easier to see: the cell leaves its recipe book behind, makes more room inside, and goes to work for about four months with the tools it already has.
-- ID: Jadi kenapa sebuah sel menghapus DNA-nya sendiri? Alasan terdalamnya masih diteliti. Pertukarannya lebih mudah dilihat: sel itu meninggalkan buku resepnya, melegakan ruang di dalam, lalu bekerja sekitar empat bulan dengan alat yang sudah ada.
+- EN: So why would a cell throw out its control center, DNA and all? The deepest reason is still being worked out. The trade is easier to see: the cell leaves its instruction book behind, makes more room inside, and goes to work for about four months with the tools it already has.
+- ID: Jadi kenapa sebuah sel membuang pusat kendalinya, beserta DNA-nya? Alasan terdalamnya masih diteliti. Pertukarannya lebih mudah dilihat: sel itu meninggalkan buku petunjuknya, melegakan ruang di dalam, lalu bekerja sekitar empat bulan dengan alat yang sudah ada.
 - Gambar: the opening shot again: the young cell and its departing nucleus in the marrow, calmer light
 - Klaim: C53
 
