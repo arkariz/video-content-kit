@@ -11,6 +11,6 @@ export type SceneProps = {
   durationFrames: number;  // audioFrames + jeda
   captions: CaptionWord[];
   /** mesin R3 (gaya-visual.md): shot berwaktu dari render.mjs dan modul komponen adegan siklus */
-  r3?: { module: string; track: string; shots: import("../r3/context").R3ShotSpec[] };
+  r3?: { module: string; track: string; shots: import("../r3/context").R3ShotSpec[]; transisi?: "halus" | "klasik" };
 };
 export type VideoProps = { trackId: string; lang: Lang; scenes: SceneProps[]; hookOverride?: string; captionMode?: "word" | "sentence" };

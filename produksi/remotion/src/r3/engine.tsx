@@ -1,5 +1,5 @@
 // Mesin R3: merender `shots` satu scene. Shot mulai di kata pertama kalimatnya (waktu dari render.mjs / scripts/produksi/r3.mjs),
-// label muncul di katanya, transisi iris / wipe / dorong / potong / tahan sesuai gaya-visual.md bagian 3.
+// label muncul di katanya. Transisi: gaya "halus" (bawaan, silang berkamera) atau "klasik" (siklus lama), PIPELINE.md "Transisi".
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import type { SceneProps } from "../lib/types";
@@ -9,6 +9,9 @@ import { ShotDef, getShots, toDef } from "./registry";
 
 /** Lama transisi (detik). Sama dengan TRANS_S di scripts/produksi/r3.mjs. */
 export const TRANS = { iris: 0.45, wipe: 0.4, push: 0.3, cut: 0, hold: 0 } as const;
+/** Gaya halus: setiap pergantian gambar disilang, berpusat di kata pertama kalimat. */
+export const TRANS_HALUS = { iris: 0.9, wipe: 0.8, push: 0.8, cut: 0.35, hold: 0 } as const;
+const isHalus = (s: SceneProps) => s.r3?.transisi !== "klasik";
 const LABEL_BG = ["#e2573d", "#2c8c86", "#3f7cac", "#8b6bb1", "#d8322b"];
 
 type Seg = {
@@ -19,7 +22,7 @@ type Seg = {
 /** Gabungkan shot `hold` ke shot sebelumnya, lalu hitung waktu masuk tiap segmen (detik scene). */
 export function buildSegments(s: SceneProps, fps: number, chained: boolean): Seg[] {
   const shots = s.r3?.shots ?? []; const defs = getShots(s.r3?.module)?.[s.id] ?? [];
-  const sceneEnd = s.durationFrames / fps; const segs: Seg[] = [];
+  const sceneEnd = s.durationFrames / fps; const segs: Seg[] = []; const halus = isHalus(s);
   shots.forEach((sh, i) => {
     const last = segs[segs.length - 1];
     if (i > 0 && sh.transition === "hold" && last) { last.shots.push(sh); if (!last.def) last.def = toDef(defs[i]); return; }
@@ -27,13 +30,14 @@ export function buildSegments(s: SceneProps, fps: number, chained: boolean): Seg
   });
   segs.forEach((g, k) => {
     g.end = k < segs.length - 1 ? segs[k + 1].start : sceneEnd;
-    const tr = g.transition as keyof typeof TRANS; const d = TRANS[tr] ?? 0;
+    const tr = g.transition as keyof typeof TRANS; const d = (halus ? TRANS_HALUS : TRANS)[tr] ?? 0;
     if (k === 0) { // masuk dari scene sebelumnya: transisi di awal scene, hanya bila scene sebelumnya juga R3
-      const on = chained && d > 0; g.enterA = 0; g.pivot = on ? (tr === "wipe" ? d / 2 : d) : 0; g.enterB = on ? (tr === "push" ? d + 0.5 : d) : 0;
+      const on = chained && d > 0; g.enterA = 0; g.pivot = on ? (halus || tr === "wipe" ? d / 2 : d) : 0; g.enterB = on ? (!halus && tr === "push" ? d + 0.5 : d) : 0;
       if (!on) g.transition = "cut";
     } else {
       const lo = segs[k - 1].start + 0.3;
-      if (tr === "iris") { g.enterA = Math.max(lo, g.start - d); g.pivot = g.start; g.enterB = g.start; }
+      if (halus) { g.enterA = d > 0 ? Math.max(lo, g.start - d / 2) : g.start; g.pivot = g.start; g.enterB = d > 0 ? Math.max(g.enterA, Math.min(g.enterA + d, g.end - 0.1)) : g.start; }
+      else if (tr === "iris") { g.enterA = Math.max(lo, g.start - d); g.pivot = g.start; g.enterB = g.start; }
       else if (tr === "wipe") { g.enterA = Math.max(lo, g.start - d / 2); g.pivot = g.start; g.enterB = g.enterA + d; }
       else if (tr === "push") { g.enterA = g.start; g.pivot = g.start; g.enterB = g.start + 0.5; }
       else { g.enterA = g.start; g.pivot = g.start; g.enterB = g.start; }
@@ -41,7 +45,7 @@ export function buildSegments(s: SceneProps, fps: number, chained: boolean): Seg
   });
   segs.forEach((g, k) => {
     const next = segs[k + 1];
-    const outAt = (next ? (next.transition === "push" ? next.start - 0.6 : next.enterA) : g.end - 0.15) - 0.25 - g.start;
+    const outAt = (next ? (!halus && next.transition === "push" ? next.start - 0.6 : next.enterA) : g.end - 0.15) - 0.25 - g.start;
     g.out = outAt;
     g.labels = g.shots.flatMap((sh) => (sh.labels ?? []).map((l) => ({ text: l.text, word: l.word, at: (l.atMs ?? sh.startMs + 300) / 1000 - g.start, out: Math.max(outAt, (l.atMs ?? 0) / 1000 - g.start + 0.8), found: l.found })));
     g.words = g.shots.flatMap((sh) => (sh.words ?? []).map((w) => ({ text: w.text, at: w.startMs / 1000 - g.start, end: w.endMs / 1000 - g.start })));
@@ -109,13 +113,22 @@ export const R3Scene: React.FC<{ s: SceneProps; prev?: SceneProps; vertical: boo
   };
   const outgoing = k > 0 ? segs[k - 1] : prevSegs[prevSegs.length - 1];
   const outIsPrev = k === 0;
-  const inTrans = g.transition !== "cut" && T < g.enterB && !!outgoing;
-  const nextPush = segs[k + 1]?.transition === "push" ? segs[k + 1] : null;
+  const halus = isHalus(s);
+  const inTrans = (halus || g.transition !== "cut") && T < g.enterB && !!outgoing;
+  const nextPush = !halus && segs[k + 1]?.transition === "push" ? segs[k + 1] : null;
 
   const layers: React.ReactNode[] = [];
   const shift = (d?: ShotDef | null) => (vertical ? W / 2 - (d?.opts.focus ?? W / 2) : 0); // koordinat segmen → layar (Shorts)
   const o0 = g.def?.opts.from ?? [W / 2, H / 2]; const origin: [number, number] = [o0[0] + shift(g.def), o0[1]];
-  if (inTrans && g.transition === "iris") {
+  if (halus && inTrans) {
+    // silang berkamera: tanpa garis, cincin, kilat, atau blur. Lapisan bawah selalu menutup penuh.
+    const p = seg(T, g.enterA, g.enterB, Easing.inOut(Easing.sin));
+    const layer = (key: string, x: Seg, isPrev: boolean, opacity: number, transform = "none") => <AbsoluteFill key={key} style={{ opacity, transform, transformOrigin: key === "a" || key === "b" ? "50% 50%" : `${origin[0]}px ${origin[1]}px` }}>{view(x, isPrev)}</AbsoluteFill>;
+    if (g.transition === "push") layers.push(layer("i", g, false, 1), layer("o", outgoing!, outIsPrev, 1 - p, `scale(${1 + 0.35 * p})`)); // menyelam menembus gambar lama
+    else if (g.transition === "wipe") layers.push(layer("a", g, false, 1, `translateX(${100 * (1 - p)}px) scale(${1.12 - 0.12 * p})`), layer("b", outgoing!, outIsPrev, 1 - p, `translateX(${-100 * p}px) scale(${1 + 0.12 * p})`)); // kamera bergeser
+    else if (g.transition === "iris") layers.push(layer("o", outgoing!, outIsPrev, 1), layer("i", g, false, p, `scale(${1.22 - 0.22 * p})`)); // gambar baru mengendap dari dekat
+    else layers.push(layer("o", outgoing!, outIsPrev, 1), layer("i", g, false, p)); // silang pendek
+  } else if (inTrans && g.transition === "iris") {
     const p = seg(T, g.enterA, g.pivot, Easing.in(Easing.quad));
     const r = mix(0, Math.hypot(visW, H) * 1.05, p);
     layers.push(<AbsoluteFill key="o">{view(outgoing!, outIsPrev)}</AbsoluteFill>);
@@ -131,7 +144,7 @@ export const R3Scene: React.FC<{ s: SceneProps; prev?: SceneProps; vertical: boo
     // awal scene: dorong keluar dari shot terakhir scene sebelumnya
     const p = seg(T, g.enterA, g.pivot, Easing.in(Easing.cubic));
     layers.push(<AbsoluteFill key="o" style={{ transform: `scale(${1 + p * 1.8})`, transformOrigin: `${origin[0]}px ${origin[1]}px`, filter: `brightness(${1 + p * 0.9}) blur(${p * 8}px)` }}>{view(outgoing!, outIsPrev)}</AbsoluteFill>);
-  } else if (g.transition === "push" && T < g.enterB && (k > 0 || chained)) {
+  } else if (!halus && g.transition === "push" && T < g.enterB && (k > 0 || chained)) {
     const p = seg(T, g.pivot, g.enterB, Easing.out(Easing.cubic));
     layers.push(<AbsoluteFill key="i" style={{ transform: `scale(${mix(1.14, 1, p)})`, transformOrigin: `${origin[0]}px ${origin[1]}px` }}>{view(g)}</AbsoluteFill>);
     layers.push(<AbsoluteFill key="flash" style={{ background: "#fffbea", opacity: 0.65 * (1 - seg(T, g.pivot, g.pivot + 0.18)) }} />);
@@ -148,7 +161,7 @@ export const R3Scene: React.FC<{ s: SceneProps; prev?: SceneProps; vertical: boo
   // efek suara: pop di label, whoosh di transisi
   const sfx: { at: number; name: string; v: number }[] = [];
   segs.forEach((x) => {
-    if (x.transition !== "cut" && (x.k > 0 || chained)) sfx.push({ at: Math.max(0, Math.round(x.enterA * fps)), name: "whoosh", v: 0.22 });
+    if (x.transition !== "cut" && (x.k > 0 || chained)) sfx.push({ at: Math.max(0, Math.round(x.enterA * fps)), name: "whoosh", v: halus ? 0.1 : 0.22 });
     x.labels.forEach((l) => sfx.push({ at: Math.max(0, Math.round((x.start + l.at) * fps)), name: "pop", v: 0.16 }));
   });
   return (

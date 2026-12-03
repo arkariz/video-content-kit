@@ -91,7 +91,7 @@ Kamera melayani penjelasan: setiap gerak kamera harus menjawab "apa yang sekaran
 | Tracking | mengikuti subjek bergerak | `cam.x/y` = posisi subjek dikurangi offset tetap, dihaluskan | `at` = posisi subjek tiap frame | ikut subjek; offset berubah pelan |
 | Orbit | memperlihatkan bentuk 3D atau sisi lain | (tidak; pakai 3D) | yaw `a→b` minimal 20° (`CAMS.left`/`right`) | 3 sampai 8 dtk |
 | Parallax | menegaskan kedalaman saat kamera bergerak | `Layer d`: latar 0 sampai 0,3, lingkungan 0,6, subjek 1, latar depan 1,3 sampai 1,8 | otomatis dari perspektif | mengikuti gerak kamera |
-| Push-through | masuk ke dalam benda (pipa, sel) | transisi `push`, atau `cam.z` membesar sampai benda memenuhi layar lalu shot baru mulai 1,14× | `d` menuju 0 menembus permukaan, `Post` blur naik di akhir | 0,6 sampai 1,2 dtk, `in(cubic)` lalu shot baru `out(cubic)` |
+| Push-through | masuk ke dalam benda (pipa, sel) | transisi `push`, atau `cam.z` membesar sampai benda memenuhi layar lalu disilang ke shot baru | `d` menuju 0 menembus permukaan, `Post` blur naik di akhir | 0,6 sampai 1,2 dtk, `in(cubic)` lalu shot baru `out(cubic)` |
 | Transisi skala | pindah skala (kota → jalan → pipa) | iris dari titik pada benda, atau dolly + crossfade lapisan | dolly sangat besar, lingkungan skala baru diganti saat layar penuh | 0,45 sampai 1,5 dtk |
 | Focus shift | narasi pindah dari satu subjek ke subjek lain | `Blur b` dipindah antar `Layer` | DOF `Post` (fokus pada jarak subjek baru) | 0,4 sampai 0,8 dtk |
 | Reveal | membuka konteks yang tadinya tertutup | `cam.z` mundur, latar depan bergeser keluar bingkai | `CAMS.pull` atau `pitch` naik ke `top`/`map` | 1,5 sampai 3 dtk |
@@ -123,25 +123,27 @@ Batas: maksimal tiga benda bergerak menonjol bersamaan; selebihnya bergerak keci
 ### 4. Transisi
 Transisi dipilih menurut makna naratif (kolom `transition` di `shots`, rinciannya di `03-visual.json` `animation.transition`).
 
+**Gaya halus** (keputusan kreator 2026-12-03, bawaan semua siklus baru): setiap pergantian disilang dan berpusat di kata pertama kalimat. **Dilarang:** kilat putih, ledakan terang dengan blur, cincin atau garis putih di batas gambar. Karena dua gambar sempat tampak bersamaan, shot yang bersebelahan sebaiknya menaruh subjek di posisi yang bersambung dan `from` menunjuk benda yang dituju. Siklus yang sudah dirender sebelum keputusan ini (daftar `KLASIK` di `scripts/produksi/render.mjs`) tetap memakai gaya klasik; `--transisi halus|klasik` mengganti untuk satu render.
+
 | Transisi | Makna | Status | Cara |
 | --- | --- | --- | --- |
-| `cut` | topik baru | ada | langsung |
+| `cut` | topik baru | ada | silang pendek 0,35 dtk |
 | `hold` | kalimat masih bicara gambar yang sama | ada | isi `null` di `04-shots.tsx`, label tetap muncul di katanya |
-| `iris` | masuk ke skala lebih kecil | ada | 0,45 dtk, lingkaran bergaris putih dari titik `from`, mempercepat, terbuka penuh di kata pertama |
-| `wipe` | pindah tempat atau waktu di skala sama | ada | 0,4 dtk, garis putih 8 px kiri ke kanan, berpusat di kata pertama |
-| `push` | masuk ke dalam benda | ada | shot lama menyala lalu didorong masuk 0,3 dtk ke titik `from`; shot baru mulai 1,14× lalu mengendap 0,5 dtk |
+| `iris` | masuk ke skala lebih kecil, atau kilas balik | ada | 0,9 dtk, gambar baru muncul silang sambil mengendap 1,22× ke 1× di titik `from` |
+| `wipe` | pindah tempat atau waktu di skala sama | ada | 0,8 dtk, kamera bergeser: gambar lama memudar ke kiri, gambar baru masuk dari kanan |
+| `push` | masuk ke dalam benda | ada | 0,8 dtk, gambar lama dibesarkan sampai 1,35× ke titik `from` sambil memudar menembus ke gambar baru |
 | Match cut | dua benda berbentuk sama di dua skala/tempat | dalam shot | posisi dan ukuran benda dikunci sama di akhir shot A dan awal shot B, transisi `cut` |
 | Shape morph | benda berubah jadi benda lain | dalam shot | morph (bagian 3) di akhir shot, lalu `hold` atau `cut` |
 | Scale transition | kota → pipa → tetes | dalam shot | dolly / push-through (bagian 2) dalam satu komponen yang menggambar dua skala |
 | Camera transition | kamera terus bergerak melintasi batas shot | dalam shot | satu komponen untuk dua kalimat (shot kedua `hold`) dengan kamera kontinu |
 | Mask reveal | konteks dibuka lewat bentuk | dalam shot | `clipPath` bentuk yang membesar, mengikuti benda |
-| Dissolve | perubahan waktu yang tenang | belum ada sebagai jenis | opasitas silang dalam satu komponen (0,6 sampai 1 dtk); hemat |
+| Dissolve | perubahan waktu yang tenang | lewat `cut` | `cut` kini silang pendek 0,35 dtk; silang yang lebih panjang ditulis dalam satu komponen |
 | Environment transition | lingkungan berubah, subjek tetap | dalam shot | subjek di lapisan 3 tetap, lapisan 1 sampai 2 berganti dengan wipe lembut atau perubahan cahaya |
 | Object-based | benda yang lewat menutup layar | dalam shot | benda latar depan besar melintas, shot baru di baliknya (`hold` + kamera kontinu) |
 
 Aturan:
 - Transisi shot pertama scene hanya berlaku bila scene sebelumnya juga R3; selain itu potong langsung.
-- Efek suara otomatis: `pop` di setiap label, `whoosh` di setiap transisi (dari pustaka ElevenLabs, bagian "Suara" di bawah).
+- Efek suara otomatis: `pop` di setiap label, `whoosh` pelan di setiap `iris`, `wipe`, dan `push` (dari pustaka ElevenLabs, bagian "Suara" di bawah).
 - Transisi "dalam shot" ditulis di komponen. Kontrak `transition` tidak berubah.
 
 ### 5. Cahaya dan atmosfer
@@ -417,7 +419,7 @@ node scripts/pipeline/still.mjs --track T02 --siklus 005 [--cek]                
 
 ### Belum ada
 - Shorts versi 2D masih memotong bagian tengah 16:9 di titik `focus`.
-- `dissolve` belum menjadi jenis transisi kontrak.
+- `dissolve` bukan jenis transisi kontrak tersendiri; `cut` sudah disilang pendek pada gaya halus.
 
 ## Alat rilis (dashboard, YouTube dan Facebook)
 

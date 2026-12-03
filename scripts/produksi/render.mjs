@@ -26,6 +26,9 @@ const shotsFile = path.join(path.dirname(scriptPath), "04-shots.tsx");
 // Pindai 04-shots.tsx dan semua .tsx di folder siklus (mis. parts/), karena import 3D bisa ada di file bagian.
 const tsxFiles = (d) => fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap((x) => x.isDirectory() ? tsxFiles(path.join(d, x.name)) : x.name.endsWith(".tsx") ? [path.join(d, x.name)] : []) : [];
 const gl = fs.existsSync(shotsFile) && tsxFiles(path.dirname(shotsFile)).some((f) => /@r3\/three|r3\/soft\//.test(fs.readFileSync(f, "utf8"))) ? ["--gl=angle"] : [];
+// Gaya transisi: "halus" untuk semua siklus baru; siklus yang sudah dirender dengan gaya lama tetap "klasik" (--transisi mengganti).
+const KLASIK = new Set(["T01/001", "T01/002", "T01/004", "T01/005", "T02/001", "T02/002", "T02/003", "T02/004", "T02/005", "T07/001"]);
+const transisi = o.transisi || (!contoh && KLASIK.has(`${o.track}/${o.siklus}`) ? "klasik" : "halus");
 const FPS = 30; const PAUSE = Math.round(parseFloat(o.pause ?? "0.9") * FPS); // jeda akhir scene (detik)
 const cutDef = cut && script.shorts_cuts.find((c) => c.name === cut);
 const ids = o.still ? o.still.split(",") : o.scenes ? o.scenes.split(",") : cutDef ? cutDef.scene_ids : script.scenes.map((s) => s.id);
@@ -35,7 +38,7 @@ const scenes = ids.map((id, idx) => { const s = script.scenes.find((x) => x.id =
   if (!s.shots?.length) throw new Error(`${id}: scene tanpa shots; mesin lama sudah dihapus (pulihkan dari git, commit 410b8ab)`);
   let r3; { // mesin R3: waktu shot dan label dari caption per kata (scripts/produksi/r3.mjs)
     const tm = timeShots(s, caps[id] || [], (durationFrames / FPS) * 1000); for (const w of tm.warn) console.log("  peringatan R3:", w);
-    r3 = { module: shotsModule, track: o.track, shots: tm.shots }; }
+    r3 = { module: shotsModule, track: o.track, shots: tm.shots, transisi }; }
   return { id, type: s.visual?.type ?? (r3 ? "r3" : ""), text: s.visual?.on_screen_text || "", description: s.visual?.description ?? "", audio: `audio/${o.track}/${o.siklus}/${lang}/${id}.mp3`, r3, audioFrames, durationFrames, captions: caps[id] || [] }; });
 // --dub id : track audio bahasa lain dengan timing persis video `lang` (efek suara ikut). Hanya audio yang dirender.
 const dubbed = [];
