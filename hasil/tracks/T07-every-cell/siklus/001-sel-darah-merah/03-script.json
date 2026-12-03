@@ -1,0 +1,2637 @@
+{
+ "cycle": "001",
+ "track": "T07",
+ "title_options": [
+  "Why Would a Cell Delete Its Own DNA?",
+  "The Cell That Throws Away Its Own Nucleus",
+  "120 Days Without DNA: The Life of a Red Blood Cell"
+ ],
+ "title_chosen": "Why Would a Cell Delete Its Own DNA?",
+ "thumbnail_text": [
+  "IT THREW OUT DNA",
+  "NO DNA LEFT"
+ ],
+ "promise": "Setelah menonton, penonton bisa menjelaskan kenapa sel darah merah tidak punya DNA inti, apa yang didapat dan dibayarnya, dan ke mana ia pergi setelah sekitar 120 hari.",
+ "creator_evidence": [],
+ "pronunciations": [
+  {
+   "term": "hemoglobin",
+   "say_as": "HEE-muh-gloh-bin"
+  },
+  {
+   "term": "macrophage",
+   "say_as": "MAK-roh-fayj"
+  },
+  {
+   "term": "capillaries",
+   "say_as": "KAP-uh-lair-eez"
+  }
+ ],
+ "anchor": {
+  "kind": "map",
+  "desc": "satu sel koral di lintasan pembuluh melingkar sebagai lanskap kecil dengan empat tempat (sumsum, paru, otot, limpa) dan cincin pasak hari 0 sampai sekitar 120. Muncul di s07, s21, s27, s36, s42."
+ },
+ "cast": [
+  "aksolotl"
+ ],
+ "visual_spec": "03-visual.json",
+ "scenes": [
+  {
+   "id": "s01",
+   "role": "hook",
+   "chapter": "The deletion",
+   "narration": {
+    "en": "Right now, deep inside your bones, your body is making cells that throw away their own DNA. It does this about two million times every second.",
+    "id": "Saat ini, jauh di dalam tulangmu, tubuhmu sedang membuat sel yang membuang DNA-nya sendiri. Itu terjadi sekitar dua juta kali setiap detik."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "close view inside red marrow: one coral young cell squeezes a dark violet nucleus out of its side while neighbouring young cells jostle around it",
+     "scale": "inside",
+     "motion": "the nucleus bulges out, the neck pinches, the package breaks free and tumbles",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "OWN DNA",
+       "word": "DNA"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "camera pulls back through the marrow cavity: many young cells across several depths each popping a small dark nucleus, a day-glow counter of freed nuclei beside a bone strut",
+     "scale": "place",
+     "motion": "ejections ripple from front to back while the counter races upward",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "2M PER SECOND",
+       "word": "million"
+      }
+     ],
+     "count": {
+      "value": 2000000,
+      "as": "items"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+     "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah",
+     "id": "C13"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti",
+     "id": "C36"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+     "claim": "Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah",
+     "id": "C43"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "role": "context",
+   "chapter": "The deletion",
+   "narration": {
+    "en": "These are young red blood cells, and they push that DNA out just before a long working life of carrying your oxygen. To see why, you have to know what they are giving up.",
+    "id": "Ini sel darah merah muda, dan mereka mendorong DNA itu keluar tepat sebelum masa kerja panjang mengangkut oksigenmu. Untuk tahu alasannya, kamu perlu tahu apa yang mereka lepaskan."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the freshly emptied coral cell rolls toward an opening in the marrow vessel wall while the cast-off nucleus stays behind",
+     "scale": "object",
+     "motion": "cell drifts right and brightens, nucleus sinks left",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "RED BLOOD CELL",
+       "word": "red"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the axolotl mascot floats beside the discarded violet nucleus with a magnifying glass, the nucleus lit from within",
+     "scale": "object",
+     "motion": "mascot leans in, gills sway, the lens enlarges the nucleus",
+     "transition": "cut",
+     "faces": {
+      "aksolotl": "happy"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti",
+     "id": "C36"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "role": "context",
+   "chapter": "The recipe book",
+   "narration": {
+    "en": "You might picture a full set of DNA tucked inside every one of your cells. Counted one by one, most of your cells have no nucleus, the compartment where that DNA is kept. Red blood cells alone make up about eighty-four percent of them.",
+    "id": "Kamu mungkin membayangkan satu set DNA lengkap terselip di setiap selmu. Kalau dihitung satu per satu, sebagian besar selmu tidak punya inti, ruang tempat DNA itu disimpan. Sel darah merah saja sekitar delapan puluh empat persen dari jumlahnya."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "a city-like crowd of assorted body cells on twilight terraces, every one first shown with a glowing violet nucleus",
+     "scale": "place",
+     "motion": "nuclei light up across the crowd one wave at a time",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "EVERY CELL?",
+       "word": "every"
+      }
+     ],
+     "mood": "dusk"
+    },
+    {
+     "sentence": 2,
+     "show": "the same crowd: most nuclei blink out, leaving small discs and fragments empty while a few large cells keep theirs",
+     "scale": "place",
+     "motion": "lights go out in a sweep from left to right",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "NO NUCLEUS",
+       "word": "nucleus"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "a hundred cell tokens standing on a stone floor regroup so that eighty-four coral discs fill most of the floor",
+     "scale": "object",
+     "motion": "discs roll into rows and are counted as camera rises",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "ABOUT 84%",
+       "word": "eighty-four"
+      }
+     ],
+     "count": {
+      "value": 84,
+      "as": "dots"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/",
+     "claim": "Hampir 90% sel manusia diperkirakan tidak berinti, terutama sel darah merah dan trombosit (sekitar 26 triliun lawan 3 triliun berinti)",
+     "id": "C02"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti",
+     "id": "C36"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "role": "context",
+   "chapter": "The recipe book",
+   "narration": {
+    "en": "Think of the nucleus as the cell's recipe book. The DNA inside holds instructions for building proteins, the small tools that do much of a cell's work. Copies of those instructions travel out into the cell, where the building happens.",
+    "id": "Anggap inti sebagai buku resep milik sel. DNA di dalamnya menyimpan petunjuk untuk membuat protein, alat-alat kecil yang mengerjakan banyak tugas sel. Salinan petunjuk itu dikirim keluar ke badan sel, tempat protein dirakit."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "cutaway of a large cell: the violet nucleus opens like a thick book resting on a ledge inside the cell, ribbon pages fanned",
+     "scale": "inside",
+     "motion": "book cover swings open and pages riffle",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "RECIPE BOOK",
+       "word": "recipe"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "from the open pages, strands of DNA lift as ribbons and small protein shapes of different silhouettes stand on a workbench beside them",
+     "scale": "inside",
+     "motion": "ribbons uncoil, protein shapes assemble one by one",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "DNA",
+       "word": "DNA"
+      },
+      {
+       "text": "PROTEINS",
+       "word": "proteins"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "thin paper copies slide out through the nucleus wall and arrive at small round builders in the cytoplasm, which fold out new tools",
+     "scale": "inside",
+     "motion": "copies glide along a curved path, builders click and release a tool",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "COPIES",
+       "word": "Copies"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "claim": "Inti mengirim perintah ke sel lewat molekul pembawa pesan yang menerjemahkan informasi dari DNA",
+     "id": "C37"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
+     "claim": "DNA memuat informasi untuk membuat protein; penerjemahan berlangsung di ribosom",
+     "id": "C49"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "role": "context",
+   "chapter": "The recipe book",
+   "narration": {
+    "en": "A red blood cell has one main job, which is to work as a courier. It picks up oxygen in your lungs, hands it over to the rest of you, and helps carry carbon dioxide back.",
+    "id": "Sel darah merah punya satu tugas utama, yaitu menjadi kurir. Ia mengambil oksigen di paru-paru, menyerahkannya ke bagian tubuh lain, dan ikut membawa pulang karbon dioksida."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "one coral biconcave disc glides alone along a wide vessel seen from the side, plasma and soft wall layers around it",
+     "scale": "object",
+     "motion": "disc rocks and rolls forward through three depths of plasma",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "COURIER",
+       "word": "courier"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "a split path: on the left the disc scoops bright oxygen beads at a rounded air sac, on the right it releases them to a muscle and takes on a few grey-blue gas beads",
+     "scale": "place",
+     "motion": "beads stream in on the word oxygen, stream out toward the muscle, grey beads ride back",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "OXYGEN",
+       "word": "oxygen"
+      },
+      {
+       "text": "CARBON DIOXIDE",
+       "word": "carbon"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+     "claim": "Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi)",
+     "id": "C45"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+     "claim": "Jaringan yang sangat aktif seperti otot cepat memakai oksigen untuk membuat ATP, dan oksigen lepas dari hemoglobin",
+     "id": "C46"
+    },
+    {
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK26919/",
+     "claim": "Sel darah merah mengangkut O2 dan CO2 yang terikat hemoglobin",
+     "id": "C50"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "role": "context",
+   "chapter": "The recipe book",
+   "narration": {
+    "en": "Inside it, the cargo rides on hemoglobin, a protein with iron in it that grabs oxygen. The more of it a cell can hold, the more places there are for oxygen. Keep that in mind, along with the recipe book.",
+    "id": "Di dalamnya, muatan itu menumpang pada hemoglobin, protein berisi besi yang menangkap oksigen. Makin banyak yang muat di dalam sel, makin banyak tempat bagi oksigen. Ingat itu, bersama buku resepnya."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "push into the coral disc: a dense field of small four-lobed hemoglobin shapes, one in the foreground with a warm iron center catching an oxygen bead",
+     "scale": "inside",
+     "motion": "bead lands and the lobe lights up on the word grabs",
+     "transition": "iris",
+     "labels": [
+      {
+       "text": "HEMOGLOBIN",
+       "word": "hemoglobin"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the field packs fuller as the camera backs out, every new shape offering open slots that fill with beads",
+     "scale": "inside",
+     "motion": "shapes slide in and slots fill in a wave",
+     "transition": "hold"
+    },
+    {
+     "sentence": 3,
+     "show": "the closed violet recipe book floats beside the packed cell on a small stone shelf, both lit from the same side",
+     "scale": "object",
+     "motion": "book settles onto the shelf, cell bobs beside it",
+     "transition": "cut"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+     "claim": "Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi)",
+     "id": "C45"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "claim": "Karena sel darah merah matang tidak punya sebagian besar organel, ada lebih banyak ruang di dalamnya untuk hemoglobin",
+     "id": "C53"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "role": "context",
+   "chapter": "The route",
+   "narration": {
+    "en": "Here is the route we will follow. It starts in the marrow inside your bones, passes through your lungs and a working muscle, and often ends in an organ called the spleen. A red blood cell that reaches your blood lasts about a hundred and twenty days.",
+    "id": "Inilah rute yang akan kita ikuti. Mulainya di sumsum di dalam tulangmu, lewat paru-paru dan otot yang sedang bekerja, dan sering berakhir di organ bernama limpa. Sel darah merah yang sampai ke darah bertahan sekitar seratus dua puluh hari."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "a circular vessel canal seen from above as a miniature landscape with four places on its banks, a coral cell floating at the start",
+     "scale": "map",
+     "motion": "camera rises and the canal water begins to flow",
+     "transition": "wipe"
+    },
+    {
+     "sentence": 2,
+     "show": "the four places light in order: bone with red marrow, rounded lung sacs, striped muscle, dark red spleen",
+     "scale": "map",
+     "motion": "each place glows on its word while the cell passes it",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "MARROW",
+       "word": "marrow"
+      },
+      {
+       "text": "SPLEEN",
+       "word": "spleen"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "a ring of day pegs around the canal, a marker beginning to travel from day zero toward day one hundred and twenty",
+     "scale": "map",
+     "motion": "pegs light one after another around the ring",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "ABOUT 120 DAYS",
+       "word": "twenty"
+      }
+     ],
+     "count": {
+      "value": 120,
+      "as": "timeline"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+     "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah",
+     "id": "C13"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+     "claim": "Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah",
+     "id": "C43"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+     "claim": "Limpa merah gelap karena banyak pembuluh, disebut penyaring darah, membuang sel darah merah yang sekarat; pulpa merah berisi serat retikuler dengan makrofag",
+     "id": "C44"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "role": "context",
+   "chapter": "The route",
+   "narration": {
+    "en": "You carry about twenty-five trillion of these couriers. Each one is tiny enough that more than a hundred, lined up edge to edge, would fit across a single millimeter.",
+    "id": "Kamu membawa sekitar dua puluh lima triliun kurir ini. Masing-masing begitu kecil sampai lebih dari seratus, dijajarkan tepi ke tepi, muat di rentang satu milimeter."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "a river of coral discs fills a broad vessel to the far horizon, layered from large foreground cells to specks",
+     "scale": "place",
+     "motion": "discs stream past in depth while the view widens",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "25 TRILLION",
+       "word": "trillion"
+      }
+     ],
+     "count": {
+      "value": 25,
+      "as": "items"
+     }
+    },
+    {
+     "sentence": 2,
+     "show": "a ruler of carved stone marked one millimeter, discs hopping into a single edge-to-edge row along it",
+     "scale": "object",
+     "motion": "discs land one by one and pass the hundredth mark",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "1 MILLIMETER",
+       "word": "millimeter"
+      },
+      {
+       "text": "100+",
+       "word": "hundred"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah",
+     "id": "C04"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "role": "rehook",
+   "chapter": "Day zero",
+   "narration": {
+    "en": "So where does a cell go to lose its nucleus? Crack open a spongy bone and you find a lattice full of small spaces. In some of those spaces sits red marrow, where your blood is made.",
+    "id": "Lalu di mana sebuah sel melepas intinya? Buka sepotong tulang spons dan kamu menemukan kisi penuh rongga kecil. Di sebagian rongga itu ada sumsum merah, tempat darahmu dibuat."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the coral cell on the route map hovers over the bone place, a question of light circling its missing nucleus",
+     "scale": "map",
+     "motion": "camera dives from the map toward the bone",
+     "transition": "push"
+    },
+    {
+     "sentence": 2,
+     "show": "cutaway of a bone end: pale outer shell and a honeycomb lattice of struts inside with shadowed pockets",
+     "scale": "object",
+     "motion": "the shell slides aside and the lattice rotates slightly into view",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "SPONGY BONE",
+       "word": "spongy"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "inside one pocket, red marrow packed with round cells of several sizes around a winding thin-walled vessel",
+     "scale": "inside",
+     "motion": "camera pushes into the pocket, cells jostle, flow moves in the vessel",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "RED MARROW",
+       "word": "marrow"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+     "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah",
+     "id": "C13"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+     "claim": "Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah",
+     "id": "C43"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "role": "body",
+   "chapter": "Day zero",
+   "narration": {
+    "en": "Parent cells there keep dividing. One line of their offspring is headed for the job of red blood cell, and early on each of those is large, round, and built around a big nucleus.",
+    "id": "Sel induk di sana terus membelah. Satu garis keturunannya menuju tugas sebagai sel darah merah, dan pada awalnya masing-masing besar, bulat, dan berpusat pada inti yang besar."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "a single rounded parent cell on a marrow ledge splits into two, then one daughter moves to a lit side path",
+     "scale": "inside",
+     "motion": "cell stretches, pinches and divides, daughter slides away",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "PARENT CELL",
+       "word": "Parent"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the daughter shown beside a faint finished disc for size: a big round cell about twice as wide with a large violet nucleus",
+     "scale": "object",
+     "motion": "size ghost slides next to it, nucleus pulses",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "BIG NUCLEUS",
+       "word": "nucleus"
+      },
+      {
+       "text": "2X WIDER",
+       "word": "large"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+     "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah",
+     "id": "C13"
+    },
+    {
+     "url": "https://www.ouhsc.edu/histology/Text%20Sections/Hematopoiesis.html",
+     "claim": "Ukuran tahap: proeritroblas 14-19 µm; eritroblas ortokromatik 8-12 µm dengan inti gelap padat; retikulosit 7-10 µm; eritrosit 7-8 µm tanpa inti",
+     "id": "C40"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "role": "body",
+   "chapter": "Day zero",
+   "narration": {
+    "en": "These young cells often gather in a ring around one very large cell. That big one is a macrophage, a cell built to swallow and digest things. It reaches out with soft arms and holds the young cells close.",
+    "id": "Sel-sel muda ini sering berkumpul membentuk cincin di sekitar satu sel yang sangat besar. Si besar itu makrofag, sel yang bertugas menelan dan mencerna. Ia menjulurkan lengan lunak dan mendekap sel-sel muda itu."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "young round cells drift in from the marrow pocket and settle into a ring around an empty center where a large shadow rises",
+     "scale": "inside",
+     "motion": "cells slide into a circle, the large shape rises between them",
+     "transition": "push"
+    },
+    {
+     "sentence": 2,
+     "show": "the central macrophage revealed: very large irregular body with a pale cytoplasm, much bigger than the ringed cells",
+     "scale": "inside",
+     "motion": "body unfolds and breathes slowly",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "MACROPHAGE",
+       "word": "macrophage"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "long cytoplasmic arms extend from the macrophage and cup several young cells",
+     "scale": "inside",
+     "motion": "arms stretch one after another and touch each neighbour",
+     "transition": "cut"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/",
+     "claim": "Makrofag pusat pulau eritroblas sangat besar (diameter sering lebih dari 15 µm) dan menjulurkan tonjolan sitoplasma ke cincin eritroblas",
+     "id": "C38"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "role": "body",
+   "chapter": "Day zero",
+   "narration": {
+    "en": "The macrophage passes them iron and signals while they grow. Each young cell divides several more times, and hemoglobin piles up inside it.",
+    "id": "Makrofag menyalurkan besi dan sinyal kepada mereka selagi mereka tumbuh. Tiap sel muda membelah beberapa kali lagi, dan hemoglobin menumpuk di dalamnya."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "close view of one macrophage arm handing small dark iron beads and soft light pulses to a ringed young cell",
+     "scale": "inside",
+     "motion": "beads travel along the arm into the cell",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "IRON",
+       "word": "iron"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "one young cell divides into smaller daughters that stay in the ring, their insides filling with warm coral hemoglobin shapes",
+     "scale": "inside",
+     "motion": "two divisions in quick succession, coral fill rising",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "HEMOGLOBIN",
+       "word": "hemoglobin"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ouhsc.edu/histology/Text%20Sections/Hematopoiesis.html",
+     "claim": "Ukuran tahap: proeritroblas 14-19 µm; eritroblas ortokromatik 8-12 µm dengan inti gelap padat; retikulosit 7-10 µm; eritrosit 7-8 µm tanpa inti",
+     "id": "C40"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/",
+     "claim": "Selama pematangan, hemoglobin menumpuk di sitoplasma sementara inti memadat",
+     "id": "C48"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "role": "body",
+   "chapter": "Day zero",
+   "narration": {
+    "en": "Meanwhile the nucleus is changing. Its DNA packs tighter and tighter until the whole thing shrinks to a small, dark ball, about a tenth of its first volume.",
+    "id": "Sementara itu intinya berubah. DNA di dalamnya memadat makin rapat sampai seluruh inti menyusut menjadi bola kecil yang gelap, sekitar sepersepuluh volume awalnya."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "push into one young cell: a large violet nucleus with loose looping threads",
+     "scale": "inside",
+     "motion": "threads sway loosely",
+     "transition": "iris"
+    },
+    {
+     "sentence": 2,
+     "show": "the threads draw inward and the nucleus shrinks into a dense dark ball, a faint outline of its first size left behind",
+     "scale": "inside",
+     "motion": "coils tighten and the sphere contracts inside the outline",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "1/10 SIZE",
+       "word": "tenth"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/",
+     "claim": "Selama pematangan, hemoglobin menumpuk di sitoplasma sementara inti memadat",
+     "id": "C48"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "role": "body",
+   "chapter": "Day zero",
+   "narration": {
+    "en": "Inside your bone marrow, a young red blood cell is about to push out its own DNA. The shrunken nucleus slides to one side, and a ring of protein threads tightens around the neck behind it. Then the nucleus is squeezed out in a bulge, wrapped in a little membrane, and breaks away.",
+    "id": "Di dalam sumsum tulangmu, sebuah sel darah merah muda akan mendorong keluar DNA-nya sendiri. Inti yang sudah menyusut bergeser ke satu sisi, lalu cincin benang protein mengencang di leher di belakangnya. Inti itu pun terperas keluar dalam sebuah tonjolan, terbungkus selaput kecil, lalu terlepas."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "hero shot: one young coral cell large in frame inside the marrow ring, its dark nucleus glowing at the center and already drifting",
+     "scale": "inside",
+     "motion": "the cell trembles and the nucleus starts to travel within the first half second",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "ITS OWN DNA",
+       "word": "DNA"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the dark nucleus presses against one side, a bright ring of fine threads closing around the neck behind it",
+     "scale": "inside",
+     "motion": "ring tightens like a drawstring, cell shape pulls into two unequal parts",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "ONE SIDE",
+       "word": "side"
+      },
+      {
+       "text": "TIGHTENING RING",
+       "word": "ring"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "the nucleus bulges out, stretched and wrapped in a thin membrane, then separates, leaving a dented coral cell",
+     "scale": "inside",
+     "motion": "bulge deforms, neck snaps, both pieces recoil with a damped wobble",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "BREAKS AWAY",
+       "word": "breaks"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti",
+     "id": "C36"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "role": "body",
+   "chapter": "Day zero",
+   "narration": {
+    "en": "That cast-off package carries a signal on its surface that works like a label saying eat me. The big macrophage nearby takes it in whole. In your body, this happens about two million times a second.",
+    "id": "Bungkusan yang dibuang itu membawa sinyal di permukaannya yang bekerja seperti label bertuliskan makan aku. Makrofag besar di dekatnya menelannya utuh. Di tubuhmu, ini terjadi sekitar dua juta kali per detik."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the wrapped nucleus tumbling free, small bright tags rising from its membrane",
+     "scale": "inside",
+     "motion": "tags pop up one by one across the surface",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "EAT ME",
+       "word": "eat"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "a macrophage arm curls around the package and draws it into a pocket of the great cell body",
+     "scale": "inside",
+     "motion": "arm closes, membrane folds around the package and pulls it inside",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "SWALLOWED",
+       "word": "takes"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "camera pulls out across many marrow rings where the same swallow happens at once, counter beside a bone strut",
+     "scale": "place",
+     "motion": "swallows flicker across depth while the counter climbs",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "2M PER SECOND",
+       "word": "million"
+      }
+     ],
+     "count": {
+      "value": 2000000,
+      "as": "items"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2481536/",
+     "claim": "Inti yang dikeluarkan ditelan oleh makrofag pusat",
+     "id": "C39"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "role": "body",
+   "chapter": "Day zero",
+   "narration": {
+    "en": "The macrophage follows a simple rule here. Whatever wears that signal gets taken in. The young cell has kept its own useful surface proteins, including one that tells macrophages to leave it alone.",
+    "id": "Di sini makrofag mengikuti aturan sederhana. Apa pun yang memakai sinyal itu ditelan. Sel muda menyimpan protein permukaan yang berguna baginya, termasuk satu yang menyuruh makrofag membiarkannya."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the macrophage between a tagged package on one side and an untagged coral cell on the other, its arms hovering over both",
+     "scale": "object",
+     "motion": "one arm reaches left, then right",
+     "transition": "wipe"
+    },
+    {
+     "sentence": 2,
+     "show": "the tagged package is pulled in again while the coral cell drifts past the reaching arm untouched",
+     "scale": "object",
+     "motion": "arm hooks the tag, then relaxes as the cell passes",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "EAT ME",
+       "word": "signal"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "close on the young cell's surface: a small teal shield shape presses back against a macrophage arm tip, which withdraws",
+     "scale": "inside",
+     "motion": "shield glows and the arm recoils softly",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "LEAVE ME",
+       "word": "alone"
+      }
+     ]
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "s17",
+   "role": "rehook",
+   "chapter": "The finished courier",
+   "narration": {
+    "en": "What is left has no nucleus, and it still is not finished. It slips out of the marrow into your blood carrying leftover machinery, including protein builders and small power stations that use oxygen.",
+    "id": "Yang tersisa tidak punya inti, dan ia masih belum jadi. Ia menyelinap keluar dari sumsum ke darah sambil membawa sisa mesin, termasuk perakit protein dan pembangkit tenaga kecil yang memakai oksigen."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "a slightly lumpy coral young cell leaves the marrow ring and heads for the thin vessel wall",
+     "scale": "place",
+     "motion": "cell wobbles away, ring closes behind it",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "NOT FINISHED",
+       "word": "finished"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "it passes into the bloodstream, cutaway showing tiny leftover builders and bean-shaped power stations drifting inside",
+     "scale": "inside",
+     "motion": "cell slides into the flow and turns, revealing its insides",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "LEFTOVERS",
+       "word": "leftover"
+      },
+      {
+       "text": "POWER STATIONS",
+       "word": "power"
+      }
+     ]
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "s18",
+   "role": "body",
+   "chapter": "The finished courier",
+   "narration": {
+    "en": "Over the next day or two it clears all of that out. It also sheds twenty to thirty percent of its outer membrane on the way to its final shape.",
+    "id": "Dalam satu atau dua hari berikutnya, semua itu dibersihkan. Ia juga melepas dua puluh sampai tiga puluh persen selaput luarnya dalam perjalanan menuju bentuk akhirnya."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "inside the drifting young cell, small bubbles wrap each leftover and carry it out through the surface",
+     "scale": "inside",
+     "motion": "builders and power stations are wrapped and expelled one after another",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "1-2 DAYS",
+       "word": "two"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "flakes of membrane lift off the rim and the lumpy outline smooths into a dented disc",
+     "scale": "object",
+     "motion": "rim sheds pieces and the silhouette tightens",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "20-30% SHED",
+       "word": "thirty"
+      }
+     ]
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "s19",
+   "role": "body",
+   "chapter": "The finished courier",
+   "narration": {
+    "en": "What comes out is a disc about seven or eight thousandths of a millimeter across, thick around the rim and thin in the middle. It has no hole, only a dent on each side. That shape gives gases more surface to cross than a ball of the same width would.",
+    "id": "Hasilnya sebuah cakram berdiameter sekitar tujuh atau delapan per seribu milimeter, tebal di tepi dan tipis di tengah. Tidak ada lubang, hanya cekungan di tiap sisi. Bentuk itu memberi gas permukaan lintas yang lebih luas daripada bola dengan lebar yang sama."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the finished coral disc turns slowly on a twilight plinth of tissue, thick rim and dented center clear in side light",
+     "scale": "object",
+     "motion": "disc rotates from face to edge",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "7-8 MICRONS",
+       "word": "thousandths"
+      },
+      {
+       "text": "THICK RIM",
+       "word": "rim"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the disc cut through the middle: a dumbbell-shaped cross section with a thin continuous center",
+     "scale": "inside",
+     "motion": "cut opens and a light line traces the unbroken center",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "NO HOLE",
+       "word": "hole"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "a pale ball of the same width stands beside the disc, gas beads reaching both surfaces; more land on the disc",
+     "scale": "object",
+     "motion": "beads arrive at both, the disc takes them in faster",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "MORE SURFACE",
+       "word": "surface"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah",
+     "id": "C04"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "role": "body",
+   "chapter": "The finished courier",
+   "narration": {
+    "en": "You might expect a cell loaded with oxygen to use some of it. It uses none. With the power stations gone, it makes energy another way, so the whole load can be delivered.",
+    "id": "Kamu mungkin mengira sel yang penuh oksigen akan memakai sebagiannya. Ia tidak memakai sama sekali. Setelah pembangkit tenaganya hilang, ia membuat energi dengan cara lain, sehingga seluruh muatan bisa diantar."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "a faint ghost version of the cell sips from its own oxygen beads",
+     "scale": "object",
+     "motion": "ghost pulls beads inward",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "USES SOME?",
+       "word": "expect"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the ghost is crossed out and the real cell sails past with every bead still in place",
+     "scale": "object",
+     "motion": "a stroke wipes the ghost, solid cell glides through",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "USES NONE",
+       "word": "none"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "inside the cell a small simple sugar-powered spark turns far from the hemoglobin, which stays fully loaded",
+     "scale": "inside",
+     "motion": "spark flickers on its own while beads remain seated",
+     "transition": "iris"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "s21",
+   "role": "body",
+   "chapter": "The finished courier",
+   "narration": {
+    "en": "One finished cell can hold about three hundred million hemoglobin molecules. Each carries up to four oxygen molecules, which adds up to more than a billion in a single cell. On our route, the courier has left the marrow and its working life has begun.",
+    "id": "Satu sel yang sudah jadi bisa memuat sekitar tiga ratus juta molekul hemoglobin. Tiap molekul membawa sampai empat molekul oksigen, sehingga jumlahnya lebih dari satu miliar dalam satu sel. Di rute kita, si kurir sudah meninggalkan sumsum dan masa kerjanya dimulai."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "deep inside the disc, ranks of hemoglobin shapes recede into the distance",
+     "scale": "inside",
+     "motion": "camera flies forward between the ranks",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "300 MILLION",
+       "word": "million"
+      }
+     ],
+     "count": {
+      "value": 300,
+      "as": "items"
+     }
+    },
+    {
+     "sentence": 2,
+     "show": "one hemoglobin close up with four open seats filling with oxygen beads, then the whole field lighting",
+     "scale": "inside",
+     "motion": "four beads seat one by one, then a wave of light spreads",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "4 EACH",
+       "word": "four"
+      },
+      {
+       "text": "1 BILLION+",
+       "word": "billion"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "the circular canal map: the coral disc leaves the marrow bank, the day marker sits on day one",
+     "scale": "map",
+     "motion": "disc pushes off into the flow, first peg lights",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "DAY 1",
+       "word": "begun"
+      }
+     ]
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "s22",
+   "role": "rehook",
+   "chapter": "The round trip",
+   "narration": {
+    "en": "The first stop is a lung, where blood runs past tiny air sacs behind a very thin wall. Oxygen drifts across, enters the red cell, and locks onto the iron in its hemoglobin. The blood turns a bright red.",
+    "id": "Perhentian pertama adalah paru-paru, tempat darah lewat di samping kantong udara kecil yang dibatasi dinding sangat tipis. Oksigen menyeberang, masuk ke sel darah merah, dan mengunci pada besi di hemoglobinnya. Darah berubah menjadi merah terang."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "clusters of rounded air sacs wrapped by fine vessels, our disc entering one of them",
+     "scale": "place",
+     "motion": "sacs swell with a breath, disc slides along the thin wall",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "AIR SAC",
+       "word": "air"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "cross section of the thin wall: oxygen beads pass from the air side into the disc and seat on iron centers",
+     "scale": "inside",
+     "motion": "beads cross and click into place",
+     "transition": "iris",
+     "labels": [
+      {
+       "text": "LOCKS ON",
+       "word": "locks"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "the line of discs leaving the sac shifts from deep wine red to bright coral",
+     "scale": "object",
+     "motion": "color spreads along the stream",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "BRIGHT RED",
+       "word": "bright"
+      }
+     ],
+     "mood": "warm"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+     "claim": "Darah yang baru mengambil oksigen merah terang; setelah melepasnya merah lebih gelap",
+     "id": "C11"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+     "claim": "Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi)",
+     "id": "C45"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "role": "body",
+   "chapter": "The round trip",
+   "narration": {
+    "en": "Your heart then pushes it out into the body. At rest, your blood makes a full round trip in roughly a minute, so this cell will pass through your heart again and again for months.",
+    "id": "Lalu jantungmu mendorongnya ke seluruh tubuh. Saat istirahat, darahmu menempuh satu putaran penuh dalam kira-kira satu menit, jadi sel ini akan melewati jantungmu berulang-ulang selama berbulan-bulan."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "cutaway of a beating heart chamber as a great rounded hall, the disc swept through an opening valve",
+     "scale": "place",
+     "motion": "wall squeezes and launches the disc forward",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "HEART",
+       "word": "heart"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the circular canal with the disc racing one lap while a sand dial beside it empties once; laps then stack as faint rings",
+     "scale": "map",
+     "motion": "disc completes a lap, dial flips, rings accumulate",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "ABOUT 1 MINUTE",
+       "word": "minute"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+     "claim": "Saat istirahat, satu putaran darah memakan sekitar satu menit",
+     "id": "C12"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "role": "body",
+   "chapter": "The round trip",
+   "narration": {
+    "en": "In wide vessels, red cells can stack up like a roll of coins. Then the road narrows into capillaries, your thinnest blood tubes, and many of them are narrower than the cell itself.",
+    "id": "Di pembuluh lebar, sel darah merah bisa bertumpuk seperti gulungan koin. Lalu jalannya menyempit menjadi kapiler, pipa darah paling tipis yang kamu punya, dan banyak di antaranya lebih sempit daripada selnya sendiri."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "discs line up face to face into short stacks drifting down a broad vessel",
+     "scale": "object",
+     "motion": "discs clap together into stacks and glide",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "STACKED",
+       "word": "stack"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the broad vessel tapers into a thin capillary threading between muscle fibers, a width bracket on cell and tube",
+     "scale": "place",
+     "motion": "walls narrow, stacks break apart, bracket snaps onto both",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "CAPILLARY",
+       "word": "capillaries"
+      },
+      {
+       "text": "NARROWER",
+       "word": "narrower"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3134284/",
+     "claim": "Banyak kapiler berdiameter lebih kecil daripada sel darah merah matang, sehingga sel harus berubah bentuk",
+     "id": "C10"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "claim": "Di pembuluh yang lebih lebar, sel darah merah bisa bertumpuk seperti gulungan koin",
+     "id": "C51"
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "role": "body",
+   "chapter": "The round trip",
+   "narration": {
+    "en": "The cell does not get stuck. A springy mesh of proteins under its surface lets it fold in on itself, squeeze through, and spring back on the other side.",
+    "id": "Selnya tidak tersangkut. Jalinan protein yang lentur di bawah permukaannya membuatnya bisa melipat, menyusup lewat, dan memantul kembali di sisi lain."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the disc meets the narrow mouth, pauses and presses against the wall",
+     "scale": "object",
+     "motion": "front edge deforms against the rim",
+     "transition": "hold"
+    },
+    {
+     "sentence": 2,
+     "show": "surface turned translucent to show a hexagonal springy net while the cell folds into a parachute shape, passes and pops back into a disc",
+     "scale": "inside",
+     "motion": "net stretches, cell folds, slides through and rebounds with a damped wobble",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "FOLDS",
+       "word": "fold"
+      },
+      {
+       "text": "SPRINGS BACK",
+       "word": "spring"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3134284/",
+     "claim": "Banyak kapiler berdiameter lebih kecil daripada sel darah merah matang, sehingga sel harus berubah bentuk",
+     "id": "C10"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "role": "body",
+   "chapter": "The round trip",
+   "narration": {
+    "en": "Here, beside a working muscle, oxygen is being used up fast. The hemoglobin lets go, oxygen slips out through the thin capillary wall, and the muscle puts it to work.",
+    "id": "Di sini, di samping otot yang sedang bekerja, oksigen cepat terpakai. Hemoglobin melepas pegangannya, oksigen keluar menembus dinding kapiler yang tipis, dan otot memanfaatkannya."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "striped muscle fibers pull and relax beside the capillary, their stores of oxygen beads running low",
+     "scale": "place",
+     "motion": "fibers contract rhythmically, beads dim and vanish",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "USED FAST",
+       "word": "fast"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "beads unseat from hemoglobin, cross the capillary wall and sink into the fiber, which brightens",
+     "scale": "inside",
+     "motion": "beads detach, drift across, fiber surges",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "LETS GO",
+       "word": "lets"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+     "claim": "Jaringan yang sangat aktif seperti otot cepat memakai oksigen untuk membuat ATP, dan oksigen lepas dari hemoglobin",
+     "id": "C46"
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "role": "body",
+   "chapter": "The round trip",
+   "narration": {
+    "en": "The cell heads back a darker, duskier red. It never turns blue. Then the lungs load it again, and the loop repeats day after day.",
+    "id": "Sel itu pulang dengan warna merah yang lebih gelap dan redup. Ia tidak pernah menjadi biru. Lalu paru-paru mengisinya lagi, dan putaran itu berulang hari demi hari."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the disc leaves the muscle in a deep wine red, flowing back up a returning vessel",
+     "scale": "object",
+     "motion": "color deepens as the cell turns",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "DARKER RED",
+       "word": "darker"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "a pale blue ghost cell appears beside it and is struck through",
+     "scale": "object",
+     "motion": "ghost fades in, a stroke crosses it, it dissolves",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "NEVER BLUE",
+       "word": "blue"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "back to the canal map: laps blur into rings while the day marker walks around its pegs",
+     "scale": "map",
+     "motion": "marker advances many pegs, rings thicken",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "DAY AFTER DAY",
+       "word": "day"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+     "claim": "Darah yang baru mengambil oksigen merah terang; setelah melepasnya merah lebih gelap",
+     "id": "C11"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+     "claim": "Saat istirahat, satu putaran darah memakan sekitar satu menit",
+     "id": "C12"
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "role": "rehook",
+   "chapter": "Why delete it",
+   "narration": {
+    "en": "Now back to the question from the start: why give up the DNA at all? Scientists have good suspicions about this, and no proof that settles it.",
+    "id": "Sekarang kembali ke pertanyaan awal: kenapa DNA itu harus dilepas? Ilmuwan punya dugaan yang masuk akal soal ini, tanpa bukti yang menuntaskannya."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the axolotl mascot sits on the shelf beside the closed recipe book, looking from the book to a passing coral disc",
+     "scale": "object",
+     "motion": "mascot tilts head, disc drifts by",
+     "transition": "iris",
+     "labels": [
+      {
+       "text": "WHY?",
+       "word": "why"
+      }
+     ],
+     "faces": {
+      "aksolotl": "neutral"
+     }
+    },
+    {
+     "sentence": 2,
+     "show": "two covered stone plinths rise behind the mascot, each draped and half lit",
+     "scale": "object",
+     "motion": "plinths rise, drapes stir but stay on",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "SUSPICIONS",
+       "word": "suspicions"
+      }
+     ],
+     "faces": {
+      "aksolotl": "neutral"
+     }
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "s29",
+   "role": "body",
+   "chapter": "Why delete it",
+   "narration": {
+    "en": "One idea is that a cell without a nucleus bends more easily through narrow capillaries and is less likely to block them. Another is that losing the nucleus frees room for hemoglobin.",
+    "id": "Satu dugaan: sel tanpa inti lebih mudah menekuk lewat kapiler sempit dan lebih kecil kemungkinannya menyumbat. Dugaan lain: hilangnya inti memberi ruang bagi hemoglobin."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "first plinth unveiled as a model: two glass capillaries, a cell with a hard ball inside snagging in one, a plain disc passing the other, both in sketchy dashed style marked as idea",
+     "scale": "object",
+     "motion": "the snagged model bumps, the other slides through",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "BENDS EASIER?",
+       "word": "bends"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "second plinth: two glass cells side by side, the nucleus lifted out of one and hemoglobin shapes pouring into the gap, dashed idea style",
+     "scale": "object",
+     "motion": "nucleus rises, shapes tumble into the space",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "MORE ROOM?",
+       "word": "room"
+      }
+     ]
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "s30",
+   "role": "body",
+   "chapter": "Why delete it",
+   "narration": {
+    "en": "Then look at a bird. Its red blood cells are ovals, and they keep their nucleus. Only mammals push theirs out.",
+    "id": "Lalu lihat burung. Sel darah merahnya lonjong, dan intinya tetap disimpan. Hanya mamalia yang mendorong intinya keluar."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "a small bird perches on a branch of tissue-like coral beside the plinths, a drop of its blood enlarging into view",
+     "scale": "place",
+     "motion": "bird hops and turns, the drop swells into a round window",
+     "transition": "wipe"
+    },
+    {
+     "sentence": 2,
+     "show": "inside the window: flat oval red cells each with an oval violet nucleus, next to a window of human dented discs without",
+     "scale": "inside",
+     "motion": "ovals drift in one window, discs in the other",
+     "transition": "iris",
+     "labels": [
+      {
+       "text": "NUCLEUS KEPT",
+       "word": "keep"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "a shelf of animal silhouettes: bird, lizard, frog, fish with lit nucleus tokens, and a mammal silhouette with an empty token",
+     "scale": "object",
+     "motion": "tokens light one by one, the mammal token stays dark",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "ONLY MAMMALS",
+       "word": "mammals"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199785/",
+     "claim": "Sel darah merah vertebrata bukan mamalia, termasuk burung, berinti dan berorganel; bentuknya umumnya oval",
+     "id": "C41"
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "role": "body",
+   "chapter": "Why delete it",
+   "narration": {
+    "en": "That is awkward for the idea about room. Bird blood carries a similar amount of hemoglobin to ours, packed into its cells at a similar concentration. One possible reason is that birds can put hemoglobin inside the nucleus too.",
+    "id": "Ini merepotkan dugaan soal ruang. Darah burung membawa hemoglobin dalam jumlah yang mirip dengan darah kita, dengan kepekatan yang juga mirip di dalam selnya. Salah satu kemungkinannya, burung bisa menaruh hemoglobin di dalam inti juga."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the second plinth model wobbles on its base",
+     "scale": "object",
+     "motion": "plinth tilts, dashed label flickers",
+     "transition": "cut"
+    },
+    {
+     "sentence": 2,
+     "show": "two level stone scales, bird side and human side, each filling with hemoglobin shapes to nearly the same line",
+     "scale": "object",
+     "motion": "both pans fill and settle level",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "SIMILAR",
+       "word": "similar"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "cutaway of an oval bird cell where a few hemoglobin shapes also sit inside the nucleus, drawn dashed to mark a possibility",
+     "scale": "inside",
+     "motion": "shapes slip through the nucleus wall one at a time",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "POSSIBLY",
+       "word": "possible"
+      }
+     ]
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "s32",
+   "role": "body",
+   "chapter": "Why delete it",
+   "narration": {
+    "en": "Bird red cells also have a shorter run, around forty days against your hundred and twenty. Different animals differ in many ways, so that proves nothing by itself. Why mammals alone throw the nucleus out is still an open question.",
+    "id": "Sel darah merah burung juga berumur lebih pendek, sekitar empat puluh hari dibanding seratus dua puluh harimu. Hewan yang berbeda berbeda dalam banyak hal, jadi itu sendiri tidak membuktikan apa pun. Kenapa hanya mamalia yang membuang intinya masih menjadi pertanyaan terbuka."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "two day rings laid on the ground: a short one for the bird with the oval cell, a long one for the human disc",
+     "scale": "object",
+     "motion": "markers walk both rings, the bird marker stops first",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "~40 DAYS",
+       "word": "forty"
+      },
+      {
+       "text": "~120 DAYS",
+       "word": "twenty"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the two rings drift apart with many small differing tokens around each animal",
+     "scale": "object",
+     "motion": "tokens of different shapes orbit each ring",
+     "transition": "hold"
+    },
+    {
+     "sentence": 3,
+     "show": "both plinths are draped again while the mascot closes its notebook",
+     "scale": "object",
+     "motion": "drapes fall, mascot shrugs gently",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "OPEN QUESTION",
+       "word": "open"
+      }
+     ],
+     "faces": {
+      "aksolotl": "calm"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199785/",
+     "claim": "Umur paruh sel darah merah burung sekitar 40 hari, manusia sekitar 120 hari",
+     "id": "C42"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "role": "rehook",
+   "chapter": "The price",
+   "narration": {
+    "en": "What is certain is the price. Without a nucleus, a red blood cell can never divide. When you need more, the only source is new cells made from the parent cells in your marrow.",
+    "id": "Yang pasti adalah harganya. Tanpa inti, sel darah merah tidak akan pernah bisa membelah. Kalau kamu butuh lebih banyak, sumbernya hanya sel baru yang dibuat dari sel induk di sumsummu."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the recipe book lies behind on its shelf, a gap growing between it and the departing disc",
+     "scale": "place",
+     "motion": "disc moves away, shelf recedes into shadow",
+     "transition": "push"
+    },
+    {
+     "sentence": 2,
+     "show": "the disc tries to pinch in the middle like a dividing cell and relaxes back unchanged",
+     "scale": "object",
+     "motion": "waist squeezes, fails, rebounds",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "CAN'T DIVIDE",
+       "word": "divide"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "far below, a marrow parent cell divides and sends a new young cell up toward the stream",
+     "scale": "place",
+     "motion": "parent splits, daughter rises",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "MARROW ONLY",
+       "word": "marrow"
+      }
+     ]
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "s34",
+   "role": "body",
+   "chapter": "The price",
+   "narration": {
+    "en": "The recipe book is gone, and so are the builders that read its copies. That means no new proteins. The tools it left the marrow with have to last.",
+    "id": "Buku resepnya hilang, begitu pula para perakit yang membaca salinannya. Artinya tidak ada protein baru. Alat yang dibawanya dari sumsum harus awet."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "inside the disc: an empty shelf where the book stood and empty benches where builders worked",
+     "scale": "inside",
+     "motion": "dust motes settle on the empty benches",
+     "transition": "iris",
+     "labels": [
+      {
+       "text": "NO BUILDERS",
+       "word": "builders"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "a damaged protein tool cracks and nothing arrives to replace it",
+     "scale": "inside",
+     "motion": "tool cracks, an empty delivery path stays dark",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "NO NEW PROTEINS",
+       "word": "proteins"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "a small rack of remaining tools, each with a little wear mark, riding with the cell",
+     "scale": "inside",
+     "motion": "wear marks creep across the tools",
+     "transition": "cut"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
+     "claim": "DNA memuat informasi untuk membuat protein; penerjemahan berlangsung di ribosom",
+     "id": "C49"
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "role": "body",
+   "chapter": "The price",
+   "narration": {
+    "en": "Its working life is rough. As the months pass, small bubbles of membrane pinch off, and the cell can lose as much as a fifth of its surface. It also gets less bendy.",
+    "id": "Masa kerjanya keras. Seiring bulan berlalu, gelembung kecil selaput terlepas, dan sel bisa kehilangan sampai seperlima permukaannya. Ia juga makin kurang lentur."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the disc buffeted in fast flow, knocking against a bend of the vessel",
+     "scale": "place",
+     "motion": "cell tumbles and bumps, recovers",
+     "transition": "wipe"
+    },
+    {
+     "sentence": 2,
+     "show": "tiny membrane bubbles pinch off the rim and drift away, the disc slightly rounder each time",
+     "scale": "object",
+     "motion": "bubbles bud and detach, outline tightens",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "UP TO 20%",
+       "word": "fifth"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "side by side: a young disc folding easily and the older one bending stiffly",
+     "scale": "object",
+     "motion": "young folds deep, old barely bends",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "LESS BENDY",
+       "word": "bendy"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/",
+     "claim": "Seiring tua, sel kehilangan luas permukaan lewat pelepasan vesikel (sampai sekitar 20%) dan kurang lentur",
+     "id": "C26"
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "role": "body",
+   "chapter": "The price",
+   "narration": {
+    "en": "On our route, the day marker creeps toward a hundred and twenty. The courier now has less spare skin to fold with than the day it left the marrow.",
+    "id": "Di rute kita, penanda hari merayap mendekati seratus dua puluh. Kurir itu sekarang punya lebih sedikit selaput cadangan untuk melipat dibanding saat meninggalkan sumsum."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the canal map at dusk, marker near the end of the day ring, the disc moving a little slower",
+     "scale": "map",
+     "motion": "marker clicks forward, light turns violet",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "NEAR DAY 120",
+       "word": "twenty"
+      }
+     ],
+     "mood": "night"
+    },
+    {
+     "sentence": 2,
+     "show": "a faint outline of the newborn disc overlays the older, tighter one",
+     "scale": "object",
+     "motion": "outlines slide together, a gap of lost rim glows",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "LESS SPARE",
+       "word": "spare"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/",
+     "claim": "Seiring tua, sel kehilangan luas permukaan lewat pelepasan vesikel (sampai sekitar 20%) dan kurang lentur",
+     "id": "C26"
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "role": "rehook",
+   "chapter": "The gap",
+   "narration": {
+    "en": "Your red blood cells have to survive a tight test inside your spleen, an organ that filters your blood. In one part of it, they must squeeze through slits in a vessel wall that average less than a thousandth of a millimeter high. The cell trying to get through is about seven or eight thousandths across.",
+    "id": "Sel darah merahmu harus lolos ujian sempit di dalam limpa, organ yang menyaring darahmu. Di salah satu bagiannya, mereka harus menyusup lewat celah di dinding pembuluh yang tinggi rata-ratanya kurang dari seperseribu milimeter. Sel yang mencoba lewat lebarnya sekitar tujuh atau delapan per seribu milimeter."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "hero shot: a coral disc already hurtling toward a wall with a very thin slit inside the dark red spleen tissue",
+     "scale": "inside",
+     "motion": "disc flies at the wall in the first half second, fibers and resting macrophages slide past",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "YOUR SPLEEN",
+       "word": "spleen"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "close on the slit between two long wall cells, the huge disc pressing its edge against the narrow opening",
+     "scale": "inside",
+     "motion": "disc flattens against the slit, bracket measures the gap",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "UNDER 1 MICRON",
+       "word": "less"
+      },
+      {
+       "text": "SLIT",
+       "word": "slits"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "scale view: the slit height bracket against the full disc width, eight small gap marks stacked across the cell",
+     "scale": "object",
+     "motion": "marks count up across the cell width",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "7-8 MICRONS",
+       "word": "across"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah",
+     "id": "C04"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+     "claim": "Limpa merah gelap karena banyak pembuluh, disebut penyaring darah, membuang sel darah merah yang sekarat; pulpa merah berisi serat retikuler dengan makrofag",
+     "id": "C44"
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "role": "body",
+   "chapter": "The gap",
+   "narration": {
+    "en": "A young cell folds, pours itself through the gap, and pops out the other side. An old cell that has lost surface and stiffened may not make it.",
+    "id": "Sel muda melipat, mengalir lewat celah itu, dan muncul di sisi lain. Sel tua yang sudah kehilangan permukaan dan mengeras bisa jadi tidak lolos."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "a young disc stretches into a thin tongue, threads the slit and reinflates on the far side",
+     "scale": "inside",
+     "motion": "front lobe pushes through, body follows, shape pops back",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "PASSES",
+       "word": "through"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "an older, tighter cell rams the slit, bulges and stays stuck on the near side",
+     "scale": "inside",
+     "motion": "cell pushes twice, deforms only a little and wedges",
+     "transition": "cut",
+     "labels": [
+      {
+       "text": "STUCK",
+       "word": "not"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/",
+     "claim": "Seiring tua, sel kehilangan luas permukaan lewat pelepasan vesikel (sampai sekitar 20%) dan kurang lentur",
+     "id": "C26"
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "role": "body",
+   "chapter": "The gap",
+   "narration": {
+    "en": "Cells that are held back can be swallowed by macrophages waiting there. The macrophages of your liver and spleen remove more than a hundred billion worn-out red cells a day.",
+    "id": "Sel yang tertahan bisa ditelan makrofag yang menunggu di sana. Makrofag di hati dan limpamu menyingkirkan lebih dari seratus miliar sel darah merah aus setiap hari."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "a large macrophage in the fiber mesh beside the slit reaches out and draws the wedged cell in",
+     "scale": "inside",
+     "motion": "arm wraps the stuck cell and pulls it into the body",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "MACROPHAGE",
+       "word": "macrophages"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "pull back to show the dark red spleen and the broad liver as two great landmarks with countless small swallows glowing",
+     "scale": "place",
+     "motion": "swallows flicker across both organs as a counter climbs",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "100B+ A DAY",
+       "word": "billion"
+      }
+     ],
+     "count": {
+      "value": 100,
+      "as": "items"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+     "claim": "Limpa merah gelap karena banyak pembuluh, disebut penyaring darah, membuang sel darah merah yang sekarat; pulpa merah berisi serat retikuler dengan makrofag",
+     "id": "C44"
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "role": "payoff",
+   "chapter": "The gap",
+   "narration": {
+    "en": "Remember the nucleus that was swallowed on day zero. About a hundred and twenty days later, the rest of the cell ends up inside a macrophage too. Scientists are still sorting out which signals matter most at that final moment.",
+    "id": "Ingat inti yang ditelan pada hari nol. Sekitar seratus dua puluh hari kemudian, sisa selnya juga berakhir di dalam makrofag. Ilmuwan masih menelusuri sinyal mana yang paling menentukan pada saat terakhir itu."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "split memory: on the left the day zero swallow of the violet nucleus replayed in faded tones",
+     "scale": "object",
+     "motion": "left panel replays the arm closing",
+     "transition": "iris",
+     "labels": [
+      {
+       "text": "DAY 0",
+       "word": "zero"
+      }
+     ],
+     "mood": "faded"
+    },
+    {
+     "sentence": 2,
+     "show": "on the right the same arm shape closes around the old coral cell, the two halves mirroring each other",
+     "scale": "object",
+     "motion": "right panel arm closes in time with the left",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "DAY ~120",
+       "word": "twenty"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "a few unlit signal tags hang around the old cell, one after another flickering without settling",
+     "scale": "inside",
+     "motion": "tags flicker in turn",
+     "transition": "cut"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "s41",
+   "role": "body",
+   "chapter": "The gap",
+   "narration": {
+    "en": "The iron from its hemoglobin can be stored, or carried back to the red marrow for new cells. There, new young cells are already filling up with hemoglobin.",
+    "id": "Besi dari hemoglobinnya bisa disimpan, atau dibawa kembali ke sumsum merah untuk sel-sel baru. Di sana, sel-sel muda yang baru sudah mulai terisi hemoglobin."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "dark iron beads leave the macrophage on a carrier boat shape, some into a storage vault in the liver, others down the canal toward bone",
+     "scale": "map",
+     "motion": "beads load, split into two routes",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "IRON",
+       "word": "iron"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the beads arrive in the marrow ring where a macrophage arm hands them to a young nucleated cell",
+     "scale": "inside",
+     "motion": "arm passes beads, young cell fills coral",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "NEW CELLS",
+       "word": "young"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "claim": "Besi dari heme sel tua disimpan di hati atau limpa, atau dibawa ke sumsum merah untuk sel darah merah baru",
+     "id": "C47"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/",
+     "claim": "Selama pematangan, hemoglobin menumpuk di sitoplasma sementara inti memadat",
+     "id": "C48"
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "role": "payoff",
+   "chapter": "The answer",
+   "narration": {
+    "en": "So why would a cell delete its own DNA? The deepest reason is still being worked out. The trade is easier to see: the cell leaves its recipe book behind, makes more room inside, and goes to work for about four months with the tools it already has.",
+    "id": "Jadi kenapa sebuah sel menghapus DNA-nya sendiri? Alasan terdalamnya masih diteliti. Pertukarannya lebih mudah dilihat: sel itu meninggalkan buku resepnya, melegakan ruang di dalam, lalu bekerja sekitar empat bulan dengan alat yang sudah ada."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "the opening shot again: the young cell and its departing nucleus in the marrow, calmer light",
+     "scale": "inside",
+     "motion": "ejection replays slowly",
+     "transition": "iris",
+     "labels": [
+      {
+       "text": "WHY?",
+       "word": "why"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the nucleus is swallowed while the question light stays half lit",
+     "scale": "inside",
+     "motion": "arm closes, a small light keeps pulsing",
+     "transition": "hold",
+     "labels": [
+      {
+       "text": "STILL OPEN",
+       "word": "worked"
+      }
+     ]
+    },
+    {
+     "sentence": 3,
+     "show": "final composition on the canal map: the closed recipe book stays on the marrow bank while the coral disc loaded with oxygen sets off around the ring of day pegs",
+     "scale": "map",
+     "motion": "camera rises as the disc circles and pegs light behind it",
+     "transition": "push",
+     "labels": [
+      {
+       "text": "ABOUT 4 MONTHS",
+       "word": "months"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "claim": "Karena sel darah merah matang tidak punya sebagian besar organel, ada lebih banyak ruang di dalamnya untuk hemoglobin",
+     "id": "C53"
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "role": "cta",
+   "chapter": "The answer",
+   "narration": {
+    "en": "Next, a splinter breaks your skin and lets bacteria in. Watch that one to meet the cell your body sends after them.",
+    "id": "Berikutnya, serpihan kayu menembus kulitmu dan membawa masuk bakteri. Tonton video itu untuk berkenalan dengan sel yang dikirim tubuhmu mengejar mereka."
+   },
+   "shots": [
+    {
+     "sentence": 1,
+     "show": "a splinter pierces a layered skin surface seen in cutaway and a few small rod bacteria slip in",
+     "scale": "place",
+     "motion": "splinter drives down, bacteria tumble into the tissue",
+     "transition": "wipe",
+     "labels": [
+      {
+       "text": "SPLINTER",
+       "word": "splinter"
+      }
+     ]
+    },
+    {
+     "sentence": 2,
+     "show": "the axolotl mascot points toward a pale rounded cell approaching from a nearby vessel, mostly in shadow",
+     "scale": "object",
+     "motion": "mascot points, shadowed cell pushes out of the vessel",
+     "transition": "push",
+     "faces": {
+      "aksolotl": "happy"
+     }
+    }
+   ],
+   "sources": []
+  }
+ ],
+ "shorts_cuts": [
+  {
+   "name": "S1-throws-out-dna",
+   "scene_ids": [
+    "s14",
+    "s15"
+   ],
+   "hook_override": "A cell in your bones is about to eject its DNA.",
+   "thumbnail": {
+    "lines": [
+     {
+      "text": "THEY EJECT",
+      "color": "#ffffff",
+      "size": 140
+     },
+     {
+      "text": "THEIR DNA",
+      "color": "#ffe24a",
+      "size": 160
+     }
+    ],
+    "stage": {
+     "engine": "r3",
+     "module": "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-shots.tsx",
+     "scene": "thumbS1"
+    }
+   }
+  },
+  {
+   "name": "S2-spleen-gap",
+   "scene_ids": [
+    "s37",
+    "s38",
+    "s39"
+   ],
+   "hook_override": "Can your red blood cell fit through this gap?",
+   "thumbnail": {
+    "lines": [
+     {
+      "text": "CAN IT",
+      "color": "#ffffff",
+      "size": 160
+     },
+     {
+      "text": "FIT?",
+      "color": "#ffe24a",
+      "size": 200
+     }
+    ],
+    "stage": {
+     "engine": "r3",
+     "module": "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-shots.tsx",
+     "scene": "thumbS2"
+    }
+   }
+  }
+ ],
+ "thumbnails": [
+  {
+   "lines": [
+    {
+     "text": "IT THREW OUT",
+     "color": "#ffffff",
+     "size": 130
+    },
+    {
+     "text": "DNA",
+     "color": "#ffe24a",
+     "size": 240
+    }
+   ],
+   "stage": {
+    "engine": "r3",
+    "module": "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-shots.tsx",
+    "scene": "thumbA"
+   }
+  },
+  {
+   "lines": [
+    {
+     "text": "NO DNA",
+     "color": "#ffffff",
+     "size": 170
+    },
+    {
+     "text": "LEFT",
+     "color": "#ffe24a",
+     "size": 190
+    }
+   ],
+   "stage": {
+    "engine": "r3",
+    "module": "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-shots.tsx",
+    "scene": "thumbB"
+   }
+  }
+ ],
+ "tags": [
+  "red blood cells",
+  "DNA",
+  "nucleus",
+  "human body",
+  "cell biology",
+  "bone marrow",
+  "macrophage",
+  "spleen",
+  "hemoglobin",
+  "science animation"
+ ],
+ "chapters": [
+  {
+   "scene": "s01",
+   "title": "The deletion"
+  },
+  {
+   "scene": "s03",
+   "title": "The recipe book"
+  },
+  {
+   "scene": "s07",
+   "title": "The route"
+  },
+  {
+   "scene": "s09",
+   "title": "Day zero"
+  },
+  {
+   "scene": "s17",
+   "title": "The finished courier"
+  },
+  {
+   "scene": "s22",
+   "title": "The round trip"
+  },
+  {
+   "scene": "s28",
+   "title": "Why delete it"
+  },
+  {
+   "scene": "s33",
+   "title": "The price"
+  },
+  {
+   "scene": "s37",
+   "title": "The gap"
+  },
+  {
+   "scene": "s42",
+   "title": "The answer"
+  }
+ ],
+ "sources": [
+  {
+   "scene": "s01",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+   "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah"
+  },
+  {
+   "scene": "s01",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+   "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti"
+  },
+  {
+   "scene": "s01",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+   "claim": "Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah"
+  },
+  {
+   "scene": "s02",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+   "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti"
+  },
+  {
+   "scene": "s03",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/",
+   "claim": "Hampir 90% sel manusia diperkirakan tidak berinti, terutama sel darah merah dan trombosit (sekitar 26 triliun lawan 3 triliun berinti)"
+  },
+  {
+   "scene": "s03",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+   "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti"
+  },
+  {
+   "scene": "s04",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+   "claim": "Inti mengirim perintah ke sel lewat molekul pembawa pesan yang menerjemahkan informasi dari DNA"
+  },
+  {
+   "scene": "s04",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
+   "claim": "DNA memuat informasi untuk membuat protein; penerjemahan berlangsung di ribosom"
+  },
+  {
+   "scene": "s05",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+   "claim": "Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi)"
+  },
+  {
+   "scene": "s05",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+   "claim": "Jaringan yang sangat aktif seperti otot cepat memakai oksigen untuk membuat ATP, dan oksigen lepas dari hemoglobin"
+  },
+  {
+   "scene": "s05",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK26919/",
+   "claim": "Sel darah merah mengangkut O2 dan CO2 yang terikat hemoglobin"
+  },
+  {
+   "scene": "s06",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+   "claim": "Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi)"
+  },
+  {
+   "scene": "s06",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+   "claim": "Karena sel darah merah matang tidak punya sebagian besar organel, ada lebih banyak ruang di dalamnya untuk hemoglobin"
+  },
+  {
+   "scene": "s07",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+   "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah"
+  },
+  {
+   "scene": "s07",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+   "claim": "Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah"
+  },
+  {
+   "scene": "s07",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+   "claim": "Limpa merah gelap karena banyak pembuluh, disebut penyaring darah, membuang sel darah merah yang sekarat; pulpa merah berisi serat retikuler dengan makrofag"
+  },
+  {
+   "scene": "s08",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+   "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah"
+  },
+  {
+   "scene": "s09",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+   "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah"
+  },
+  {
+   "scene": "s09",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+   "claim": "Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah"
+  },
+  {
+   "scene": "s10",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+   "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah"
+  },
+  {
+   "scene": "s10",
+   "url": "https://www.ouhsc.edu/histology/Text%20Sections/Hematopoiesis.html",
+   "claim": "Ukuran tahap: proeritroblas 14-19 µm; eritroblas ortokromatik 8-12 µm dengan inti gelap padat; retikulosit 7-10 µm; eritrosit 7-8 µm tanpa inti"
+  },
+  {
+   "scene": "s11",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/",
+   "claim": "Makrofag pusat pulau eritroblas sangat besar (diameter sering lebih dari 15 µm) dan menjulurkan tonjolan sitoplasma ke cincin eritroblas"
+  },
+  {
+   "scene": "s12",
+   "url": "https://www.ouhsc.edu/histology/Text%20Sections/Hematopoiesis.html",
+   "claim": "Ukuran tahap: proeritroblas 14-19 µm; eritroblas ortokromatik 8-12 µm dengan inti gelap padat; retikulosit 7-10 µm; eritrosit 7-8 µm tanpa inti"
+  },
+  {
+   "scene": "s12",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/",
+   "claim": "Selama pematangan, hemoglobin menumpuk di sitoplasma sementara inti memadat"
+  },
+  {
+   "scene": "s13",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/",
+   "claim": "Selama pematangan, hemoglobin menumpuk di sitoplasma sementara inti memadat"
+  },
+  {
+   "scene": "s14",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+   "claim": "DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti"
+  },
+  {
+   "scene": "s15",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2481536/",
+   "claim": "Inti yang dikeluarkan ditelan oleh makrofag pusat"
+  },
+  {
+   "scene": "s19",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+   "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah"
+  },
+  {
+   "scene": "s22",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+   "claim": "Darah yang baru mengambil oksigen merah terang; setelah melepasnya merah lebih gelap"
+  },
+  {
+   "scene": "s22",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+   "claim": "Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi)"
+  },
+  {
+   "scene": "s23",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+   "claim": "Saat istirahat, satu putaran darah memakan sekitar satu menit"
+  },
+  {
+   "scene": "s24",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3134284/",
+   "claim": "Banyak kapiler berdiameter lebih kecil daripada sel darah merah matang, sehingga sel harus berubah bentuk"
+  },
+  {
+   "scene": "s24",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+   "claim": "Di pembuluh yang lebih lebar, sel darah merah bisa bertumpuk seperti gulungan koin"
+  },
+  {
+   "scene": "s25",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3134284/",
+   "claim": "Banyak kapiler berdiameter lebih kecil daripada sel darah merah matang, sehingga sel harus berubah bentuk"
+  },
+  {
+   "scene": "s26",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+   "claim": "Jaringan yang sangat aktif seperti otot cepat memakai oksigen untuk membuat ATP, dan oksigen lepas dari hemoglobin"
+  },
+  {
+   "scene": "s27",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+   "claim": "Darah yang baru mengambil oksigen merah terang; setelah melepasnya merah lebih gelap"
+  },
+  {
+   "scene": "s27",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+   "claim": "Saat istirahat, satu putaran darah memakan sekitar satu menit"
+  },
+  {
+   "scene": "s30",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199785/",
+   "claim": "Sel darah merah vertebrata bukan mamalia, termasuk burung, berinti dan berorganel; bentuknya umumnya oval"
+  },
+  {
+   "scene": "s32",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199785/",
+   "claim": "Umur paruh sel darah merah burung sekitar 40 hari, manusia sekitar 120 hari"
+  },
+  {
+   "scene": "s34",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
+   "claim": "DNA memuat informasi untuk membuat protein; penerjemahan berlangsung di ribosom"
+  },
+  {
+   "scene": "s35",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/",
+   "claim": "Seiring tua, sel kehilangan luas permukaan lewat pelepasan vesikel (sampai sekitar 20%) dan kurang lentur"
+  },
+  {
+   "scene": "s36",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/",
+   "claim": "Seiring tua, sel kehilangan luas permukaan lewat pelepasan vesikel (sampai sekitar 20%) dan kurang lentur"
+  },
+  {
+   "scene": "s37",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+   "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah"
+  },
+  {
+   "scene": "s37",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+   "claim": "Limpa merah gelap karena banyak pembuluh, disebut penyaring darah, membuang sel darah merah yang sekarat; pulpa merah berisi serat retikuler dengan makrofag"
+  },
+  {
+   "scene": "s38",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/",
+   "claim": "Seiring tua, sel kehilangan luas permukaan lewat pelepasan vesikel (sampai sekitar 20%) dan kurang lentur"
+  },
+  {
+   "scene": "s39",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+   "claim": "Limpa merah gelap karena banyak pembuluh, disebut penyaring darah, membuang sel darah merah yang sekarat; pulpa merah berisi serat retikuler dengan makrofag"
+  },
+  {
+   "scene": "s41",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+   "claim": "Besi dari heme sel tua disimpan di hati atau limpa, atau dibawa ke sumsum merah untuk sel darah merah baru"
+  },
+  {
+   "scene": "s41",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/",
+   "claim": "Selama pematangan, hemoglobin menumpuk di sitoplasma sementara inti memadat"
+  },
+  {
+   "scene": "s42",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+   "claim": "Karena sel darah merah matang tidak punya sebagian besar organel, ada lebih banyak ruang di dalamnya untuk hemoglobin"
+  }
+ ],
+ "anti_slop": {
+  "text_score_en": 38,
+  "text_score_id": 37
+ }
+}

@@ -73,7 +73,7 @@ Judul kerja video panjang menjadi **"Why Would a Cell Delete Its Own DNA?"**. Al
 
 Akibatnya untuk brief dan naskah:
 
-- "Kenapa" menjadi pertanyaan utama. Yang boleh dijawab sebagai fakta: apa yang didapat (lebih banyak ruang di dalam sel untuk hemoglobin, C07; tidak ada mitokondria yang memakai oksigen angkutan, C08, akibat kehilangan organel dan bukan inti) dan apa yang dibayar (C23 sampai C29).
+- "Kenapa" menjadi pertanyaan utama. Yang boleh dijawab sebagai fakta: apa yang didapat (lebih banyak ruang di dalam sel untuk hemoglobin, C53; tidak ada mitokondria yang memakai oksigen angkutan, C08, akibat kehilangan organel dan bukan inti) dan apa yang dibayar (C23 sampai C29).
 - Alasan evolusinya tetap dugaan (C31, C32). Video harus mengatakannya terus terang dan tidak menjanjikan jawaban pasti.
 - "Delete" adalah bahasa ringkas: inti berisi DNA didorong keluar (C18, C36) lalu ditelan makrofag (C20). Gambar tidak memperlihatkan DNA "dihapus" dengan cara lain.
 - Hook tetap paradoks tentang "kamu" (terkunci di rencana V2). Draf: "Right now, your bone marrow is making cells that throw away their own DNA. About two million every second." (C13, C14, C18, C36)
@@ -123,15 +123,34 @@ Catatan metode: kutipan diambil dari teks halaman yang dibuka di browser pada 20
 | C34 | Mekanisme fisik retikulosit menembus dinding sinus sumsum | (pencarian tidak memberi sumber yang dibuka) | | belum | digambar sebagai perpindahan sederhana tanpa detail pori |
 | C35 | Sinyal mana yang paling menentukan kematian satu sel tua | | | belum | jangan menyebut satu penyebab tunggal |
 | C36 | DNA inti berada di dalam inti sebagai kromatin; sel darah merah matang tidak punya inti | https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication | "threads of chromatin composed of DNA" ; "Mature red blood cells lack a nucleus" | terverifikasi | DNA mitokondria tidak dibahas di video; mitokondria juga hilang (C01) |
+| C37 | Inti mengirim perintah ke sel lewat molekul pembawa pesan yang menerjemahkan informasi dari DNA | https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication | "The nucleus sends commands" | terverifikasi | dipakai untuk metafora buku resep (metaphor) |
+| C38 | Makrofag pusat pulau eritroblas sangat besar (diameter sering lebih dari 15 µm) dan menjulurkan tonjolan sitoplasma ke cincin eritroblas | https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/ | "very large with diameters frequently exceeding 15 μm" | terverifikasi |  |
+| C39 | Inti yang dikeluarkan ditelan oleh makrofag pusat | https://pmc.ncbi.nlm.nih.gov/articles/PMC2481536/ | "expelled nuclei were phagocytosed by the central macrophage" | terverifikasi | kalimat meringkas pengamatan Bessis |
+| C40 | Ukuran tahap: proeritroblas 14-19 µm; eritroblas ortokromatik 8-12 µm dengan inti gelap padat; retikulosit 7-10 µm; eritrosit 7-8 µm tanpa inti | https://www.ouhsc.edu/histology/Text%20Sections/Hematopoiesis.html | "Orthochromatophilic erythroblast (8-12 µm): Dark, opaque nucleus" | terverifikasi | halaman histologi universitas; warna pada halaman itu adalah warna pewarnaan, bukan warna asli |
+| C41 | Sel darah merah vertebrata bukan mamalia, termasuk burung, berinti dan berorganel; bentuknya umumnya oval | https://pmc.ncbi.nlm.nih.gov/articles/PMC3199785/ | "non-mammalian ... erythrocytes with a few isolated exceptions are nucleated" | terverifikasi |  |
+| C42 | Umur paruh sel darah merah burung sekitar 40 hari, manusia sekitar 120 hari | https://pmc.ncbi.nlm.nih.gov/articles/PMC3199785/ | "about 40, 600-800 ... days in birds, reptiles" | disederhanakan | istilah sumber 'half life' dan berbeda antar jenis; narasi 'around forty days'. Tidak disimpulkan sebab-akibatnya |
+| C43 | Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah | https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure | "spaces in some spongy bones contain red marrow ... where hematopoiesis occurs" | terverifikasi |  |
+| C44 | Limpa merah gelap karena banyak pembuluh, disebut penyaring darah, membuang sel darah merah yang sekarat; pulpa merah berisi serat retikuler dengan makrofag | https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems | "filter of the blood" ; "including dying red blood cells" | terverifikasi |  |
+| C45 | Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi) | https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases | "heme that binds oxygen" | terverifikasi |  |
+| C46 | Jaringan yang sangat aktif seperti otot cepat memakai oksigen untuk membuat ATP, dan oksigen lepas dari hemoglobin | https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases | "oxygen readily dissociates from hemoglobin" | terverifikasi | ATP tidak diucapkan; narasi 'energy' |
+| C47 | Besi dari heme sel tua disimpan di hati atau limpa, atau dibawa ke sumsum merah untuk sel darah merah baru | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes | "to the red bone marrow for recycling into new erythrocytes" | terverifikasi |  |
+| C48 | Selama pematangan, hemoglobin menumpuk di sitoplasma sementara inti memadat | https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/ | "accumulation of hemoglobin in the cytoplasm and condensation of the nucleus" | terverifikasi |  |
+| C49 | DNA memuat informasi untuk membuat protein; penerjemahan berlangsung di ribosom | https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis | "DNA contains the information necessary for the cell to build ... the protein" ; "The substrate on which translation takes place is the ribosome" | terverifikasi | |
+| C50 | Sel darah merah mengangkut O2 dan CO2 yang terikat hemoglobin | https://www.ncbi.nlm.nih.gov/books/NBK26919/ | "transport O2 and CO2 bound to hemoglobin" | terverifikasi | sebagian besar CO2 diangkut dengan cara lain; narasi "helps carry" |
+| C51 | Di pembuluh yang lebih lebar, sel darah merah bisa bertumpuk seperti gulungan koin | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes | "stack up much like a roll of coins" | terverifikasi | |
+| C52 | Sekitar 95% sel darah merah sehat bisa melewati tabung berdiameter sampai sekitar 3,7 µm | https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/ | "estimated to be about 3.7 µm" | disederhanakan | angka tidak diucapkan |
+| C53 | Karena sel darah merah matang tidak punya sebagian besar organel, ada lebih banyak ruang di dalamnya untuk hemoglobin | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes | "there is more interior space for the presence of the hemoglobin molecules" | terverifikasi | akibat, bukan alasan evolusi (C31) |
 
 **Subjek yang akan digambar** (dengan id klaim):
 
 - **Sel darah merah matang (L1):** cakram bikonkaf, diameter sekitar 4 kali tebal, tepi gemuk, tengah cekung tipis tidak berlubang, tanpa inti dan organel (C01, C04, C05); isi butiran hemoglobin, bukan jumlah literal (C07); merah terang saat membawa oksigen, merah gelap sesudahnya (C11); melipat dan kembali (C09).
-- **Eritroblas:** lebih bulat, berinti; inti memadat dan mengecil, lalu terdorong keluar satu sisi dalam bungkus membran, cincin mengencang di leher (C17, C18). Ukuran persis relatif terhadap sel matang belum diteliti: lengkapi sebelum `03-visual.json`.
-- **Makrofag:** sel besar di tengah cincin eritroblas, menelan inti yang terlempar (C16, C20); di limpa dan hati menelan sel tua (C27). Bentuk rinci belum diteliti: lengkapi sebelum `03-visual.json`.
+- **Eritroblas:** lebih bulat, berinti; inti memadat dan mengecil, lalu terdorong keluar satu sisi dalam bungkus membran, cincin mengencang di leher (C17, C18). Sekitar 8 sampai 12 µm pada tahap akhir, lebih besar di tahap awal (C40); hemoglobin menumpuk (C48).
+- **Makrofag:** sel besar di tengah cincin eritroblas, menelan inti yang terlempar (C16, C20); di limpa dan hati menelan sel tua (C27). Sangat besar (lebih dari 15 µm) dengan tonjolan sitoplasma yang merangkul sel muda (C38, C39).
 - **Sel muda (retikulosit):** tanpa inti, masih ada sisa organel, menyusut permukaannya, menjadi bikonkaf (C21, C22).
 - **Lingkungan:** sumsum tulang merah (C13); pembuluh dengan plasma, tumpukan seperti koin di pembuluh lebar (OpenStax 18.3); kapiler lebih sempit dari sel (C10); paru dan jaringan sebagai dua ujung putaran (C08, C11); limpa dengan celah sinus, sel sekitar 8 µm lawan celah di bawah 1 µm (C28, C29).
-- **Burung:** sel darah merah oval berinti sebagai pembanding (C30). Bentuk oval belum bersumber di tabel ini: tambahkan klaim sebelum digambar.
+- **Burung:** sel darah merah oval berinti sebagai pembanding (C30). Oval dan berinti (C41).
+
+**Riset visual (ditulis sebagai token bergaya, `metaphor` atau tanpa klaim):** warna asli organel dan inti tidak diteliti (warna inti ungu adalah konvensi pewarnaan); bentuk sel punca, rupa dalam alveolus, dan serat otot digambar sebagai latar sederhana.
 
 **Miskonsepsi umum:**
 

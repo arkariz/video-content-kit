@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
-langkah_berikutnya: "siklus 001 (judul Why Would a Cell Delete Its Own DNA?, alur sudut A): tulis 02-brief.md dan naskah (instruksi/04-naskah.md); tayang paling cepat 2026-12-28"
+langkah_berikutnya: "siklus 001 produksi (instruksi/05): baca EVALUASI.md baris 4-5 dan gambar target, TTS dan caption, 04-shots.tsx, putaran still (hero s01, s14, s37 lebih dulu)"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
@@ -55,7 +55,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 
 | Siklus | Topik | Status | Tanggal tayang | Catatan |
 | --- | --- | --- | --- | --- |
-| 001 | Sel darah merah tanpa inti (V2 variasi A) | brief | - | Judul kerja: Why Would a Cell Delete Its Own DNA?; alur sudut A (daur hidup sekitar 120 hari) |
+| 001 | Sel darah merah tanpa inti (V2 variasi A) | produksi | - | Judul kerja: Why Would a Cell Delete Its Own DNA?; alur sudut A (daur hidup sekitar 120 hari) |
 
 ## Keputusan
 
