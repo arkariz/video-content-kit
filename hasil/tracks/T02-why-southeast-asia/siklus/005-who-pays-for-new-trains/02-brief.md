@@ -125,3 +125,52 @@ Dirinci di `03-visual.json` versi 2 setelah naskah. Cerita yang disetujui tidak 
 - Menyangkut nama baik lembaga nyata (KAI, KAI Commuter, INKA): salah satu kata bisa menjadi tuduhan.
 - `TRACK.md` "Tidak akan dibahas" memuat politik berjalan; `instruksi/03` melarang topik keuangan atau hukum dengan suara AI. Sudut ini lebih dekat ke keduanya daripada versi 1.
 - Menggeser sasaran ke penonton Indonesia bisa mengubah audiens channel, sementara hipotesis T02 menguji penonton global.
+
+## Uji "visualkan mekanisme": s10 sampai s13 (2026-12-03, disetujui kreator untuk diuji; narasi boleh diubah)
+
+Status: peta sebab-akibat dan alternatif, **menunggu pilihan kreator**. Naskah, spec, dan kode s10-s13 belum diubah.
+
+### Peta sebab-akibat
+
+| Hubungan | Isi | Klaim | Kekuatan |
+| --- | --- | --- | --- |
+| Tiga sumber ke program | PMN Rp5,3 T, pinjaman bank Rp3,69 T, kas KCI sekitar Rp0,19 T; program Rp9,18 T | C27 | satu sumber (pernyataan Dirut KAI di DPR, 8 Jun), tingkat program |
+| Modal negara ke operator | PMN 2025 Rp1,8 T diteruskan ke KCI 20 Mei 2026 | C28 | satu sumber |
+| Operator ke pabrik | Rp744,46 miliar dibayarkan ke INKA; sisa mengikuti progres 9 rangkaian | C28 | satu sumber |
+| Pabrik ke pemasok | kesulitan membayar pemasok, modal kerja terbatas | C10 | penilaian PEFINDO seperti diberitakan |
+| Pabrik ke operator (kereta) | 9 dari 16 belum diterima per 23 Sep | C34 | pernyataan pejabat |
+| Bila terlambat | denda dan penalti dinyatakan akan dikenakan | C42 | tanpa besaran, belum terbukti diterapkan |
+
+**Kosong (tidak boleh digambar):** isi termin kontrak; siapa melunasi pinjaman bank dan bunganya; pinjaman pemegang saham dari KAI (belum dicek); porsi Rp9,18 T yang menjadi bagian kontrak 16 rangkaian; arah dan nilai penalti yang sudah dibayar. PMN 2026 Rp1,5 T masih proyeksi.
+
+### Satu dunia untuk keempat scene
+
+Satu bentang yang tetap: tiga asal uang di kiri atas, jalur rel menuju depo operator, pabrik, lalu peron penumpang. Kamera berpindah di dalamnya; tidak ada dunia baru per kalimat.
+
+### Alternatif per mekanisme
+
+| Mekanisme (scene) | Alternatif | Bagaimana terlihat | Risiko salah tafsir | Usul |
+| --- | --- | --- | --- | --- |
+| M1. Tiga sumber menyatu (s10) | A. tiga sungai ke satu waduk | aliran mengisi kolam | menyiratkan uang ditimbun dan tercampur | |
+| | B. tiga jalur rel bertemu di satu wesel menuju depo | gerobak koin dari tiga arah | menyiratkan datang serentak | **B** |
+| M2. Porsi 58/40/2 (s11) | A. seratus peti di halaman depo, tiga blok | bisa dihitung, blok ketiga sangat kecil | peti terbaca sebagai barang, bukan uang (diberi tanda koin) | **A** |
+| | B. satu gerbong muatan dibagi tiga sekat | satu benda, tiga isi | sulit dihitung | |
+| M3. Bayar mengikuti kemajuan (s12) | A. palang pintu perlintasan: gerobak koin maju saat rangka kereta bertambah; 41% muatan sudah lewat | antrean uang menunggu pekerjaan | menyiratkan termin per kereta; isi termin tidak diketahui, jadi palang tidak diberi hitungan | **A** |
+| | B. pintu air bertahap | air naik bertingkat | jauh dari dunia kereta | |
+| | C. meter kemajuan di lantai pabrik dengan kotak uang terkunci | sederhana | kembali ke diagram | |
+| M4. Rantai sampai penumpang (s13) | A. satu perjalanan kamera mengikuti satu gerobak: depo, pabrik, menjadi komponen, kereta masuk peron | tanpa potongan | menyiratkan satu keping bisa dilacak; disebut perumpamaan | **A** |
+| | B. potongan melintang satu kereta dengan asal dana tiap bagian | detail menarik | **salah**: dana tidak terpetakan ke komponen | ditolak |
+
+Urutan memilih: akurat, lalu mudah dipahami, baru menarik.
+
+### Dampak ke narasi (dikerjakan setelah pilihan)
+
+- s10: kalimat kedua diarahkan ke pertemuan jalur ("tiga arah, satu tujuan").
+- s12: tambah satu kalimat batas pengetahuan: isi termin pembayaran tidak ada di sumber yang dipakai.
+- s13: "satu keping" diucapkan sebagai perumpamaan.
+- Setiap perubahan ditunjukkan sebagai beda kalimat untuk disetujui ulang.
+
+### Ukuran lulus uji
+
+Klip s10-s13 tanpa suara: orang awam bisa menyebut tiga sumber, bahwa sebagian uang menunggu pekerjaan, dan ke mana ujungnya. Dibandingkan dengan versi sekarang.
+

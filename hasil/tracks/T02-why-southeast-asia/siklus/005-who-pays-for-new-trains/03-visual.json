@@ -352,7 +352,7 @@
     }
    ],
    "environment": {
-    "setting": "peron KRL Jabodetabek saat senja dengan dua jalur rel dan kota rendah di belakang",
+    "setting": "shot 1: peron KRL Jabodetabek saat senja; shot 2: halaman depo di belakang stasiun dengan petak jalur sebagai satuan hitung (perumpamaan, bukan tata letak depo nyata)",
     "landmark": "jam peron bundar bertiang di sepertiga kiri",
     "types": [
      "kolom peron baja biru",
@@ -408,7 +408,7 @@
     },
     {
      "subject": "slot",
-     "action": "enam belas slot muncul, tujuh terisi, sembilan berubah garis putus satu per satu dengan hitungan",
+     "action": "halaman depo terbuka dan enam belas petak jalur terisi dari depan; sembilan petak di belakang berubah menjadi bayangan kereta bergaris satu per satu",
      "trigger": "kata \"nine\"",
      "result": "sembilan dari enam belas terbaca tanpa narasi",
      "treatment": "simplified",
@@ -419,7 +419,7 @@
    ],
    "composition": {
     "camera": "sejajar mata di peron, lebar sedang",
-    "placement": "16:9 (dari still putaran 2): muka kereta berpusat x 1245 dengan alas y 838, sisi badan surut ke titik hilang (700,545); koin di sisi kereta pertama; Enggang x 350 y 842 dan satu penumpang pembanding x 520; peron dan kolom kiri, jam x 548 y 262; peron seberang, pagar, penumpang, dan penjual x 1790; latar depan bahu penumpang kanan bawah. Shot 2: map x 330 y 520; papan enam belas slot x 600-1780 y 256-640; semua benda penting di atas y 860. 9:16: kereta memenuhi tengah; shot 2 map atas dan dua baris delapan slot di tengah.",
+    "placement": "16:9. Shot 1 peron: muka kereta berpusat x 1245 alas y 838, sisi surut ke titik hilang (700,545), koin miring di sisi kereta pertama; pemandu x 350 y 842; antrean lima kedalaman dan perabot di peron kiri; peron seberang kanan; daun buram kiri, penumpang dari belakang kanan. Shot 2 halaman depo tampak agak atas: enam belas petak empat baris (y 450, 552, 674, 826), tujuh berisi mulai baris depan, sembilan kosong bergaris di belakang; map di atas peti pada birai kiri x 270; pemandu x 520; hanggar di y 404. 9:16: shot 1 lempeng peron sendiri di kiri depan dengan pemandu x 852; shot 2 petak pada y 478-728, map dan label di atas.",
     "focal": "rangkaian KRL baru (token bergaya, bukan gambar teknis CLI-225): paling jenuh dan paling kontras",
     "negative_space": "bagian atas untuk label"
    },
@@ -433,7 +433,7 @@
     "camera_move": "dolly masuk 6% mengikuti lampu depan, lalu kereta berhenti jauh dan kamera naik ke kisi slot",
     "secondary": "bayangan kereta jauh terpantul di rel; payung penjual berkibar; satu penumpang melihat jam",
     "transition": "push | jembatan gagasan: map audit yang turun tetap di tempat dan menjadi pusat s02",
-    "final": "kisi enam belas slot: tujuh penuh, sembilan putus; map di kiri"
+    "final": "halaman depo: tujuh rangkaian di petak depan, sembilan petak bayangan di belakang, map di birai kiri"
    },
    "simplifications": [
     "Kereta, koin, dan map adalah perumpamaan; kisi slot menyatakan jumlah per 23 September (C34)."

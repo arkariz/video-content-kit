@@ -22,10 +22,13 @@ const Berth: React.FC<{ x: number; y: number; s: number; filled: boolean; off: n
       {[-48, 48].map((a) => <path key={a} d={`M${a + dx * 1.35} ${-2 + dy * 1.35}L${a + 6} 6`} stroke="#ffd2a0" strokeWidth={5} strokeLinecap="round" />)}
       {off > 0 && (
         <g opacity={off}>
-          <path d={`M${-70} -4L${-70 + dx * 1.2} ${-4 + dy * 1.2}H${70 + dx * 1.2}L70 -4Z`} fill="#1f7f86" fillOpacity={0.28} stroke="#8ff0e4" strokeWidth={5} strokeDasharray="14 11" strokeLinecap="round" />
-          <path d={face} fill="none" stroke="#8ff0e4" strokeWidth={4} strokeDasharray="11 13" strokeLinecap="round" opacity={0.6} />
-          {/* penahan gandar menunggu */}
-          <path d="M-52 -6l8 -22h16l8 22M24 -6l8 -22h16l8 22" fill="#e2682f" /><path d="M-40 -28h8M36 -28h8" stroke="#ffd2a0" strokeWidth={5} />
+          {/* hantu badan kereta yang belum datang: bidang teal tembus bergaris putus */}
+          <path d={`M${-70} -4L${-70 + dx * 1.2} ${-4 + dy * 1.2}H${70 + dx * 1.2}L70 -4Z`} fill="#2fb6b0" fillOpacity={0.4} />
+          <path d={`M-62 -146L${-62 + dx} ${-146 + dy}H${58 + dx}L58 -146Z`} fill="#8ff0e4" fillOpacity={0.14} stroke="#a8fff2" strokeWidth={5} strokeDasharray="16 11" strokeLinecap="round" />
+          <path d={`M-70 -122L${-70 + dx} ${-122 + dy}V${-22 + dy}L-70 -22Z`} fill="#8ff0e4" fillOpacity={0.12} stroke="#a8fff2" strokeWidth={5} strokeDasharray="16 11" strokeLinecap="round" />
+          <path d={face} fill="#2fb6b0" fillOpacity={0.2} stroke="#c4fff6" strokeWidth={7} strokeDasharray="18 12" strokeLinecap="round" />
+          <path d={rr(-48, -106, 96, 42, 8)} fill="none" stroke="#a8fff2" strokeWidth={4} strokeDasharray="10 10" />
+          <path d="M-52 4l8 -22h16l8 22M24 4l8 -22h16l8 22" fill="#e2682f" /><path d="M-40 -18h8M36 -18h8" stroke="#ffd2a0" strokeWidth={5} />
         </g>
       )}
       {filled && (
@@ -56,7 +59,7 @@ const Berth: React.FC<{ x: number; y: number; s: number; filled: boolean; off: n
 export const Yard: React.FC<{ t: number; rise: number; offAt: (k: number) => number; vertical: boolean }> = ({ t, rise, offAt, vertical }) => {
   const rows = vertical
     ? [{ y: 478, s: 0.36, x: 975, g: 128 }, { y: 545, s: 0.43, x: 975, g: 140 }, { y: 628, s: 0.5, x: 975, g: 152 }, { y: 728, s: 0.57, x: 975, g: 158 }]
-    : [{ y: 440, s: 0.5, x: 1150, g: 190 }, { y: 530, s: 0.64, x: 1165, g: 238 }, { y: 648, s: 0.8, x: 1180, g: 288 }, { y: 800, s: 0.98, x: 1195, g: 338 }];
+    : [{ y: 450, s: 0.64, x: 1215, g: 214 }, { y: 552, s: 0.76, x: 1235, g: 256 }, { y: 674, s: 0.88, x: 1255, g: 298 }, { y: 826, s: 1.0, x: 1280, g: 336 }];
   return (
     <g>
       {[3, 2, 1, 0].map((front) => { const r = rows[3 - front]; return (
@@ -75,6 +78,10 @@ export const DepotBack: React.FC<{ t: number }> = ({ t }) => (
     <path d="M-500 400C300 372 900 392 1500 372S2200 385 2420 378V1400H-500Z" fill="#6a3c68" />
     <path d="M-500 470L2420 452V1400H-500Z" fill="#59325c" />
     {Array.from({ length: 420 }, (_, i) => <ellipse key={i} cx={-300 + R(i, 81) * 2500} cy={470 + R(i, 82) ** 0.8 * 520} rx={2 + R(i, 83) * 8} ry={1.4 + R(i, 83) * 4} fill={["#8e5470", "#43264a", "#a96a68"][i % 3]} />)}
+    {/* jalur menuju hanggar, garis cat, dan genangan cahaya lampu */}
+    {[-2.4, -1.5, -0.7, 0.1, 0.9, 1.7, 2.5].map((k) => <g key={k}><path d={`M${1180 + k * 150} 456L${1180 + k * 640} 1060`} stroke="#4a2850" strokeWidth={26} /><path d={`M${1170 + k * 150} 456L${1156 + k * 640} 1060M${1192 + k * 150} 456L${1206 + k * 640} 1060`} stroke="#b98694" strokeWidth={3} opacity={0.7} /></g>)}
+    {[[90, 520], [740, 540], [1330, 515], [1900, 545]].map(([x, y]) => <ellipse key={x} cx={x} cy={y} rx={150} ry={34} fill="#ffcf8a" opacity={0.14} />)}
+    {[[760, 760, 90], [1760, 600, 60], [1650, 930, 120]].map(([x, y, w]) => <g key={x}><ellipse cx={x} cy={y} rx={w} ry={w * 0.16} fill="#8a4e86" /><path d={`M${x - w * 0.6} ${y - 3}h${w * 0.7}`} stroke="#ffb98e" strokeWidth={4} strokeLinecap="round" /></g>)}
     {[[420, 0.9], [1000, 1.05], [1660, 0.85]].map(([x, k], n) => (
       <g key={n} transform={`translate(${x} 404) scale(${k})`}>
         <Shade d="M-270 0V-92Q-130 -196 0 -196Q130 -196 270 -92V0Z" tones={n % 2 ? ["#123a52", "#1c5670", "#2a768c", "#8cd0d4"] : ["#35245a", "#4e3a7e", "#6c549c", "#d4b4e6"]} L={L} s={[8, 24, 12]} />
@@ -95,12 +102,24 @@ export const DepotBack: React.FC<{ t: number }> = ({ t }) => (
 /** Birai peron tempat map berdiri: lempeng bertebal, pagar, peti kayu, gulungan kabel. */
 export const Ledge: React.FC<{ vertical: boolean }> = ({ vertical }) => (
   <g transform={vertical ? "translate(380 0)" : ""}>
+    {!vertical && <g>
+      <path d="M560 900H2400V1400H560Z" fill="#3a1f46" /><path d="M600 898H2400" stroke="#c98a8e" strokeWidth={8} />
+      {Array.from({ length: 13 }, (_, i) => <g key={i}><path d={`M${700 + i * 118} 898V848`} stroke="#14304f" strokeWidth={13} strokeLinecap="round" /><circle cx={700 + i * 118} cy={846} r={9} fill="#8ec3d6" /></g>)}
+      <path d="M690 858H2130M690 880H2130" stroke="#215a7c" strokeWidth={7} />
+    </g>}
     <path d="M-400 800L520 770L640 884H-400Z" fill="#a8707e" /><path d="M-400 884H640V1400H-400Z" fill="#4a2a50" /><path d="M-400 884H640" stroke="#ffe0b4" strokeWidth={7} />
     {Array.from({ length: 150 }, (_, i) => <ellipse key={i} cx={-300 + R(i, 91) * 860} cy={800 + R(i, 92) * 76} rx={2 + R(i, 93) * 5} ry={1.5 + R(i, 93) * 2} fill={i % 3 ? "#7e4e68" : "#e8aea2"} />)}
     <path d="M-60 878L-30 806M130 878L136 800" stroke="#f2c05a" strokeWidth={11} strokeDasharray="22 13" />
     {!vertical && <g>
       <Shade d={rr(170, 700, 300, 118, 12)} tones={["#4a2c14", "#704420", "#9c6830", "#e8b470"]} L={L} s={[5, 15, 9]}><path d="M170 736H470M170 778H470M250 700V818M390 700V818" stroke="#5a361a" strokeWidth={5} />{Array.from({ length: 16 }, (_, i) => <path key={i} d={`M${182 + R(i, 95) * 250} ${708 + R(i, 96) * 100}h${14 + R(i, 97) * 30}`} stroke="#c48c4c" strokeWidth={3} strokeLinecap="round" />)}</Shade>
-      <g transform="translate(70 836)"><ellipse cx={0} cy={10} rx={62} ry={12} fill="#180c30" opacity={0.45} /><circle cx={0} cy={-44} r={52} fill="#7a4c26" /><circle cx={0} cy={-44} r={38} fill="#2b1b4c" />{[26, 18, 10].map((r) => <circle key={r} cx={0} cy={-44} r={r} fill="none" stroke="#6a8ca8" strokeWidth={5} />)}<path d="M36 -22Q74 2 118 -6" stroke="#2b1b4c" strokeWidth={8} fill="none" strokeLinecap="round" /></g>
+      <g transform="translate(60 858)"><ellipse cx={0} cy={10} rx={62} ry={12} fill="#180c30" opacity={0.45} /><circle cx={0} cy={-44} r={52} fill="#7a4c26" /><circle cx={0} cy={-44} r={38} fill="#2b1b4c" />{[26, 18, 10].map((r) => <circle key={r} cx={0} cy={-44} r={r} fill="none" stroke="#6a8ca8" strokeWidth={5} />)}<path d="M36 -22Q74 2 118 -6" stroke="#2b1b4c" strokeWidth={8} fill="none" strokeLinecap="round" /></g>
     </g>}
+  </g>
+);
+
+/** Daun lebar buram yang membingkai dua sudut (T6). */
+export const Leaves: React.FC<{ x: number; y: number; flip?: boolean; t: number }> = ({ x, y, flip, t }) => (
+  <g filter="url(#r3b6)" transform={`translate(${x} ${y}) scale(${flip ? -1 : 1} 1) rotate(${Math.sin(t * 1.2) * 1.5})`}>
+    {[[-6, 360, "#143a42"], [26, 440, "#1d5258"], [54, 380, "#143a42"], [82, 290, "#24626a"], [-32, 250, "#1d5258"]].map(([a, h, f], i) => <g key={i} transform={`rotate(${a})`}><path d={`M0 0Q${-Number(h) * 0.2} ${-Number(h) * 0.55} 0 ${-Number(h)}Q${Number(h) * 0.22} ${-Number(h) * 0.52} 0 0Z`} fill={String(f)} /><path d={`M0 -20V${-Number(h) * 0.86}`} stroke="#6cc0aa" strokeWidth={6} strokeLinecap="round" /></g>)}
   </g>
 );

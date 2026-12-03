@@ -7,7 +7,7 @@ import { R } from "@r3/kit";
 import { Station, Crowd, VP } from "./parts/station";
 import { Person } from "./parts/people";
 import { Train } from "./parts/krl";
-import { Yard, DepotBack, Ledge } from "./parts/depot";
+import { Yard, DepotBack, Ledge, Leaves } from "./parts/depot";
 import { AuditFolder } from "./parts/props";
 
 const { Enggang } = cast.T02;
@@ -69,9 +69,7 @@ const Dust: React.FC<{ t: number }> = ({ t }) => (
 /** Latar depan ekstrem (T6): daun lebar di kiri, penumpang dari belakang dengan ransel di kanan, keduanya buram ringan. */
 const Foreground: React.FC<{ t: number; vertical: boolean }> = ({ t, vertical }) => (
   <g>
-    {!vertical && <g filter="url(#r3b6)" transform={`translate(-26 1096) rotate(${Math.sin(t * 1.2) * 1.5})`}>
-      {[[-8, 330, "#163c44"], [22, 400, "#1d5258"], [50, 330, "#163c44"], [76, 260, "#24626a"], [-34, 230, "#1d5258"]].map(([a, h, f], i) => <g key={i} transform={`rotate(${a})`}><path d={`M0 0Q${-Number(h) * 0.2} ${-Number(h) * 0.55} 0 ${-Number(h)}Q${Number(h) * 0.22} ${-Number(h) * 0.52} 0 0Z`} fill={String(f)} /><path d={`M0 -20V${-Number(h) * 0.86}`} stroke="#5fae9c" strokeWidth={6} strokeLinecap="round" /></g>)}
-    </g>}
+    {!vertical && <Leaves x={-30} y={1120} t={t} />}
     <g filter="url(#r3b3)" transform={`translate(${vertical ? -430 : 0} ${Math.sin(t * 1.1) * 4})`}>
       <path d="M1704 1150Q1696 880 1782 826Q1850 796 1912 824Q1996 874 1992 1150Z" fill="#35245a" />
       <path d="M1704 1010Q1700 878 1782 828" stroke="#ff9a6a" strokeWidth={9} fill="none" strokeLinecap="round" />
@@ -102,13 +100,22 @@ const Arrive: React.FC = () => {
       <World t={t} cam={cam} train={k} glow={0.55 + 0.45 * coin} />
       <Layer cam={cam} d={1}>
         <Crowd t={t} wind={seg(t, D * 0.45, D * 0.8)} />
-        <Person x={vertical ? 1215 : 522} y={vertical ? 722 : 826} s={vertical ? 0.95 : 1.12} kind={0} tone={3} t={t} />
-        <g transform={`translate(${vertical ? 812 : 350} ${vertical ? 736 : 842})`}>
+        {!vertical && <Person x={522} y={826} s={1.12} kind={0} tone={3} t={t} />}
+        {/* tegak: lempeng peron sendiri di kiri depan supaya penonton dan pemandu tetap berdiri di peron */}
+        {vertical && <g>
+          <path d="M360 668L862 726L958 1160H360Z" fill="#b97e84" /><path d="M862 726L890 724L992 1160H958Z" fill="#4a2a50" />
+          <path d="M862 726L958 1160" stroke="#ffe0b4" strokeWidth={8} /><path d="M824 728L912 1160" stroke="#f2c05a" strokeWidth={26} /><path d="M824 728L912 1160" stroke="#c98a30" strokeWidth={10} strokeDasharray="4 26" strokeLinecap="round" />
+          {Array.from({ length: 60 }, (_, i) => <ellipse key={i} cx={600 + ((i * 97) % 250)} cy={700 + ((i * 53) % 330)} rx={3 + (i % 3)} ry={2} fill={i % 3 ? "#8e5870" : "#e8aea2"} />)}
+          <Person x={792} y={716} s={0.66} kind={2} tone={2} t={t} />
+        </g>}
+        <g transform={`translate(${vertical ? 852 : 350} ${vertical ? 752 : 842})`}>
           <ellipse cx={-4} cy={4} rx={72} ry={13} fill="#1c0f36" opacity={0.45} />
-          <Enggang x={0} y={0} s={vertical ? 0.34 : 0.46} t={t} expr="neutral" />
+          <Enggang x={0} y={0} s={vertical ? 0.33 : 0.46} t={t} expr="neutral" />
         </g>
         {coin > 0 && (
-          <g transform={`translate(${cx} ${cy}) scale(${k * coin})`}>
+          <g transform={`translate(${cx} ${cy}) scale(${k * coin}) matrix(0.8 0.12 0 1 0 0)`}>
+            <ellipse cx={-14} cy={4} rx={62} ry={62} fill="#6a3a20" opacity={0.55} />
+            <path d="M-92 -44h40M-100 0h34M-92 44h40" stroke="#ffe3a8" strokeWidth={6} strokeLinecap="round" opacity={0.7} />
             <Glow x={0} y={0} r={140} color="#ffd66a" t={t} />
             <circle r={68} fill="none" stroke="#fff1c0" strokeWidth={6} strokeDasharray="34 18" strokeLinecap="round" transform={`rotate(${t * 20})`} />
             <path transform={`translate(52 -56) scale(${1 + 0.2 * Math.sin(t * 5)})`} d="M0 -26Q4 -4 26 0Q4 4 0 26Q-4 4 -26 0Q-4 -4 0 -26Z" fill="#fffbe6" />
@@ -140,17 +147,18 @@ const Question: React.FC = () => {
       <Layer cam={cam} d={0.6}><DepotBack t={t} /></Layer>
       <Layer cam={cam} d={1}>
         <Yard t={t} rise={rise} vertical={vertical} offAt={(k) => seg(t, tNine + k * 0.09, tNine + k * 0.09 + 0.22)} />
-        {([[560, 505, 0.3, 7, 5], [1790, 520, 0.33, 0, 1], [1852, 640, 0.44, 2, 6]] as const).map(([x, y, sc, k, c], i) => !vertical && <Person key={i} x={x} y={y} s={sc} kind={k} tone={c} t={t + i} flip={i > 0} />)}
+        {([[590, 505, 0.3, 7, 5], [662, 520, 0.28, 0, 2], [1860, 520, 0.33, 0, 1], [1884, 646, 0.44, 2, 6], [96, 470, 0.24, 1, 3]] as const).map(([x, y, sc, k, c], i) => !vertical && <Person key={i} x={x} y={y} s={sc} kind={k} tone={c} t={t + i} flip={i > 0} />)}
       </Layer>
       <Layer cam={cam} d={1.12}>
         <Ledge vertical={vertical} />
-        <g transform={`translate(${vertical ? 905 : 322} ${mix(-420, vertical ? 292 : 506, drop)}) rotate(${mix(-14, -3, drop)}) scale(${vertical ? 0.4 : 0.84})`}><AuditFolder t={t} /></g>
-        {!vertical && <g transform="translate(548 842)"><ellipse cx={0} cy={4} rx={66} ry={11} fill="#150a2a" opacity={0.5} /><Enggang x={0} y={0} s={0.4} t={t} expr="shock" /></g>}
+        <g transform={`translate(${vertical ? 905 : 270} ${mix(-420, vertical ? 292 : 512, drop)}) rotate(${mix(-14, -3, drop)}) scale(${vertical ? 0.4 : 0.8})`}><AuditFolder t={t} /></g>
+        {!vertical && <g transform="translate(520 850)"><ellipse cx={0} cy={4} rx={60} ry={10} fill="#150a2a" opacity={0.5} /><Enggang x={0} y={0} s={0.36} t={t} expr="shock" /></g>}
         <Dust t={t + 9} />
       </Layer>
+      {!vertical && <Layer cam={cam} d={1.4}><Leaves x={2030} y={1110} flip t={t} /><Leaves x={-40} y={1140} t={t + 2} /></Layer>}
       <g>
-        <Pill x={vertical ? 960 : 322} y={vertical ? 168 : 232} text="AUDIT QUESTION" p={lAud} bg="#e2682f" />
-        <Pill x={vertical ? 1130 : 1560} y={vertical ? 330 : 262} text="9 OF 16" p={lNine} bg="#1f7f86" />
+        <Pill x={vertical ? 960 : 270} y={vertical ? 168 : 250} text="AUDIT QUESTION" p={lAud} bg="#e2682f" />
+        <Pill x={vertical ? 1130 : 1170} y={vertical ? 330 : 318} text="9 OF 16" p={lNine} bg="#1f7f86" />
       </g>
     </Frame>
   );

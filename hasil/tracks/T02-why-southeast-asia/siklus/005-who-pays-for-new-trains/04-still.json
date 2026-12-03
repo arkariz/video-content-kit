@@ -1,5 +1,5 @@
 {
- "_catatan": "Uji scene s01 (2026-11-30). Dirender dengan uji-still.script.json dan caption perkiraan (belum ada TTS). Skor adalah perkiraan agent dari still; belum ada penilaian kreator. Pembanding: produksi/acuan-visual/eksternal/R04-penyelam-bakteri.webp dan benchmark P01b putaran 6.",
+ "_catatan": "Uji scene s01. Dirender dengan caption perkiraan (belum ada TTS). Skor adalah perkiraan agent dari still; belum ada penilaian kreator. Pembanding: R04 dan benchmark P01b.",
  "scenes": {
   "s01": {
    "lulus": false,
@@ -223,27 +223,82 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 4,
+     "tanggal": "2026-12-03",
+     "still": [
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-4/s01-Master16x9-t5.4.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-4/s01-Master16x9-t14.6.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-4/s01-Short9x16-t5.4.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-4/s01-Short9x16-t14.6.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 4,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 4,
+      "kedalaman": 4,
+      "akurasi": 4,
+      "polesan": 4
+     },
+     "kritik": [
+      {
+       "masalah": "akurasi tidak bisa 5: jumlah pintu per sisi berselisih (C47), bogie dan bagian bawah token, halaman depo perumpamaan",
+       "penyebab": "sumber visual belum ada",
+       "perbaikan": "butuh foto atau gambar teknis resmi CLI-225",
+       "hasil": "terbuka"
+      },
+      {
+       "masalah": "material kain, kayu, dan kaca masih satu cara shading; baja dan beton sudah terbaca beda",
+       "penyebab": "belum ada tekstur khusus per material",
+       "perbaikan": "belum",
+       "hasil": "terbuka"
+      },
+      {
+       "masalah": "9:16: bahu latar depan menutup sebagian perangkai; pemandu mepet tepi kiri; bagian bawah shot 2 kosong",
+       "penyebab": "tata letak tegak turunan 16:9",
+       "perbaikan": "susun ulang khusus tegak",
+       "hasil": "terbuka"
+      },
+      {
+       "masalah": "penumpang kecil di peron bertumpuk; shot 2 sepertiga bawah di bawah caption datar",
+       "penyebab": "antrean rapat dan birai polos",
+       "perbaikan": "belum",
+       "hasil": "terbuka"
+      },
+      {
+       "masalah": "gerak belum dinilai; waktu kata perkiraan",
+       "penyebab": "belum ada TTS dan animasi",
+       "perbaikan": "setelah TTS",
+       "hasil": "terbuka"
+      }
+     ],
+     "lulus": false
     }
    ],
    "still": [
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Master16x9-t5.4.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Master16x9-t14.6.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Short9x16-t5.4.jpg",
-    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-2/s01-Short9x16-t14.6.jpg"
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-4/s01-Master16x9-t5.4.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-4/s01-Master16x9-t14.6.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-4/s01-Short9x16-t5.4.jpg",
+    "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-4/s01-Short9x16-t14.6.jpg"
    ],
    "skor": {
     "siluet": 4,
     "kompleksitas": 4,
     "hierarki": 4,
-    "material": 3,
+    "material": 4,
     "cahaya": 4,
     "lingkungan": 4,
-    "komposisi": 3,
+    "komposisi": 4,
     "kedalaman": 4,
     "akurasi": 4,
-    "polesan": 3
+    "polesan": 4
    },
-   "catatan": "Putaran 2. Dibanding R04 dan P01b: kedalaman dan fokus shot 1 sudah mendekati; polesan, material, kepadatan, dan shot 2 masih di bawah. Menunggu penilaian kreator."
+   "catatan": "Putaran 4. Kreator meminta semua skor 5; agent menilai 4 di semua dimensi still dan tidak menaikkan ke 5 (alasan di riwayat). Shot 2 dirancang ulang sebagai benda di dalam dunia (halaman depo). Render dua kali identik (sha1 92a53d352286). Menunggu penilaian kreator."
   }
  },
  "kreator": {
