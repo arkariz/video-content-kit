@@ -2,6 +2,7 @@
 import React from "react";
 import { Shade, rr, type Tones, type V2 } from "@r3/art";
 import { R } from "@r3/kit";
+import { Person } from "./people";
 
 export const VP: V2 = [700, 545]; // titik hilang peron dan rel
 const L: V2 = [0.82, -0.57];
@@ -32,6 +33,8 @@ export const Station: React.FC<{ t: number }> = ({ t }) => (
     {Array.from({ length: 340 }, (_, i) => { const k = 0.08 + R(i, 3) ** 0.7 * 1.2, x = 800 + R(i, 4) * 900; const [px, py] = P(x, 925, k).split(" ").map(Number); return <ellipse key={i} cx={px} cy={py + R(i, 5) * 14 * k} rx={9 * k} ry={5.5 * k} fill={["#a96a58", "#4e2c48", "#c9855f", "#6a3d4e"][i % 4]} />; })}
     {Array.from({ length: 22 }, (_, i) => { const k = 1.35 / (1 + i * 0.34); return <path key={i} d={`M${P(930, 918, k)}L${P(1545, 918, k)}`} stroke="#3a1f36" strokeWidth={24 * k} strokeLinecap="round" />; })}
     {[1020, 1450].map((x) => <g key={x}><path d={quad([x - 12, 912], [x + 12, 912])} fill="#4b3a5c" /><path d={`M${P(x + 8, 905, 0.02)}L${P(x + 8, 905, 1.35)}`} stroke="#ffd2a0" strokeWidth={5} /></g>)}
+    {/* jalan kampung di balik peron seberang: motor melintas */}
+    {[0, 1].map((i) => { const x = 2100 - ((t * (60 + i * 25) + i * 330) % 760), y = 640 + i * 24, k = 0.42 + i * 0.1; return <g key={i} transform={`translate(${x} ${y}) scale(${k})`}><circle cx={-34} cy={0} r={18} fill="#1c0f36" /><circle cx={34} cy={0} r={18} fill="#1c0f36" /><path d="M-40 -10Q-10 -42 22 -28L44 -6Q0 4 -40 -10Z" fill={i ? "#2c8c86" : "#d45c36"} /><path d="M-6 -28Q-16 -76 6 -80Q22 -72 14 -30Z" fill="#35245a" /><circle cx={6} cy={-92} r={15} fill={i ? "#f2b632" : "#e2e0ee"} /><circle cx={50} cy={-18} r={7} fill="#fff4c0" /></g>; })}
     {/* peron seberang (kanan) */}
     <path d={quad([1760, 860], [2500, 840])} fill="#b98088" />
     <path d={`M${P(1760, 860, 0.02)}L${P(1760, 860, 1.35)}L${P(1760, 935, 1.35)}L${P(1760, 935, 0.02)}Z`} fill="#5e3a60" />
@@ -44,6 +47,12 @@ export const Station: React.FC<{ t: number }> = ({ t }) => (
     <path d={quad([640, 900], [718, 900])} fill="#f2c05a" />
     {Array.from({ length: 26 }, (_, i) => { const k = 1.3 / (1 + i * 0.2); return <g key={i}>{[656, 679, 702].map((x) => { const [px, py] = P(x, 900, k).split(" ").map(Number); return <ellipse key={x} cx={px} cy={py} rx={7 * k} ry={3.4 * k} fill="#c98a30" />; })}</g>; })}
     {Array.from({ length: 12 }, (_, i) => { const k = 1.3 / (1 + i * 0.42); return <path key={i} d={`M${P(-900, 900, k)}L${P(640, 900, k)}`} stroke="#9c6276" strokeWidth={3 * k} />; })}
+    {/* material beton: bintik, retak, tutup saluran, bekas aus */}
+    {Array.from({ length: 520 }, (_, i) => { const k = 0.06 + R(i, 31) ** 0.8 * 1.2, x = -820 + R(i, 32) * 1440; const [px, py] = P(x, 900, k).split(" ").map(Number); return <ellipse key={i} cx={px} cy={py} rx={(1.5 + R(i, 33) * 4) * k} ry={(0.8 + R(i, 33) * 1.6) * k} fill={i % 3 === 0 ? "#e8aea2" : "#8e5870"} opacity={0.75} />; })}
+    {([[120, 0.8], [-340, 0.55], [420, 0.46]] as const).map(([x, k], i) => { const [px, py] = P(x, 900, k).split(" ").map(Number); return <path key={i} d={`M${px} ${py}l${34 * k} ${8 * k} ${-6 * k} ${14 * k} ${40 * k} ${10 * k} ${12 * k} ${18 * k}`} stroke="#7a4666" strokeWidth={3 * k} fill="none" strokeLinecap="round" />; })}
+    {([[250, 0.98], [-80, 0.42]] as const).map(([x, k], i) => { const [px, py] = P(x, 900, k).split(" ").map(Number); return <g key={i} transform={`translate(${px} ${py}) scale(${k})`}><ellipse rx={62} ry={19} fill="#5e3a5c" /><ellipse rx={52} ry={14} fill="#46284a" />{[-28, -10, 8, 26].map((a) => <path key={a} d={`M${a} -9l8 18`} stroke="#a87488" strokeWidth={4} />)}</g>; })}
+    {/* pantulan senja di balas dan embun di rel */}
+    {[1020, 1450].map((x) => <path key={x} d={`M${P(x + 2, 902, 0.05)}L${P(x + 2, 902, 1.35)}`} stroke="#fff6e0" strokeWidth={2.5} strokeDasharray="46 70 14 90" />)}
     {/* atap miring bergelombang dan jendela atap lengkung */}
     <path d={`M${P(-900, -60, 0.05)}L${P(-900, -60, 1.5)}L${P(780, -10, 1.5)}L${P(780, 70, 0.05)}Z`} fill="#2b1b4c" />
     {Array.from({ length: 17 }, (_, i) => { const x = -860 + i * 98; return <path key={i} d={`M${P(x, -50, 0.1)}L${P(x, -50, 1.5)}`} stroke={i % 2 ? "#4a2f6e" : "#1e1238"} strokeWidth={13} />; })}
@@ -69,11 +78,19 @@ export const Station: React.FC<{ t: number }> = ({ t }) => (
     {[0.3, 0.47, 0.78].map((k) => { const bx = VP[0] + (130 - VP[0]) * k, by = VP[1] + (930 - VP[1]) * k; return <path key={k} d={`M${bx} ${by}L${bx - 360 * k} ${by + 70 * k}H${bx - 300 * k}L${bx + 26 * k} ${by}Z`} fill="#6a3a62" opacity={0.45} />; })}
     {/* pagar dan penumpang peron seberang */}
     {Array.from({ length: 16 }, (_, i) => { const k = 1.25 / (1 + i * 0.22); const [x, y] = P(1990, 842, k).split(" ").map(Number); return <path key={i} d={`M${x} ${y}v${-96 * k}M${x} ${y - 82 * k}h${70 * k}`} stroke="#3a245c" strokeWidth={9 * k} strokeLinecap="round" />; })}
-    {([[1860, 0.3, 2], [1900, 0.42, 12], [1830, 0.55, 5], [1935, 0.66, 9]] as const).map(([x, k, s]) => { const [px, py] = P(x, 850, k).split(" ").map(Number); return <Person key={s} x={px} y={py} s={k * 0.95} seed={s} t={t} />; })}
+    {([[1860, 0.3, 2], [1900, 0.42, 12], [1830, 0.55, 5], [1935, 0.66, 9]] as const).map(([x, k, s]) => { const [px, py] = P(x, 850, k).split(" ").map(Number); return <Person key={s} x={px} y={py} s={k * 0.95} kind={s} tone={s + 2} t={t} flip />; })}
     {/* bangku, tempat sampah, koper */}
     {([[300, 0.42], [250, 0.7]] as const).map(([x, k]) => { const [px, py] = P(x, 900, k).split(" ").map(Number); return <g key={k} transform={`translate(${px} ${py}) scale(${k})`}><ellipse cx={0} cy={4} rx={150} ry={20} fill="#1c0f36" opacity={0.4} /><path d="M-110 0V-52M110 0V-52" stroke="#14304f" strokeWidth={18} strokeLinecap="round" /><Shade d={rr(-140, -74, 280, 30, 12)} tones={BLUE} L={L} /><Shade d={rr(-134, -150, 268, 46, 14)} tones={BLUE} L={L} />{[-70, 0, 70].map((a) => <path key={a} d={`M${a} -146V-108`} stroke="#14304f" strokeWidth={6} />)}</g>; })}
     {(() => { const [px, py] = P(520, 900, 0.62).split(" ").map(Number); return <g transform={`translate(${px} ${py}) scale(0.62)`}><ellipse cx={0} cy={4} rx={50} ry={10} fill="#1c0f36" opacity={0.4} /><Shade d={rr(-34, -104, 68, 104, 14)} tones={["#17544f", "#1f6f6a", "#2c8c86", "#9fded0"]} L={L} /><path d={rr(-42, -118, 84, 20, 9)} fill="#14304f" /></g>; })()}
     {(() => { const [px, py] = P(585, 900, 0.95).split(" ").map(Number); return <g transform={`translate(${px} ${py}) scale(0.8)`}><ellipse cx={0} cy={4} rx={46} ry={9} fill="#1c0f36" opacity={0.4} /><path d="M-14 -96V-130H16V-96" stroke="#2b1b4c" strokeWidth={8} fill="none" /><Shade d={rr(-34, -98, 68, 94, 14)} tones={["#6a3a18", "#9a5a22", "#d08a32", "#ffd490"]} L={L}><path d="M-16 -98V-4M16 -98V-4" stroke="#8a4c1c" strokeWidth={6} /></Shade></g>; })()}
+    {/* penumpang duduk di bangku, kereta dorong, tanaman pot, kotak surat, kucing */}
+    {(() => { const [px, py] = P(268, 900, 0.7).split(" ").map(Number); return <Person x={px + 22} y={py - 6} s={0.72} kind={6} tone={3} t={t} />; })()}
+    {([[-30, 0.62, 3], [-330, 0.86, 11], [470, 0.3, 5]] as const).map(([x, k, sd]) => { const [px, py] = P(x, 900, k).split(" ").map(Number); return <g key={sd} transform={`translate(${px} ${py}) scale(${k})`}><ellipse cx={0} cy={4} rx={62} ry={12} fill="#180c30" opacity={0.45} /><Shade d="M-44 -66H44L32 0H-32Z" tones={["#6a2418", "#9c3a22", "#d45c36", "#ffb488"]} L={L}><path d="M-44 -52H44" stroke="#ffd0a8" strokeWidth={6} /></Shade>{Array.from({ length: 7 }, (_, i) => { const a = -150 + i * 20 + Math.sin(t * 1.5 + i + sd) * 4; return <g key={i} transform={`translate(0 -66) rotate(${a + 90})`}><path d="M0 0Q-20 -46 0 -92Q22 -48 0 0Z" fill={i % 2 ? "#2c8c78" : "#1d6a62"} /><path d="M0 -8V-80" stroke="#8fe0b8" strokeWidth={3} strokeLinecap="round" /></g>; })}</g>; })}
+    {(() => { const [px, py] = P(400, 900, 0.9).split(" ").map(Number); return <g><Pigeon x={px} y={py} s={0.95} t={t} seed={1} /><Pigeon x={px - 62} y={py - 22} s={0.8} t={t} seed={3} flip /><Pigeon x={px + 44} y={py - 70} s={0.62} t={t} seed={5} /></g>; })()}
+    {/* perlengkapan kolom: pengeras suara, kamera, papan kosong berlampu, pipa */}
+    {[0.47, 0.78].map((k) => { const bx = VP[0] + (130 - VP[0]) * k, y = VP[1] + (360 - VP[1]) * k; return <g key={k} transform={`translate(${bx} ${y}) scale(${k})`}><path d="M18 0h70" stroke="#14304f" strokeWidth={10} /><Shade d="M84 -30L140 -46V34L84 18Z" tones={["#5b6280", "#8d96ac", "#cfd6df", "#fff6ec"]} L={L} /><path d={rr(-96, 96, 78, 96, 10)} fill="#14304f" /><path d={rr(-86, 106, 58, 76, 6)} fill="#ffe3a8" /><path d="M-74 160l16 -28 12 16 8 -10 10 22z" fill="#e2682f" /><circle cx={-48} cy={124} r={8} fill="#2c8c86" /><path d="M26 40V300" stroke="#6a8ca8" strokeWidth={7} /></g>; })}
+    {/* baling kain dan bendera angin tanpa lambang */}
+    {[0.3, 0.52].map((k, i) => { const [x, y] = P(520, 140, k).split(" ").map(Number); return <g key={k} transform={`translate(${x} ${y}) scale(${k}) rotate(${Math.sin(t * 2 + i * 2) * 5})`}><path d="M0 -70V0" stroke="#14304f" strokeWidth={7} /><Shade d={rr(-70, 0, 140, 66, 12)} tones={["#0f2440", "#16385a", "#215a7c", "#8ec3d6"]} L={L} /><path d="M-46 22h66M-46 44h40" stroke="#bfe0ea" strokeWidth={8} strokeLinecap="round" /><circle cx={42} cy={34} r={11} fill="#f2b632" /></g>; })}
     {/* penjual minuman di balik pagar kanan */}
     <g transform="translate(1790 730) scale(0.8)">
       <path d="M0 -130V-20" stroke="#2b1b4c" strokeWidth={7} />
@@ -85,36 +102,23 @@ export const Station: React.FC<{ t: number }> = ({ t }) => (
   </g>
 );
 
-const COATS: Tones[] = [
-  ["#17544f", "#1f6f6a", "#2c8c86", "#9fded0"], ["#5a2440", "#8a3450", "#c2506a", "#ffb0a0"], ["#2a2c6a", "#38428c", "#5566b8", "#b0b8f0"],
-  ["#6a3a18", "#9a5a22", "#d08a32", "#ffd490"], ["#3a2a5a", "#52407c", "#7860a4", "#d0b0e0"],
-];
-/** Penumpang kapsul tanpa identitas; variasi tas, topi, kerudung sehari-hari. */
-export const Person: React.FC<{ x: number; y: number; s: number; seed: number; t: number; tones?: Tones; wind?: number }> = ({ x, y, s, seed, t, tones, wind = 0 }) => {
-  const c = tones ?? COATS[seed % COATS.length], kind = seed % 4, b = Math.sin(t * 2 + seed) * 2;
-  const skin = ["#c98a66", "#a96c4e", "#e0a67e", "#8a543e"][(seed * 7) % 4];
+/** Antrean di belakang garis pemandu, lima kedalaman, delapan siluet. [x, y, skala, jenis, warna, balik] */
+export const Crowd: React.FC<{ t: number; wind?: number }> = ({ t, wind = 0 }) => (
+  <g>
+    {([[690, 576, 0.12, 0, 4, 0], [668, 584, 0.15, 2, 6, 0], [676, 592, 0.2, 4, 7, 0], [630, 596, 0.23, 1, 2, 0], [648, 604, 0.26, 3, 5, 1], [596, 612, 0.31, 7, 0, 0], [628, 626, 0.35, 5, 3, 0], [555, 638, 0.4, 2, 1, 0], [590, 652, 0.43, 0, 6, 1], [478, 670, 0.52, 1, 5, 0], [578, 682, 0.55, 3, 2, 0], [545, 700, 0.6, 4, 0, 0], [170, 728, 0.68, 7, 4, 0], [92, 800, 0.9, 2, 5, 0], [196, 842, 1.02, 5, 1, 0]] as const).map(([x, y, s, k, c, f], i) => <Person key={i} x={x} y={y} s={s} kind={k} tone={c} flip={!!f} t={t + i} wind={wind} />)}
+  </g>
+);
+
+/** Burung dara mematuk di lantai peron. */
+export const Pigeon: React.FC<{ x: number; y: number; s: number; t: number; seed: number; flip?: boolean }> = ({ x, y, s, t, seed, flip }) => {
+  const peck = Math.max(0, Math.sin(t * 3 + seed * 2.4)) ** 6 * 16;
   return (
-    <g transform={`translate(${x} ${y}) scale(${s}) skewX(${-wind * 4})`}>
-      <ellipse cx={0} cy={2} rx={46} ry={9} fill="#1c0f36" opacity={0.45} />
-      <path d="M-16 -34L-18 0M16 -34L19 0" stroke="#2b1b4c" strokeWidth={13} strokeLinecap="round" />
-      <g transform={`translate(0 ${b})`}>
-        {kind === 1 && <Shade d={rr(-52, -112, 30, 58, 13)} tones={COATS[(seed + 2) % 5]} L={L} />}
-        <Shade d="M-34 -30Q-40 -112 -22 -134Q0 -150 24 -134Q40 -112 34 -30Q0 -20 -34 -30Z" tones={c} L={L} s={[4, 12, 7]}><path d="M0 -118V-40" stroke={c[1]} strokeWidth={3} /></Shade>
-        <Shade d="M-23 -152A24 24 0 1 0 25 -152A24 24 0 1 0 -23 -152Z" tones={[skin, skin, skin, "#ffd0a8"]} L={L} s={[3, 8, 5]} />
-        {kind === 2 && <Shade d="M-27 -150Q-30 -182 1 -184Q32 -182 28 -150Q30 -122 18 -116Q24 -164 2 -166Q-20 -164 -16 -118Q-30 -128 -27 -150Z" tones={COATS[(seed + 1) % 5]} L={L} s={[3, 9, 5]} />}
-        {kind === 0 && <path d="M-25 -158Q-22 -184 4 -182Q24 -180 26 -162L40 -156L22 -152Q2 -166 -25 -158Z" fill={COATS[(seed + 3) % 5][1]} />}
-        {(kind === 1 || kind === 3) && <path d="M-24 -156Q-20 -182 6 -178Q26 -172 24 -154Q8 -168 -24 -156Z" fill="#2a1630" />}
-        <circle cx={8} cy={-150} r={3.4} fill="#241338" /><circle cx={20} cy={-150} r={3.4} fill="#241338" />
-        <path d="M-28 -110Q-46 -80 -36 -56" stroke={c[1]} strokeWidth={11} fill="none" strokeLinecap="round" />
-        {kind === 3 && <Shade d={rr(-60, -62, 34, 30, 8)} tones={COATS[(seed + 4) % 5]} L={L} />}
-        {kind === 2 && <path d={`M30 -92L${44 + wind * 16} -60`} stroke="#fff1d2" strokeWidth={9} strokeLinecap="round" />}
-      </g>
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <ellipse cx={0} cy={2} rx={24} ry={5} fill="#180c30" opacity={0.45} />
+      <path d="M-6 -6V1M6 -6V1" stroke="#c4506a" strokeWidth={3} />
+      <Shade d="M-30 -22Q-10 -40 14 -30Q24 -18 10 -6Q-10 0 -30 -22Z" tones={["#35306a", "#4e4a8c", "#6e6cae", "#c4c2ee"]} L={L} s={[2, 7, 4]} />
+      <path d="M-18 -22Q-4 -26 8 -16" stroke="#2c2858" strokeWidth={4} fill="none" strokeLinecap="round" />
+      <g transform={`translate(${peck * 0.4} ${peck})`}><circle cx={18} cy={-36} r={9} fill="#5a58a0" /><path d="M26 -36l10 3-10 3z" fill="#f2b05a" /><circle cx={21} cy={-38} r={2.2} fill="#ffe0a0" /></g>
     </g>
   );
 };
-/** Antrean di belakang garis pemandu, tiga kedalaman. */
-export const Crowd: React.FC<{ t: number; wind?: number }> = ({ t, wind = 0 }) => (
-  <g>
-    {([[672, 590, 0.2, 4], [645, 598, 0.24, 7], [600, 610, 0.3, 2], [628, 622, 0.33, 9], [540, 636, 0.4, 5], [470, 668, 0.5, 14], [545, 690, 0.56, 3], [150, 722, 0.66, 11], [66, 800, 0.9, 6], [208, 842, 1.05, 1]] as const).map(([x, y, s, k]) => <Person key={k} x={x} y={y} s={s} seed={k} t={t} wind={wind} />)}
-  </g>
-);

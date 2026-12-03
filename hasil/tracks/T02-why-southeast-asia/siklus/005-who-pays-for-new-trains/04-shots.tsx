@@ -1,20 +1,20 @@
 // T02 005. Baru s01 (uji scene). Spesifikasi: 03-visual.json s01; bentuk KRL dari klaim C45, C46, C49; peron C51.
 import React from "react";
 import { Easing } from "remotion";
-import { Frame, Glow, Layer, Pill, cast, clamp, defineShots, mix, seg, shot, useLabel, useShot } from "@r3";
-import { Shade, rr, Cloud, FarCity, Gables, Tree, WaterTower, MistBand, type Tones, type V2 } from "@r3/art";
+import { Frame, Glow, Layer, Pill, cast, defineShots, mix, seg, shot, useLabel, useShot } from "@r3";
+import { Shade, Cloud, FarCity, Gables, Tree, WaterTower, MistBand, type Tones, type V2 } from "@r3/art";
 import { R } from "@r3/kit";
-import { Station, Crowd, Person, VP } from "./parts/station";
-import { Train, MiniSet } from "./parts/krl";
+import { Station, Crowd, VP } from "./parts/station";
+import { Person } from "./parts/people";
+import { Train } from "./parts/krl";
+import { Yard, DepotBack, Ledge } from "./parts/depot";
 import { AuditFolder } from "./parts/props";
 
 const { Enggang } = cast.T02;
 const tw = (x: number, fb: number) => (Number.isFinite(x) ? x : fb);
 const L: V2 = [0.82, -0.57]; // matahari rendah dari kanan
-const SUIT: Tones = ["#2b1c52", "#3e2a6c", "#5a3f8a", "#a46fa6"];
-
-/** Dunia bersama kedua shot: langit senja, kota, peron. */
-const World: React.FC<{ t: number; cam: { x: number; y: number; z: number }; train: number; glow: number }> = ({ t, cam, train, glow }) => (
+/** Langit senja berpita nilai dengan awan dan burung (dipakai kedua shot). */
+const Dusk: React.FC<{ t: number; cam: { x: number; y: number; z: number } }> = ({ t, cam }) => (
   <>
     <Layer cam={cam} d={0}>
       <rect x={-400} y={-300} width={2720} height={1700} fill="#3b1f5e" />
@@ -30,6 +30,13 @@ const World: React.FC<{ t: number; cam: { x: number; y: number; z: number }; tra
       <Cloud x={140} y={420} s={120} seed={2} base="#6a3c80" lit="#d8808a" shadow="#4a2a6c" />
       {[0, 1, 2].map((i) => { const x = 1330 + i * 54 + t * 14, y = 250 + i * 22 + Math.sin(t * 3 + i) * 4, f = Math.sin(t * 9 + i * 2) * 9; return <path key={i} d={`M${x - 15} ${y - f}Q${x - 6} ${y - 9} ${x} ${y}Q${x + 6} ${y - 9} ${x + 15} ${y - f}`} stroke="#2f1b4e" strokeWidth={4} fill="none" strokeLinecap="round" />; })}
     </Layer>
+  </>
+);
+
+/** Dunia peron: langit senja, kota, peron. */
+const World: React.FC<{ t: number; cam: { x: number; y: number; z: number }; train: number; glow: number }> = ({ t, cam, train, glow }) => (
+  <>
+    <Dusk t={t} cam={cam} />
     <Layer cam={cam} d={0.25}>
       <FarCity x0={-300} x1={2300} base={610} seed={31} fill="#9a5a86" hi="#ffb98e" t={t} lights={0.03} gap={[1430, 1700]} />
     </Layer>
@@ -59,17 +66,24 @@ const Dust: React.FC<{ t: number }> = ({ t }) => (
   </g>
 );
 
-/** Latar depan ekstrem: bahu dan ransel penumpang, buram, keluar bingkai. */
+/** Latar depan ekstrem (T6): daun lebar di kiri, penumpang dari belakang dengan ransel di kanan, keduanya buram ringan. */
 const Foreground: React.FC<{ t: number; vertical: boolean }> = ({ t, vertical }) => (
-  <g filter="url(#r3b3)" transform={`translate(${vertical ? -420 : 0} ${Math.sin(t * 1.1) * 4}) translate(1960 1080) scale(0.72) translate(-1860 -1080)`}>
-    <path d="M1668 1150C1672 900 1700 790 1800 760C1900 735 2010 790 2040 900V1150Z" fill="#24133f" />
-    <circle cx={1818} cy={668} r={86} fill="#2c1848" />
-    <path d="M1736 652Q1750 566 1834 576Q1910 590 1902 668Q1862 618 1736 652Z" fill="#170c2c" />
-    <path d="M1690 880Q1696 800 1752 774" stroke="#ff9a6a" strokeWidth={8} fill="none" strokeLinecap="round" />
-    <path d={"M1742 628Q1764 590 1806 584"} stroke="#ffb36b" strokeWidth={10} fill="none" strokeLinecap="round" />
-    <path d="M1756 808Q1770 772 1830 766Q1916 772 1930 850L1944 1060H1768Z" fill="#46286a" />
-    <path d="M1772 806Q1790 780 1826 778" stroke="#ffb36b" strokeWidth={11} fill="none" strokeLinecap="round" />
-    <path d={"M1800 860h110M1796 900h60"} stroke="#6a469a" strokeWidth={14} strokeLinecap="round" />
+  <g>
+    {!vertical && <g filter="url(#r3b6)" transform={`translate(-26 1096) rotate(${Math.sin(t * 1.2) * 1.5})`}>
+      {[[-8, 330, "#163c44"], [22, 400, "#1d5258"], [50, 330, "#163c44"], [76, 260, "#24626a"], [-34, 230, "#1d5258"]].map(([a, h, f], i) => <g key={i} transform={`rotate(${a})`}><path d={`M0 0Q${-Number(h) * 0.2} ${-Number(h) * 0.55} 0 ${-Number(h)}Q${Number(h) * 0.22} ${-Number(h) * 0.52} 0 0Z`} fill={String(f)} /><path d={`M0 -20V${-Number(h) * 0.86}`} stroke="#5fae9c" strokeWidth={6} strokeLinecap="round" /></g>)}
+    </g>}
+    <g filter="url(#r3b3)" transform={`translate(${vertical ? -430 : 0} ${Math.sin(t * 1.1) * 4})`}>
+      <path d="M1704 1150Q1696 880 1782 826Q1850 796 1912 824Q1996 874 1992 1150Z" fill="#35245a" />
+      <path d="M1704 1010Q1700 878 1782 828" stroke="#ff9a6a" strokeWidth={9} fill="none" strokeLinecap="round" />
+      <circle cx={1846} cy={742} r={74} fill="#8a543e" />
+      <path d="M1764 756Q1752 650 1852 652Q1942 656 1930 760Q1922 826 1848 828Q1776 826 1764 756Z" fill="#1c0c26" />
+      <path d="M1776 716Q1796 668 1848 664" stroke="#ffb36b" strokeWidth={9} fill="none" strokeLinecap="round" />
+      <path d="M1794 836Q1786 878 1788 910M1898 834Q1910 874 1910 906" stroke="#123a40" strokeWidth={22} fill="none" strokeLinecap="round" />
+      <path d="M1756 896Q1760 862 1800 860H1896Q1936 866 1940 900L1948 1100H1748Z" fill="#2c8c86" />
+      <path d="M1762 898Q1766 872 1798 868" stroke="#a6e8d8" strokeWidth={8} fill="none" strokeLinecap="round" />
+      <path d="M1782 962H1914V1062H1782Z" fill="#1c6663" /><path d="M1796 984H1900" stroke="#a6e8d8" strokeWidth={5} strokeDasharray="10 7" />
+      <g transform={`rotate(${Math.sin(t * 3) * 10} 1920 975)`}><path d="M1920 975v34" stroke="#ffd2a0" strokeWidth={4} /><circle cx={1920} cy={1022} r={14} fill="#f2b632" /></g>
+    </g>
   </g>
 );
 
@@ -88,10 +102,10 @@ const Arrive: React.FC = () => {
       <World t={t} cam={cam} train={k} glow={0.55 + 0.45 * coin} />
       <Layer cam={cam} d={1}>
         <Crowd t={t} wind={seg(t, D * 0.45, D * 0.8)} />
-        <Person x={vertical ? 800 : 520} y={826} s={1.2} seed={8} t={t} />
-        <g transform={`translate(${vertical ? 640 : 350} 842)`}>
+        <Person x={vertical ? 1215 : 522} y={vertical ? 722 : 826} s={vertical ? 0.95 : 1.12} kind={0} tone={3} t={t} />
+        <g transform={`translate(${vertical ? 812 : 350} ${vertical ? 736 : 842})`}>
           <ellipse cx={-4} cy={4} rx={72} ry={13} fill="#1c0f36" opacity={0.45} />
-          <Enggang x={0} y={0} s={0.46} t={t} expr="neutral" />
+          <Enggang x={0} y={0} s={vertical ? 0.34 : 0.46} t={t} expr="neutral" />
         </g>
         {coin > 0 && (
           <g transform={`translate(${cx} ${cy}) scale(${k * coin})`}>
@@ -116,46 +130,28 @@ const Question: React.FC = () => {
   const { t, word, vertical } = useShot();
   const lAud = useLabel("AUDIT QUESTION"), lNine = useLabel("9 OF 16");
   const tAud = tw(word("auditor"), 0.6), tNine = tw(word("nine"), 4.2);
-  const drop = seg(t, tAud - 0.2, tAud + 0.4, Easing.out(Easing.back(1.25)));
-  const grid = seg(t, tNine - 1.6, tNine - 0.6, Easing.out(Easing.cubic));
-  const dim = 0.4 * seg(t, tAud, tAud + 0.8);
-  const cam = { x: 960 + Math.sin(t * 0.3) * 6, y: 540, z: mix(1.14, 1.05, seg(t, 0, 3)) };
-  const cols = 8, cw = vertical ? 62 : 138, ch = vertical ? 106 : 150;
-  const gx = vertical ? 960 - (cols * cw) / 2 + cw / 2 : 668, gy = vertical ? 560 : 360;
-  const bw = cols * cw + 68, bh = (16 / cols) * ch + 34;
+  const drop = seg(t, tAud - 0.2, tAud + 0.45, Easing.out(Easing.back(1.2)));
+  const rise = seg(t, tAud + 0.9, tNine - 0.4, Easing.out(Easing.cubic));
+  const cam = { x: 960 + Math.sin(t * 0.3) * 6, y: mix(505, 540, seg(t, 0, 2.4, Easing.out(Easing.cubic))), z: mix(1.12, 1.02, seg(t, 0, 3.2, Easing.out(Easing.cubic))) };
   return (
-    <Frame vignette={0.5}>
-      <World t={t + 5} cam={cam} train={mix(0.62, 0.5, seg(t, 0, 2))} glow={1 - seg(t, tAud, tAud + 0.7)} />
-      <rect x={-400} y={-300} width={2720} height={1700} fill="#1c0f3e" opacity={dim} />
+    <Frame vignette={0.4}>
+      <g transform="translate(0 -150)"><Dusk t={t + 5} cam={cam} /></g>
+      <Layer cam={cam} d={0.3}><FarCity x0={-300} x1={2300} base={372} seed={52} fill="#8a4e82" hi="#ffb98e" t={t} lights={0.04} /></Layer>
+      <Layer cam={cam} d={0.6}><DepotBack t={t} /></Layer>
       <Layer cam={cam} d={1}>
-        {grid > 0 && (
-          <g opacity={grid}>
-            {[0.14, 0.86].map((f) => <path key={f} d={`M${gx - cw / 2 - 34 + bw * f} -60V${gy - 90}`} stroke="#14304f" strokeWidth={18} strokeDasharray="30 7" />)}
-            <Shade d={rr(gx - cw / 2 - 50, gy - 104, bw + 32, bh + 30, 38)} tones={["#0f2440", "#16385a", "#215a7c", "#8ec3d6"]} L={L} s={[6, 16, 9]} />
-            <path d={rr(gx - cw / 2 - 30, gy - 86, bw - 8, bh - 6, 26)} fill="#221248" />
-            {Array.from({ length: 16 / cols }, (_, r) => <path key={r} d={`M${gx - cw / 2 - 10} ${gy + r * ch + 70}H${gx + (cols - 0.5) * cw + 10}`} stroke="#8a6aa6" strokeWidth={5} strokeDasharray="22 9" strokeLinecap="round" />)}
-            {[0, 1, 2, 3].map((i) => <circle key={i} cx={gx - cw / 2 - 28 + (i % 2) * (bw - 12)} cy={gy - 82 + Math.floor(i / 2) * (bh - 14)} r={7} fill="#b4d8e4" />)}
-            {Array.from({ length: 16 }, (_, i) => {
-              const missing = i >= 7, off = missing ? seg(t, tNine + (i - 7) * 0.09, tNine + (i - 7) * 0.09 + 0.22) : 0;
-              const p = seg(t, tNine - 1.5 + i * 0.04, tNine - 1.2 + i * 0.04, Easing.out(Easing.back(1.5)));
-              return <MiniSet key={i} x={gx + (i % cols) * cw} y={gy + Math.floor(i / cols) * ch} s={p * (vertical ? 0.48 : 0.92)} off={off} t={t + i} />;
-            })}
-          </g>
-        )}
-        <g transform={`translate(${vertical ? 960 : 330} ${mix(-420, vertical ? 300 : 520, drop)}) rotate(${mix(-14, -4, drop)}) scale(${vertical ? 0.4 : 1})`}><AuditFolder t={t} /></g>
-        {!vertical && (
-          <g transform="translate(1760 852)">
-            <ellipse cx={0} cy={4} rx={90} ry={14} fill="#0f0826" opacity={0.5} />
-            <Enggang x={0} y={0} s={0.36} t={t} expr="shock" flip />
-          </g>
-        )}
-        {!vertical && <g opacity={0.9}><Person x={600} y={852} s={1.2} seed={3} t={t} tones={SUIT} /></g>}
-        <Dust t={t + 9} />
-        <Pill x={vertical ? 960 : 330} y={vertical ? 170 : 232} text="AUDIT QUESTION" p={lAud} bg="#e2682f" />
-        <Pill x={vertical ? 960 : 1500} y={vertical ? 470 : 232} text="9 OF 16" p={lNine} bg="#1f7f86" />
+        <Yard t={t} rise={rise} vertical={vertical} offAt={(k) => seg(t, tNine + k * 0.09, tNine + k * 0.09 + 0.22)} />
+        {([[560, 505, 0.3, 7, 5], [1790, 520, 0.33, 0, 1], [1852, 640, 0.44, 2, 6]] as const).map(([x, y, sc, k, c], i) => !vertical && <Person key={i} x={x} y={y} s={sc} kind={k} tone={c} t={t + i} flip={i > 0} />)}
       </Layer>
-      <rect x={-200} y={-200} width={2400} height={1500} fill="url(#sun005)" />
-      <defs><radialGradient id="sun005" gradientUnits="userSpaceOnUse" cx={1600} cy={520} r={clamp(900)}><stop offset={0} stopColor="#ffb36b" stopOpacity={0.14} /><stop offset={1} stopColor="#ffb36b" stopOpacity={0} /></radialGradient></defs>
+      <Layer cam={cam} d={1.12}>
+        <Ledge vertical={vertical} />
+        <g transform={`translate(${vertical ? 905 : 322} ${mix(-420, vertical ? 292 : 506, drop)}) rotate(${mix(-14, -3, drop)}) scale(${vertical ? 0.4 : 0.84})`}><AuditFolder t={t} /></g>
+        {!vertical && <g transform="translate(548 842)"><ellipse cx={0} cy={4} rx={66} ry={11} fill="#150a2a" opacity={0.5} /><Enggang x={0} y={0} s={0.4} t={t} expr="shock" /></g>}
+        <Dust t={t + 9} />
+      </Layer>
+      <g>
+        <Pill x={vertical ? 960 : 322} y={vertical ? 168 : 232} text="AUDIT QUESTION" p={lAud} bg="#e2682f" />
+        <Pill x={vertical ? 1130 : 1560} y={vertical ? 330 : 262} text="9 OF 16" p={lNine} bg="#1f7f86" />
+      </g>
     </Frame>
   );
 };

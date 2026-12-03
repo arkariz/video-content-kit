@@ -30,6 +30,12 @@ const Side: React.FC<{ t: number }> = ({ t }) => (
           <path d={band(a, b, -112, -100)} fill="#f4f1f4" opacity={0.7} />
           {Array.from({ length: 4 }, (_, i) => { const u = a + 0.1 + i * 0.48; return <g key={i}><path d={band(u, u + 0.2, -420, -92)} fill="#7e87a4" /><path d={band(u + 0.025, u + 0.093, -400, -270)} fill="#2c2750" /><path d={band(u + 0.107, u + 0.175, -400, -270)} fill="#2c2750" />{i < 4 && <><path d={band(u + 0.24, u + 0.43, -396, -264)} fill="#2c2750" /><path d={band(u + 0.25, u + 0.3, -392, -300)} fill="#ffcf9a" opacity={0.55 + 0.25 * R(c * 10 + i, 3)} /></>}</g>; })}
           <path d={band(a, b, -250, -238)} fill="#e7ecf4" />
+          {/* baja nirkarat: pita rusuk, pantulan langit dan peron, paku keling */}
+          {[-232, -214, -196, -178].map((v) => <path key={v} d={band(a, b, v, v + 4)} fill="#7d86a2" opacity={0.75} />)}
+          <path d={band(a, b, -446, -422)} fill="#f3a15f" opacity={0.28} />
+          <path d={band(a, b, -96, -78)} fill="#c9855f" opacity={0.5} />
+          <path d={`M${side(a + 0.3, -516).join(" ")}L${side(a + 0.62, -516).join(" ")}L${side(a + 0.3, -82).join(" ")}L${side(a + 0.08, -82).join(" ")}Z`} fill="#ffffff" opacity={0.16} />
+          {Array.from({ length: 9 }, (_, i) => { const [x, y] = side(a + 0.1 + i * 0.22, -466); return <circle key={i} cx={x} cy={y} r={3 / (1 + (a + i * 0.22) * 0.9)} fill="#5b6280" />; })}
           <path d={band(a + 0.35, a + 0.95, -556, -520)} fill="#58607c" /><path d={band(a + 1.25, a + 1.7, -552, -520)} fill="#58607c" />
         </g>
       );
@@ -43,6 +49,9 @@ const Front: React.FC<{ t: number; glow: number }> = ({ t, glow }) => (
   <g transform={`translate(${CX} ${BASE})`}>
     {/* badan perak */}
     <Shade d={rr(-215, -535, 430, 470, 82, 22)} tones={STEEL} L={L} s={[8, 24, 12]} />
+    {/* sambungan panel dan paku keling baja */}
+    <path d="M-206 -440V-96M206 -440V-96" stroke="#7d86a2" strokeWidth={4} />
+    {Array.from({ length: 14 }, (_, i) => <circle key={i} cx={i % 2 ? 205 : -205} cy={-420 + Math.floor(i / 2) * 50} r={3.4} fill="#59617e" />)}
     {/* bingkai muka oranye-merah */}
     <Shade d={rr(-196, -520, 392, 418, 66, 30)} tones={RED} L={L} s={[6, 18, 10]} />
     {/* pita atas hitam: papan tujuan kosong dan dua gugus lampu */}
@@ -66,6 +75,10 @@ const Front: React.FC<{ t: number; glow: number }> = ({ t, glow }) => (
     {[-146, 146].map((x) => <g key={x}><Glow x={x} y={-168} r={66} color="#fff0c0" p={glow} /><circle cx={x} cy={-168} r={19} fill="#241238" /><circle cx={x} cy={-168} r={13} fill="#fff4d2" /><circle cx={x + 4} cy={-172} r={4} fill="#fff" /></g>)}
     <path d="M-190 -446Q-188 -508 -132 -516" stroke="#ffb890" strokeWidth={8} fill="none" strokeLinecap="round" />
     <path d="M205 -440V-190" stroke="#ffd9a6" strokeWidth={7} strokeLinecap="round" strokeDasharray="120 26 60" />
+    {/* cat mengilap: pantulan langit di bingkai, debu jalan di bawah */}
+    <path d="M-182 -300Q-186 -470 -150 -508" stroke="#ffd4c4" strokeWidth={5} fill="none" strokeLinecap="round" strokeDasharray="90 20 30" opacity={0.85} />
+    <path d="M130 -112L178 -232H190L146 -112Z" fill="#ffffff" opacity={0.2} />
+    {Array.from({ length: 40 }, (_, i) => <circle key={i} cx={-180 + R(i, 61) * 360} cy={-20 + R(i, 62) * 36} r={1.5 + R(i, 63) * 2.6} fill="#8a4a38" opacity={0.7} />)}
     {/* bilah perak berkisi */}
     <Shade d={rr(-206, -108, 412, 44, 10)} tones={STEEL} L={L} s={[3, 9, 6]} />
     {[-150, -38, 112].map((x, i) => <g key={x}>{Array.from({ length: 4 }, (_, k) => <path key={k} d={`M${x} ${-98 + k * 8}h${i === 1 ? 78 : 46}`} stroke="#59617e" strokeWidth={4} strokeLinecap="round" />)}</g>)}

@@ -170,6 +170,59 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 3,
+     "tanggal": "2026-12-03",
+     "still": [
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-3/s01-Master16x9-t5.4.jpg",
+      "hasil/tracks/T02-why-southeast-asia/siklus/005-who-pays-for-new-trains/04-still/putaran-3/s01-Master16x9-t14.6.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 4,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 3,
+      "kedalaman": 4,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "kritik": [
+      {
+       "masalah": "sembilan petak kosong di belakang terlalu tipis; terbaca seperti hiasan, bukan sembilan kereta yang belum datang",
+       "penyebab": "baris belakang kecil dan garis cat tipis",
+       "perbaikan": "baris belakang diperbesar, petak kosong diberi isian teal, garis tebal, dan bentuk hantu badan kereta",
+       "hasil": "lihat putaran 4"
+      },
+      {
+       "masalah": "map dan Enggang menimpa kereta kiri",
+       "penyebab": "halaman terlalu ke kiri",
+       "perbaikan": "halaman digeser kanan, Enggang di kiri peti",
+       "hasil": "lihat putaran 4"
+      },
+      {
+       "masalah": "birai terpotong mendadak dan lantai depo datar",
+       "penyebab": "birai hanya sampai x 640; tanah satu nada",
+       "perbaikan": "pagar latar depan selebar bingkai, jalur dan genangan cahaya di lantai, daun depan di dua sisi",
+       "hasil": "lihat putaran 4"
+      },
+      {
+       "masalah": "koin shot 1 masih seperti stiker",
+       "penyebab": "lingkaran penuh menghadap kamera pada bidang yang miring",
+       "perbaikan": "koin dimiringkan mengikuti perspektif sisi kereta, diberi dudukan",
+       "hasil": "lihat putaran 4"
+      },
+      {
+       "masalah": "peron seberang dan langit-langit atap masih sepi",
+       "penyebab": "sedikit benda di kanan",
+       "perbaikan": "kolom lampu, tanaman, dan orang tambahan di kanan; rangka atap dan lampu gantung",
+       "hasil": "lihat putaran 4"
+      }
+     ],
+     "lulus": false
     }
    ],
    "still": [
