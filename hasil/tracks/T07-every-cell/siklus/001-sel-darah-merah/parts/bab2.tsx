@@ -395,7 +395,7 @@ export const bab2 = {
   s16: [o(S16a, { "EAT ME": [330, 380] }), null, o(S16b, { "LEAVE ME": [900, 270, "none"] })],
   s17: [o(S17a, { "NOT FINISHED": [960, 160, "none"] }), o(S17b, { LEFTOVERS: [640, 220, "none"], "POWER STATIONS": [1300, 220, "none"] })],
   s18: [o(S18a, { "1-2 DAYS": [960, 290, "none"] }), o(S18b, { "20-30% SHED": [1480, 300, "none"] })],
-  s19: [o(S19a, { "7-8 MICRONS": [960, 160, "none"], "THICK RIM": [1250, 330], "NO HOLE": [960, 340] }), null, o(S19b, { "MORE SURFACE": [570, 150, "none"], "PER VOLUME": [570, 235] })],
+  s19: [o(S19a, { "7-8 MICRONS": [960, 160, "none"], "THICK RIM": [1250, 330], "NO HOLE": [960, 340] }), null, o(S19b, { "MORE SURFACE": [570, 140, "none"], "PER VOLUME": [570, 225, "none"] })],
   s20: [o(S20, { "USES SOME?": [580, 200], "USES NONE": [1270, 200] }), null, o(S20c, "own")],
   s21: [o(S21a, "own"), null, o(S21b, "own")],
 };
