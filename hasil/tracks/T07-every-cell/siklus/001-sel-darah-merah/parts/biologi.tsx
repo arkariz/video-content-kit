@@ -102,7 +102,7 @@ export const SelMuda: React.FC<{ x: number; y: number; r: number; tahap: 0 | 1 |
  * Dinding sinus limpa (C55): sel endotel panjang sejajar, dilihat terpotong (muka potong di depan, memanjang ke belakang),
  * disimpai serat melingkar; celah di antaranya. baris = daftar [y pusat, tinggi]; x = bidang potong; (vx, vy) arah memanjang.
  */
-export const DindingSinus: React.FC<{ x: number; baris: [number, number][]; lebar: number; vx: number; vy: number; S: V2; t: number; simpai?: number[] }> = ({ x, baris, lebar, vx, vy, S, t, simpai = [0.34, 0.74] }) => {
+export const DindingSinus: React.FC<{ x: number; baris: [number, number][]; lebar: number; vx: number; vy: number; S: V2; t: number; simpai?: number[] }> = ({ x, baris, lebar, vx, vy, S, t, simpai = [0.24, 0.54] }) => {
   const W_: Warna = ["#30083a", "#6e165a", "#ae346e", "#f09a7a"];
   const urut = [...baris].sort((a, b) => (vy < 0 ? b[0] - a[0] : a[0] - b[0]));
   const atas = Math.min(...baris.map((b) => b[0] - b[1] / 2)), bawah = Math.max(...baris.map((b) => b[0] + b[1] / 2));
@@ -122,8 +122,8 @@ export const DindingSinus: React.FC<{ x: number; baris: [number, number][]; leba
         const bawahnya = baris[idx + 1];
         return <g key={i}>
           {/* juluran samping yang menyambung ke sel di bawahnya: celah terbentuk di antaranya (C55) */}
-          {bawahnya && [0.2, 0.42, 0.63, 0.85].map((q0, j) => { const q = q0 + (R(idx * 9 + j, 3) - 0.5) * 0.09, p = tepi(idx, y, h, q, 1), u = tepi(idx + 1, bawahnya[0], bawahnya[1], q + 0.03, -1), m: V2 = [(u[0] - p[0]) * 0.5 + 18, (u[1] - p[1]) * 0.5], v: V2 = [u[0] - p[0], u[1] - p[1]], lb = h * (0.13 - q * 0.05);
-            return <g key={j} transform={`translate(${f(p[0])} ${f(p[1] - 6)})`}><path d={tirus(m, [v[0], v[1] + 12], lb, lb * 0.75)} fill={W_[1]} /><path d={tirus([m[0] + 5, m[1] - 3], [v[0] + 4, v[1] + 8], lb * 0.34, lb * 0.2)} fill={W_[2]} opacity={0.9} /></g>; })}
+          {bawahnya && [0.2, 0.46, 0.72].map((q0, j) => { const q = q0 + (R(idx * 9 + j, 3) - 0.5) * 0.09, p = tepi(idx, y, h, q, 1), u = tepi(idx + 1, bawahnya[0], bawahnya[1], q + 0.03, -1), m: V2 = [(u[0] - p[0]) * 0.5 + 18, (u[1] - p[1]) * 0.5], v: V2 = [u[0] - p[0], u[1] - p[1]], lb = h * (0.19 - q * 0.07);
+            return <g key={j} transform={`translate(${f(p[0])} ${f(p[1] - 6)})`}><path d={tirus(m, [v[0], v[1] + 12], lb, lb * 0.75)} fill={W_[1]} /><path d={tirus([m[0] + 6, m[1] - 3], [v[0] + 5, v[1] + 8], lb * 0.42, lb * 0.3)} fill={W_[2]} opacity={0.55} /></g>; })}
           <Organ d={badan} x={x + vx / 2} y={y + vy / 2} r={h * 0.42} w={W_} S={S}>
             {Array.from({ length: 16 }, (_, j) => { const q = R(idx * 50 + j, 11), [px, py] = garisTengah(idx, y, q), g = (R(idx * 50 + j, 12) - 0.5) * 1.5 * tinggi(idx, q, h); return <path key={j} d={gumpal(px + nx * g, py + ny * g, (7 + R(j, 13) * 16) * (1 - q * 0.4), 5 + R(j, 14) * 7, idx + j, 0.25, 6)} fill={j % 3 ? W_[0] : W_[3]} opacity={0.34} />; })}
             <g transform={`rotate(${f(sudut)} ${f(ix)} ${f(iy)})`}><Organ d={bulat(ix, iy, h * 0.3 * (1 - qi * 0.4), h * 0.17 * (1 - qi * 0.4))} x={ix} y={iy} r={h * 0.2} w={pudar(W.inti, "#6e165a", 0.2)} S={S} /></g>
@@ -137,8 +137,7 @@ export const DindingSinus: React.FC<{ x: number; baris: [number, number][]; leba
       {/* simpai serat retikuler melingkari sisi luar dinding, tak rata dan bercabang pendek (C55) */}
       {simpai.map((k, i) => { const px = x + vx * k, py = vy * k, s = 1 - k * 0.3, tg = bawah - atas;
         const d = `M${f(px - 34)} ${f(atas + py - 20)}C${f(px + 38)} ${f(atas + py + tg * 0.14)} ${f(px + 16)} ${f(atas + py + tg * 0.3)} ${f(px + 60)} ${f(atas + py + tg * 0.46)}S${f(px + 18)} ${f(atas + py + tg * 0.76)} ${f(px + 44)} ${f(atas + py + tg * 0.84)}S${f(px - 8)} ${f(bawah + py + 8)} ${f(px - 36)} ${f(bawah + py + 36)}`;
-        return <g key={i}>{garis(d, "#4e2472", 24 * s)}{garis(d, "#8a4a8e", 24 * s, 0.85, `${70} ${190}`)}<g transform="translate(5 -3)">{garis(d, "#d68aa0", 7 * s, 0.65, `${120} ${60} ${30} ${90}`)}</g>
-          {[0.18, 0.5, 0.78].map((q, j) => <g key={j}>{garis(`M${f(px + 34 + (j % 2) * 14)} ${f(atas + py + tg * q)}q${f(46 * s)} ${f(14 - j * 12)} ${f(78 * s)} ${f(44 - j * 40)}`, "#4e2472", 9 * s)}</g>)}</g>; })}
+        return <g key={i}>{garis(d, "#52287a", 34 * s)}<g transform="translate(6 -3)">{garis(d, "#86508e", 13 * s, 0.9)}</g></g>; })}
     </g>);
 };
 

@@ -2,7 +2,7 @@
  "version": 2,
  "cycle": "001",
  "claims_file": "01-riset-viral.md",
- "_catatan": "Keterbacaan biologi mengalahkan hiasan: tiap benda punya nama dan klaim, cakram cekung hadir di adegan sel darah merah. Arah dramatis dan sinematik (STYLE.md 8 T07, acuan T21-T28; uji gambar di 04-kunci-visual/, aset di parts/sinema.tsx dan parts/biologi.tsx). Satu subjek dominan per frame; momen besar diberi tahan, gelombang kejut, percikan. Palet track T07 (STYLE.md 8). Warna inti ungu adalah konvensi pewarnaan, bukan warna asli. Sel darah merah: koral terang beroksigen, merah anggur sesudah melepasnya, tidak pernah biru (C11). Subjek yang sama memakai satu komponen dengan parameter keadaan.",
+ "_catatan": "Penghuni latar (parts/penghuni.tsx) bersandar pada C56 dan C57 dan tidak dinarasikan; makrofag diredam agar sel yang dibahas tetap paling menyala. Keterbacaan biologi mengalahkan hiasan: tiap benda punya nama dan klaim, cakram cekung hadir di adegan sel darah merah. Arah dramatis dan sinematik (STYLE.md 8 T07, acuan T21-T28; uji gambar di 04-kunci-visual/, aset di parts/sinema.tsx dan parts/biologi.tsx). Satu subjek dominan per frame; momen besar diberi tahan, gelombang kejut, percikan. Palet track T07 (STYLE.md 8). Warna inti ungu adalah konvensi pewarnaan, bukan warna asli. Sel darah merah: koral terang beroksigen, merah anggur sesudah melepasnya, tidak pernah biru (C11). Subjek yang sama memakai satu komponen dengan parameter keadaan.",
  "palette": {
   "bg": [
    "#03021a",
@@ -445,8 +445,11 @@
     "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
      "balok tulang spons berpori",
+     "hamparan sel sumsum berdesakan",
      "pembuluh berdinding sel berinti",
      "makrofag dengan sel muda tiga tahap",
+     "megakariosit",
+     "sel darah putih muda",
      "sel darah merah cakram"
     ],
     "life": [
@@ -1950,8 +1953,11 @@
     "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
      "balok tulang spons berpori",
+     "hamparan sel sumsum berdesakan",
      "pembuluh berdinding sel berinti",
      "makrofag dengan sel muda tiga tahap",
+     "megakariosit",
+     "sel darah putih muda",
      "sel darah merah cakram"
     ],
     "life": [
@@ -2149,8 +2155,11 @@
     "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
      "balok tulang spons berpori",
+     "hamparan sel sumsum berdesakan",
      "pembuluh berdinding sel berinti",
      "makrofag dengan sel muda tiga tahap",
+     "megakariosit",
+     "sel darah putih muda",
      "sel darah merah cakram"
     ],
     "life": [
@@ -2375,8 +2384,11 @@
     "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
      "balok tulang spons berpori",
+     "hamparan sel sumsum berdesakan",
      "pembuluh berdinding sel berinti",
      "makrofag dengan sel muda tiga tahap",
+     "megakariosit",
+     "sel darah putih muda",
      "sel darah merah cakram"
     ],
     "life": [
@@ -2611,8 +2623,11 @@
     "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
      "balok tulang spons berpori",
+     "hamparan sel sumsum berdesakan",
      "pembuluh berdinding sel berinti",
      "makrofag dengan sel muda tiga tahap",
+     "megakariosit",
+     "sel darah putih muda",
      "sel darah merah cakram"
     ],
     "life": [
@@ -3044,8 +3059,11 @@
     "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
      "balok tulang spons berpori",
+     "hamparan sel sumsum berdesakan",
      "pembuluh berdinding sel berinti",
      "makrofag dengan sel muda tiga tahap",
+     "megakariosit",
+     "sel darah putih muda",
      "sel darah merah cakram"
     ],
     "life": [
@@ -3300,8 +3318,11 @@
     "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
      "balok tulang spons berpori",
+     "hamparan sel sumsum berdesakan",
      "pembuluh berdinding sel berinti",
      "makrofag dengan sel muda tiga tahap",
+     "megakariosit",
+     "sel darah putih muda",
      "sel darah merah cakram"
     ],
     "life": [
@@ -3542,8 +3563,11 @@
     "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
      "balok tulang spons berpori",
+     "hamparan sel sumsum berdesakan",
      "pembuluh berdinding sel berinti",
      "makrofag dengan sel muda tiga tahap",
+     "megakariosit",
+     "sel darah putih muda",
      "sel darah merah cakram"
     ],
     "life": [
@@ -7951,9 +7975,11 @@
     "landmark": "dinding sinus dari sel panjang sejajar bersimpai di sisi kanan frame",
     "types": [
      "serat retikuler",
-     "sel dinding sinus",
-     "makrofag",
+     "sel dinding sinus dengan juluran samping",
+     "makrofag menempel di serat",
      "sel darah merah cakram",
+     "limfosit",
+     "keping darah",
      "sel tua tersangkut"
     ],
     "life": [
@@ -8162,9 +8188,11 @@
     "landmark": "dinding sinus dari sel panjang sejajar bersimpai di sisi kanan frame",
     "types": [
      "serat retikuler",
-     "sel dinding sinus",
-     "makrofag",
+     "sel dinding sinus dengan juluran samping",
+     "makrofag menempel di serat",
      "sel darah merah cakram",
+     "limfosit",
+     "keping darah",
      "sel tua tersangkut"
     ],
     "life": [
@@ -8389,9 +8417,11 @@
     "landmark": "dinding sinus dari sel panjang sejajar bersimpai di sisi kanan frame",
     "types": [
      "serat retikuler",
-     "sel dinding sinus",
-     "makrofag",
+     "sel dinding sinus dengan juluran samping",
+     "makrofag menempel di serat",
      "sel darah merah cakram",
+     "limfosit",
+     "keping darah",
      "sel tua tersangkut"
     ],
     "life": [
@@ -8632,9 +8662,11 @@
     "landmark": "dinding sinus dari sel panjang sejajar bersimpai di sisi kanan frame",
     "types": [
      "serat retikuler",
-     "sel dinding sinus",
-     "makrofag",
+     "sel dinding sinus dengan juluran samping",
+     "makrofag menempel di serat",
      "sel darah merah cakram",
+     "limfosit",
+     "keping darah",
      "sel tua tersangkut"
     ],
     "life": [
@@ -9220,8 +9252,11 @@
     "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
      "balok tulang spons berpori",
+     "hamparan sel sumsum berdesakan",
      "pembuluh berdinding sel berinti",
      "makrofag dengan sel muda tiga tahap",
+     "megakariosit",
+     "sel darah putih muda",
      "sel darah merah cakram"
     ],
     "life": [

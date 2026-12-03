@@ -25,7 +25,7 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
     <Frame vignette={0.5}>
       <Langit S={S} t={t} kuat={0.65} />
       {/* paling jauh: sel sumsum berdesakan (C13, C43), lega di sekitar cahaya dan subjek */}
-      <Buram b={2} o={teks ? 0.75 : 0.95}><Hamparan S={S} t={t} seed={5} n={vertical ? 70 : 150} box={vertical ? [640, -40, 640, 1160] : [-80, -60, 2080, 1200]} kosong={[[S[0], S[1], vertical ? 190 : 330], [g.x, g.y, g.r * 1.15], [g.ix, g.iy, g.r * 0.75]]} k={0.6} r={vertical ? [15, 32] : [20, 44]} /></Buram>
+      <Buram b={1.5} o={teks ? 0.8 : 1}><Hamparan S={S} t={t} seed={5} n={vertical ? 90 : 200} box={vertical ? [640, -40, 640, 1160] : [-80, -60, 2080, 1200]} kosong={[[S[0], S[1], vertical ? 150 : 250], [g.x, g.y, g.r * 1.1], [g.ix, g.iy, g.r * 0.7]]} k={0.46} r={vertical ? [15, 32] : [20, 46]} /></Buram>
       {/* jauh: kisi tulang spons dan sel darah merah, pudar ke arah cahaya (C43) */}
       <Buram b={2.5} o={0.82}>
         <TulangSpons p={[[-80, 210], [300, 360], [520, -20], [900, -90]]} w0={96} w1={50} S={S} seed={31} w={jauh} pori={14} />
@@ -103,8 +103,8 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
  */
 const Celah: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) => {
   const { t, vertical } = useShot();
-  const c = vertical ? { x: 1060, y: 650, r: 132, gap: 62, h: 195, w: 105, vx: 260, vy: -150 } : teks ? { x: 1270, y: 680, r: 230, gap: 100, h: 300, w: 180, vx: 560, vy: -250 } : { x: 1130, y: 520, r: 232, gap: 104, h: 300, w: 190, vx: 640, vy: -230 };
-  const S: V2 = [c.x + c.vx * 0.62, c.y + c.vy * 0.3];
+  const c = vertical ? { x: 1060, y: 650, r: 132, gap: 62, h: 195, w: 105, vx: 330, vy: -190 } : teks ? { x: 1270, y: 680, r: 230, gap: 100, h: 300, w: 180, vx: 840, vy: -375 } : { x: 1130, y: 520, r: 232, gap: 104, h: 300, w: 190, vx: 960, vy: -345 };
+  const S: V2 = [c.x + c.vx * 0.42, c.y + c.vy * 0.2];
   const celah2 = 42; // celah lain, lebih sempit
   const a0 = c.y - c.gap / 2, b0 = c.y + c.gap / 2;
   const baris: [number, number][] = [[a0 - c.h * 1.5 - celah2, c.h], [a0 - c.h / 2, c.h], [b0 + c.h / 2, c.h], [b0 + c.h * 1.5 + celah2, c.h]];
@@ -146,13 +146,13 @@ const Celah: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =>
       {teks && <Cahaya x={vertical ? 1010 : 300} y={vertical ? 100 : -20} r={vertical ? 480 : 950} c="#02010f" o={0.95} layar={false} />}
       <Tekstur o={0.1} />
       {label && <g>
-        <Penanda dari={[300, 130]} ke={[330, 360]} teks="RED BLOOD CELL" />
+        <Penanda dari={[520, 105]} ke={[345, 350]} teks="RED BLOOD CELL" />
         <Penanda dari={[1700, 1040]} ke={[1445, 905]} teks="SPLEEN WALL CELLS" />
         <Penanda dari={[820, 130]} ke={[c.x - 10, c.y - 40]} teks="SQUEEZING THROUGH" />
         <Penanda dari={[1630, 90]} ke={[c.x + c.vx * 0.36 + 60, 190]} teks="FIBER HOOP" />
         <Penanda dari={[1230, 1030]} ke={[tua[0] + 20, tua[1] + 10]} teks="OLD CELL, STUCK" />
         <Penanda dari={[240, 1030]} ke={[520, 950]} teks="MACROPHAGE" />
-        <Penanda dari={[210, 190]} ke={[95, 320]} teks="LYMPHOCYTE" />
+        <Penanda dari={[200, 540]} ke={[95, 340]} teks="LYMPHOCYTE" />
         <Penanda dari={[650, 580]} ke={[562, 662]} teks="PLATELET" />
       </g>}
     </Frame>

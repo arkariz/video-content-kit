@@ -203,3 +203,11 @@ Sudah membaik: megakariosit dan sel darah putih muda mengisi sumsum; makrofag ti
 | Hamparan sel sumsum jauh hampir tak terlihat | warna sedikit diangkat, ruang kosong di sekitar cahaya diperkecil, jumlah ditambah | putaran 18 |
 | Simpai bercabang dan juluran menambah banyak garis tipis (berisiko kembali "bergaris") | cabang dan garis putus simpai dibuang, juluran lebih sedikit dan lebih tebal | putaran 18 |
 | Ujung sel dinding berhenti di dalam bingkai | sel diperpanjang keluar bingkai | putaran 18 |
+
+### Putaran 18
+
+| Gambar | Yang membaik | Yang masih lemah (penilaian agent) |
+| --- | --- | --- |
+| Still s14 | sumsum berisi beberapa jenis sel dengan nama; sel utama jelas paling menyala | hamparan sel jauh masih halus; kekayaan belum setara jendela dan atap di contoh |
+| Still s37, Short S2 | dinding terbaca sel berinti bersambung juluran; pulpa merah berisi | juluran samping bisa terbaca seperti tali pengikat |
+| Thumbnail | megakariosit menambah tempat tanpa mengganggu judul | tidak berubah banyak |
