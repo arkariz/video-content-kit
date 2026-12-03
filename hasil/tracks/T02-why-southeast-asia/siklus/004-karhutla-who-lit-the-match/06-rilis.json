@@ -53,7 +53,7 @@
     },
     {
       "nama": "B1-why-peat-burns",
-      "jadwal": "2026-12-03T12:00",
+      "jadwal": "2026-12-01T09:44",
       "subtitle": [
         {
           "bahasa": "en",
@@ -87,7 +87,7 @@
     },
     {
       "nama": "B2-fines-never-paid",
-      "jadwal": "2026-12-04T16:00",
+      "jadwal": "2026-12-01T15:19",
       "subtitle": [
         {
           "bahasa": "en",
@@ -121,7 +121,7 @@
     }
   ],
   "persetujuan": {
-    "sidik": "632464d8bd65bf8f365256b11725c790ea62939d7539508b774bde853a6b3451",
+    "sidik": "ebd92306c020a6da716f424e141ff88c1185b0db4c5eaeb324f7eed5905db23a",
     "waktu": "2026-11-27T11:04:36.550Z",
     "via": "dashboard",
     "qa_manual": "Status: LULUS (atas keputusan kreator, 2026-11-27)"
@@ -163,7 +163,8 @@
         "url": "https://www.facebook.com/reel/1153223430897934/",
         "publishAt": "2026-12-02T03:00:00.000Z",
         "diunggah": "2026-11-27T11:08:31.490Z",
-        "galat": []
+        "galat": [],
+        "terlewatDiberitahu": "2026-12-03T03:38:27.472Z"
       }
     },
     "B1-why-peat-burns": {
@@ -171,8 +172,8 @@
         "sumber": "alat",
         "videoId": "tQ4noeTA51M",
         "url": "https://www.youtube.com/watch?v=tQ4noeTA51M",
-        "privasi": "private",
-        "publishAt": "2026-12-03T05:00:00Z",
+        "privasi": "public",
+        "publishAt": "2026-12-01T02:44:53Z",
         "diunggah": "2026-11-27T11:06:01.619Z",
         "selesai": {
           "subtitle-en": "2026-11-27T11:06:03.749Z",
@@ -183,7 +184,8 @@
         "dilihat": {
           "judul": "In Indonesia, Fire Can Burn Underground for Months",
           "deskripsi": "This soil should not burn. Then someone drains it.\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#Indonesiafires #karhutla #haze #Shorts"
-        }
+        },
+        "terlewatDiberitahu": "2026-12-03T03:38:27.472Z"
       },
       "facebook": {
         "sumber": "alat",
@@ -204,8 +206,8 @@
         "sumber": "alat",
         "videoId": "DU213c29_hE",
         "url": "https://www.youtube.com/watch?v=DU213c29_hE",
-        "privasi": "private",
-        "publishAt": "2026-12-04T09:00:00Z",
+        "privasi": "public",
+        "publishAt": "2026-12-01T08:19:12Z",
         "diunggah": "2026-11-27T11:06:09.565Z",
         "selesai": {
           "subtitle-en": "2026-11-27T11:06:11.847Z",
@@ -216,7 +218,8 @@
         "dilihat": {
           "judul": "Indonesia's Fire Fines: Trillions Unpaid as of 2021",
           "deskripsi": "Courts ruled. Did anyone pay?\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#Indonesiafires #karhutla #haze #Shorts"
-        }
+        },
+        "terlewatDiberitahu": "2026-12-03T03:38:27.472Z"
       },
       "facebook": {
         "sumber": "alat",
@@ -238,10 +241,20 @@
     "master:yt-cards": "2026-11-27T11:11:10.810Z",
     "master:yt-ab": "2026-11-27T11:11:11.735Z",
     "master:yt-midroll": "2026-11-27T11:11:12.501Z",
-    "master:yt-pin": "2026-11-30T12:09:16.308Z"
+    "master:yt-pin": "2026-11-30T12:09:16.308Z",
+    "master:fb-komentar": "2026-12-03T03:39:23.091Z",
+    "B1-why-peat-burns:yt-pin": "2026-12-03T03:39:23.607Z",
+    "B1-why-peat-burns:yt-terkait": "2026-12-03T03:39:24.353Z",
+    "B1-why-peat-burns:ig-unggah": "2026-12-03T03:39:24.862Z",
+    "B1-why-peat-burns:tt-unggah": "2026-12-03T03:39:25.512Z",
+    "B2-fines-never-paid:yt-pin": "2026-12-03T03:39:26.208Z",
+    "B2-fines-never-paid:yt-terkait": "2026-12-03T03:39:26.637Z",
+    "B2-fines-never-paid:ig-unggah": "2026-12-03T03:39:27.128Z",
+    "B2-fines-never-paid:tt-unggah": "2026-12-03T03:39:27.905Z"
   },
   "teks_sidik": "972604ca4d508c772b7f865f5ac35d9f881470da4e6d964ce9647b72be9004c6",
   "facebook": {
     "aktif": true
-  }
+  },
+  "arsip": "2026-12-03T03:39:29.619Z"
 }
