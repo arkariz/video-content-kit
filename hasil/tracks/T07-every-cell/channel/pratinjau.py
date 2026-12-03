@@ -3,7 +3,7 @@
 Bawah: banner A lalu B dipotong ke area aman HP (1546x423 di tengah)."""
 import os, subprocess
 H = os.path.dirname(os.path.abspath(__file__))
-names = ["profil-A-tunggal", "profil-B-kerumunan", "profil-C-lingkar", "banner-A-plum", "banner-B-lagun"]
+names = ["profil-A-dunia", "profil-B-kerumunan", "profil-C-pembuluh", "banner-A-senja", "banner-B-lagun"]
 f = ["color=c=0x0f0f0f:s=1400x1000:d=1[bg0]"]; k = 0
 def put(src, x, y):
     global k; f.append(f"[bg{k}][{src}]overlay={x}:{y}[bg{k+1}]"); k += 1

@@ -6,17 +6,19 @@ Keputusan kreator: **konsep A (maskot aksolotl)**, dengan **foto profil dari kon
 
 | File | Isi |
 | --- | --- |
-| `profil-A-tunggal.png` (1080×1080) | satu sel besar; paling jelas di ukuran sangat kecil |
-| `profil-B-kerumunan.png` (**rekomendasi**) | satu sel menyala di antara sel redup; paling dekat dengan sketsa yang dipilih |
-| `profil-C-lingkar.png` | sel di dalam cincin toska |
-| `banner-A-plum.png` (2560×1440, **rekomendasi**) | aksolotl, nama channel, dan sel; latar plum senada foto profil |
-| `banner-B-lagun.png` | komposisi sama, latar toska |
+| `profil-A-dunia.png` (1080×1080) | sel menyala di atas dunia bulat berisi sel jaringan, kapiler menembusnya; paling dekat dengan susunan contoh |
+| `profil-B-kerumunan.png` (**rekomendasi**) | sel menyala di antara kerumunan redup berlapis, cincin dan busur |
+| `profil-C-pembuluh.png` | sel di rongga pembuluh (potongan melintang) dikelilingi sel jaringan |
+| `banner-A-senja.png` (2560×1440, **rekomendasi**) | aksolotl di atas kapiler, sel menyala, tengara sel saraf dan deret epitel, sel darah putih, pulau sel |
+| `banner-B-lagun.png` | komposisi sama, latar siang kehijauan |
 | `pratinjau.png` | potongan bulat (270, 98, 32 px) dan potongan banner di HP |
 | `maskot/` | lembar karakter aksolotl |
 
-Palet: plum `#2A1240`, koral `#FF6B6B`, toska `#3ED6C4`, krem `#FFF1D6`, magenta insang `#E8488C`.
+Acuan kekayaan gambar: banner dan foto profil T02 v3 (contoh dari kreator, 2026-12-03). Benda dunia ada di `dunia.tsx`.
 
-Sel digambar sebagai cakram bercekung tanpa inti (bentuk sel darah merah, distilisasi). Klaim bentuk ini belum masuk tabel riset; masukkan di riset fakta siklus 001.
+Palet: plum dan indigo senja, koral `#FF6B6B` (sel yang dibahas), toska `#3ED6C4`, kuning judul `#FFE24A`, magenta insang `#E8488C`.
+
+Penyederhanaan: ukuran relatif tidak nyata; sel saraf, epitel, dan "pulau" jaringan disusun sebagai pemandangan, bukan letak anatomi; aksolotl adalah maskot. Klaim bentuk yang digambar (sel darah merah cakram bercekung tanpa inti, keping darah pecahan tanpa inti, inti neutrofil berlobus tersambung) belum masuk tabel riset.
 
 Render ulang: `node hasil/tracks/T07-every-cell/channel/render.mjs`, lalu `python3.12 hasil/tracks/T07-every-cell/channel/pratinjau.py`. Riwayat putaran: `putaran.md`.
 

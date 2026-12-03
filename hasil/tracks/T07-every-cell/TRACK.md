@@ -9,7 +9,7 @@ bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: null
 langkah_berikutnya: "persiapan 7-27 Des: siklus 001 (sel darah merah tanpa inti), mulai riset fakta"
-menunggu_keputusan: "aset channel: pilih varian foto profil (rekomendasi B-kerumunan) dan banner (rekomendasi A-plum), serta setujui lembar aksolotl (channel/channel.md)"
+menunggu_keputusan: "aset channel versi kaya: pilih varian foto profil (rekomendasi B-kerumunan) dan banner (rekomendasi A-senja), serta setujui lembar aksolotl (channel/channel.md)"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---

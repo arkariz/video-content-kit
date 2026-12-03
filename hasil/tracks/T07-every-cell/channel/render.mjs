@@ -3,7 +3,7 @@
 import fs from "node:fs"; import path from "node:path"; import os from "node:os"; import { execFileSync } from "node:child_process"; import { fileURLToPath } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url)); const root = path.resolve(here, "../../../..");
 const module = path.relative(root, path.join(here, "04-shots.tsx")).split(path.sep).join("/");
-const jobs = { p1: "profil-A-tunggal", p2: "profil-B-kerumunan", p3: "profil-C-lingkar", b1: "banner-A-plum", b2: "banner-B-lagun" };
+const jobs = { p1: "profil-A-dunia", p2: "profil-B-kerumunan", p3: "profil-C-pembuluh", b1: "banner-A-senja", b2: "banner-B-lagun" };
 const ids = process.argv[2] ? process.argv[2].split(",") : Object.keys(jobs);
 const tmp = path.join(os.tmpdir(), "t07-channel.json");
 for (const id of ids) {

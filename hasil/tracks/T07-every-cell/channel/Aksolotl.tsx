@@ -113,6 +113,7 @@ export const Sel: React.FC<{ r: number; tones?: Tones; rinci?: boolean; sx?: num
         </Shade>
         {rinci && line(`M${r * 0.12} ${r * 0.37}Q${r * 0.33} ${r * 0.3} ${r * 0.39} ${r * 0.1}`, lt, r * 0.045, 0.85)}
         {rinci && <path d={oval(r * 0.34, r * 0.6, r * 0.3, r * 0.14)} fill={base} opacity={0.7} />}
+        {rinci && Array.from({ length: 22 }, (_, i) => { const a = (i * 2.4) % (Math.PI * 2), d = r * (0.62 + ((i * 7) % 10) / 33), k = r * (0.018 + ((i * 3) % 5) / 190), x = Math.cos(a) * d, y = Math.sin(a) * d; return i % 3 ? <circle key={i} cx={x} cy={y} r={k} fill={core} opacity={0.55} /> : <path key={i} d={`M${x} ${y}l${k * 3} ${k}`} stroke={core} strokeWidth={k * 1.5} strokeLinecap="round" opacity={0.55} />; })}
       </Shade>
       {rinci && <g>
         {line(`M${r * 0.84} ${r * 0.28}Q${r * 0.7} ${r * 0.7} ${r * 0.26} ${r * 0.85}`, "#ffd0a0", r * 0.055, 1, `${r * 0.42} ${r * 0.13}`)}
