@@ -1,8 +1,9 @@
-// Maskot T07: aksolotl (konsep A, dipilih kreator 2026-12-03). Gambar datar bertingkat (STYLE.md T1), distilisasi.
+// Maskot T07 (Microcosm): aksolotl (konsep A, lembar disetujui kreator 2026-12-03; produksi/STYLE.md bagian pemeran). Gambar datar bertingkat (STYLE.md T1), distilisasi.
 // Ciri tetap: tiga pasang insang luar berbulu, kepala lebar, mata kecil berjauhan, ekor bersirip.
-// (0,0) = tengah dasar badan. Masih lokal di folder channel; belum dipasang di mesin video.
+// Badan tampak depan, (0,0) = tengah dasar badan, `flip` membalik. Gerak (kedip, napas, insang, ekor) fungsi `t`.
+// Maskot, bukan subjek ilmiah: tidak dipakai di adegan mekanisme literal.
 import React from "react";
-import { Shade, Tones, V2, rr } from "@r3/art";
+import { Shade, Tones, V2, rr } from "../art";
 
 export const L: V2 = [-0.62, -0.78];
 export const BODY: Tones = ["#a8628e", "#e29ab4", "#ffd9d6", "#fff4ee"];
@@ -14,7 +15,10 @@ export const line = (d: string, c: string, w: number, o = 1, dash?: string) => <
 export const circ = (x: number, y: number, r: number) => `M${x - r} ${y}A${r} ${r} 0 1 0 ${x + r} ${y}A${r} ${r} 0 1 0 ${x - r} ${y}Z`;
 export const oval = (x: number, y: number, a: number, b: number) => `M${x - a} ${y}A${a} ${b} 0 1 0 ${x + a} ${y}A${a} ${b} 0 1 0 ${x - a} ${y}Z`;
 
-export type Expr = "santai" | "senang" | "kaget" | "bingung" | "curiga" | "sedih" | "serius" | "ide";
+/** nama ekspresi mesin (sama dengan maskot lain), dipetakan ke delapan wajah lembar yang disetujui */
+export type Expr = "neutral" | "calm" | "happy" | "shock" | "sad" | "angry" | "stern" | "smug" | "tired" | "busy" | "confused" | "idea";
+type Wajah = "santai" | "senang" | "kaget" | "bingung" | "curiga" | "sedih" | "serius" | "ide";
+const WAJAH: Record<Expr, Wajah> = { neutral: "santai", calm: "santai", happy: "senang", shock: "kaget", confused: "bingung", smug: "curiga", tired: "curiga", sad: "sedih", angry: "serius", stern: "serius", busy: "serius", idea: "ide" };
 export type Prop = "kaca" | "sel" | "pipet";
 
 /** satu insang: tangkai meruncing + jumbai di sisi bawah */
@@ -30,17 +34,20 @@ const Gill: React.FC<{ x: number; y: number; a: number; len: number; t: number; 
 const head = "M-150 -4C-156 -70 -92 -112 0 -112C92 -112 156 -70 150 -4C144 56 82 86 0 86C-82 86 -144 56 -150 -4Z";
 
 /** Kepala tampak depan, pusat (0,0), lebar 300. */
-export const Head: React.FC<{ t?: number; expr?: Expr }> = ({ t = 0, expr = "santai" }) => {
+export const AksolotlHead: React.FC<{ t?: number; expr?: Expr; talk?: number }> = ({ t = 0, expr = "neutral", talk = 0 }) => {
+  const wajah = WAJAH[expr];
+  const kedip = (t + 0.9) % 3.3 < 0.12;
   const mata = (s: 1 | -1) => {
     const x = s * 76, y = -14;
-    if (expr === "senang") return line(`M${x - 17} ${y + 7}Q${x} ${y - 18} ${x + 17} ${y + 7}`, INK, 10);
-    const r = expr === "kaget" ? 22 : expr === "ide" ? 21 : 17;
+    if (wajah === "senang") return line(`M${x - 17} ${y + 7}Q${x} ${y - 18} ${x + 17} ${y + 7}`, INK, 10);
+    const r = wajah === "kaget" ? 22 : wajah === "ide" ? 21 : 17;
+    if (kedip) return line(`M${x - r} ${y + 2}Q${x} ${y + 8} ${x + r} ${y + 2}`, INK, 7);
     return <g><circle cx={x} cy={y} r={r} fill={INK} /><circle cx={x - r * 0.3} cy={y - r * 0.36} r={r * 0.32} fill="#fff" />
-      {expr === "curiga" && <path d={`M${x - 24} ${y - 24}H${x + 24}V${y - 3}H${x - 24}Z`} fill={BODY[2]} />}
-      {expr === "curiga" && line(`M${x - 20} ${y - 3}H${x + 20}`, INK, 6)}</g>;
+      {wajah === "curiga" && <path d={`M${x - 24} ${y - 24}H${x + 24}V${y - 3}H${x - 24}Z`} fill={BODY[2]} />}
+      {wajah === "curiga" && line(`M${x - 20} ${y - 3}H${x + 20}`, INK, 6)}</g>;
   };
-  const alis = expr === "ide" ? "M-102 -52Q-76 -70 -50 -54M50 -54Q76 -70 102 -52" : expr === "serius" ? "M-104 -56L-52 -40M104 -56L52 -40" : expr === "sedih" ? "M-104 -40L-54 -56M104 -40L54 -56" : expr === "bingung" ? "M-104 -48L-52 -48M52 -52Q80 -78 104 -58" : null;
-  const mulut = expr === "kaget" ? null : expr === "sedih" ? "M-34 40Q0 18 34 40" : expr === "curiga" || expr === "serius" ? "M-34 32L34 28" : expr === "bingung" ? "M-34 34q17 -14 34 0t34 -2" : "M-46 24Q0 54 46 24";
+  const alis = wajah === "ide" ? "M-102 -52Q-76 -70 -50 -54M50 -54Q76 -70 102 -52" : wajah === "serius" ? "M-104 -56L-52 -40M104 -56L52 -40" : wajah === "sedih" ? "M-104 -40L-54 -56M104 -40L54 -56" : wajah === "bingung" ? "M-104 -48L-52 -48M52 -52Q80 -78 104 -58" : null;
+  const mulut = wajah === "kaget" ? null : wajah === "sedih" ? "M-34 40Q0 18 34 40" : wajah === "curiga" || wajah === "serius" ? "M-34 32L34 28" : wajah === "bingung" ? "M-34 34q17 -14 34 0t34 -2" : "M-46 24Q0 54 46 24";
   return (
     <g>
       {([[-118, -62, -142, 104, 0], [-136, -14, -178, 118, 1], [-126, 34, 150, 96, 2], [118, -62, -38, 104, 3], [136, -14, -2, 118, 4], [126, 34, 30, 96, 5]] as number[][]).map(([x, y, a, len, i]) => <Gill key={i} x={x} y={y} a={a} len={len} t={t} i={i} />)}
@@ -51,8 +58,8 @@ export const Head: React.FC<{ t?: number; expr?: Expr }> = ({ t = 0, expr = "san
       <path d={oval(-96, 24, 24, 13)} fill={GILL[2]} opacity={0.45} /><path d={oval(96, 24, 24, 13)} fill={GILL[2]} opacity={0.45} />
       {mata(-1)}{mata(1)}
       {alis && line(alis, INK, 10)}
-      {expr === "ide" && <path d="M0 -190Q0 -158 32 -158Q0 -158 0 -126Q0 -158 -32 -158Q0 -158 0 -190Z" fill="#3ed6c4" />}
-      {mulut ? line(mulut, INK, 9) : <path d={oval(0, 36, 20, 25)} fill={INK} />}
+      {wajah === "ide" && <path d="M0 -190Q0 -158 32 -158Q0 -158 0 -126Q0 -158 -32 -158Q0 -158 0 -190Z" fill="#3ed6c4" />}
+      {!mulut ? <path d={oval(0, 36, 20, 25 + talk * 5)} fill={INK} /> : talk > 0.08 ? <path d={oval(0, 34, 22 + talk * 6, 5 + Math.min(talk, 1) * 19)} fill={INK} /> : line(mulut, INK, 9)}
     </g>);
 };
 
@@ -73,18 +80,20 @@ export const Lensa: React.FC<{ r: number; children?: React.ReactNode }> = ({ r, 
   </g>);
 
 /** Badan penuh tampak depan, kaki di y=0. */
-export const Axo: React.FC<{ x: number; y: number; s?: number; t?: number; expr?: Expr; prop?: Prop; flip?: boolean }> = ({ x, y, s = 1, t = 0, expr = "santai", prop, flip }) => {
+export const Aksolotl: React.FC<{ x: number; y: number; s?: number; t?: number; expr?: Expr; talk?: number; prop?: Prop; flip?: boolean }> = ({ x, y, s = 1, t = 0, expr = "neutral", talk = 0, prop, flip }) => {
   const napas = 1 + Math.sin(t * 2.2) * 0.012;
   return (
     <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
       <ellipse cx={30} cy={2} rx={170} ry={20} fill="#0c0418" opacity={0.4} />
-      {/* ekor bersirip */}
+      {/* ekor bersirip, berayun pelan dari pangkalnya */}
+      <g transform={`rotate(${Math.sin(t * 1.7) * 2.5} 50 -60)`}>
       <Shade d="M50 -92C120 -130 196 -120 262 -168C298 -128 286 -52 214 -26C160 -8 94 -16 50 -34Z" tones={GILL} L={L} s={[5, 18, 9]} />
       <Shade d="M40 -92C112 -108 188 -92 250 -112C238 -66 170 -34 40 -30Z" tones={BODY} L={L} s={[4, 14, 7]} />
+      </g>
       <g transform={`scale(1 ${napas})`}>
         {[-1, 1].map((k) => <g key={k}>{line(`M${k * 62} -54L${k * 84} -20`, BODY[1], 36)}<Tangan x={k * 88} y={-24} rot={-k * 12} /></g>)}
         <Shade d="M-80 -190C-104 -120 -102 -22 0 -20C102 -22 104 -120 80 -190Z" tones={BODY} L={L} s={[7, 24, 11]}><path d={oval(0, -84, 48, 56)} fill={BODY[3]} opacity={0.6} /></Shade>
-        <g transform="translate(0 -250)"><Head t={t} expr={expr} /></g>
+        <g transform="translate(0 -250)"><AksolotlHead t={t} expr={expr} talk={talk} /></g>
         {!prop && [-1, 1].map((k) => <g key={k}>{line(`M${k * 62} -142Q${k * 106} -128 ${k * 104} -94`, BODY[1], 30)}<Tangan x={k * 104} y={-92} rot={-k * 8} /></g>)}
         {prop && <g>
           {line("M62 -142Q104 -128 118 -108", BODY[1], 30)}<Tangan x={122} y={-108} rot={-60} />

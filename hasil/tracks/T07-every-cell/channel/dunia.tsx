@@ -2,7 +2,7 @@
 import React from "react";
 import { R } from "@r3";
 import { Shade, Tones, rr, useSid } from "@r3/art";
-import { L, Sel, TEAL, circ, line, oval } from "./Aksolotl";
+import { L, Sel, TEAL, circ, line, oval } from "@r3/cast/T07";
 
 export const WALL: Tones = ["#5c0f5e", "#962478", "#e0508c", "#ffb0c4"];
 export const CREAM: Tones = ["#7a62b8", "#b9a6e8", "#f2ecff", "#ffffff"];

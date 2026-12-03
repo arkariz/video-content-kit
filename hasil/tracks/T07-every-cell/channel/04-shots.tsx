@@ -5,7 +5,7 @@
 import React from "react";
 import { defineShots, Frame, R } from "@r3";
 import { Tones } from "@r3/art";
-import { Axo, L, circ, line, oval } from "./Aksolotl";
+import { Aksolotl, L, circ, line, oval } from "@r3/cast/T07";
 import { Arcs, BIRU, Confetti, CREAM, Darah, Epitel, Glow, Jaringan, Kapiler, Keping, LEAFY, Lobes, Mito, Pulau, Putih, Rays, Saraf, Sel, Serat, Shade, Spark, TEAL, VIOL, WALL, rr } from "./dunia";
 
 const REDUP: Tones = ["#2c1460", "#42207c", "#5e349c", "#9a6cd0"];
@@ -126,7 +126,7 @@ const Banner: React.FC<{ k: Tema }> = ({ k }) => (
     <g transform="translate(1090 642)"><circle cx={7} cy={13} r={46} fill="#0a0640" opacity={0.35} /><Sel r={46} /></g>
     <Rays x={1090} y={642} r0={59} r1={80} w={8} />
     {/* maskot di atas kapiler */}
-    <Axo x={564} y={591} s={0.58} expr="senang" prop="kaca" flip />
+    <Aksolotl x={564} y={591} s={0.58} expr="happy" prop="kaca" flip />
     <Judul x={1112} y={473} s={122} w={776} c="#ffffff" d="#2c0c6a">MICROCOSM</Judul>
     <path d={rr(737, 495, 750, 56, 28)} fill="#230a5c" opacity={0.92} />
     <text x={1112} y={537} textAnchor="middle" fontFamily="'Arial Black','Helvetica Neue',sans-serif" fontWeight={900} fontSize={38} textLength={680} lengthAdjust="spacingAndGlyphs" fill="#ffe24a">EVERY CELL IN YOUR BODY</text>

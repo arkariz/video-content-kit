@@ -209,6 +209,9 @@ Krem #fff4da, hijau uang #2f8f6b, koin #ffd23f, biru malam #172447, koral #e4572
 ### T02 (Asia Tenggara)
 Krem hangat #fff6dc, senja #f3a15f → #6d3f7a, malam #1c1f4a → #3b1f5e; teal #2c8c86. KRL memakai warna aslinya per jenis (dari klaim riset siklus): KRL baru INKA CLI-225 perak #cfd6df dengan oranye-merah #dc4430 dan penyapu rintangan #f0602c, tanpa kuning; KRL bekas dan ilustrasi lama merah #d83c33 dan kuning #f2b632. Sumber: uji pemeran 2026-11-26; koreksi CLI-225 atas keputusan kreator 2026-12-03 (T02 siklus 005, C45).
 
+### T07 (sel manusia)
+Plum dan indigo senja (latar, mis. #2a1240), koral #ff6b6b (sel yang dibahas), toska #3ed6c4, kuning judul #ffe24a, magenta insang #e8488c. Sumber: identitas channel disetujui kreator 2026-12-03 (`hasil/tracks/T07-every-cell/channel/channel.md`).
+
 ### Contoh (`produksi/contoh-r3/`)
 Contoh di luar track boleh punya palet sendiri, ditulis di `03-visual.json` contoh itu.
 
@@ -242,7 +245,7 @@ Digambar dengan `produksi/remotion/src/r3/soft/kit.tsx` di `04-shots.tsx` siklus
 | centralbank | bank sentral | gedung krem berkubah bertiang, pintu tinggi berbentuk pelat stopkontak, tanpa lambang lembaga nyata (005) |
 | peli | **maskot channel**: pemandu yang muncul berulang di video dan thumbnail | pelikan: badan krem, sayap lavender, jambul satu lengkung, paruh panjang berkantong jingga, kelopak setengah turun saat santai; berkostum sesuai topik (disetujui 2026-11-28) |
 
-**Maskot (kedua track).** Kode: `r3/cast/Peli.tsx` dan `r3/cast/Enggang.tsx`, diimpor dari `@r3/cast/T01` atau `@r3/cast/T02`. Properti: `t` (gerak), `expr` (nama ekspresi mesin, plus `confused` dan `idea`), `pose` (`idle`, `cheer`, `walk`), `talk` 0..1, `flip`, `hat`, `prop`. Ciri badan tidak diubah per topik; kostum baru ditambahkan sebagai nilai `hat` atau `prop`. Lembar: `hasil/tracks/<ID>/channel/maskot/`.
+**Maskot T01 dan T02.** Kode: `r3/cast/Peli.tsx` dan `r3/cast/Enggang.tsx`, diimpor dari `@r3/cast/T01` atau `@r3/cast/T02`. Properti: `t` (gerak), `expr` (nama ekspresi mesin, plus `confused` dan `idea`), `pose` (`idle`, `cheer`, `walk`), `talk` 0..1, `flip`, `hat`, `prop`. Ciri badan tidak diubah per topik; kostum baru ditambahkan sebagai nilai `hat` atau `prop`. Lembar: `hasil/tracks/<ID>/channel/maskot/`.
 
 ### 9.3 Pemeran T02
 | Tokoh | Peran | Status |
@@ -254,6 +257,18 @@ Digambar dengan `produksi/remotion/src/r3/soft/kit.tsx` di `04-shots.tsx` siklus
 | Enggang | **maskot channel** (disetujui 2026-11-28; nama belum ditentukan) | balung merah di atas paruh kuning, badan indigo, dada krem, ekor putih berpita gelap, lingkar mata koral; berkostum sesuai topik. Makna budaya enggang belum diriset: cek sebelum dipakai publik |
 
 Kode: 2D di `produksi/remotion/src/r3/cast/T02.tsx` (Komo, Sepuh, Pak Aturan, Cicak, figuran `Warga`, benda T02 seperti `Gerbong`); 3D di `r3/three/cast/T02.tsx`.
+
+### 9.4 Pemeran T07 (lembar disetujui kreator 2026-12-03)
+| id | Peran | Bentuk |
+| --- | --- | --- |
+| aksolotl | **maskot channel** (nama belum ditentukan): pemandu yang muncul berulang | aksolotl tampak depan: badan merah muda pucat, kepala lebar, tiga pasang insang luar magenta berbulu, mata kecil berjauhan, ekor bersirip |
+
+- Kode: `r3/cast/Aksolotl.tsx`, diimpor dari `@r3/cast/T07`: `Aksolotl` (badan, `(0,0)` = tengah dasar badan), `AksolotlHead` (kepala, pusat), serta `Sel` (sel topik koral) dan `Lensa`.
+- Properti: `t` (kedip, napas, insang, ekor), `expr`, `talk` 0..1, `flip`, `prop` (`kaca`, `sel`, `pipet`).
+- `expr` memakai nama mesin yang dipetakan ke delapan wajah lembar: `neutral`/`calm`, `happy`, `shock`, `confused`, `smug`/`tired`, `sad`, `stern`/`angry`/`busy`, `idea` (bintang toska; jangan di atas latar toska).
+- Belum ada kostum (`hat`), tampak samping, dan pose jalan atau sorak. Menambahnya butuh gambar baru yang disetujui kreator.
+- Maskot distilisasi, **tidak dipakai di adegan mekanisme literal**. Ciri badan tidak diubah per topik.
+- Lembar: `hasil/tracks/T07-every-cell/channel/maskot/lembar.png`.
 
 ## 10. Galeri acuan dan contoh visual
 
