@@ -66,8 +66,4 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 
 ## Log
 
-- 2026-12-03: Track dibuat dari ide kreator (riset ChatGPT yang diverifikasi).
-- 2026-12-03: V1 LULUS (5/5, baris sudut visual tipis). Backlog 23 ide. Rencana V2 draf menunggu persetujuan.
-- 2026-12-03: Rencana V2 disetujui kreator dan dikunci.
-- 2026-12-03: Channel YouTube "Microcosm - Every Cell in Your Body" (@microcosmis) terhubung untuk analitik (izin baca). Nama ini adalah channel yang disebut rencana V2; rencana tidak diubah.
-- 2026-12-03: Izin tulis alat rilis untuk channel T07 diberikan kreator. Unggah belum diuji di channel ini.
+Di [LOG.md](LOG.md): tambahkan satu baris di akhirnya. Tidak perlu dibaca saat boot.

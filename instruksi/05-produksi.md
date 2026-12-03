@@ -50,6 +50,6 @@ Aturan visual (selengkapnya `instruksi/referensi/gaya-visual.md`):
 
 ## 3d. QA sebelum render, lalu render
 
-1. Setelah audio, caption, dan still, status siklus di `TRACK.md` menjadi `qa`, lalu jalankan `instruksi/06-qa-anti-slop.md` (keputusan kreator 2026-11-27: QA **sebelum** render penuh).
-2. Render penuh hanya setelah `05-qa.md` `LULUS` untuk isi yang sekarang. Jalankan lewat `scripts/pipeline/run.mjs` (`produksi/PIPELINE.md`, bagian "Gate QA sebelum render"); `render.mjs` langsung tidak memeriksa gate.
+1. Setelah audio, caption, dan still, status siklus di `TRACK.md` menjadi `qa`, lalu jalankan `instruksi/06-qa-anti-slop.md`.
+2. Render penuh hanya lewat `scripts/pipeline/run.mjs`, setelah gate QA lulus (`produksi/PIPELINE.md`, bagian "Gate QA sebelum render").
 3. Render semua komposisi ke `produksi/render/<ID>/<siklus>/` dan catat nama file di `04-assets.json`. Gerak, irama, dan campuran musik dicek kreator setelah render.

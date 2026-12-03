@@ -30,8 +30,9 @@ export function sinkronStatus({ log = console.log, lihat = false, kini = Date.no
     ubahan++; log(`${c.track}-${c.siklus}: ${lama} (${tglLama}) -> ${s.status} (${s.tanggal})`);
     if (lihat) continue;
     k[3] = ` ${s.status} `; k[4] = ` ${s.tanggal} `; baris[n] = k.join("|");
-    const isi = baris.join("\n").replace(/\n*$/, "\n");
-    fs.writeFileSync(file, `${isi}- ${tanggal(new Date(kini))}: Status ${c.siklus} disamakan dengan hasil di dashboard rilis: ${s.status} (${s.tanggal}).\n`);
+    fs.writeFileSync(file, baris.join("\n"));
+    const log2 = path.join(path.dirname(file), "LOG.md"); const lamaLog = fs.existsSync(log2) ? fs.readFileSync(log2, "utf8").replace(/\n*$/, "\n") : "";
+    fs.writeFileSync(log2, `${lamaLog}- ${tanggal(new Date(kini))}: Status ${c.siklus} disamakan dengan hasil di dashboard rilis: ${s.status} (${s.tanggal}).\n`);
   }
   log(ubahan ? `${ubahan} status ${lihat ? "berbeda (mode lihat, tidak ditulis)" : "diperbarui di TRACK.md"}` : "status di TRACK.md sudah sesuai");
   return ubahan;

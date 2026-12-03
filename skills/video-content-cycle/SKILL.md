@@ -27,26 +27,14 @@ Orkestrator untuk satu siklus konten di **satu track**: satu video master, poton
 | 6 | Publish | `instruksi/07-publish.md` | `06-rilis.json` (alat rilis) atau `06-publish.json` (Upload-Post) | Selalu minta persetujuan |
 | 7 | Analitik | `instruksi/08-analitik-dan-loop.md` | `hasil/tracks/<ID>/analitik/*.md`, `learnings.md`, `backlog.md` | Keputusan besar lewat review portfolio |
 
-Sebelum still dan video, ikuti `AGENTS.md` bagian "Aturan baku sebelum still dan video" (juga untuk produksi ulang).
+Sebelum naskah, arah visual, kode adegan, still, dan video, ikuti `AGENTS.md` bagian "Aturan baku sebelum still dan video".
 
-Contoh kerja lengkap yang wajib dibaca sebelum naskah, arah visual, kode adegan, dan penilaian still: `produksi/contoh-r3/P01b-s01-benchmark/EVALUASI.md` (bagian "Urutan baca").
-
-Semua output siklus ada di `hasil/tracks/<ID>/siklus/NNN-slug/`. Kalau file instruksi rinci tidak tersedia (skill dipakai di luar kit), ikuti ringkasan di bawah.
-
-## Ringkasan per langkah (dipakai bila instruksi rinci tidak ada)
-
-1. **Riset viral:** cari 5 sampai 10 outlier (view minimal 3x median channel-nya, umur di bawah 90 hari). Catat judul, hook, struktur, thumbnail, dan pertanyaan di komentar. Simpulkan 3 pola dan celahnya, lalu usulkan 3 sudut. Pola boleh ditiru, isi tidak.
-2. **Riset fakta + naskah:** sebelum menulis, catat klaim subjek (id `C01…`, sumber otoritatif, status terverifikasi/disederhanakan/belum) termasuk bentuk, bagian, ukuran relatif, lingkungan, dan gerak subjek yang akan digambar. Tulis untuk didengar. Hook di 2 detik pertama, janji terbayar sebelum detik 30, satu ide per scene, re-hook setiap 60 sampai 90 detik, angka dan kode konkret, serta penutup dengan satu takeaway. Siapkan 3 judul, 2 teks thumbnail, potongan Shorts, dan versi Indonesia yang dilokalisasi. Visual gaya R3: satu shot per kalimat (`show`, `motion`, label di katanya) di `03-script.json`, ditambah `03-visual.json` per scene (tujuan, subjek dan anatominya, lingkungan, perilaku, komposisi, animasi, klaim pendukung, literal/disederhanakan/metafora). Scene yang hanya berkata "tampilkan X" belum siap diproduksi.
-3. **Produksi:** ElevenLabs TTS per scene (paket berbayar, key di `.env`). Durasi audio menentukan durasi scene. Caption per kata disusun dari alignment TTS; speech-to-text hanya untuk cek salah ucap dan cadangan. Visual dirender mesin R3 Remotion dari komponen per shot (`04-shots.tsx`), dengan waktu shot dan label dari caption per kata; komposisi `Master16x9`, `Short9x16`, `ClipID9x16`, `Thumbnail`, dan `ThumbnailShort` membaca data yang sama.
-4. **QA:** setelah audio, caption, dan still, jalankan `video-anti-slop`. GAGAL berarti kembali ke langkah yang relevan.
-5. **Render:** hanya setelah QA LULUS. Gerak, irama, dan campuran musik dicek kreator setelah render.
-6. **Publish:** siapkan metadata per platform dan keputusan label AI. Kirim hanya setelah kreator menyetujui.
-7. **Analitik (48 jam dan 7 hari):** cek CTR, persentase ditonton, titik drop, rasio ditonton vs swipe, dan share. Tulis pelajaran sebagai aturan yang bisa diuji ke `learnings.md`, dan perbarui skor backlog.
+Semua output siklus ada di `hasil/tracks/<ID>/siklus/NNN-slug/`. Rincian tiap langkah hanya ada di file instruksi pada tabel di atas.
 
 ## Aturan loop
 
 - Setiap siklus baru membaca `learnings.md` track itu dan `hasil/learnings-global.md`, lalu menyebut pelajaran mana yang diterapkan di brief.
 - Satu pelajaran baru dianggap pasti setelah didukung 2 siklus.
 - Scale, pivot, jeda, dan drop tidak diputuskan di siklus. Kalau 3 siklus berturut-turut di bawah target CTR **dan** retensi setelah hook dan judul divariasikan, tandai track untuk review portfolio.
-- Setiap langkah selesai: perbarui frontmatter TRACK.md, tabel siklus, dan satu baris log. Perbarui STATE hanya bila tahap track berubah.
+- Setiap langkah selesai: perbarui TRACK.md dan log sesuai `AGENTS.md` aturan 5.
 - Laporkan ke kreator dalam 2 sampai 4 kalimat, diawali ID track: apa yang selesai, file yang ditulis, dan langkah berikutnya.

@@ -56,13 +56,7 @@ Riset niche ─► usulan T01..T0n ─► pilih ─► Validasi V1 ─► Valida
 
 ## Satu siklus
 
-```
-Riset viral → Brief (gate) → Naskah (gate) → Produksi (gate)
-→ QA anti-slop (harus LULUS) → Publish (gate) → Analitik
-→ learnings.md + backlog.md track itu → siklus berikutnya
-```
-
-Satu siklus = satu video master + potongannya. Track aktif menjalankan satu siklus per minggu. Kalau ada dua track aktif, kerjakan bergantian per sesi. Jangan mencampur dua track dalam satu sesi.
+Urutan langkah dan gate ada di `AGENTS.md` bagian "Peta langkah". Satu siklus = satu video master + potongannya. Track aktif menjalankan satu siklus per minggu. Kalau ada dua track aktif, kerjakan bergantian per sesi. Jangan mencampur dua track dalam satu sesi.
 
 ## Channel
 

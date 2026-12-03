@@ -59,4 +59,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 
 ## Log
 
-- 2026-11-24: Track dibuat sebagai cadangan dari usulan U1-B (analisa-niche-nontech.md).
+Di [LOG.md](LOG.md): tambahkan satu baris di akhirnya. Tidak perlu dibaca saat boot.

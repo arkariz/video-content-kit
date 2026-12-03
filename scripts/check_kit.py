@@ -97,6 +97,10 @@ def check_state() -> None:
         if tid in ids:
             err(f"{rel}: id {tid} dipakai lebih dari sekali")
         ids.add(tid)
+        if not (tp.parent / "LOG.md").exists():
+            err(f"{rel}: LOG.md belum dibuat")
+        if re.search(r"^- \d{4}-\d\d-\d\d:", tp.read_text(encoding="utf-8").partition("\n## Log")[2], re.M):
+            err(f"{rel}: baris log harus ditulis di LOG.md, bukan di TRACK.md")
         tahap = value(tfm, "tahap")
         if tahap not in TAHAP:
             err(f"{rel}: tahap '{tahap}' tidak dikenal")

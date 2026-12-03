@@ -5,6 +5,7 @@ Folder ini berisi output, bukan instruksi. Satu repo menampung beberapa **track*
 ```
 hasil/
 ├── STATE.md                    # portfolio: daftar track, kapasitas, langkah berikutnya (baca pertama)
+├── LOG.md                      # riwayat portfolio, tidak dibaca saat boot
 ├── learnings-global.md         # pelajaran yang terbukti berlaku lintas track
 ├── catatan-verifikasi.md       # verifikasi ulang fakta platform (dibuat bila perlu)
 ├── youtube-reach/              # arsip impressions dan CTR per channel, dibuat scripts/youtube/analitik.mjs
@@ -19,7 +20,8 @@ hasil/
 │   └── <ID>-<siklus>/                   # paket review video (index.html), dibuat pipeline
 └── tracks/
     └── T01-slug/
-        ├── TRACK.md            # status track (frontmatter) + hipotesis + siklus + keputusan + log
+        ├── TRACK.md            # status track (frontmatter) + hipotesis + siklus + keputusan
+        ├── LOG.md              # riwayat track, tidak dibaca saat boot
         ├── backlog.md
         ├── learnings.md
         ├── channel/            # opsional: profil, aset, dan generator aset channel

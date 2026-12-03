@@ -33,7 +33,7 @@ Tujuan: membandingkan semua track dengan data yang sama, lalu memutuskan per tra
 5. **Naikkan learnings.** Pelajaran yang terbukti di 2 track atau lebih dipindah ke `hasil/learnings-global.md`, dengan sumber track dan siklusnya.
 6. **Tulis** `hasil/review/YYYY-MM-DD-review-portfolio.md`.
 7. **Gate:** kreator memutuskan per track. Gate ini selalu berhenti.
-8. **Terapkan:** perbarui `tahap` dan tabel Keputusan di setiap TRACK.md, tabel Track dan log di STATE, `track_fokus`, dan `review_portfolio_berikutnya`.
+8. **Terapkan:** perbarui `tahap` dan tabel Keputusan di setiap TRACK.md, tabel Track di STATE, `hasil/LOG.md`, `track_fokus`, dan `review_portfolio_berikutnya`.
 
 ## Aturan keadilan
 

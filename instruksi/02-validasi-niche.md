@@ -39,7 +39,7 @@ Jalankan siklus biasa (`03` sampai `07`) untuk setiap konten uji, dengan penyesu
    - **DI TENGAH:** usulkan perpanjangan 1 sprint dengan satu perubahan spesifik, atau pivot.
    - **DATA KURANG:** perpanjang 1 minggu (maksimal sekali). Kalau masih kurang, perlakukan sebagai DI TENGAH.
 4. **Gate:** kreator memutuskan. Gate ini selalu berhenti, termasuk di mode `otomatis`.
-5. Catat keputusan di tabel Keputusan TRACK.md, ubah `tahap`, perbarui tabel dan log STATE, lalu pindahkan pelajaran ke `learnings.md` track.
+5. Catat keputusan di tabel Keputusan TRACK.md, ubah `tahap`, perbarui tabel Track di STATE dan `hasil/LOG.md`, lalu pindahkan pelajaran ke `learnings.md` track.
 
 ## Menjalankan validasi paralel
 

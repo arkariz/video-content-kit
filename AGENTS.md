@@ -18,7 +18,7 @@ riset niche ─► usulan track ─► validasi (V1 riset, V2 pasar) ─► akti
 2. **Satu sesi mengerjakan satu track.** Sebut ID track di awal setiap laporan. Jangan mencampur file atau pelajaran antar track, kecuali lewat `hasil/learnings-global.md`.
 3. **Folder `instruksi/` dan `skills/` hanya dibaca.** Jangan ubah kecuali kreator memintanya secara eksplisit.
 4. **Semua hasil kerja ditulis ke `hasil/`.** Ikuti struktur di `hasil/README.md`.
-5. **Setiap langkah selesai harus memperbarui `TRACK.md`** (frontmatter, tabel siklus, satu baris log). Kalau tahap track berubah, perbarui juga tabel Track dan log di `STATE.md`.
+5. **Setiap langkah selesai harus memperbarui `TRACK.md`** (frontmatter, tabel siklus) dan menambah satu baris di `LOG.md` track itu. Kalau tahap track berubah, perbarui juga tabel Track di `STATE.md` dan tambah satu baris di `hasil/LOG.md`. Di tempat lain, "log" berarti `LOG.md` ini; jangan membacanya saat boot.
 6. **Berhenti di titik keputusan (gate).** Tulis pertanyaannya di `menunggu_keputusan` (di TRACK.md untuk keputusan track, di STATE.md untuk keputusan portfolio), sajikan 2 sampai 4 opsi dan rekomendasimu, lalu tunggu.
 7. **Kriteria validasi dikunci sebelum data masuk.** Jangan mengubah `validasi/rencana.md` setelah konten uji pertama tayang.
 8. **Hormati kapasitas.** Jangan menaikkan track ke `validasi` atau `aktif` kalau melampaui `batas_track_*` atau `kapasitas_jam_per_minggu` di STATE. Ajukan dulu apa yang harus dijeda.

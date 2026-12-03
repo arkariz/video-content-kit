@@ -22,4 +22,4 @@ Bidang opsional lain bila teks bawaan perlu diganti: `judul`, `deskripsi`, `tag`
 
 Aturan Facebook: tanpa tautan YouTube (komentar Short menaut ke master Facebook lewat `{master}`), maksimal 3 tagar, tanpa ajakan "link di bio".
 
-Aturan: terjemahan deskripsi memuat chapter dengan waktu yang sama dan semua tautan sumber tanpa diubah; tidak ada klaim baru di luar naskah; tidak ada tautan karangan atau penanda yang belum diisi (tautan video lain hanya bila sudah tayang dan tercatat di TRACK.md); URL tidak dipakai di komentar Short; tanpa karakter `<` atau `>`. Jangan mengubah `06-rilis.json`, jangan menyetujui, dan jangan mengirim apa pun.
+Aturan: terjemahan deskripsi memuat chapter dengan waktu yang sama dan semua tautan sumber tanpa diubah; tidak ada klaim baru di luar naskah; tidak ada tautan karangan atau penanda yang belum diisi (tautan video lain hanya bila sudah tayang dan tercatat di 06-rilis.json siklus itu atau di LOG.md track); URL tidak dipakai di komentar Short; tanpa karakter `<` atau `>`. Jangan mengubah `06-rilis.json`, jangan menyetujui, dan jangan mengirim apa pun.

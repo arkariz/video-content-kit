@@ -53,4 +53,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 
 ## Log
 
-- YYYY-MM-DD: Track dibuat dari ...
+Di [LOG.md](LOG.md) (buat bersama track; baris pertama: `- YYYY-MM-DD: Track dibuat dari ...`). Tidak perlu dibaca saat boot.

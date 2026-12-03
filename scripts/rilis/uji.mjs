@@ -329,7 +329,7 @@ try {
     dengan({ publishAt: nanti }); sinkronStatus({ log: () => {}, lihat: true }); assert.match(baris(), /siap-publish \| \d{4}-/);
     sinkronStatus({ log: () => {} }); assert.match(baris(), /siap-publish \| 2099-01-02/);
     dengan({ publishAt: lalu }); sinkronStatus({ log: () => {} }); assert.match(baris(), /tayang \| 2026-01-02/);
-    dengan({ publishAt: nanti }); assert.equal(sinkronStatus({ log: () => {} }), 0); assert.match(fs.readFileSync(md, "utf8"), /disamakan dengan hasil di dashboard/);
+    dengan({ publishAt: nanti }); assert.equal(sinkronStatus({ log: () => {} }), 0); assert.match(fs.readFileSync(path.join(path.dirname(md), "LOG.md"), "utf8"), /disamakan dengan hasil di dashboard/); assert.doesNotMatch(fs.readFileSync(md, "utf8"), /disamakan/);
   });
   await uji("jadwal baru diterapkan ke video terjadwal (juga unggahan manual), hanya setelah disetujui", async () => {
     const { terapkanJadwal } = await import("./youtube.mjs"); const lama = `${besok}T03:00:00.000Z`;
