@@ -5,6 +5,7 @@
 import fs from "node:fs"; import path from "node:path"; import http from "node:http"; import crypto from "node:crypto";
 import { pathToFileURL } from "node:url";
 import { readJson } from "../produksi/lib.mjs";
+import { tracks } from "../youtube/lib.mjs";
 import * as inti from "./inti.mjs";
 import { kirim, lupakanTerhapus, pascaTayang, periksa, publishVar, terapkanJadwal } from "./youtube.mjs";
 import { antrean, fileStatus } from "./jadwal.mjs";
@@ -60,10 +61,11 @@ function penjadwal() {
 }
 
 const sistem = () => ({ penjadwal: penjadwal(), dashboard: { otomatis: terpasang("dashboard"), layanan: process.env.RILIS_LAYANAN === "dashboard" }, hubungkan: hubungkan.status(), facebook: facebook.pilihan(), akun: akun() });
-/** Status sambungan tiap track yang sudah punya siklus. */
+/** Status sambungan tiap track yang sudah punya siklus atau sudah punya token unggah. */
 function akun() {
   const unik = new Map(inti.daftarSiklus().map((c) => [c.track, c.channel]));
-  return [...unik].map(([track, channel]) => ({ track, channel, youtube: !!process.env[publishVar(track)], facebook: !!process.env[facebook.tokenVar(track)] }));
+  for (const t of tracks()) if (!unik.has(t.id) && (process.env[publishVar(t.id)] || process.env[facebook.tokenVar(t.id)])) unik.set(t.id, t.channel);
+  return [...unik].sort(([a], [b]) => a.localeCompare(b)).map(([track, channel]) => ({ track, channel, youtube: !!process.env[publishVar(track)], facebook: !!process.env[facebook.tokenVar(track)] }));
 }
 
 /** Tombol yang tidak terikat siklus. `keluar` mengakhiri server agar launchd menggantinya. */
