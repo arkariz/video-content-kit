@@ -1,0 +1,144 @@
+# Riset viral: T07 siklus 001
+
+Tanggal: 2026-12-03 · Niche: biologi sel manusia (Every Cell in Your Body) · Learnings yang dibaca: ya (`learnings.md` track masih kosong; `learnings-global.md`)
+
+Topik sudah dikunci rencana V2: **variasi A, sel darah merah tanpa inti** (long-form + 2 Shorts, hook paradoks tentang "kamu"). Yang dipilih di file ini adalah sudut di dalam topik itu.
+
+Metode: YouTube Data API (tabel lengkap di `01-outlier-youtube.md`: 64 kandidat, 58 outlier, banyak di luar topik). Hook dan struktur dibaca dari transkrip otomatis YouTube serta satu tangkapan layar di sekitar detik 2. Thumbnail **tidak diperiksa**. Video tidak ditonton penuh, jadi penilaian gambar di luar detik 2 tidak ada.
+
+## Outlier
+
+Umur dihitung per 2026-12-03.
+
+| Video | Channel (subscriber) | View | Median channel | Rasio | Umur | Pola judul | Hook (diringkas) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [The INSANE Journey of a Single Breath](https://www.youtube.com/watch?v=pLsXE_qZqnQ) (2:23) | The Brain Maze (454 rb) | 1.047.303 | 15.383 | 68,1x | 27 hari | perjalanan satu benda | menunjuk satu molekul oksigen; detik 2: molekul besar di tengah layar |
+| [How Red Blood Cells Are Made](https://www.youtube.com/watch?v=_VnDVQnj5qk) (0:53) | The Brain Maze (454 rb) | 659.254 | 15.383 | 42,9x | 80 hari | "How X are made" | "di sinilah sel darah dibuat"; detik 2: tulang paha terpotong, sumsum merah terlihat |
+| [How Do Large Blood Cells Pass Through Tiny Capillaries?](https://www.youtube.com/watch?v=p8Lr_-v_MCM) (1:01, Hindi) | VMC Medical (285 rb) | 282.855 | 7.997 | 35,4x | 24 hari | pertanyaan mustahil | benda besar dipaksa masuk pipa kecil; detik 2: tangan menekan bola 7,5 cm ke pipa 5 cm |
+| [The journey of a red blood cell](https://www.youtube.com/watch?v=q1BUDcrpGlc) (0:11) | Suji James (1 rb) | 42.609 | 985 | 43,3x | 17 hari | perjalanan | belum terverifikasi |
+| [How Your Body Makes Millions of Red Blood Cells](https://www.youtube.com/watch?v=t_WTiL-0YRk) (0:11) | INNERVERSE (128) | 31.307 | 1.943 | 16,1x | 19 hari | angka besar | belum terverifikasi |
+| [If You Were a Red Blood Cell, You Would Never Get to Rest](https://www.youtube.com/watch?v=NhkiwcTb-Uc) (0:36) | Efe D. Sketch (27) | 25.750 | 1.863 | 13,8x | 14 hari | "If you were X" | "kalau kamu sel darah merah, kamu berkeliling tanpa istirahat"; detik 2: orang berbaju merah di pembuluh, penghitung sisa hari dan putaran |
+| [Your Red Blood Cells Have NO Nucleus?!](https://www.youtube.com/watch?v=as6EXa7JoDQ) (0:11) | Science Catalyzer (559) | 6.479 | 125 | 51,8x | 21 hari | pertanyaan kaget | belum terverifikasi |
+
+**Pesaing long-form di luar aturan outlier:** [Dr. Binocs, What Are Red Blood Cells?](https://www.youtube.com/watch?v=5MPSIuxfo0E) (592 rb, 6:26, tayang 2026-09-25, kartun anak; nukleus disebut sekitar 2:25 sebagai salah satu ciri). Video lama yang besar bersifat kuliah: [Crash Course](https://www.youtube.com/watch?v=9-XoM2144tk) (2,31 jt, 2015), [Armando Hasudungan](https://www.youtube.com/watch?v=cATQFej6oAc) (869 rb, 2014), [Ninja Nerd](https://www.youtube.com/watch?v=aIQ9Ex_nFUU) (495 rb, 17:46, 2017). Dalam 90 hari terakhir tidak ada long-form dokumenter tentang sel darah merah di daftar outlier lima kata kunci ini.
+
+### Struktur dan kelemahan
+
+| Video | Struktur | Kelemahan |
+| --- | --- | --- |
+| Single Breath | satu benda diikuti pergi dan pulang; jawaban bertahap; ditutup dengan molekul yang pulang bukan molekul yang datang | sel darah merah hanya tumpangan; nukleus tidak disinggung |
+| How RBCs Are Made | sumsum → mengisi hemoglobin → kehilangan inti → masuk darah → peran ginjal | "kehilangan inti" satu klausa: tidak bagaimana, ke mana intinya, atau apa akibatnya |
+| Kapiler (VMC) | demonstrasi benda nyata → ukuran → mekanisme melipat | hanya soal melewati kapiler |
+| If You Were a RBC | "kamu" → tanpa inti → jalan sempit → 120 hari → limpa → produksi baru; 36 detik | memadatkan seluruh daur hidup tanpa menjelaskan satu pun; angka putaran tidak bersumber di video |
+| Dr. Binocs | tanya jawab dokter, daftar ciri | daftar fakta, tanpa pertanyaan penggerak |
+
+## Pola yang berulang
+
+1. **Pola: ikuti satu benda dari awal sampai akhir.** Bukti: Single Breath (68x), journey 11 detik (43x), If You Were a RBC (13,8x).
+2. **Pola: paradoks ukuran atau kemampuan yang bisa dilihat.** Bukti: bola dipaksa masuk pipa (35x), "NO nucleus?!" (52x).
+3. **Pola: benda yang dibahas sudah terlihat besar pada detik 2.** Bukti: molekul oksigen, tulang terpotong, bola dan pipa. Belum bisa disimpulkan sebagai sebab.
+
+## Pertanyaan penonton yang belum terjawab (dari komentar)
+
+Sampel kecil: sampai 300 komentar teratas per video, disaring yang bertanya soal nukleus atau DNA; hasilnya sedikit.
+
+- Bagaimana tepatnya sel darah merah kehilangan intinya? (komentar di video Armando Hasudungan)
+- Jadi sel darah merah tidak punya DNA? (komentar di How RBCs Are Made)
+- Benarkah semua itu terjadi secepat itu? (Single Breath, 44 suka): skala waktu butuh pembanding.
+- Seorang penonton Crash Course tersentuh bahwa sel yang sudah "membuang intinya" akhirnya dimakan makrofag: akhir hidup sel punya muatan emosi.
+
+## Celah yang bisa diisi kreator
+
+1. **Ke mana inti yang dibuang?** Video yang transkripnya dibaca tidak menjelaskan bahwa inti yang terlempar ditelan makrofag (C20, C21).
+2. **Harga yang dibayar.** Tanpa inti tidak ada pembelahan dan, praktis, tidak ada perbaikan; umur terbatas; akhirnya gagal di celah limpa (C22 sampai C28). Hanya disinggung sekilas.
+3. **Pertanyaan "kenapa" yang jujur.** Burung tetap berinti, dan kadar hemoglobinnya mirip mamalia (C30 sampai C32). Tidak muncul di transkrip yang dibaca.
+
+Batas: sudut "sel darah merah membuang inti" dan "kalau kamu sel darah merah" sudah ada di Short 2026. Pembeda harus datang dari kedalaman long-form dan gambar mekanismenya, bukan dari judul.
+
+## Usulan sudut
+
+| # | Judul kerja | Hook draf | Kenapa sekarang | Risiko slop |
+| --- | --- | --- | --- | --- |
+| A | The Cell That Threw Away Its Nucleus: One Life, About 120 Days | "Most of the cells in your body have no nucleus. Right now, your bone marrow is making more of them, and each one throws its own away." | pola ikuti satu benda; menutup celah 1 dan 2; satu peta tetap (garis hari 0 sampai 120) | alur daur hidup bisa terasa seperti daftar tahap; angka 120 harus disebut "sekitar" |
+| B | Why Would a Cell Delete Its Own DNA? | "A bird's red blood cells keep their nucleus. Yours threw it away. Nobody is completely sure why." | pertanyaan terbuka, menutup celah 3 | jawaban utamanya hipotesis (C31); mudah tergelincir ke spekulasi |
+| C | Your Red Blood Cells Must Pass a Deadly Gap | "Inside you is a slit far thinner than your red blood cells, and they have to get through it." | pola paradoks ukuran; gambar kuat | satu mekanisme untuk 8 menit akan dipanjang-panjangkan; inti jadi catatan sampingan, melenceng dari variasi A |
+
+**Rekomendasi: A**, dengan B sebagai satu blok "jujur" di tengah (burung dan hipotesis) dan gambar celah limpa dari C sebagai klimaks. Alasannya: sesuai variasi A yang terkunci, memberi tulang punggung waktu yang jelas, dan punya callback dengan twist: makrofag yang menelan inti di hari pertama kembali sebagai nasib seluruh sel di akhir (C20, C27; sel makrofagnya bukan individu yang sama).
+
+**Dipilih: A** (mode gate `otomatis`, 2026-12-03).
+
+Bahan untuk 2 Shorts (dipastikan di brief): (1) saat inti didorong keluar lalu ditelan; (2) sel 8 µm menghadapi celah limpa di bawah 1 µm. Ide backlog "oxygen carrier that never uses its own cargo" tidak dihabiskan sebagai video terpisah di sini; hanya satu kalimat.
+
+## Riset fakta
+
+Catatan metode: kutipan diambil dari teks halaman yang dibuka di browser pada 2026-12-03, kecuali disebut lain. Studi yang dirujuk di dalam sumber tidak dibuka satu per satu. Tidak ada peninjau berlatar biologi (risiko diterima kreator).
+
+| id | Klaim | Sumber (URL) | Kutipan / halaman | Status | Catatan |
+| --- | --- | --- | --- | --- | --- |
+| C01 | Sel darah merah matang mamalia dewasa tidak punya inti, retikulum endoplasma, mitokondria, atau ribosom; semuanya hilang selama perkembangan | https://www.ncbi.nlm.nih.gov/books/NBK26919/ (Alberts, MBoC) | "nucleus, endoplasmic reticulum, mitochondria, and ribosomes are absent" | terverifikasi | |
+| C02 | Hampir 90% sel manusia diperkirakan tidak berinti, terutama sel darah merah dan trombosit (sekitar 26 triliun lawan 3 triliun berinti) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/ (Sender, Fuchs, Milo 2016) | "almost 90% of the cells are estimated to be enucleated" | terverifikasi | perkiraan untuk "reference man"; narasi cukup "most of your cells". Menurut jumlah, bukan massa. Trombosit bukan sel utuh |
+| C03 | Sel darah merah sekitar 25 triliun, sekitar 84% dari jumlah sel manusia | idem | "dominated by red blood cells (84%)" | terverifikasi | perkiraan; bila disebut, pakai "about" |
+| C04 | Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes | "plump at their periphery and very thin in the center" | terverifikasi | tengah tidak berlubang |
+| C05 | Tebal sekitar 2 µm (diameter sekitar 8 µm) | https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100798 | "diameter ~8: thickness 2 µm" | disederhanakan | basis data mengutip buku 1967; dipakai untuk proporsi gambar, tidak jadi label |
+| C06 | Bentuk bikonkaf memberi luas permukaan lebih besar per volume daripada bola berdiameter sama, membantu pertukaran gas | OpenStax 18.3 | "greater surface area across which gas exchange can occur" | terverifikasi | |
+| C07 | Satu sel bisa berisi sekitar 300 juta molekul hemoglobin; tiap molekul membawa sampai 4 molekul oksigen | OpenStax 18.3 | "300 million hemoglobin molecules" | terverifikasi | digambar sebagai butiran, jumlahnya tidak literal |
+| C08 | Tanpa mitokondria, sel memakai respirasi anaerob, jadi tidak memakai oksigen yang diangkutnya | OpenStax 18.3 | "do not utilize any of the oxygen they are transporting" | terverifikasi | |
+| C09 | Rangka protein (termasuk spektrin) membuat sel bisa melipat lewat pembuluh sempit lalu kembali ke bentuk semula | OpenStax 18.3 | "fold in on themselves" | terverifikasi | |
+| C10 | Banyak kapiler berdiameter lebih kecil daripada sel darah merah matang, sehingga sel harus berubah bentuk | https://pmc.ncbi.nlm.nih.gov/articles/PMC3134284/ (Ji, Murata-Hori, Lodish 2011), Box 1 | "capillaries possess a diameter less than that of mature red blood cells" | terverifikasi | |
+| C11 | Darah yang baru mengambil oksigen merah terang; setelah melepasnya merah lebih gelap | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood | "a more dusky red" | terverifikasi | tidak pernah biru |
+| C12 | Saat istirahat, satu putaran darah memakan sekitar satu menit | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology ; OpenStax 18.1 | curah jantung rata-rata 5,25 L/menit; volume darah 4 sampai 6 L | disederhanakan | hitungan agent (volume ÷ curah jantung), rata-rata, bukan tiap sel. Jumlah putaran seumur hidup tidak dipakai sebagai angka pasti |
+| C13 | Semua sel darah berasal dari sel punca di sumsum tulang merah | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements | "All formed elements arise from stem cells of the red bone marrow" | terverifikasi | orang dewasa; janin berbeda |
+| C14 | Sumsum menghasilkan lebih dari sekitar 2 juta sel darah merah per detik | OpenStax 18.3 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5742207/ (Moras dkk. 2017) | "more than 2 million cells per second" | terverifikasi | angka rata-rata; narasi "about two million" |
+| C15 | Ginjal melepas eritropoietin saat kekurangan oksigen atau sel darah merah, dan produksi naik | NBK26919 ; OpenStax 18.2 | EPO dari ginjal sebagai respons oksigen rendah | terverifikasi | opsional; menambah istilah |
+| C16 | Tahap akhir pematangan terjadi di "pulau eritroblas": makrofag di tengah dikelilingi eritroblas, memberi besi dan sinyal | PMC5742207 ; PMC3134284 | "central macrophage surrounded by erythroblasts" | terverifikasi | enukleasi juga bisa terjadi di kultur tanpa makrofag (PMC3134284): jangan bilang makrofag yang mencabut inti |
+| C17 | Sebelum dikeluarkan, kromatin dan inti memadat; volume inti turun sampai sekitar sepersepuluh | PMC3134284 | "about 1/10th its original volume" | disederhanakan | angka tidak jadi label |
+| C18 | Inti didorong keluar dari satu sisi sel dalam tonjolan, ikut berubah bentuk, terbungkus membran; cincin aktin dan vesikel terlibat | PMC3134284 | "nucleus is quickly squeezed out" | terverifikasi | cara pemisahan akhir masih diperdebatkan: gambar cincin yang mengencang ditandai `simplified`, tanpa klaim urutan molekul |
+| C19 | Protein rangka sel (spektrin dan lainnya) berkumpul ke sisi sel muda, tidak ke membran pembungkus inti | PMC3134284 | spektrin, aktin, ankirin "partition to the incipient reticulocyte" | terverifikasi | pendalaman opsional |
+| C20 | Membran pembungkus inti yang terlempar menampilkan fosfatidilserin, sinyal bagi makrofag untuk menelannya | PMC3134284 | "signal for macrophage engulfment" | terverifikasi | dasar eksperimen; di layar "eat me" ditandai sebagai bahasa gambar |
+| C21 | Sel muda tanpa inti (retikulosit) lalu keluar dari sumsum ke aliran darah | NBK26919, keterangan Figure 22-37 | "leaves the bone marrow and passes into the bloodstream" | terverifikasi | cara menembus dinding sinus tidak digambar rinci (C34) |
+| C22 | Sel muda masih kehilangan mitokondria, ribosom, sisa organel, dan 20 sampai 30% permukaan membran; matang dalam 1 sampai 2 hari di darah | PMC5742207 | "within 1–2 days" ; "losing 20–30% of the cell surface" | terverifikasi | |
+| C23 | Sel darah merah tidak bisa tumbuh atau membelah | NBK26919 | "cannot grow or divide" | terverifikasi | |
+| C24 | Tanpa inti dan ribosom, sel tidak bisa membuat protein baru untuk mengganti yang rusak | inferensi dari C01 dan C23 | | disederhanakan | jangan bilang "tidak bisa memperbaiki apa pun": sel masih punya enzim. Pakai "no new instructions, no new proteins" |
+| C25 | Umur di sirkulasi sekitar 120 hari pada manusia (sekitar 55 hari pada tikus) | NBK26919 ; OpenStax 18.3 | "about 120 days in humans" | terverifikasi | OpenStax menulis "up to 120 days"; narasi "about" |
+| C26 | Seiring tua, sel kehilangan luas permukaan lewat pelepasan vesikel (sampai sekitar 20%) dan kurang lentur | https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/ (PNAS 2016) | "gradual reduction in cell surface area by as much as 20%" | terverifikasi | angka tidak jadi label |
+| C27 | Sel yang aus ditelan dan dicerna makrofag, terutama di limpa dan hati (juga sumsum); lebih dari 100 miliar per orang per hari | NBK26919 ; OpenStax 18.3 | "more than 10^11 senescent erythrocytes" | terverifikasi | |
+| C28 | Di sebagian jalur limpa, sel harus menembus celah dinding sinus yang tingginya rata-rata sekitar 0,65 µm (0,25 sampai 1,2) dan lebar 2 sampai 3 µm | PMC4948333 | "average height of the slits, Hs ∼ 0.65 µm" | terverifikasi | tidak semua darah lewat jalur ini tiap putaran |
+| C29 | Celah itu menahan sel yang geometri atau kelenturannya berubah; yang tertahan bisa dimakan makrofag | PMC4948333 | "physical fitness test" | disederhanakan | model komputasi dengan dukungan eksperimen; peran luas permukaan vs kekakuan diperdebatkan. Penuaan juga dideteksi sinyal permukaan |
+| C30 | Semua vertebrata memadatkan inti sel darah merahnya, tetapi hanya mamalia yang mengeluarkannya | PMC3134284 | "only mammalian erythroblasts enucleate" | terverifikasi | contoh burung disebut di Box 1 |
+| C31 | Dugaan: tanpa inti memudahkan sel lewat kapiler kecil dan memberi ruang bagi hemoglobin | PMC3134284 Box 1 ; OpenStax 18.3 (ruang) | "hypothesized to have been selected for" | belum | alasan evolusi tidak boleh dinyatakan sebagai fakta. "Scientists suspect". Ruang lebih untuk hemoglobin di dalam satu sel ditulis OpenStax sebagai akibat |
+| C32 | Kadar hemoglobin darah dan konsentrasi rata-rata per sel mirip antara mamalia dan burung, mungkin karena pada burung hemoglobin juga ada di ruang inti | PMC3134284 Box 1 | "similar between mammals and birds" | terverifikasi | bahan steelman terhadap dugaan "demi ruang" |
+| C33 | Sel muda membawa protein permukaan yang mengikat reseptor penghambat pada makrofag, sehingga tidak dimakan | NBK26919 ; PMC3134284 (CD47) | "prevents their phagocytosis" | terverifikasi | "don't eat me" sebagai bahasa gambar; nama CD47 tidak diucapkan |
+| C34 | Mekanisme fisik retikulosit menembus dinding sinus sumsum | (pencarian tidak memberi sumber yang dibuka) | | belum | digambar sebagai perpindahan sederhana tanpa detail pori |
+| C35 | Sinyal mana yang paling menentukan kematian satu sel tua | | | belum | jangan menyebut satu penyebab tunggal |
+
+**Subjek yang akan digambar** (dengan id klaim):
+
+- **Sel darah merah matang (L1):** cakram bikonkaf, diameter sekitar 4 kali tebal, tepi gemuk, tengah cekung tipis tidak berlubang, tanpa inti dan organel (C01, C04, C05); isi butiran hemoglobin, bukan jumlah literal (C07); merah terang saat membawa oksigen, merah gelap sesudahnya (C11); melipat dan kembali (C09).
+- **Eritroblas:** lebih bulat, berinti; inti memadat dan mengecil, lalu terdorong keluar satu sisi dalam bungkus membran, cincin mengencang di leher (C17, C18). Ukuran persis relatif terhadap sel matang belum diteliti: lengkapi sebelum `03-visual.json`.
+- **Makrofag:** sel besar di tengah cincin eritroblas, menelan inti yang terlempar (C16, C20); di limpa dan hati menelan sel tua (C27). Bentuk rinci belum diteliti: lengkapi sebelum `03-visual.json`.
+- **Sel muda (retikulosit):** tanpa inti, masih ada sisa organel, menyusut permukaannya, menjadi bikonkaf (C21, C22).
+- **Lingkungan:** sumsum tulang merah (C13); pembuluh dengan plasma, tumpukan seperti koin di pembuluh lebar (OpenStax 18.3); kapiler lebih sempit dari sel (C10); paru dan jaringan sebagai dua ujung putaran (C08, C11); limpa dengan celah sinus, sel sekitar 8 µm lawan celah di bawah 1 µm (C28, C29).
+- **Burung:** sel darah merah oval berinti sebagai pembanding (C30). Bentuk oval belum bersumber di tabel ini: tambahkan klaim sebelum digambar.
+
+**Miskonsepsi umum:**
+
+- "Semua sel punya inti." Menurut jumlah, sebagian besar sel tubuh tidak (C02).
+- "Darah tanpa oksigen berwarna biru" (C11).
+- "Sel darah merah berlubang seperti donat" (C04).
+- "Sel darah merah memakai oksigen yang dibawanya" (C08).
+- "Membuang inti jelas demi muat lebih banyak hemoglobin": alasannya belum pasti (C31, C32).
+
+**Koreksi dari bahan awal:** contoh hook di `rencana-lengkap.md` ("most cells in your body carry a nucleus") salah menurut jumlah sel; dibalik sesuai C02.
+
+**Belum pasti / sengaja tidak dipakai:**
+
+- Alasan evolusi enukleasi (C31): hanya sebagai dugaan.
+- Pori sinus sumsum (C34) dan penyebab tunggal kematian sel (C35).
+- Jumlah putaran atau jarak tempuh seumur hidup.
+- Penyakit sel darah (anemia, sel sabit, malaria): di luar cakupan.
+
+**Anggaran konsep (untuk brief):** inti, sel darah merah, hemoglobin, sumsum tulang, makrofag, kapiler, limpa = 7 dari 8. "Retikulosit" diucapkan sebagai "young cell"; fosfatidilserin, spektrin, CD47, eritropoietin tidak diucapkan.
+
+## Sumber
+
+URL ada di kolom sumber tabel klaim. Data outlier: `01-outlier-youtube.md`. Komentar, transkrip, dan pesaing long-form diambil 2026-12-03 lewat YouTube Data API dan halaman video; komentar diparafrasa tanpa nama.

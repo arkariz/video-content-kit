@@ -12,3 +12,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Kreator menilai aset kurang kaya dan memberi contoh T02 v3; banner dan foto profil digambar ulang (putaran 3).
 - 2026-12-03: Aset channel disetujui kreator (banner A senja, foto profil B, lembar aksolotl). Unggah ke platform dilakukan kreator; maskot belum dipasang di mesin.
 - 2026-12-03: Maskot aksolotl dipasang di mesin R3 (pemeran `@r3/cast/T07`), still uji dilihat, lembar dirender ulang. Belum dipakai di siklus.
+- 2026-12-03: Siklus 001 dibuka (001-sel-darah-merah). Riset viral dan tabel klaim C01-C35 ditulis. Mode gate otomatis: agent memilih sudut A (satu daur hidup sel) karena sesuai variasi A terkunci, punya tulang punggung waktu, dan callback makrofag; B (kenapa) jadi satu blok jujur, C (celah limpa) jadi klimaks.

@@ -7,8 +7,8 @@ tahap: validasi
 channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
-siklus_aktif: null
-langkah_berikutnya: "persiapan 7-27 Des: siklus 001 (sel darah merah tanpa inti), mulai riset fakta"
+siklus_aktif: 001-sel-darah-merah
+langkah_berikutnya: "siklus 001 sudut A: tulis 02-brief.md dan naskah (instruksi/04-naskah.md); tayang paling cepat 2026-12-28"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
@@ -55,6 +55,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 
 | Siklus | Topik | Status | Tanggal tayang | Catatan |
 | --- | --- | --- | --- | --- |
+| 001 | Sel darah merah tanpa inti (V2 variasi A) | brief | - | Sudut A: satu daur hidup sekitar 120 hari |
 
 ## Keputusan
 
