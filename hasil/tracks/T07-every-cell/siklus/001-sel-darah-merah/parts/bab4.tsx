@@ -147,11 +147,11 @@ const S36b: React.FC = () => {
 };
 
 /* ---------------- limpa ---------------- */
-type G = { x: number; y: number; r: number; gap: number; h: number; w: number; vx: number; vy: number };
-const geo = (vertical: boolean): G => (vertical ? { x: 1110, y: 620, r: 132, gap: 62, h: 195, w: 105, vx: 330, vy: -190 } : { x: 1130, y: 520, r: 232, gap: 104, h: 300, w: 190, vx: 960, vy: -345 });
+export type G = { x: number; y: number; r: number; gap: number; h: number; w: number; vx: number; vy: number };
+export const geo = (vertical: boolean): G => (vertical ? { x: 1110, y: 620, r: 132, gap: 62, h: 195, w: 105, vx: 330, vy: -190 } : { x: 1130, y: 520, r: 232, gap: 104, h: 300, w: 190, vx: 960, vy: -345 });
 const barisDari = (c: G): [number, number][] => { const a = c.y - c.gap / 2, b = c.y + c.gap / 2; return [[a - c.h * 1.5 - 42, c.h], [a - c.h / 2, c.h], [b + c.h / 2, c.h], [b + c.h * 1.5 + 42, c.h]]; };
-const sumber = (c: G): V2 => [c.x + c.vx * 0.42, c.y + c.vy * 0.2];
-const Dinding: React.FC<{ c: G; t: number; children?: React.ReactNode }> = ({ c, t, children }) => { const S = sumber(c); return (
+export const sumber = (c: G): V2 => [c.x + c.vx * 0.42, c.y + c.vy * 0.2];
+export const Dinding: React.FC<{ c: G; t: number; children?: React.ReactNode }> = ({ c, t, children }) => { const S = sumber(c); return (
   <g><DindingSinus x={c.x} baris={barisDari(c)} lebar={c.w} vx={c.vx} vy={c.vy} S={S} t={t} /><Cahaya x={c.x + c.w * 0.42} y={c.y} r={c.gap * 1.7} c="#ffe08a" o={0.75} />{children}</g>); };
 
 /* s37: Short 2 */
@@ -250,7 +250,7 @@ const S39b: React.FC = () => {
 };
 
 /* s40: callback */
-const Ceruk: React.FC<{ x: number; t: number; S: V2; tua: boolean; tarik: number; pudarP: number }> = ({ x, t, S, tua, tarik, pudarP }) => {
+export const Ceruk: React.FC<{ x: number; t: number; S: V2; tua: boolean; tarik: number; pudarP: number }> = ({ x, t, S, tua, tarik, pudarP }) => {
   const mx = x + 140, my = 560;
   return (
     <g opacity={pudarP}>
@@ -284,7 +284,7 @@ const S40b: React.FC = () => {
 };
 
 /* s41: besi kembali */
-const Besi: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => <g transform={`translate(${x} ${y}) scale(${s})`}><circle r={34} fill="#ffb347" opacity={0.22} /><path d={gumpal(0, 0, 19, 16, 3, 0.15, 7)} fill="#7a4a1c" /><circle cx={5} cy={-5} r={7} fill="#ffc46a" /></g>;
+export const Besi: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => <g transform={`translate(${x} ${y}) scale(${s})`}><circle r={34} fill="#ffb347" opacity={0.22} /><path d={gumpal(0, 0, 19, 16, 3, 0.15, 7)} fill="#7a4a1c" /><circle cx={5} cy={-5} r={7} fill="#ffc46a" /></g>;
 const S41a: React.FC = () => {
   const { t, dur, word } = useShot(); const S: V2 = [1560, 250]; const ir = kata(word, "iron", 0.8);
   const jalur = (u: number, ke: number): [number, number] => ke === 0 ? [mix(520, 1130, u), mix(700, 540, u) - Math.sin(u * 3.14) * 180] : [mix(520, 1900, u), mix(720, 470, u) + Math.sin(u * 6.28) * 90];
@@ -328,7 +328,7 @@ const S42a: React.FC = () => {
     </Layar>
   );
 };
-const Retak: React.FC<{ x: number; y: number; r: number; S: V2; t: number }> = ({ x, y, r, S, t }) => <g><Organ d={gumpal(x, y, r, r * 0.9, 41, 0.07, 11, t)} x={x} y={y} r={r} w={["#57041a", "#a50e2a", "#ea3038", "#ff8e48"]} S={S} terang><path d={gumpal(x - r * 0.6, y + r * 0.28, r * 0.34, r * 0.3, 9, 0.1, 9, t)} fill="#a50e2a" opacity={0.7} /></Organ><path d={sabit(x, y, r * 0.84, r * 0.76, -112, -48, 0.065)} fill="#ffe4cc" opacity={0.9} /></g>;
+export const Retak: React.FC<{ x: number; y: number; r: number; S: V2; t: number }> = ({ x, y, r, S, t }) => <g><Organ d={gumpal(x, y, r, r * 0.9, 41, 0.07, 11, t)} x={x} y={y} r={r} w={["#57041a", "#a50e2a", "#ea3038", "#ff8e48"]} S={S} terang><path d={gumpal(x - r * 0.6, y + r * 0.28, r * 0.34, r * 0.3, 9, 0.1, 9, t)} fill="#a50e2a" opacity={0.7} /></Organ><path d={sabit(x, y, r * 0.84, r * 0.76, -112, -48, 0.065)} fill="#ffe4cc" opacity={0.9} /></g>;
 const S42b: React.FC = () => {
   const { t, dur, word } = useShot(); const mo = kata(word, "months", 8);
   const pos = seg(t, 0.6, dur + 0.6) * 1.6, hari = seg(t, 1, mo + 0.8);
@@ -342,8 +342,8 @@ const S42b: React.FC = () => {
 };
 
 /* s43: ajakan */
-const Bakteri: React.FC<{ x: number; y: number; r: number; t: number; i: number }> = ({ x, y, r, t, i }) => <g transform={`translate(${x + Math.sin(t * 2 + i) * 6} ${y + Math.cos(t * 1.7 + i) * 6}) rotate(${i * 53 + Math.sin(t + i) * 15})`}><path d={kotak(-r, -r * 0.45, r * 2, r * 0.9, r * 0.45)} fill="#2c8c3c" /><path d={kotak(-r * 0.8, -r * 0.34, r * 1.5, r * 0.5, r * 0.25)} fill="#8ce860" /></g>;
-const Serpih: React.FC<{ y: number; S: V2 }> = ({ y, S }) => <g transform={`translate(0 ${y})`}><Organ d="M1230 -300L1360 -300L1010 590L972 646L976 570Z" x={1150} y={140} r={70} w={["#3c1c0c", "#74401c", "#b87430", "#ffd08a"]} S={S} />{[0, 1, 2].map((i) => <path key={i} d={tirus([-40, 100], [-130 - i * 18, 340 + i * 40], 14, 4)} transform={`translate(${1280 - i * 40} ${-230 + i * 90})`} fill="#74401c" />)}</g>;
+export const Bakteri: React.FC<{ x: number; y: number; r: number; t: number; i: number }> = ({ x, y, r, t, i }) => <g transform={`translate(${x + Math.sin(t * 2 + i) * 6} ${y + Math.cos(t * 1.7 + i) * 6}) rotate(${i * 53 + Math.sin(t + i) * 15})`}><path d={kotak(-r, -r * 0.45, r * 2, r * 0.9, r * 0.45)} fill="#2c8c3c" /><path d={kotak(-r * 0.8, -r * 0.34, r * 1.5, r * 0.5, r * 0.25)} fill="#8ce860" /></g>;
+export const Serpih: React.FC<{ y: number; S: V2 }> = ({ y, S }) => <g transform={`translate(0 ${y})`}><Organ d="M1230 -300L1360 -300L1010 590L972 646L976 570Z" x={1150} y={140} r={70} w={["#3c1c0c", "#74401c", "#b87430", "#ffd08a"]} S={S} />{[0, 1, 2].map((i) => <path key={i} d={tirus([-40, 100], [-130 - i * 18, 340 + i * 40], 14, 4)} transform={`translate(${1280 - i * 40} ${-230 + i * 90})`} fill="#74401c" />)}</g>;
 const S43a: React.FC = () => {
   const { t, dur, word } = useShot(); const S: V2 = [560, 170]; const sp = kata(word, "splinter", 1);
   const tusuk = seg(t, sp - 0.6, sp + 0.5, Easing.in(Easing.cubic)), masuk = seg(t, sp + 0.5, dur);
