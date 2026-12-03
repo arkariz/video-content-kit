@@ -2,16 +2,16 @@
 
 **The Cell That Throws Away Its Brain** (uji A/B dengan "Why Would a Cell Delete Its Own DNA?", rencana di `02-brief.md`)
 
-43 scene, 108 shot, 1496 kata Inggris. Perkiraan durasi 9 sampai 11 menit (belum diukur; sasaran 8 sampai 10, dipastikan setelah TTS). Sumber data mesin: `03-script.json`; arah visual: `03-visual.json`; klaim: `01-riset-viral.md`.
+43 scene, 108 shot, 1479 kata Inggris. Perkiraan durasi 9 sampai 11 menit (belum diukur; sasaran 8 sampai 10, dipastikan setelah TTS). Sumber data mesin: `03-script.json`; arah visual: `03-visual.json`; klaim: `01-riset-viral.md`.
 
 ## Ringkasan
 
 - **Janji:** Setelah menonton, penonton bisa menjelaskan bahwa sel darah merah membuang nukleus (pusat kendali berisi DNA), apa yang didapat dan dibayarnya, dan ke mana ia pergi setelah sekitar 120 hari.
-- **Opening (s01 sampai s03):** "Right now, your blood is carrying oxygen all over your body. The tiny cells doing that job are missing something. Before they ever reached your blood, they threw away their control center, the cell's so-called brain. Why would your body build a cell that gives up something that important? To find out, we will follow one of these cells from the start, deep inside your bones."
+- **Opening (s01 sampai s03):** "Your blood is carrying oxygen right now. The cells doing it are missing something. They threw away their control center, the cell's so-called brain, before ever reaching your blood. Why would your body build a cell that gives up something that important? To find out, we will follow one of these cells from the start, deep inside your bones."
 - **Alur:** darah dan oksigen, sesuatu yang hilang, pusat kendali dibuang, pertanyaan, nukleus dan DNA, kurir, hari nol di sumsum, putaran, kenapa (jujur), harga, celah limpa, jawaban dan ajakan.
 - **Judul:** The Cell That Throws Away Its Brain / Why Would a Cell Delete Its Own DNA? / The Cell That Throws Away Its Own Nucleus
 - **Teks thumbnail:** THREW OUT ITS BRAIN / THREW OUT ITS DNA
-- **Shorts:** S1-throws-out-dna (s14, s15, 93 kata); S2-spleen-gap (s37, s38, s39, 114 kata)
+- **Shorts:** S1-throws-out-dna (s14, s15, 93 kata); S2-spleen-gap (s37, s38, s39, 104 kata)
 
 ## Checklist cerita (`gaya-cerita.md`)
 
@@ -27,7 +27,7 @@
 
 ## Judul terbayar
 
-Pembuangan "pusat kendali / brain" selesai diucapkan pada sekitar kata ke-36 (perkiraan 12 sampai 15 detik). Ambang skill anti-slop adalah 10 detik; gambarnya sudah memperlihatkan keanehan sejak kalimat kedua. Diukur setelah TTS; bila lewat jauh, kalimat s01 dipendekkan. Judul versi DNA terbayar di s02 (gambar) dan s04 (kata "DNA", perkiraan sekitar detik 30).
+Pembuangan "pusat kendali / brain" selesai diucapkan pada sekitar kata ke-29 (perkiraan 12 sampai 15 detik). Ambang skill anti-slop adalah 10 detik; gambarnya sudah memperlihatkan keanehan sejak kalimat kedua. Diukur setelah TTS; bila lewat jauh, kalimat s01 dipendekkan. Judul versi DNA terbayar di s02 (gambar) dan s04 (kata "DNA", perkiraan sekitar detik 30).
 
 ## Anti-slop teks (dinilai agent, 2026-12-03)
 
@@ -65,15 +65,15 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 **s01** (hook)
 
-- EN: Right now, your blood is carrying oxygen all over your body. The tiny cells doing that job are missing something.
-- ID: Saat ini darahmu sedang mengantarkan oksigen ke seluruh tubuh. Sel-sel kecil yang mengerjakan tugas itu kehilangan sesuatu.
+- EN: Your blood is carrying oxygen right now. The cells doing it are missing something.
+- ID: Darahmu sedang mengantarkan oksigen saat ini. Sel yang mengerjakannya kehilangan sesuatu.
 - Gambar: a stream of red cells through a broad vessel past rounded air sacs into tissue, one cell with a thin yellow rim leading as the protagonist, oxygen beads loading and unloading
 - Klaim: C04, C45, C46
 
 **s02** (context)
 
-- EN: Before they ever reached your blood, they threw away their control center, the cell's so-called brain.
-- ID: Sebelum sampai ke darahmu, mereka sudah membuang pusat kendalinya, yang sering dijuluki otak sel.
+- EN: They threw away their control center, the cell's so-called brain, before ever reaching your blood.
+- ID: Mereka membuang pusat kendalinya, yang dijuluki otak sel, sebelum sampai ke darahmu.
 - Gambar: the same yellow-rimmed cell, earlier, inside red marrow and still holding a dark violet control center, pushes it out of its side
 - Klaim: C36, C54
 
@@ -207,7 +207,7 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 **s20** (body)
 
 - EN: You might expect a cell loaded with oxygen to use some of it. It uses none. With the power stations gone, it makes energy another way, so the whole load can be delivered.
-- ID: Kamu mungkin mengira sel yang penuh oksigen akan memakai sebagiannya. Ia tidak memakai sama sekali. Setelah pembangkit tenaganya hilang, ia membuat energi dengan cara lain, sehingga seluruh muatan bisa diantar.
+- ID: Kamu mungkin mengira sel ini memakai sebagian oksigennya. Ternyata tidak. Tanpa pembangkit tenaga, ia membuat energi dengan cara lain, jadi semuanya bisa diantar.
 - Gambar: a faint ghost version of the cell sips from its own oxygen beads
 - Klaim: tanpa klaim (ajakan)
 
@@ -333,8 +333,8 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 **s37** (rehook, Short S2-spleen-gap)
 
-- EN: Your red blood cells have to survive a tight test inside your spleen, an organ that filters your blood. In one part of it, they must squeeze through slits in a vessel wall that average less than a thousandth of a millimeter high. The cell trying to get through is about seven or eight thousandths across.
-- ID: Sel darah merahmu harus lolos ujian sempit di dalam limpa, organ yang menyaring darahmu. Di salah satu bagiannya, mereka harus menyusup lewat celah di dinding pembuluh yang tinggi rata-ratanya kurang dari seperseribu milimeter. Sel yang mencoba lewat lebarnya sekitar tujuh atau delapan per seribu milimeter.
+- EN: Your red blood cells face a tight test inside your spleen, an organ that filters your blood. In one part of it, they squeeze through wall slits that average less than a thousandth of a millimeter high. The cell trying to get through is about seven or eight thousandths across.
+- ID: Sel darah merahmu menghadapi ujian sempit di limpa, organ yang menyaring darahmu. Di satu bagiannya, mereka menyusup lewat celah dinding yang tingginya rata-rata kurang dari seperseribu milimeter. Sel yang mencoba lewat lebarnya sekitar tujuh atau delapan per seribu milimeter.
 - Gambar: hero shot: a coral disc already hurtling toward a wall with a very thin slit inside the dark red spleen tissue
 - Klaim: C04, C44
 
@@ -347,8 +347,8 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 **s39** (body, Short S2-spleen-gap)
 
-- EN: Cells that are held back can be swallowed by macrophages waiting there. The macrophages of your liver and spleen remove more than a hundred billion worn-out red cells a day.
-- ID: Sel yang tertahan bisa ditelan makrofag yang menunggu di sana. Makrofag di hati dan limpamu menyingkirkan lebih dari seratus miliar sel darah merah aus setiap hari.
+- EN: Cells held back there can be swallowed by waiting macrophages. Those in your liver and spleen remove over a hundred billion worn-out red cells a day.
+- ID: Sel yang tertahan bisa ditelan makrofag yang menunggu. Di hati dan limpa, makrofag menyingkirkan lebih dari seratus miliar sel aus tiap hari.
 - Gambar: a large macrophage in the fiber mesh beside the slit reaches out and draws the wedged cell in
 - Klaim: C44
 
@@ -378,6 +378,6 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 **s43** (cta)
 
 - EN: Next, a splinter breaks your skin and lets bacteria in. Watch that one to meet the cell your body sends after them.
-- ID: Berikutnya, serpihan kayu menembus kulitmu dan membawa masuk bakteri. Tonton video itu untuk berkenalan dengan sel yang dikirim tubuhmu mengejar mereka.
+- ID: Berikutnya, serpihan kayu menembus kulitmu dan bakteri masuk. Tonton video itu untuk bertemu sel yang mengejarnya.
 - Gambar: a splinter pierces a layered skin surface seen in cutaway and a few small rod bacteria slip in
 - Klaim: tanpa klaim (ajakan)
