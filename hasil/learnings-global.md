@@ -48,6 +48,19 @@ Dimasukkan atas permintaan kreator sebagai **aturan uji**, belum terbukti: bukti
 
 **Cara mengukur:** retensi detik 15 (A1: 43%) dan viewed vs swiped (A1: 57,4%), dicatat per track di `learnings.md`. Dinilai pada review portfolio setelah data dari minimal 2 Short berikutnya dan satu track lain; bila tidak didukung, dicabut.
 
+### Aturan uji: detik pertama Short adalah prioritas (2026-12-03)
+
+Dimasukkan atas persetujuan kreator sebagai **aturan uji**, belum terbukti: kedua track menunjukkan masalah yang sama, belum ada bukti bahwa aturan ini obatnya. Berlaku untuk Short yang belum diproduksi.
+
+1. Di brief dan penilaian still, gambar dan kalimat pada detik pertama Short diprioritaskan: dikerjakan dan dinilai lebih dulu.
+2. Gambar pertama memperlihatkan subjek hook yang sudah bergerak dan terbaca di layar HP.
+
+Melengkapi, bukan menggantikan, aturan "Short menjawab janjinya sejak awal".
+
+**Data awal (sementara, 2026-12-03, bukan penilaian V2):** median Short uji-V2, tetap menonton T01 38,0% (2 Short, `viewed vs swiped` dari API) dan T02 44,1% (6 Short); rata-rata ditonton 45,0% dan 55,0%. Ambang lulus 65% dan 70%. Sumber: `analitik/2026-12-03.md` di kedua track. Topik, durasi, dan tanggal tayang berbeda-beda.
+
+**Cara mengukur:** tetap menonton per Short pada umur tayang 7 hari, dicatat di `learnings.md` track bersama apa yang tampil di detik pertama. Dinilai di review portfolio setelah minimal 2 Short yang memakai aturan ini per track; bila tidak didukung, dicabut.
+
 ### Efek suara ElevenLabs di semua konten (2026-11-27)
 
 Permintaan kreator: setiap video memakai efek suara berkualitas dari ElevenLabs, mulai T01 siklus 005. Cara pakai dan pustaka bersama: `produksi/PIPELINE.md` bagian "Suara". Siklus baru tidak siap render tanpa `04-audio.json` berisi cues.
