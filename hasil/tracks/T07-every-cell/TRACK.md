@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
-langkah_berikutnya: "siklus 001 produksi ulang gaya sinema: semua still disetujui, QA ulang lapisan visual LULUS (sidik 4b1c3c5101b9); berikutnya run.mjs render master tanpa caption dan Shorts, dub ID, campuran musik, paket review; belum publish"
-menunggu_keputusan: null
+langkah_berikutnya: "siklus 001 gaya sinema: master EN tanpa caption (10:40), Shorts S1 dan S2, thumbnail, dub ID bermusik, QA otomatis (kritis 0), paket review hasil/review/T07-001-sel-darah-merah selesai; kreator menonton master dan Shorts (gerak, irama, transisi, musik) dan mendengar dub ID (s14 dipercepat 1,12x), lalu SETUJU lewat alat rilis; belum publish"
+menunggu_keputusan: "Tonton master dan Shorts gaya sinema, dengar dub ID. Opsi: setuju lanjut rilis (kreator mengetik SETUJU di alat rilis) / revisi scene tertentu"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
