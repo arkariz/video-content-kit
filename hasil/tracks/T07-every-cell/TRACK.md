@@ -69,6 +69,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-03 | Judul kerja siklus 001: Why Would a Cell Delete Its Own DNA?; alur tetap satu daur hidup | Keputusan kreator: lebih menarik | siklus/001-sel-darah-merah/01-riset-viral.md |
 | 2026-12-03 | Opening siklus 001 direvisi (darah dan oksigen dulu); judul diuji A/B bahasa awam vs biologi | Review dan keputusan kreator | siklus/001-sel-darah-merah/02-brief.md |
 | 2026-12-03 | Arah visual video dan thumbnail T07: dramatis dan sinematik (tiga referensi kreator) | Keputusan kreator | siklus/001-sel-darah-merah/04-kunci-visual/ |
+| 2026-12-03 | Putaran 4 ditolak; gaya diperjelas dengan deskripsi (cahaya pusat emas, 2D lukisan tangan, tanpa kartun sederhana); teks thumbnail putih, berat sedang, tanpa garis luar | Keputusan kreator | siklus/001-sel-darah-merah/04-kunci-visual/catatan.md |
 
 ## Log
 

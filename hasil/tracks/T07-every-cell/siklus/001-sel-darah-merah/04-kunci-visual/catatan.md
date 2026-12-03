@@ -99,3 +99,27 @@ Hasil putaran 7: cahaya pusat terlihat di thumbnail. Celah limpa kini diterangi 
 | Cekungan sel penerobos terbaca inti (bertentangan C04) | oval jingga terang berbatas tegas | cekungan lembut tanpa oval terang | putaran 9 |
 | Dinding limpa masih datar dibanding unsur lain | memakai bayangan tiga nada lama | dinding digambar dengan badan berlukis yang disorot dari balik celah, permukaan dan isi diperkaya | putaran 9 |
 | Short S1: latar pudar di sekitar sel | cahaya terlalu luas untuk bingkai sempit | cahaya dipersempit, bayangan diperdalam | putaran 9 |
+
+### Putaran 9 dan 10 (celah limpa, Shorts, thumbnail)
+
+Putaran 9 gagal render (baris impor ganda dari sunting sebelumnya) dan tidak menghasilkan gambar. Putaran 10: dinding limpa dilukis dan disorot dari balik celah; cekungan tidak lagi terbaca inti; Short S1 lebih berkontras.
+
+Permintaan kreator di putaran ini: teks thumbnail **putih saja, tanpa garis luar, berat sedang** (`gaya: "polos"`). Terbaca pada lebar 320 px.
+
+| Masalah yang terlihat | Penyebab di kode | Perbaikan | Hasil |
+| --- | --- | --- | --- |
+| Sel penerobos terbaca balon polos; cekungan nyaris hilang | cekungan terlalu pudar setelah oval dibuang | cekungan lembut dipertegas | putaran 11 |
+
+### Putaran 11 (celah limpa, Short S2)
+
+Cekungan sel terbaca sebagai lekukan (dinding dalam diterangi dari balik celah), bukan inti.
+
+## Penilaian agent setelah putaran 11 (perkiraan, dari JPEG kecil)
+
+| Gambar | Yang bekerja | Yang masih lemah |
+| --- | --- | --- |
+| Still s14 | cahaya pusat, kedalaman tiga tingkat, fokus jelas, struktur beragam | balok tulang spons kalah menonjol dibanding tabung; kekhasan sumsum masih tipis |
+| Still s37 dan Short S2 | cahaya dari balik celah, penghalang terbaca | dua dinding masih mirip tiang; sisi gelap sel agak polos |
+| Thumbnail A dan B, Short S1 | judul putih terbaca di lebar 320 px, inti ungu berkontras dengan cahaya | huruf tanpa garis luar bergantung pada latar gelap di belakangnya |
+
+Render still ini berat (banyak buram dan campuran lapisan); kecepatan render video penuh belum diukur. Skor gate belum diisi.

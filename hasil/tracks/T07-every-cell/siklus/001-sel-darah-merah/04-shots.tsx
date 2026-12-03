@@ -2,12 +2,10 @@
 // Adegan 43 scene BELUM ditulis. Klaim: C04, C17-C19, C28, C29, C36, C38, C44, C48 (01-riset-viral.md).
 // Render: node hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-kunci-visual/render.mjs
 import React from "react";
-import { Blur, Frame, defineShots, shot, useShot } from "@r3";
+import { Frame, defineShots, shot, useShot } from "@r3";
 import type { V2 } from "@r3/art";
-import { Buram, Butir, Cahaya, Gelap, HeroLontar, Jalinan, Langit, MakrofagKaya, Membran, SelKaya, Tabung, Tekstur, W, pudar } from "./parts/sinema";
-import { Arus, Bibir, LIMPA, redup, tirus } from "./parts/dunia";
-import { Buram, Butir, Cahaya, Gelap, HeroLontar, Jalinan, Langit, MakrofagKaya, Membran, SelKaya, SelTerobosKaya, Tabung, Tekstur, W, pudar } from "./parts/sinema";
-import { Arus, Balok, Bibir, Busur, KORAL, Kilau, Latar, LIMPA, Makrofag, Massa, Pendar, SelJauh, SelLontar, SelTerobos, Serat, Sinar, Sinus, TOSKA, gumpal, redup, tirus } from "./parts/dunia";
+import { Arus, tirus } from "./parts/dunia";
+import { BibirKaya, Buram, Butir, Cahaya, Gelap, HeroLontar, Jalinan, Langit, MakrofagKaya, Membran, SelKaya, SelTerobosKaya, Tabung, Tekstur, W, pudar } from "./parts/sinema";
 
 /** Pelontaran inti di sumsum (C18, C43). Satu karya untuk thumbnail A dan B (hanya kata yang beda) dan still hero s14. */
 const Lontar: React.FC<{ teks: boolean }> = ({ teks }) => {
@@ -24,13 +22,14 @@ const Lontar: React.FC<{ teks: boolean }> = ({ teks }) => {
       <Buram b={2.5}><Jalinan S={S} seed={21} rMin={640} rMax={1080} n={22} tebal={58} w={W.nila} /></Buram>
       {/* lapisan jauh ditekan ke biru malam supaya struktur tengah dan fokus terpisah */}
       <Gelap S={S} o={0.8} />
+      {vertical && <Gelap S={S} o={0.55} />}
       {/* tengah jauh: dua pembuluh menyilang menuju cahaya (T28) */}
       <Buram b={3}>
         <Tabung p={vertical ? [[1500, 1000], [1330, 760], [1090, 800], [965, 540]] : [[2120, 800], [1760, 900], [1330, 330], [1000, 450]]} w0={vertical ? 90 : 170} w1={14} w={W.zamrud} S={S} t={t} seed={4} />
         <Tabung p={vertical ? [[560, 300], [760, 270], [770, 520], [915, 505]] : [[-160, 150], [260, -40], [560, 560], [950, 470]]} w0={vertical ? 76 : 150} w1={12} w={W.sian} S={S} t={t} seed={9} />
       </Buram>
-      <Cahaya x={S[0]} y={S[1]} r={vertical ? 280 : 430} c="#ffb32a" o={0.82} />
-      <Cahaya x={S[0]} y={S[1]} r={vertical ? 120 : 185} c="#fff6c8" o={0.95} />
+      <Cahaya x={S[0]} y={S[1]} r={vertical ? 215 : 430} c="#ffb32a" o={0.82} />
+      <Cahaya x={S[0]} y={S[1]} r={vertical ? 92 : 185} c="#fff6c8" o={0.95} />
       {/* tengah: sel beragam */}
       {!vertical && <>
         <SelKaya x={1775} y={215} r={165} jenis="lemak" w={pudar(W.magenta, "#40206c", 0.2)} S={S} t={t} seed={31} />
@@ -90,12 +89,12 @@ const Celah: React.FC<{ teks: boolean }> = ({ teks }) => {
       <MakrofagKaya x={vertical ? 790 : 190} y={vertical ? 1000 : 930} r={vertical ? 84 : 160} S={S} t={t} seed={19} lengan={[[-18, 1.7, 0.55], [-74, 1.2, -0.6], [28, 1.0, 0.5], [-140, 1.0, -0.5], [180, 0.8, 0.4]]} />
       <g transform={`translate(${c.x} ${c.y})`}>
         {/* dinding belakang lalu celah depan: dua bibir berlapis (C28) */}
-        <g transform={`translate(${c.w * 1.0} 0)`} opacity={0.92}><Bibir gap={c.gap * 1.4} t={t + 2} lebar={c.w * 0.78} tinggi={1000} tones={redup(LIMPA, 0.35)} /></g>
+        <g transform={`translate(${c.w * 1.0} 0)`} opacity={0.92}><BibirKaya gap={c.gap * 1.4} t={t + 2} lebar={c.w * 0.78} S={[c.w * 0.55, 0]} w={["#100320", "#2e0a48", "#66185e", "#e0687a"]} polos /></g>
         <Cahaya x={c.w * 0.85} y={0} r={c.gap * 3.2} c="#ffd27a" o={0.95} />
         <Cahaya x={c.w * 0.7} y={0} r={c.gap * 1.25} c="#fffbe6" o={0.95} />
         {[-1.05, -0.62, -0.1, 0.55, 1.02].map((k, i) => <g key={i} transform={`translate(${-c.r * (1.85 + (i % 2) * 0.25)} ${k * c.r * 0.82})`}><path d={tirus([-c.r * 0.7, k * c.r * 0.1], [-c.r * (1.35 + (i % 3) * 0.4), k * c.r * 0.34], c.r * (0.09 - (i % 3) * 0.018), 1)} fill={i % 2 ? "#ff7a8a" : "#ffc27a"} opacity={0.7 - (i % 3) * 0.14} style={{ mixBlendMode: "screen" }} /></g>)}
         <SelTerobosKaya r={c.r} gap={c.gap} p={0.78} t={t} S={[c.w * 1.55, -c.r * 1.1]} />
-        <Bibir gap={c.gap} t={t} lebar={c.w * 0.82} tinggi={1000} tones={["#1a0426", "#58104e", "#a8236a", "#ff9a5e"]} polos />
+        <BibirKaya gap={c.gap} t={t} lebar={c.w * 0.82} S={[c.w * 1.55, -c.gap * 0.15]} w={["#1c0428", "#5c0e56", "#b82470", "#ffb45e"]} />
       </g>
       <Butir S={S} n={vertical ? 90 : 180} seed={29} t={t} r={[1.6, 7]} />
       <Buram b={5}>

@@ -293,9 +293,11 @@ export const SelTerobosKaya: React.FC<{ r: number; gap: number; p: number; t: nu
       <Cahaya x={-r * 0.8} y={0} r={r * 2} c="#ff3f6e" o={0.45} />
       <Organ d={d} x={-r * 0.45} y={0} r={r * 1.3} w={["#4a0640", "#c8164e", "#ff5a52", "#ffb458"]} S={S} tepi={0.028} dingin="#58e4ff" terang>
         {/* cekungan bikonkaf yang tertarik memanjang (C04) */}
-        <Buram b={r * 0.04}><path d={bulat(-r * 0.98, r * 0.05, r * 0.52, r * 0.4)} fill="#9a0e48" opacity={0.72} /></Buram>
-        <path d={bulat(-r * 0.92, r * 0.1, r * 0.4, r * 0.28)} fill="#ff6a52" opacity={0.78} />
-        {garis(`M${-r * 1.4} ${r * 0.04}Q${-r * 1.3} ${-r * 0.3} ${-r * 0.88} ${-r * 0.31}`, "#ffd08a", r * 0.03, 0.9)}
+        <Buram b={r * 0.11}><path d={bulat(-r * 1.0, r * 0.03, r * 0.46, r * 0.36)} fill="#70043a" opacity={0.86} /></Buram>
+        <Buram b={r * 0.028}><path d={`M${-r * 1.06} ${-r * 0.34}C${-r * 1.56} ${-r * 0.32} ${-r * 1.56} ${r * 0.38} ${-r * 1.04} ${r * 0.4}C${-r * 1.36} ${r * 0.2} ${-r * 1.37} ${-r * 0.16} ${-r * 1.06} ${-r * 0.34}Z`} fill="#ff7a66" opacity={0.95} /></Buram>
+        {garis(`M${-r * 0.82} ${-r * 0.3}C${-r * 0.52} ${-r * 0.16} ${-r * 0.52} ${r * 0.24} ${-r * 0.8} ${r * 0.34}`, "#4a0230", r * 0.036, 0.8)}
+        {garis(`M${-r * 1.44} ${r * 0.1}C${-r * 1.4} ${r * 0.32} ${-r * 1.24} ${r * 0.42} ${-r * 1.04} ${r * 0.42}`, "#ffd08a", r * 0.022, 0.9)}
+        <Buram b={r * 0.07}><path d={`M${-r * 1.38} ${r * 0.12}Q${-r * 1.02} ${r * 0.5} ${-r * 0.62} ${r * 0.2}Q${-r * 1.0} ${r * 0.33} ${-r * 1.38} ${r * 0.12}Z`} fill="#ff9a66" opacity={0.85} /></Buram>
         {/* garis regangan membran mengikuti aliran masuk celah */}
         {[-0.56, -0.24, 0.3, 0.6].map((k, i) => <g key={i}>{garis(`M${-r * 1.45} ${r * k}C${-r * 0.7} ${r * k * 0.82} ${-r * 0.25} ${h * k * 1.4} ${r * 0.05} ${h * k * 1.3}S${ujung - kepala} ${kepala * k} ${ujung - kepala * 0.35} ${kepala * k * 0.9}`, i < 2 ? "#ffd08a" : "#7a0840", r * 0.022, 0.75, `${r * (0.3 + i * 0.06)} ${r * 0.11}`)}</g>)}
         {Array.from({ length: 46 }, (_, i) => { const x = -r * 1.65 + R(i, 131) * (ujung + r * 1.5), y = (R(i, 132) - 0.5) * (x < -r * 0.3 ? r * 1.45 : h * 1.5), k = r * (0.007 + R(i, 133) ** 2 * 0.028); return <g key={i}><circle cx={x} cy={y} r={k} fill={i % 3 ? "#ffc27a" : "#7a0840"} opacity={0.75} /><circle cx={x + k * 0.3} cy={y - k * 0.3} r={k * 0.3} fill="#fff4d8" opacity={0.8} /></g>; })}
@@ -303,5 +305,25 @@ export const SelTerobosKaya: React.FC<{ r: number; gap: number; p: number; t: nu
       <path d={`M${-r * 1.38} ${-r * 0.74}Q${-r * 0.96} ${-r * 1.0} ${-r * 0.6} ${-r * 0.76}`} stroke="#fff2cc" strokeWidth={r * 0.045} strokeLinecap="round" strokeDasharray={`${r * 0.42} ${r * 0.09}`} fill="none" />
       <circle cx={ujung - kepala * 0.42} cy={-kepala * 0.5} r={kepala * 0.15} fill="#fff4d8" />
       <Cahaya x={ujung} y={0} r={r * 0.5} c="#fff0b0" o={0.65} />
+    </g>);
+};
+
+/** dua bibir dinding sinus yang hampir bertemu di y = 0 (C28), dilukis dan disorot dari balik celah. */
+export const BibirKaya: React.FC<{ gap: number; t: number; lebar: number; S: V2; w: Warna; polos?: boolean }> = ({ gap, t, lebar: l, S, w, polos }) => {
+  const g = gap / 2, T = 1000;
+  const bentuk = (s: 1 | -1) => `M${-l * (s < 0 ? 2.3 : 2.4)} ${s * T}C${-l * 1.52} ${s * T * 0.62} ${-l * 1.38} ${s * (g + 305)} ${-l * 0.98} ${s * (g + 152)}C${-l * 0.78} ${s * (g + 30)} ${-l * 0.36} ${s * g} 0 ${s * g}C${l * 0.43} ${s * g} ${l * 0.96} ${s * (g + 37)} ${l * 1.09} ${s * (g + 172)}C${l * 1.35} ${s * (g + 335)} ${l * 1.39} ${s * T * 0.62} ${l * 2.22} ${s * T}Z`;
+  return (
+    <g>{([-1, 1] as const).map((s) => (
+      <g key={s}>
+        <Buram b={20} layar o={0.5}>{garis(bentuk(s), w[3], 26)}</Buram>
+        <Organ d={bentuk(s)} x={0} y={s * (g + 250)} r={300} w={w} S={S} tepi={0.035} dingin="#6a8cff">
+          {[0, 1, 2, 3, 4].map((k) => { const y = s * (g + 74 + k * 92), d2 = `M${-l * (1.0 + k * 0.14)} ${y + s * 66}C${-l * 0.62} ${y - s * 30} ${l * 0.6} ${y - s * 36} ${l * (1.08 + k * 0.13)} ${y + s * 78}`; return <g key={k}>{garis(d2, w[0], 17 - k, 0.8)}<g transform={`translate(0 ${s * 12})`}>{garis(d2, w[2], 8, 0.75, `${150 + k * 37} ${34 + k * 11}`)}</g><g transform={`translate(0 ${-s * 10})`}>{garis(d2, w[3], 3.5, 0.65, `${60 + k * 23} ${90 + k * 17}`)}</g></g>; })}
+          <Organ d={gumpal(l * (s < 0 ? -0.14 : 0.18), s * (g + 220 + Math.sin(t + s) * 3), l * (s < 0 ? 0.44 : 0.52), s < 0 ? 78 : 62, 40 + s, 0.1, 9, t)} x={l * (s < 0 ? -0.14 : 0.18)} y={s * (g + 220)} r={l * 0.5} w={W.inti} S={S} tepi={0.06} />
+          {!polos && null}
+          <Mito x={l * 0.5 * s} y={s * (g + 108)} s={34} rot={s * 24} S={S} w={W.zamrud} /><Mito x={-l * 0.52 * s} y={s * (g + 390)} s={40} rot={-s * 40} S={S} w={W.magenta} /><Mito x={l * 0.62} y={s * (g + 330)} s={27} rot={72} S={S} w={W.toska} />
+          {Array.from({ length: 52 }, (_, i) => { const x = (R(i + s * 60, 141) - 0.5) * l * 2.3, y = s * (g + 44 + R(i + s * 60, 142) * 520), k = 3 + R(i, 143) ** 2 * 15; return <g key={i}><circle cx={x} cy={y} r={k} fill={i % 3 ? w[0] : w[2]} opacity={0.8} /><circle cx={x + k * 0.3} cy={y - s * k * 0.1} r={k * 0.36} fill={w[3]} opacity={0.7} /></g>; })}
+        </Organ>
+        {Array.from({ length: 13 }, (_, i) => { const q = (i + 0.5) / 13, x = -l * 0.82 + q * l * 1.7, y = s * (g + 17 + (Math.abs(q - 0.48) * 2) ** 2.2 * 72), k = 8 + R(i + s * 9, 151) * 7; return <g key={i}><circle cx={x} cy={y} r={k} fill={w[2]} stroke={w[0]} strokeWidth={2.5} /><circle cx={x + k * 0.28} cy={y - s * k * 0.3} r={k * 0.42} fill={w[3]} /></g>; })}
+      </g>))}
     </g>);
 };

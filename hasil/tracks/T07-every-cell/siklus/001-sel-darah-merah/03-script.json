@@ -2259,10 +2259,11 @@
      },
      {
       "text": "THEIR DNA",
-      "color": "#ffe24a",
+      "color": "#ffffff",
       "size": 160
      }
     ],
+    "gaya": "polos",
     "stage": {
      "engine": "r3",
      "module": "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-shots.tsx",
@@ -2287,10 +2288,11 @@
      },
      {
       "text": "FIT?",
-      "color": "#ffe24a",
+      "color": "#ffffff",
       "size": 200
      }
     ],
+    "gaya": "polos",
     "stage": {
      "engine": "r3",
      "module": "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-shots.tsx",
@@ -2309,10 +2311,11 @@
     },
     {
      "text": "ITS BRAIN",
-     "color": "#ffe24a",
+     "color": "#ffffff",
      "size": 148
     }
    ],
+   "gaya": "polos",
    "stage": {
     "engine": "r3",
     "module": "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-shots.tsx",
@@ -2328,10 +2331,11 @@
     },
     {
      "text": "ITS DNA",
-     "color": "#ffe24a",
+     "color": "#ffffff",
      "size": 168
     }
    ],
+   "gaya": "polos",
    "stage": {
     "engine": "r3",
     "module": "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-shots.tsx",

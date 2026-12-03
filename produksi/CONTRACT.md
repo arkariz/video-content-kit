@@ -139,7 +139,7 @@ Siklus lama tanpa `visual_spec` tidak diperiksa aturan ini.
     "stage": { "bg": "cafe", "cam": { "z": [1, 1] }, "actors": [{ "id": "owner", "kind": "owner", "x": 0.85, "scale": 1.7, "emo": "shock" }] } }
 ]
 ```
-Dua varian (A dan B), maksimal 4 kata, tanpa label atau bubble. Teks di kiri, tokoh di kanan (x 0,6 ke atas). Hasil: `render.mjs --thumb`.
+Dua varian (A dan B), maksimal 4 kata, tanpa label atau bubble. `"gaya": "polos"` (opsional, per thumbnail): huruf putih berat sedang tanpa garis luar; bawaan tetap huruf tebal bergaris luar. Teks di kiri, tokoh di kanan (x 0,6 ke atas). Hasil: `render.mjs --thumb`.
 
 ### Thumbnail Shorts (wajib, tiap `shorts_cuts`)
 Keputusan kreator 2026-11-26, berlaku semua track dan siklus berikutnya. Satu thumbnail tegak 1080x1920 per Short:

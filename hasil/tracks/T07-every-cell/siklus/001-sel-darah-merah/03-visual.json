@@ -2,44 +2,45 @@
  "version": 2,
  "cycle": "001",
  "claims_file": "01-riset-viral.md",
- "_catatan": "Arah dramatis dan sinematik (STYLE.md 8 T07, acuan T21-T24; uji gambar di 04-kunci-visual/, aset di parts/dunia.tsx). Satu subjek dominan per frame; momen besar diberi tahan, gelombang kejut, percikan. Palet track T07 (STYLE.md 8). Warna inti ungu adalah konvensi pewarnaan, bukan warna asli. Sel darah merah: koral terang beroksigen, merah anggur sesudah melepasnya, tidak pernah biru (C11). Subjek yang sama memakai satu komponen dengan parameter keadaan.",
+ "_catatan": "Arah dramatis dan sinematik (STYLE.md 8 T07, acuan T21-T28; uji gambar di 04-kunci-visual/, aset di parts/sinema.tsx). Satu subjek dominan per frame; momen besar diberi tahan, gelombang kejut, percikan. Palet track T07 (STYLE.md 8). Warna inti ungu adalah konvensi pewarnaan, bukan warna asli. Sel darah merah: koral terang beroksigen, merah anggur sesudah melepasnya, tidak pernah biru (C11). Subjek yang sama memakai satu komponen dengan parameter keadaan.",
  "palette": {
   "bg": [
-   "#05030f",
-   "#0a0520",
-   "#150a30",
-   "#2b1266"
+   "#03021a",
+   "#0f0b44",
+   "#36106a",
+   "#f25a22",
+   "#ffc23a"
   ],
   "families": {
    "sel_merah": [
-    "#6e0c36",
-    "#c01f48",
-    "#ff5d57",
-    "#ffb061"
+    "#4a0640",
+    "#c8164e",
+    "#ff5a52",
+    "#ffb458"
    ],
    "makrofag": [
-    "#04323f",
-    "#0a6b70",
-    "#22bfae",
-    "#b4ffe6"
+    "#042038",
+    "#047a80",
+    "#17d6bc",
+    "#e6ffa0"
    ],
    "inti": [
-    "#160a52",
-    "#33189c",
-    "#6a4bf0",
-    "#9fe9ff"
+    "#0f0640",
+    "#33189e",
+    "#7253ff",
+    "#b6f1ff"
    ],
    "tulang": [
-    "#2a1c4e",
-    "#5b4678",
-    "#9c84a8",
-    "#f0d9c8"
+    "#080522",
+    "#1b1156",
+    "#46309c",
+    "#ffae62"
    ],
    "limpa": [
-    "#1d041a",
-    "#4a0a30",
-    "#851a48",
-    "#e0527a"
+    "#1c0428",
+    "#5c0e56",
+    "#b82470",
+    "#ffb45e"
    ]
   },
   "accent": "#ffe24a",
@@ -63,14 +64,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffc7a0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari ujung lorong"
     ],
     "contact_shadows": [
@@ -79,12 +81,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T9",
@@ -202,15 +212,15 @@
      "riak plasma bergerak"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo senja ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo senja ke plum",
      "far": "cabang pembuluh pucat; cabang pembuluh",
      "mid": "dinding pembuluh atas dan bawah bergelombang; kantong paru di kiri, tepi jaringan di kanan",
      "subject": "aliran sel dengan satu protagonis berim kuning",
      "fg": "dua cakram blur besar melintas cepat; dua cakram blur",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "dasar hampir hitam; plum, koral, toska rim",
-    "lighting": "kunci kiri atas #ffc7a0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -275,14 +285,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd2a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "glow hangat dari celah tulang kiri atas"
     ],
     "contact_shadows": [
@@ -291,12 +302,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -309,10 +328,6 @@
     {
      "ref": "T3",
      "want": "bintik dan kapsul permukaan lebih rapat di sisi bayangan"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -439,15 +454,15 @@
      "aliran sel di pembuluh jauh"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum gelap #2a1240 ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum gelap #2a1240 ke magenta redup",
      "far": "kisi balok tulang sebagai siluet dua nada; kisi tulang",
      "mid": "gugus sel sumsum beragam ukuran; cincin sel muda dan makrofag samar",
      "subject": "sel protagonis muda melontarkan pusatnya",
      "fg": "sudut balok tulang gelap di kiri bawah; balok gelap kiri bawah",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "dasar hampir hitam; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
-    "lighting": "kunci kiri atas #ffd2a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -501,14 +516,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "atas",
-    "key_color": "#ffe24a",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "berkas kuning dari atas"
     ],
     "contact_shadows": [
@@ -517,16 +533,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T19",
@@ -662,15 +682,15 @@
      "inti yang dibuang hanyut makin redup"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum hampir hitam",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum hampir hitam",
      "far": "siluet kisi tulang nyaris tak terlihat; kisi tulang yang pelan muncul",
      "mid": "ruang kosong luas; inti hanyut menjauh",
      "subject": "protagonis sendirian",
      "fg": "serat gelap tipis di sudut; serat tipis",
      "atmos": "butir halus"
     },
-    "palette": "dasar hampir hitam; plum gelap, koral sel, kuning penanda",
-    "lighting": "kunci atas #ffe24a, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum gelap, koral sel, kuning penanda",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -735,14 +755,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd9b0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar dari pusat sel"
     ],
     "contact_shadows": [
@@ -751,20 +772,24 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T13",
      "want": "kontur dan lipatan sebagai garis dalam bernada isian, tanpa garis hitam"
-    },
-    {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
     },
     {
      "ref": "T3",
@@ -838,15 +863,15 @@
      "kantong lewat di latar"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo dalam ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo dalam ke magenta redup",
      "far": "bentuk organel jauh sebagai siluet; organel jauh samar",
      "mid": "serat rangka dan kantong; ruang inti menyala di tengah sel, bangku kerja di kanan",
      "subject": "inti sebagai ruang kendali berisi buku",
      "fg": "lengkung membran gelap dekat kamera; membran gelap kiri",
      "atmos": "partikel dalam"
     },
-    "palette": "dasar hampir hitam; indigo, magenta, toska membran, koral isi",
-    "lighting": "kunci kiri atas #ffd9b0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; indigo, magenta, toska membran, koral isi",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -903,14 +928,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffc7a0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari ujung lorong"
     ],
     "contact_shadows": [
@@ -919,12 +945,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T9",
@@ -1042,15 +1076,15 @@
      "riak plasma bergerak"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo senja ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo senja ke plum",
      "far": "cabang pembuluh pucat; cabang pembuluh",
      "mid": "dinding pembuluh atas dan bawah bergelombang; cincin pasak hari lalu jalur bercabang: kantong paru kiri, serat otot kanan",
      "subject": "protagonis",
      "fg": "dua cakram blur besar melintas cepat; dua cakram blur",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "dasar hampir hitam; plum, koral, toska rim",
-    "lighting": "kunci kiri atas #ffc7a0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -1125,14 +1159,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd9b0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar dari pusat sel"
     ],
     "contact_shadows": [
@@ -1141,20 +1176,24 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T13",
      "want": "kontur dan lipatan sebagai garis dalam bernada isian, tanpa garis hitam"
-    },
-    {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
     },
     {
      "ref": "T3",
@@ -1283,15 +1322,15 @@
      "kantong lewat di latar"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo dalam ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo dalam ke magenta redup",
      "far": "bentuk organel jauh sebagai siluet; dinding dalam cakram melengkung",
      "mid": "serat rangka dan kantong; barisan hemoglobin berlapis",
      "subject": "hemoglobin depan dengan butir",
      "fg": "lengkung membran gelap dekat kamera; satu hemoglobin besar blur lembut",
      "atmos": "partikel dalam"
     },
-    "palette": "dasar hampir hitam; indigo, magenta, toska membran, koral isi",
-    "lighting": "kunci kiri atas #ffd9b0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; indigo, magenta, toska membran, koral isi",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -1358,14 +1397,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kanan bawah",
-    "key_color": "#ffb36b",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#ffe24a",
      "side": "kiri"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pasak hari menyala",
      "matahari senja rendah"
     ],
@@ -1375,8 +1415,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
+    },
+    {
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T15",
@@ -1490,15 +1542,15 @@
      "kupu-kupu serat kecil melintas"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; langit plum berbintang pudar",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; langit plum berbintang pudar",
      "far": "bukit jaringan jauh; bukit jaringan",
      "mid": "daratan antar tengara dengan semak serat; daratan antar empat tengara",
      "subject": "saluran, sel penanda, pasak hari",
      "fg": "tepi batu gelap melengkung; tepi batu melengkung",
      "atmos": "kabut tipis di atas saluran"
     },
-    "palette": "dasar hampir hitam; plum, toska air, koral penanda, kuning pasak",
-    "lighting": "kunci kanan bawah #ffb36b, bayangan #0a0520, rim #ffe24a sisi kiri"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, toska air, koral penanda, kuning pasak",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #ffe24a sisi kiri"
    },
    "behavior": [
     {
@@ -1566,14 +1618,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kanan bawah",
-    "key_color": "#ffb36b",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kiri"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "matahari senja rendah kanan"
     ],
     "contact_shadows": [
@@ -1582,12 +1635,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -1600,10 +1661,6 @@
     {
      "ref": "T8",
      "want": "satu sumber glow hangat dengan rim sewarna pada subjek"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -1697,15 +1754,15 @@
      "cabang sel saraf berpendar sesekali"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; langit senja plum ke jingga redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; langit senja plum ke jingga redup",
      "far": "bukit jaringan membulat; bukit jaringan dan sel saraf jauh",
      "mid": "teras batu berisi gugus sel; teras bertingkat penuh aneka sel berinti",
      "subject": "protagonis menyendiri, lalu seratus keping, lalu deret di penggaris",
      "fg": "semak serat jaringan gelap di tepi bawah; semak serat gelap kanan bawah",
      "atmos": "debu cahaya"
     },
-    "palette": "dasar hampir hitam; plum, jingga senja, koral, ungu inti",
-    "lighting": "kunci kanan bawah #ffb36b, bayangan #0a0520, rim #3ed6c4 sisi kiri"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, jingga senja, koral, ungu inti",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kiri"
    },
    "behavior": [
     {
@@ -1770,14 +1827,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd2a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "glow hangat dari celah tulang kiri atas"
     ],
     "contact_shadows": [
@@ -1786,12 +1844,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -1804,10 +1870,6 @@
     {
      "ref": "T3",
      "want": "bintik dan kapsul permukaan lebih rapat di sisi bayangan"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -1897,15 +1959,15 @@
      "aliran sel di pembuluh jauh"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum gelap #2a1240 ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum gelap #2a1240 ke magenta redup",
      "far": "kisi balok tulang sebagai siluet dua nada; daratan peta memudar",
      "mid": "gugus sel sumsum beragam ukuran; potongan ujung tulang dengan kisi",
      "subject": "kisi tulang lalu rongga berisi sumsum",
      "fg": "sudut balok tulang gelap di kiri bawah; serpih cangkang tulang bergeser",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "dasar hampir hitam; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
-    "lighting": "kunci kiri atas #ffd2a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -1961,14 +2023,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd2a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "glow hangat dari celah tulang kiri atas"
     ],
     "contact_shadows": [
@@ -1977,12 +2040,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -1995,10 +2066,6 @@
     {
      "ref": "T3",
      "want": "bintik dan kapsul permukaan lebih rapat di sisi bayangan"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -2091,15 +2158,15 @@
      "aliran sel di pembuluh jauh"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum gelap #2a1240 ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum gelap #2a1240 ke magenta redup",
      "far": "kisi balok tulang sebagai siluet dua nada; sumsum buram warna",
      "mid": "gugus sel sumsum beragam ukuran; rak balok dengan jalur samping menyala",
      "subject": "sel induk membelah",
      "fg": "sudut balok tulang gelap di kiri bawah; balok kiri",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "dasar hampir hitam; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
-    "lighting": "kunci kiri atas #ffd2a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -2151,14 +2218,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd2a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "glow hangat dari celah tulang kiri atas"
     ],
     "contact_shadows": [
@@ -2167,12 +2235,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -2185,10 +2261,6 @@
     {
      "ref": "T3",
      "want": "bintik dan kapsul permukaan lebih rapat di sisi bayangan"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -2312,15 +2384,15 @@
      "aliran sel di pembuluh jauh"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum gelap #2a1240 ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum gelap #2a1240 ke magenta redup",
      "far": "kisi balok tulang sebagai siluet dua nada; pembuluh dan sel lemak",
      "mid": "gugus sel sumsum beragam ukuran; cincin sel muda di sekitar pusat",
      "subject": "makrofag besar bangkit di tengah",
      "fg": "sudut balok tulang gelap di kiri bawah; balok tulang gelap bawah",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "dasar hampir hitam; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
-    "lighting": "kunci kiri atas #ffd2a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -2384,14 +2456,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd2a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "glow hangat dari celah tulang kiri atas"
     ],
     "contact_shadows": [
@@ -2400,12 +2473,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -2418,10 +2499,6 @@
     {
      "ref": "T3",
      "want": "bintik dan kapsul permukaan lebih rapat di sisi bayangan"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -2543,15 +2620,15 @@
      "aliran sel di pembuluh jauh"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum gelap #2a1240 ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum gelap #2a1240 ke magenta redup",
      "far": "kisi balok tulang sebagai siluet dua nada; sel lain pudar",
      "mid": "gugus sel sumsum beragam ukuran; separuh cincin dekat lengan",
      "subject": "satu lengan dan satu sel muda",
      "fg": "sudut balok tulang gelap di kiri bawah; ujung lengan kedua",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "dasar hampir hitam; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
-    "lighting": "kunci kiri atas #ffd2a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -2614,14 +2691,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd9b0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar dari pusat sel"
     ],
     "contact_shadows": [
@@ -2630,20 +2708,24 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T13",
      "want": "kontur dan lipatan sebagai garis dalam bernada isian, tanpa garis hitam"
-    },
-    {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
     },
     {
      "ref": "T3",
@@ -2738,15 +2820,15 @@
      "kantong lewat di latar"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo dalam ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo dalam ke magenta redup",
      "far": "bentuk organel jauh sebagai siluet; membran jauh",
      "mid": "serat rangka dan kantong; serat rangka dan butir hemoglobin",
      "subject": "inti besar dengan untaian",
      "fg": "lengkung membran gelap dekat kamera; membran gelap kiri",
      "atmos": "partikel dalam"
     },
-    "palette": "dasar hampir hitam; indigo, magenta, toska membran, koral isi",
-    "lighting": "kunci kiri atas #ffd9b0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; indigo, magenta, toska membran, koral isi",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -2802,14 +2884,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd2a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "glow hangat dari celah tulang kiri atas"
     ],
     "contact_shadows": [
@@ -2818,12 +2901,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -2836,10 +2927,6 @@
     {
      "ref": "T3",
      "want": "bintik dan kapsul permukaan lebih rapat di sisi bayangan"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -2966,15 +3053,15 @@
      "aliran sel di pembuluh jauh"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum gelap #2a1240 ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum gelap #2a1240 ke magenta redup",
      "far": "kisi balok tulang sebagai siluet dua nada; kisi tulang dan cincin sel lain",
      "mid": "gugus sel sumsum beragam ukuran; lengan makrofag di belakang kanan menunggu",
      "subject": "satu sel muda besar",
      "fg": "sudut balok tulang gelap di kiri bawah; balok gelap kiri bawah",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "dasar hampir hitam; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
-    "lighting": "kunci kiri atas #ffd2a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -3053,14 +3140,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd2a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "glow hangat dari celah tulang kiri atas"
     ],
     "contact_shadows": [
@@ -3069,12 +3157,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -3087,10 +3183,6 @@
     {
      "ref": "T3",
      "want": "bintik dan kapsul permukaan lebih rapat di sisi bayangan"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -3217,15 +3309,15 @@
      "aliran sel di pembuluh jauh"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum gelap #2a1240 ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum gelap #2a1240 ke magenta redup",
      "far": "kisi balok tulang sebagai siluet dua nada; banyak pulau sel lain",
      "mid": "gugus sel sumsum beragam ukuran; lengan dan badan makrofag di kanan",
      "subject": "inti bertanda",
      "fg": "sudut balok tulang gelap di kiri bawah; balok tulang",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "dasar hampir hitam; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
-    "lighting": "kunci kiri atas #ffd2a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -3290,14 +3382,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd2a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "glow hangat dari celah tulang kiri atas"
     ],
     "contact_shadows": [
@@ -3306,12 +3399,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -3324,10 +3425,6 @@
     {
      "ref": "T3",
      "want": "bintik dan kapsul permukaan lebih rapat di sisi bayangan"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -3454,15 +3551,15 @@
      "aliran sel di pembuluh jauh"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum gelap #2a1240 ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum gelap #2a1240 ke magenta redup",
      "far": "kisi balok tulang sebagai siluet dua nada; cincin sel",
      "mid": "gugus sel sumsum beragam ukuran; makrofag di tengah antara dua benda",
      "subject": "makrofag dengan dua lengan menimbang dua benda",
      "fg": "sudut balok tulang gelap di kiri bawah; balok bawah",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "dasar hampir hitam; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
-    "lighting": "kunci kiri atas #ffd2a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -3529,14 +3626,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffc7a0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari ujung lorong"
     ],
     "contact_shadows": [
@@ -3545,12 +3643,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T9",
@@ -3633,15 +3739,15 @@
      "riak plasma bergerak"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo senja ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo senja ke plum",
      "far": "cabang pembuluh pucat; kisi tulang memudar",
      "mid": "dinding pembuluh atas dan bawah bergelombang; dinding pembuluh dengan bukaan dari sumsum di kiri",
      "subject": "sel muda benjol dengan isi terlihat",
      "fg": "dua cakram blur besar melintas cepat; cakram dewasa melintas",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "dasar hampir hitam; plum, koral, toska rim",
-    "lighting": "kunci kiri atas #ffc7a0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -3705,14 +3811,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffc7a0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari ujung lorong"
     ],
     "contact_shadows": [
@@ -3721,12 +3828,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T9",
@@ -3831,15 +3946,15 @@
      "riak plasma bergerak"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo senja ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo senja ke plum",
      "far": "cabang pembuluh pucat; cabang",
      "mid": "dinding pembuluh atas dan bawah bergelombang; penanda dua hari berupa dua lampu di dinding",
      "subject": "sel yang dibersihkan",
      "fg": "dua cakram blur besar melintas cepat; cakram blur",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "dasar hampir hitam; plum, koral, toska rim",
-    "lighting": "kunci kiri atas #ffc7a0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -3905,14 +4020,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffe0a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "lampu butir kuning kiri atas"
     ],
     "contact_shadows": [
@@ -3921,12 +4037,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T15",
@@ -3935,10 +4059,6 @@
     {
      "ref": "T6",
      "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
-    },
-    {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
     }
    ],
    "subjects": [
@@ -3997,15 +4117,15 @@
      "serat jaringan bergoyang"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum ke indigo",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum ke indigo",
      "far": "gerbang dan bukit jaringan pucat; gerbang jaringan",
      "mid": "alas dan rak batu; alas batu dengan dua tempat",
      "subject": "cakram berputar",
      "fg": "daun serat gelap di sudut; serat gelap kiri",
      "atmos": "debu cahaya miring"
     },
-    "palette": "dasar hampir hitam; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
-    "lighting": "kunci kiri atas #ffe0a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -4068,14 +4188,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffc7a0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari ujung lorong"
     ],
     "contact_shadows": [
@@ -4084,12 +4205,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T9",
@@ -4192,15 +4321,15 @@
      "riak plasma bergerak"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo senja ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo senja ke plum",
      "far": "cabang pembuluh pucat; cabang",
      "mid": "dinding pembuluh atas dan bawah bergelombang; cakram hero dan bayangannya",
      "subject": "cakram penuh butir",
      "fg": "dua cakram blur besar melintas cepat; cakram blur",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "dasar hampir hitam; plum, koral, toska rim",
-    "lighting": "kunci kiri atas #ffc7a0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -4256,14 +4385,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd9b0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar dari pusat sel"
     ],
     "contact_shadows": [
@@ -4272,20 +4402,24 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T13",
      "want": "kontur dan lipatan sebagai garis dalam bernada isian, tanpa garis hitam"
-    },
-    {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
     },
     {
      "ref": "T3",
@@ -4418,15 +4552,15 @@
      "kantong lewat di latar"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo dalam ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo dalam ke magenta redup",
      "far": "bentuk organel jauh sebagai siluet; titik hemoglobin",
      "mid": "serat rangka dan kantong; barisan hemoglobin ke dalam",
      "subject": "satu hemoglobin dengan empat kursi; shot 3 peta",
      "fg": "lengkung membran gelap dekat kamera; satu lobus besar",
      "atmos": "partikel dalam"
     },
-    "palette": "dasar hampir hitam; indigo, magenta, toska membran, koral isi",
-    "lighting": "kunci kiri atas #ffd9b0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; indigo, magenta, toska membran, koral isi",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -4492,14 +4626,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#fff0d8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "cahaya udara terang dari dalam kantong"
     ],
     "contact_shadows": [
@@ -4508,12 +4643,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T10",
@@ -4629,15 +4772,15 @@
      "butir udara berputar di dalam kantong"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo ke merah muda redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo ke merah muda redup",
      "far": "rumpun kantong pucat; rumpun kantong",
      "mid": "kapiler berkelok; kapiler berkelok di dinding kantong",
      "subject": "cakram dalam kapiler",
      "fg": "serat gelap di sudut bawah; serat gelap bawah",
      "atmos": "butir udara berkilau"
     },
-    "palette": "dasar hampir hitam; merah muda, indigo, toska oksigen, koral",
-    "lighting": "kunci kiri atas #fff0d8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; merah muda, indigo, toska oksigen, koral",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -4701,14 +4844,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kanan bawah",
-    "key_color": "#ffb36b",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#ffe24a",
      "side": "kiri"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pasak hari menyala",
      "matahari senja rendah"
     ],
@@ -4718,8 +4862,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
+    },
+    {
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T15",
@@ -4850,15 +5006,15 @@
      "kupu-kupu serat kecil melintas"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; langit plum berbintang pudar",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; langit plum berbintang pudar",
      "far": "bukit jaringan jauh; bukit",
      "mid": "daratan antar tengara dengan semak serat; ruang jantung di tengah cincin",
      "subject": "cakram melaju satu putaran",
      "fg": "tepi batu gelap melengkung; tepi batu",
      "atmos": "kabut tipis di atas saluran"
     },
-    "palette": "dasar hampir hitam; plum, toska air, koral penanda, kuning pasak",
-    "lighting": "kunci kanan bawah #ffb36b, bayangan #0a0520, rim #ffe24a sisi kiri"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, toska air, koral penanda, kuning pasak",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #ffe24a sisi kiri"
    },
    "behavior": [
     {
@@ -4922,14 +5078,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffc7a0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari ujung lorong"
     ],
     "contact_shadows": [
@@ -4938,12 +5095,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T9",
@@ -5048,15 +5213,15 @@
      "riak plasma bergerak"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo senja ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo senja ke plum",
      "far": "cabang pembuluh pucat; serat otot mulai tampak",
      "mid": "dinding pembuluh atas dan bawah bergelombang; pembuluh meruncing ke kanan",
      "subject": "tumpukan lalu satu cakram di mulut sempit",
      "fg": "dua cakram blur besar melintas cepat; cakram blur",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "dasar hampir hitam; plum, koral, toska rim",
-    "lighting": "kunci kiri atas #ffc7a0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -5119,14 +5284,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffbf90",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari serat aktif"
     ],
     "contact_shadows": [
@@ -5135,12 +5301,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T17",
@@ -5149,10 +5323,6 @@
     {
      "ref": "T6",
      "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -5245,15 +5415,15 @@
      "butir oksigen meredup di dalam serat"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; merah anggur gelap ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; merah anggur gelap ke plum",
      "far": "serat jauh sebagai pita nilai; serat pita",
      "mid": "kapiler dan serat tengah; kapiler tembus",
      "subject": "cakram melipat",
      "fg": "ujung serat gelap dekat kamera; serat gelap atas",
      "atmos": "partikel hangat naik"
     },
-    "palette": "dasar hampir hitam; anggur, plum, koral, toska butir",
-    "lighting": "kunci kiri atas #ffbf90, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; anggur, plum, koral, toska butir",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -5307,14 +5477,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffbf90",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari serat aktif"
     ],
     "contact_shadows": [
@@ -5323,12 +5494,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T17",
@@ -5337,10 +5516,6 @@
     {
      "ref": "T6",
      "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -5448,15 +5623,15 @@
      "butir oksigen meredup di dalam serat"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; merah anggur gelap ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; merah anggur gelap ke plum",
      "far": "serat jauh sebagai pita nilai; serat pita",
      "mid": "kapiler dan serat tengah; kapiler di antara dua serat",
      "subject": "butir meninggalkan cakram",
      "fg": "ujung serat gelap dekat kamera; ujung serat dekat",
      "atmos": "partikel hangat naik"
     },
-    "palette": "dasar hampir hitam; anggur, plum, koral, toska butir",
-    "lighting": "kunci kiri atas #ffbf90, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; anggur, plum, koral, toska butir",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -5520,14 +5695,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffc7a0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari ujung lorong"
     ],
     "contact_shadows": [
@@ -5536,12 +5712,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T9",
@@ -5648,15 +5832,15 @@
      "riak plasma bergerak"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo senja ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo senja ke plum",
      "far": "cabang pembuluh pucat; cabang",
      "mid": "dinding pembuluh atas dan bawah bergelombang; pembuluh balik",
      "subject": "cakram anggur, bayangan biru, lalu peta",
      "fg": "dua cakram blur besar melintas cepat; cakram blur",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "dasar hampir hitam; plum, koral, toska rim",
-    "lighting": "kunci kiri atas #ffc7a0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -5720,14 +5904,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffe0a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "lampu butir kuning kiri atas"
     ],
     "contact_shadows": [
@@ -5736,12 +5921,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T15",
@@ -5750,10 +5943,6 @@
     {
      "ref": "T6",
      "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
-    },
-    {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
     }
    ],
    "subjects": [
@@ -5877,15 +6066,15 @@
      "serat jaringan bergoyang"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum ke indigo",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum ke indigo",
      "far": "gerbang dan bukit jaringan pucat; gerbang",
      "mid": "alas dan rak batu; rak buku kiri, dua alas bertutup kanan",
      "subject": "maskot di rak",
      "fg": "daun serat gelap di sudut; serat gelap",
      "atmos": "debu cahaya miring"
     },
-    "palette": "dasar hampir hitam; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
-    "lighting": "kunci kiri atas #ffe0a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -5936,14 +6125,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffe0a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "lampu butir kuning kiri atas"
     ],
     "contact_shadows": [
@@ -5952,12 +6142,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T15",
@@ -5966,10 +6164,6 @@
     {
      "ref": "T6",
      "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
-    },
-    {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
     }
    ],
    "subjects": [
@@ -6017,15 +6211,15 @@
      "serat jaringan bergoyang"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum ke indigo",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum ke indigo",
      "far": "gerbang dan bukit jaringan pucat; gerbang",
      "mid": "alas dan rak batu; dua alas dengan model",
      "subject": "model pipa lalu model sel kaca",
      "fg": "daun serat gelap di sudut; kain penutup jatuh",
      "atmos": "debu cahaya miring"
     },
-    "palette": "dasar hampir hitam; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
-    "lighting": "kunci kiri atas #ffe0a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -6088,14 +6282,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kanan",
-    "key_color": "#ffc27a",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#ffe24a",
      "side": "kiri"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "matahari senja kanan"
     ],
     "contact_shadows": [
@@ -6105,12 +6300,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T4",
@@ -6210,15 +6413,15 @@
      "daun serat jatuh pelan"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; langit senja jingga ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; langit senja jingga ke plum",
      "far": "pohon karang jauh; pohon karang",
      "mid": "cabang dan rak; burung di cabang, rak siluet hewan",
      "subject": "jendela tetes berisi sel",
      "fg": "daun gelap di sudut atas; daun atas",
      "atmos": "bintik cahaya"
     },
-    "palette": "dasar hampir hitam; jingga, plum, toska daun, koral sel",
-    "lighting": "kunci kanan #ffc27a, bayangan #0a0520, rim #ffe24a sisi kiri"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; jingga, plum, toska daun, koral sel",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #ffe24a sisi kiri"
    },
    "behavior": [
     {
@@ -6282,14 +6485,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffe0a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "lampu butir kuning kiri atas"
     ],
     "contact_shadows": [
@@ -6298,12 +6502,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T15",
@@ -6312,10 +6524,6 @@
     {
      "ref": "T6",
      "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
-    },
-    {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
     }
    ],
    "subjects": [
@@ -6403,15 +6611,15 @@
      "serat jaringan bergoyang"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum ke indigo",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum ke indigo",
      "far": "gerbang dan bukit jaringan pucat; gerbang",
      "mid": "alas dan rak batu; timbangan di alas",
      "subject": "dua piring lalu potongan sel burung",
      "fg": "daun serat gelap di sudut; serat",
      "atmos": "debu cahaya miring"
     },
-    "palette": "dasar hampir hitam; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
-    "lighting": "kunci kiri atas #ffe0a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -6476,14 +6684,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffe0a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "lampu butir kuning kiri atas"
     ],
     "contact_shadows": [
@@ -6492,12 +6701,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T15",
@@ -6506,10 +6723,6 @@
     {
      "ref": "T6",
      "want": "pembingkai gelap besar di tepi, sebagian keluar bingkai"
-    },
-    {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
     }
    ],
    "subjects": [
@@ -6634,15 +6847,15 @@
      "serat jaringan bergoyang"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum ke indigo",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum ke indigo",
      "far": "gerbang dan bukit jaringan pucat; gerbang",
      "mid": "alas dan rak batu; dua cincin di lantai",
      "subject": "cincin pendek dan panjang",
      "fg": "daun serat gelap di sudut; serat",
      "atmos": "debu cahaya miring"
     },
-    "palette": "dasar hampir hitam; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
-    "lighting": "kunci kiri atas #ffe0a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -6697,14 +6910,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffc7a0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari ujung lorong"
     ],
     "contact_shadows": [
@@ -6713,12 +6927,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T9",
@@ -6855,15 +7077,15 @@
      "riak plasma bergerak"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo senja ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo senja ke plum",
      "far": "cabang pembuluh pucat; sumsum jauh di bawah",
      "mid": "dinding pembuluh atas dan bawah bergelombang; rak buku tertinggal di tepi",
      "subject": "cakram yang mencoba menjepit",
      "fg": "dua cakram blur besar melintas cepat; cakram blur",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "dasar hampir hitam; plum, koral, toska rim",
-    "lighting": "kunci kiri atas #ffc7a0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -6928,14 +7150,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd9b0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar dari pusat sel"
     ],
     "contact_shadows": [
@@ -6944,20 +7167,24 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T13",
      "want": "kontur dan lipatan sebagai garis dalam bernada isian, tanpa garis hitam"
-    },
-    {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
     },
     {
      "ref": "T3",
@@ -7071,15 +7298,15 @@
      "kantong lewat di latar"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo dalam ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo dalam ke magenta redup",
      "far": "bentuk organel jauh sebagai siluet; hemoglobin",
      "mid": "serat rangka dan kantong; rak kosong dan bangku kosong",
      "subject": "alat protein yang retak",
      "fg": "lengkung membran gelap dekat kamera; membran",
      "atmos": "partikel dalam"
     },
-    "palette": "dasar hampir hitam; indigo, magenta, toska membran, koral isi",
-    "lighting": "kunci kiri atas #ffd9b0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; indigo, magenta, toska membran, koral isi",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -7135,14 +7362,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffc7a0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar hangat dari ujung lorong"
     ],
     "contact_shadows": [
@@ -7151,12 +7379,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T9",
@@ -7243,15 +7479,15 @@
      "riak plasma bergerak"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; indigo senja ke plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; indigo senja ke plum",
      "far": "cabang pembuluh pucat; cabang",
      "mid": "dinding pembuluh atas dan bawah bergelombang; belokan pembuluh",
      "subject": "cakram terbentur",
      "fg": "dua cakram blur besar melintas cepat; cakram blur cepat",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "dasar hampir hitam; plum, koral, toska rim",
-    "lighting": "kunci kiri atas #ffc7a0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -7315,14 +7551,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kanan bawah",
-    "key_color": "#ffb36b",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#ffe24a",
      "side": "kiri"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pasak hari menyala",
      "matahari senja rendah"
     ],
@@ -7332,8 +7569,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
+    },
+    {
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T15",
@@ -7447,15 +7696,15 @@
      "kupu-kupu serat kecil melintas"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; langit plum berbintang pudar",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; langit plum berbintang pudar",
      "far": "bukit jaringan jauh; bukit",
      "mid": "daratan antar tengara dengan semak serat; daratan malam",
      "subject": "penanda dan outline sel",
      "fg": "tepi batu gelap melengkung; tepi batu",
      "atmos": "kabut tipis di atas saluran"
     },
-    "palette": "dasar hampir hitam; plum, toska air, koral penanda, kuning pasak",
-    "lighting": "kunci kanan bawah #ffb36b, bayangan #0a0520, rim #ffe24a sisi kiri"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, toska air, koral penanda, kuning pasak",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #ffe24a sisi kiri"
    },
    "behavior": [
     {
@@ -7521,14 +7770,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kanan",
-    "key_color": "#ff9d7a",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kiri"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar dari sisi sinus di balik celah"
     ],
     "contact_shadows": [
@@ -7537,16 +7787,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
     },
     {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T6",
@@ -7555,10 +7809,6 @@
     {
      "ref": "T19",
      "want": "rim sebagian pada sel yang menghadap celah"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -7705,15 +7955,15 @@
      "lengan makrofag bergerak pelan"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; merah anggur gelap ke hitam plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; merah anggur gelap ke hitam plum",
      "far": "jala serat jauh; jala serat",
      "mid": "makrofag dan cakram di jala; makrofag diam di jala kiri kanan",
      "subject": "cakram melaju ke celah",
      "fg": "serat tebal gelap melintang sudut; serat tebal gelap",
      "atmos": "butir plasma lambat"
     },
-    "palette": "dasar hampir hitam; anggur gelap, plum, koral subjek, toska makrofag",
-    "lighting": "kunci kanan #ff9d7a, bayangan #0a0520, rim #3ed6c4 sisi kiri"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; anggur gelap, plum, koral subjek, toska makrofag",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kiri"
    },
    "behavior": [
     {
@@ -7779,14 +8029,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kanan",
-    "key_color": "#ff9d7a",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kiri"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar dari sisi sinus di balik celah"
     ],
     "contact_shadows": [
@@ -7795,16 +8046,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
     },
     {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T6",
@@ -7813,10 +8068,6 @@
     {
      "ref": "T19",
      "want": "rim sebagian pada sel yang menghadap celah"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -7909,15 +8160,15 @@
      "lengan makrofag bergerak pelan"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; merah anggur gelap ke hitam plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; merah anggur gelap ke hitam plum",
      "far": "jala serat jauh; jala",
      "mid": "makrofag dan cakram di jala; celah yang sama",
      "subject": "dua cakram bergantian",
      "fg": "serat tebal gelap melintang sudut; serat",
      "atmos": "butir plasma lambat"
     },
-    "palette": "dasar hampir hitam; anggur gelap, plum, koral subjek, toska makrofag",
-    "lighting": "kunci kanan #ff9d7a, bayangan #0a0520, rim #3ed6c4 sisi kiri"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; anggur gelap, plum, koral subjek, toska makrofag",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kiri"
    },
    "behavior": [
     {
@@ -7984,14 +8235,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kanan",
-    "key_color": "#ff9d7a",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kiri"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar dari sisi sinus di balik celah"
     ],
     "contact_shadows": [
@@ -8000,16 +8252,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
     },
     {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T6",
@@ -8018,10 +8274,6 @@
     {
      "ref": "T19",
      "want": "rim sebagian pada sel yang menghadap celah"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -8134,15 +8386,15 @@
      "lengan makrofag bergerak pelan"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; merah anggur gelap ke hitam plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; merah anggur gelap ke hitam plum",
      "far": "jala serat jauh; shot 2 bukit hati",
      "mid": "makrofag dan cakram di jala; makrofag besar di samping celah",
      "subject": "lengan menarik sel",
      "fg": "serat tebal gelap melintang sudut; serat",
      "atmos": "butir plasma lambat"
     },
-    "palette": "dasar hampir hitam; anggur gelap, plum, koral subjek, toska makrofag",
-    "lighting": "kunci kanan #ff9d7a, bayangan #0a0520, rim #3ed6c4 sisi kiri"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; anggur gelap, plum, koral subjek, toska makrofag",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kiri"
    },
    "behavior": [
     {
@@ -8206,14 +8458,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kanan",
-    "key_color": "#ff9d7a",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kiri"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar dari sisi sinus di balik celah"
     ],
     "contact_shadows": [
@@ -8222,16 +8475,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
     },
     {
-     "ref": "T20",
-     "want": "latar satu keluarga plum-indigo berkontras rendah, koral dan kuning hanya untuk fokus"
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T6",
@@ -8240,10 +8497,6 @@
     {
      "ref": "T19",
      "want": "rim sebagian pada sel yang menghadap celah"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -8375,15 +8628,15 @@
      "lengan makrofag bergerak pelan"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; merah anggur gelap ke hitam plum",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; merah anggur gelap ke hitam plum",
      "far": "jala serat jauh; jala",
      "mid": "makrofag dan cakram di jala; dua panel berdampingan sebagai dua ceruk jaringan",
      "subject": "penelanan lama dan baru",
      "fg": "serat tebal gelap melintang sudut; serat pemisah",
      "atmos": "butir plasma lambat"
     },
-    "palette": "dasar hampir hitam; anggur gelap, plum, koral subjek, toska makrofag",
-    "lighting": "kunci kanan #ff9d7a, bayangan #0a0520, rim #3ed6c4 sisi kiri"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; anggur gelap, plum, koral subjek, toska makrofag",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kiri"
    },
    "behavior": [
     {
@@ -8448,14 +8701,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kanan bawah",
-    "key_color": "#ffb36b",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#ffe24a",
      "side": "kiri"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "pendar senja",
      "titik toska di bukit"
     ],
@@ -8465,12 +8719,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -8602,15 +8864,15 @@
      "perahu daun di saluran"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum ke anggur",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum ke anggur",
      "far": "tulang jauh sebagai tujuan; tulang",
      "mid": "dua bukit organ dan saluran; saluran dari bukit ke gudang dan tulang",
      "subject": "perahu daun berisi butir",
      "fg": "semak serat gelap; semak",
      "atmos": "kabut lembah"
     },
-    "palette": "dasar hampir hitam; anggur, cokelat kemerahan, kuning besi, toska",
-    "lighting": "kunci kanan bawah #ffb36b, bayangan #0a0520, rim #ffe24a sisi kiri"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; anggur, cokelat kemerahan, kuning besi, toska",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #ffe24a sisi kiri"
    },
    "behavior": [
     {
@@ -8674,14 +8936,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd2a8",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "glow hangat dari celah tulang kiri atas"
     ],
     "contact_shadows": [
@@ -8690,12 +8953,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T5",
@@ -8708,10 +8979,6 @@
     {
      "ref": "T3",
      "want": "bintik dan kapsul permukaan lebih rapat di sisi bayangan"
-    },
-    {
-     "ref": "T22",
-     "want": "dua massa jaringan gelap besar sebagian keluar bingkai di sudut berseberangan dan arus butir diagonal menuju subjek"
     }
    ],
    "subjects": [
@@ -8948,15 +9215,15 @@
      "aliran sel di pembuluh jauh"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; plum gelap #2a1240 ke magenta redup",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; plum gelap #2a1240 ke magenta redup",
      "far": "kisi balok tulang sebagai siluet dua nada; kisi",
      "mid": "gugus sel sumsum beragam ukuran; komposisi s01 dengan cahaya lebih tenang; shot 3 peta",
      "subject": "pelontaran ulang lalu peta dengan buku di tepi sumsum",
      "fg": "sudut balok tulang gelap di kiri bawah; balok kiri bawah",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "dasar hampir hitam; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
-    "lighting": "kunci kiri atas #ffd2a8, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {
@@ -9022,14 +9289,15 @@
    ],
    "dimension": "2.5d",
    "light": {
-    "key": "kiri atas",
-    "key_color": "#ffd6a0",
-    "shadow_color": "#0a0520",
+    "key": "sumber emas di dekat pusat lingkungan",
+    "key_color": "#ffc23a",
+    "shadow_color": "#160b48",
     "rim": {
      "color": "#3ed6c4",
      "side": "kanan"
     },
     "sources": [
+     "inti cahaya emas-jingga di dalam dunia",
      "cahaya senja dari permukaan kulit"
     ],
     "contact_shadows": [
@@ -9038,12 +9306,20 @@
    },
    "art_refs": [
     {
-     "ref": "T21",
-     "want": "latar hampir hitam kebiruan; subjek memancarkan warnanya, benda belakang diturunkan nilainya 40 sampai 70%; glow sewarna di belakang subjek"
+     "ref": "T25",
+     "want": "sumber emas-jingga di dekat pusat; tiap benda disorot menghadapnya dan jatuh ke ungu, nila, biru di sisi jauh"
     },
     {
-     "ref": "T1",
-     "want": "subjek memakai nada dasar, sabit bayangan, inti bayangan, dan highlight sempit"
+     "ref": "T26",
+     "want": "inti cahaya hampir putih, sinar lebar lembut, tepi menyala, butir bercahaya; bayangan tepi bingkai dalam"
+    },
+    {
+     "ref": "T27",
+     "want": "garis tepi bersih berwarna gelap sewarna, membran berlapis, permukaan dan isi dirancang per jenis struktur"
+    },
+    {
+     "ref": "T28",
+     "want": "tabung bercabang dan membran menyilang diagonal; depan raksasa sebagian keluar bingkai, tengah, dan jalinan jauh menuju satu fokus"
     },
     {
      "ref": "T3",
@@ -9113,15 +9389,15 @@
      "pembuluh berdenyut"
     ],
     "layers": {
-     "bg": "hampir hitam kebiruan #05030f ke #150a30, dengan glow sewarna lingkungan di belakang subjek; langit senja di atas kulit",
+     "bg": "biru malam ke ungu tua di tepi, naik ke jingga dan emas di sekitar sumber cahaya dekat pusat; langit senja di atas kulit",
      "far": "lipatan kulit jauh; lipatan kulit",
      "mid": "lapisan dalam dan pembuluh; pembuluh di bawah kulit",
      "subject": "serpihan menembus lalu maskot menunjuk",
      "fg": "rambut halus besar di sudut; rambut halus",
      "atmos": "debu kayu"
     },
-    "palette": "dasar hampir hitam; peach, plum, koral, magenta",
-    "lighting": "kunci kiri atas #ffd6a0, bayangan #0a0520, rim #3ed6c4 sisi kanan"
+    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; peach, plum, koral, magenta",
+    "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
     {

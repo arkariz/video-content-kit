@@ -65,8 +65,8 @@ Pelontaran inti: memadat, bergeser ke satu sisi, cincin mengencang, terbungkus m
 
 ## Arah visual awal (pra-visual)
 
-- **Dramatis dan sinematik** (kreator 2026-12-03, tiga referensi; `STYLE.md` T07, resep T21 sampai T24): latar hampir hitam kebiruan, satu subjek dominan yang menyala, bingkai depan gelap, arus butir, sinar dan gelombang kejut di momen besar.
-- Warna: koral ke jingga (sel yang dibahas), ungu-biru berpendar (inti), toska (makrofag), kuning untuk penanda. Darah beroksigen koral terang, sesudah melepas oksigen merah anggur gelap (C11); tidak pernah biru. Inti ungu sebagai konvensi pewarnaan.
+- **Dramatis dan sinematik** (kreator 2026-12-03: tiga referensi dan deskripsi gaya; `STYLE.md` T07, resep T21 sampai T28): perspektif lebar yang menyelam, cahaya emas-jingga di dekat pusat, bayangan ungu dan biru malam, tabung dan membran diagonal, 2D lukisan tangan bergaris tepi sewarna, bloom dan butir bercahaya. Tanpa wajah dan bentuk kartun sederhana.
+- Warna: koral ke emas (sel yang dibahas), ungu-biru berpendar (inti), toska, sian, dan zamrud (struktur hidup), magenta dan koral (aksen). Darah beroksigen koral terang, sesudah melepas oksigen merah anggur gelap (C11); tidak pernah biru. Inti ungu sebagai konvensi pewarnaan.
 - **Hero:** s01 (darah ke sel yang kehilangan sesuatu), s02 (reveal pembuangan), s14 (pelontaran inti), s37 (celah limpa). Still dibuat untuk ini lebih dulu.
 - Tiap beat opening punya fungsi gambar berbeda: aliran (dikenal), anatomi satu sel (keanehan), sumsum (reveal), ruang gelap (misteri), menyelam ke tulang (jalan masuk). Uji: keanehannya terbaca tanpa narasi.
 - Subjek L1: sel darah merah (cakram bikonkaf), sel muda berinti (eritroblas), inti terlontar, makrofag.
@@ -84,7 +84,7 @@ Judul cadangan (tidak diuji): The Cell That Throws Away Its Own Nucleus.
 
 ### Rencana uji A/B (keputusan kreator 2026-12-03)
 
-- **Yang diuji:** kosakata. Gambar thumbnail A dan B sama persis (sel muda bermata kaget melontarkan pusat ungunya; mata hanya di thumbnail, metafora); hanya judul dan kata di thumbnail yang berbeda. Diuji sebagai pasangan judul + thumbnail. Draf gambar: `04-kunci-visual/`; alternatif tanpa mata: `thumbAlt`.
+- **Yang diuji:** kosakata. Gambar thumbnail A dan B sama persis (sel muda melontarkan intinya di depan cahaya pusat, tanpa wajah); hanya judul dan kata di thumbnail yang berbeda. Huruf thumbnail putih saja, berat sedang, tanpa garis luar (`gaya: "polos"`, kreator 2026-12-03). Diuji sebagai pasangan judul + thumbnail. Draf gambar: `04-kunci-visual/`.
 - **Cara:** fitur A/B testing di YouTube Studio, dipasang kreator setelah video panjang tayang (alat rilis tidak memasangnya). Butuh Advanced features di channel. Hanya video panjang, bukan Shorts. Maksimal 3 varian.
 - **Penentu:** YouTube menilai porsi watch time, bukan CTR. Judul atau thumbnail yang diedit saat uji berjalan menghentikan uji. Channel baru bisa saja berakhir tanpa pemenang; varian pertama (A) tetap terpasang.
 - **Sumber:** rangkuman pihak ketiga lewat pencarian 2026-12-03; halaman bantuan resmi tidak bisa dibuka (Google menahan dengan pemeriksaan bot). Cocokkan di Studio saat memasang.
