@@ -230,3 +230,28 @@ export const Bibir: React.FC<{ gap: number; t: number; lebar?: number; tinggi?: 
 export const Serat: React.FC<{ seed: number; n: number; c: string; w: number; o?: number; box?: [number, number, number, number] }> = ({ seed, n, c, w, o = 1, box = [-200, -100, 2320, 1280] }) => (
   <g opacity={o}>{Array.from({ length: n }, (_, i) => { const x = box[0] + R(seed + i, 2) * box[2], y = box[1] + R(seed + i, 3) * box[3], dx = 200 + R(seed + i, 4) * 520, dy = (R(seed + i, 5) - 0.5) * 520;
     return <g key={i}>{garis(`M${x} ${y}q${dx * 0.45} ${dy * 0.2 - 90 + R(seed + i, 6) * 180} ${dx} ${dy}`, c, w * (0.45 + R(seed + i, 7)))}<circle cx={x} cy={y} r={w * 0.9} fill={c} /></g>; })}</g>);
+
+export const TULANG: Tones = ["#2a1c4e", "#5b4678", "#9c84a8", "#f0d9c8"];
+
+/** balok tulang spons (C43): siluet lengkung tebal berpori, tengara sumsum. */
+export const Balok: React.FC<{ d: string; w: number; k?: number; seed: number }> = ({ d, w, k = 0, seed }) => {
+  const tn = redup(TULANG, k);
+  return (
+    <g>
+      <g transform={`translate(${w * 0.1} ${w * 0.16})`}>{garis(d, "#02010a", w * 1.12, 0.55)}</g>
+      {garis(d, tn[0], w * 1.1)}{garis(d, tn[1], w)}
+      <g transform={`translate(${w * 0.06} ${-w * 0.1})`}>{garis(d, tn[2], w * 0.68)}</g>
+      <g transform={`translate(${w * 0.13} ${-w * 0.27})`}>{garis(d, tn[3], w * 0.09, 0.9, `${w * 1.4} ${w * 0.5} ${w * 0.3} ${w * 0.7}`)}</g>
+      {/* pori: garis putus berujung bulat di sepanjang balok */}
+      {garis(d, tn[0], w * 0.2, 0.85, `1 ${w * (0.5 + R(seed, 3) * 0.3)}`)}
+      <g transform={`translate(${-w * 0.12} ${w * 0.22})`}>{garis(d, tn[0], w * 0.11, 0.7, `1 ${w * 0.38}`)}</g>
+    </g>);
+};
+
+/** pembuluh sinus berdinding tipis dengan sel hanyut */
+export const Sinus: React.FC<{ d: string; w: number; t: number }> = ({ d, w, t }) => (
+  <g>
+    {garis(d, "#ff5fb0", w * 1.22, 0.2)}{garis(d, "#8a2360", w)}{garis(d, "#2c0626", w * 0.74)}
+    <path d={d} stroke="#ff6b6b" strokeWidth={w * 0.34} fill="none" strokeLinecap="round" strokeDasharray={`1 ${w * 0.9}`} strokeDashoffset={-t * w * 0.5} opacity={0.85} />
+    <g transform={`translate(0 ${-w * 0.44})`}>{garis(d, "#ffa0c8", w * 0.07, 0.9, `${w * 1.1} ${w * 0.25}`)}</g>
+  </g>);

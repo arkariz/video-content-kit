@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
-langkah_berikutnya: "siklus 001 produksi (instruksi/05): baca EVALUASI.md baris 4-5 dan gambar target, TTS dan caption, 04-shots.tsx, putaran still (hero s01, s02, s14, s37 lebih dulu); A/B judul dipasang di Studio setelah tayang"
+langkah_berikutnya: "siklus 001 produksi (instruksi/05): baca EVALUASI.md baris 4-5 dan gambar target, persetujuan arah kunci visual, TTS dan caption, lengkapi 04-shots.tsx, putaran still (hero s01, s02, s14, s37 lebih dulu); A/B judul dipasang di Studio setelah tayang"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
@@ -68,6 +68,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-03 | Aset channel disetujui: banner A senja, foto profil B, lembar aksolotl | Keputusan kreator | channel/channel.md |
 | 2026-12-03 | Judul kerja siklus 001: Why Would a Cell Delete Its Own DNA?; alur tetap satu daur hidup | Keputusan kreator: lebih menarik | siklus/001-sel-darah-merah/01-riset-viral.md |
 | 2026-12-03 | Opening siklus 001 direvisi (darah dan oksigen dulu); judul diuji A/B bahasa awam vs biologi | Review dan keputusan kreator | siklus/001-sel-darah-merah/02-brief.md |
+| 2026-12-03 | Arah visual video dan thumbnail T07: dramatis dan sinematik (tiga referensi kreator) | Keputusan kreator | siklus/001-sel-darah-merah/04-kunci-visual/ |
 
 ## Log
 

@@ -33,3 +33,18 @@ Hasil putaran 2: makrofag terbaca sel besar yang menunggu di tepi, dinding limpa
 | --- | --- | --- | --- |
 | Still s14 terbaca planet di ruang angkasa, bukan sumsum | busur konsentris dan sinar tanpa tengara sumsum | versi video: balok tulang spons sebagai tengara, pembuluh sinus, sel muda berinti di tengah jarak; busur dan sinar dikurangi (thumbnail tetap) | putaran 4 |
 | Short S1: inti di wilayah yang tertutup antarmuka Shorts | sel terlalu rendah | sel dinaikkan | putaran 4 |
+
+## Putaran 4 (still s14, Short S1, thumb A)
+
+Hasil putaran 3: s14 kini punya tengara (balok tulang), pembuluh sinus, dan sel muda di tengah jarak; inti Short S1 naik.
+
+## Penilaian agent setelah putaran 4 (perkiraan, dari JPEG kecil)
+
+| Gambar | Yang bekerja | Yang masih lemah |
+| --- | --- | --- |
+| Thumbnail A dan B | satu subjek besar, emosi terbaca, judul terbaca di lebar 320 px | makrofag kiri sebagian tertutup judul dan bisa terbaca tentakel |
+| Still s14 | momen pelontaran dramatis, kedalaman tiga tingkat | balok tulang masih agak seperti selang; badan sel tanpa mata terasa polos seperti bola |
+| Still s37 dan Short S2 | penghalang dan celah sempit terbaca, cahaya dari balik celah | dinding agak seragam; makrofag latar bersiluet mirip satu sama lain |
+| Short S1 | subjek terbaca di layar HP | inti dekat wilayah antarmuka Shorts; cek di HP |
+
+Skor gate (minimum 4) belum diisi: gate still resmi dijalankan setelah audio dan 43 scene ada, dan butuh persetujuan kreator.
