@@ -88,3 +88,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Rencana V2 T07 disetujui dan dikunci (6 Shorts + 2 long-form, tayang 2026-12-28 sampai 2027-01-17).
 - 2026-12-03: Channel T07 "Microcosm - Every Cell in Your Body" (@microcosmis) dibuat kreator dan terhubung (izin baca).
 - 2026-12-03: Alat rilis T07 terhubung (izin baca dan tulis YouTube). Facebook belum.
+- 2026-12-03: Atas permintaan kreator, contoh P01b (EVALUASI.md) ditulis ulang menjadi panduan meniru proses: gambar target, resep per tahap, kerangka 04-shots.tsx (diuji still 16:9 dan 9:16). Wajib baca diringkas; riwayat evaluasi pindah ke RIWAYAT.md.

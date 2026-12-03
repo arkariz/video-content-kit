@@ -60,7 +60,7 @@ Berlaku untuk **semua track dan semua siklus**, untuk agent chat maupun agent di
 2. `instruksi/referensi/gaya-visual.md`: satu kalimat satu gambar, spesifikasi scene A-I (`03-visual.json`), pola komposisi, gate kesiapan visual.
 3. `produksi/STYLE.md`: Visual Style Bible (bentuk, warna, kedalaman, tipografi, palet dan pemeran per track). Kamera, gerak, transisi, dan 2D/2.5D/3D di `produksi/PIPELINE.md` bagian "Mesin R3".
 4. `hasil/learnings-global.md`: aturan agar isi tidak padat dan prosesnya terlihat.
-5. **Contoh kerja lengkap `produksi/contoh-r3/P01b-s01-benchmark/EVALUASI.md`** (bagian "Urutan baca"): bagaimana P01b dibuat, mulai dari klaim fakta, naskah, arahan visual, kode, putaran still review, sampai animasi. Baca baris tahap yang sedang dikerjakan **sebelum** mulai, setiap sesi. Tiru prosesnya, jangan isinya.
+5. **`produksi/contoh-r3/P01b-s01-benchmark/EVALUASI.md`**: cara membuat naskah dan gambar seperti contoh P01b, dari klaim fakta sampai putaran still, dengan gambar target dan kerangka kode. Baca **sebelum** mulai, setiap sesi. Tiru prosesnya, jangan isinya.
 
 Naskah siklus baru tanpa `shots` per kalimat tidak boleh lanjut ke produksi; QA otomatis menandainya kritis. T01 siklus 001 (mesin lama) dan T02 siklus 001 (R3 3D, masih terlihat kaku) tidak dijadikan acuan. Lapisan 3D (`@remotion/three`) disetujui kreator dan sudah dibangun di `produksi/remotion/src/r3/three` (opsional per siklus). Scene dengan `shots` dirender mesin R3 (`produksi/remotion/src/r3`); gambar tiap shot ditulis agent repo sebagai komponen di `04-shots.tsx` folder siklus (cara di `produksi/PIPELINE.md`, bagian "Mesin R3").
 
@@ -68,9 +68,11 @@ Naskah siklus baru tanpa `shots` per kalimat tidak boleh lanjut ke produksi; QA 
 
 Berlaku untuk **setiap sesi agent produksi** yang menulis atau mengubah kode adegan, merender still, menilai still, atau merender video, termasuk **produksi ulang dan revisi siklus lama**. Mode `otomatis` tidak menghapusnya.
 
-Riset, brief, naskah, dan arah visual cukup membaca baris "Urutan baca" tahap itu beserta file yang ditunjuk. Aturan nomor 1 di bawah berlaku untuk kode adegan, still, dan video.
+1. **Baca dan lihat, di sesi itu**, `produksi/contoh-r3/P01b-s01-benchmark/EVALUASI.md` (keputusan kreator 2026-12-03, menggantikan wajib baca semua file contoh):
+   - semua sesi: panduan itu, lalu baris tahap yang dikerjakan di tabel "Urutan baca";
+   - kode adegan, still, dan video: juga **gambar target** (`04-still/putaran-7/`, 16:9 dan 9:16) serta baris 4 dan 5.
 
-1. **Baca dulu, di sesi itu:** semua baris "Urutan baca" di `produksi/contoh-r3/P01b-s01-benchmark/EVALUASI.md` **beserta file yang ditunjuk** (riset dan brief di `produksi/contoh-r3/P01-tetes-air/`, `03-script.json`, `03-visual.json`, `04-shots.tsx`, riwayat di `04-still.json` dan gambarnya, `04-proses.jsonl`). Membaca `EVALUASI.md` saja tidak cukup. Laporan pertama menyebut file yang benar-benar dibaca.
+   Laporan pertama menyebut file yang benar-benar dibaca dan gambar yang benar-benar dilihat.
 2. **Riset fakta:** `01-riset-viral.md` siklus punya bagian "Riset fakta": tabel klaim `C01…` dengan sumber, kutipan, status (`terverifikasi`, `disederhanakan`, `belum`), subjek yang digambar, dan miskonsepsi. Sumber yang tidak bisa dibuka ditulis apa adanya.
 3. **Kunci visual:** `03-visual.json` versi 2, dirujuk `visual_spec` di `03-script.json`; tiap subjek memakai `treatment` dan `claims`, metafora ditandai. Gambar tidak boleh menambah fakta yang tidak ada di spesifikasi.
 4. **Baru kemudian kode dan still**, lewat `scripts/pipeline/still.mjs` berputar (skor dan kritik ditulis sebelum kode diubah, satu putaran satu commit), lalu persetujuan kreator.

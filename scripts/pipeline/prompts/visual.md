@@ -1,6 +1,6 @@
 WAJIB: baca instruksi/referensi/gaya-visual.md, produksi/STYLE.md, produksi/CONTRACT.md, produksi/PIPELINE.md bagian "Mesin R3", dan hasil/learnings-global.md.
 
-Ikuti AGENTS.md bagian "Aturan baku sebelum still dan video" (semua baris urutan baca beserta filenya, tabel Riset fakta, 03-visual.json versi 2). Contoh P01b (produksi/contoh-r3/P01b-s01-benchmark/EVALUASI.md) memuat: arah visual, kode dengan @r3/art, riwayat putaran still (format kritik masalah → penyebab → perbaikan → hasil), animasi, dan 04-proses.jsonl.
+Ikuti AGENTS.md bagian "Aturan baku sebelum still dan video". Panduannya produksi/contoh-r3/P01b-s01-benchmark/EVALUASI.md: lihat gambar target, tulis arah visual (Tahap 4), gambar (Tahap 5, mulai dari kerangka), lalu putaran still (Tahap 6).
 
 Track {{track}}, siklus {{siklus}}. Lengkapi visual di 03-script.json:
 1) `anchor` dan `cast` di tingkat atas (pemeran dari produksi/STYLE.md untuk track ini).
