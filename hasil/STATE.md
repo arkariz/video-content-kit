@@ -24,7 +24,7 @@ File ini adalah memori kerja tingkat portfolio. Progres per track ada di `hasil/
 | T04 | Sejarah dan cara kerja uang | Asian business empires | usulan | Channel uang (atau pilar channel Asia Tenggara) | Cadangan | - | 2026-11-24: cadangan |
 | T05 | Indonesia dan Asia Tenggara dari dalam | Nusantara before the maps | usulan | Channel Asia Tenggara | Cadangan | - | 2026-11-24: cadangan |
 | T06 | Indonesia dan Asia Tenggara dari dalam | Indonesia dalam 60 detik (Shorts ID) | usulan | Channel Asia Tenggara + FB/IG | Cadangan | - | 2026-11-24: cadangan |
-| T07 | Biologi sel manusia | Every Cell in Your Body | validasi | Microcosm - Every Cell in Your Body (@microcosmis) | V2 terkunci; izin tulis alat rilis, siklus 001 | 7 | 2026-12-03: V2 dikunci |
+| T07 | Biologi sel manusia | Every Cell in Your Body | validasi | Microcosm - Every Cell in Your Body (@microcosmis) | V2 terkunci; siklus 001 riset fakta | 7 | 2026-12-03: V2 dikunci |
 
 Tahap: `usulan` → `validasi` → `aktif` ⇄ `jeda` → `drop`. Lihat `instruksi/02-validasi-niche.md` dan `instruksi/09-review-portfolio.md`.
 
@@ -115,3 +115,4 @@ Tahap: `usulan` → `validasi` → `aktif` ⇄ `jeda` → `drop`. Lihat `instruk
 - 2026-12-03: Kreator memilih semua rekomendasi kecuali P1 = C: T07 (Every Cell in Your Body) dibuat di tahap validasi, batas_track_validasi 2 ke 3, kapasitas 12 ke 19 jam (angka perkiraan agent). V1 T07 LULUS; rencana V2 menunggu persetujuan.
 - 2026-12-03: Rencana V2 T07 disetujui dan dikunci (6 Shorts + 2 long-form, tayang 2026-12-28 sampai 2027-01-17).
 - 2026-12-03: Channel T07 "Microcosm - Every Cell in Your Body" (@microcosmis) dibuat kreator dan terhubung (izin baca).
+- 2026-12-03: Alat rilis T07 terhubung (izin baca dan tulis YouTube). Facebook belum.

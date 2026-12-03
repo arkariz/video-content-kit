@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: null
-langkah_berikutnya: "persiapan 7-27 Des: kreator memberi izin tulis alat rilis; agent membuka siklus 001 (sel darah merah tanpa inti) mulai riset fakta"
+langkah_berikutnya: "persiapan 7-27 Des: siklus 001 (sel darah merah tanpa inti), mulai riset fakta"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
@@ -70,3 +70,4 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 - 2026-12-03: V1 LULUS (5/5, baris sudut visual tipis). Backlog 23 ide. Rencana V2 draf menunggu persetujuan.
 - 2026-12-03: Rencana V2 disetujui kreator dan dikunci.
 - 2026-12-03: Channel YouTube "Microcosm - Every Cell in Your Body" (@microcosmis) terhubung untuk analitik (izin baca). Nama ini adalah channel yang disebut rencana V2; rencana tidak diubah.
+- 2026-12-03: Izin tulis alat rilis untuk channel T07 diberikan kreator. Unggah belum diuji di channel ini.
