@@ -184,3 +184,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-12-03: Atas permintaan kreator: palet T02 di STYLE.md disesuaikan (CLI-225 perak oranye-merah), standar diagram sebagai benda di dalam dunia masuk gaya-visual.md 2a, s01 dipoles (putaran 3-4, shot 2 jadi halaman depo; skor agent 4 semua dimensi, diminta 5), dan uji visualkan mekanisme s10-s13 dimulai dengan peta sebab-akibat serta alternatif di 02-brief.md.
 - 2026-12-03: Analitik 7 hari 001 (analitik/2026-12-03.md). Sementara uji-V2: Shorts 55,0%, CTR long-form 2,4%, retensi long-form 19,8%. Penyegaran Facebook gagal (token, kode 190).
 - 2026-12-03: Ekspor Studio diterima. Tetap menonton Shorts uji-V2 median 44,1% (zona gagal). Jam produksi belum dicatat. Sambungan Facebook terbaca lagi.
+- 2026-12-03: Kreator menyatakan waktu produksi long-form dan Short di bawah ambang V2 (tanpa angka jam).

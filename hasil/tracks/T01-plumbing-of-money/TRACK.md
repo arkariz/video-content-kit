@@ -176,3 +176,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-11-29: Status 005 disamakan dengan hasil di dashboard rilis: tayang (2026-11-29).
 - 2026-12-03: Analitik 7 hari (analitik/2026-12-03.md). Sementara uji-V2: Shorts rata-rata ditonton median 45,0% (zona gagal), long-form 001 CTR 3,1% dengan 96 impresi. Penyegaran Facebook gagal (token, kode 190).
 - 2026-12-03: Ekspor Studio diterima. Tetap menonton Shorts uji-V2 median 38,0% (zona gagal). Jam produksi belum dicatat.
+- 2026-12-03: Kreator menyatakan waktu produksi long-form dan Short di bawah ambang V2 (tanpa angka jam).
