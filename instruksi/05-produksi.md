@@ -54,6 +54,8 @@ Aturan visual (selengkapnya `instruksi/referensi/gaya-visual.md`):
 - Caption muncul **per kalimat**, bukan kata per kata. Jangan menulis `caption_mode` di siklus baru.
 - Setiap Short punya thumbnail sendiri (`render.mjs --thumb`, hasil `Thumbnail-Short-<name>.png`).
 
-## 3e. Render
+## 3e. QA sebelum render, lalu render
 
-Render semua komposisi ke `produksi/render/<ID>/<siklus>/`. Catat nama file di `04-assets.json`. Lanjut ke `instruksi/06-qa-anti-slop.md`, status siklus di `TRACK.md` menjadi `qa`.
+1. Setelah audio, caption, dan still, status siklus di `TRACK.md` menjadi `qa`, lalu jalankan `instruksi/06-qa-anti-slop.md` (keputusan kreator 2026-11-27: QA **sebelum** render penuh).
+2. Render penuh hanya setelah `05-qa.md` `LULUS` untuk isi yang sekarang. Jalankan lewat `scripts/pipeline/run.mjs` (`produksi/PIPELINE.md`, bagian "Gate QA sebelum render"); `render.mjs` langsung tidak memeriksa gate.
+3. Render semua komposisi ke `produksi/render/<ID>/<siklus>/` dan catat nama file di `04-assets.json`. Gerak, irama, dan campuran musik dicek kreator setelah render.
