@@ -1,13 +1,13 @@
 # Pipeline produksi otomatis
 
-Satu perintah menjalankan satu siklus dari riset sampai paket review. Kreator hanya menonton, lalu menyetujui atau meminta revisi.
+Satu perintah menjalankan satu siklus dari riset sampai paket review. Pipeline berhenti di persetujuan still dan di QA; publish lewat bagian "Alat rilis".
 
 ```
 node --env-file=.env scripts/pipeline/run.mjs --track T01 --siklus 001        # jalankan / lanjutkan
 node --env-file=.env scripts/pipeline/run.mjs --track T01 --siklus 001 --dry  # lihat status tahap
 node scripts/pipeline/autofix.mjs --track T01 --siklus 001                    # perbaikan mekanis (salah ucap)
-node --env-file=.env scripts/pipeline/approve.mjs --track T01 --siklus 001    # setujui (ketik SETUJU)
-node scripts/pipeline/approve.mjs --track T01 --siklus 001 --revisi "catatan" # minta revisi
+node scripts/pipeline/approve.mjs --track T01 --siklus 001 --revisi "catatan" # catat permintaan revisi
+node --env-file-if-exists=.env scripts/rilis/dashboard.mjs                    # periksa, setujui, kirim (atau Rilis.command)
 ```
 
 Gaya wajib: ilustrasi gerak penjelas R3 (`instruksi/referensi/gaya-visual.md`); QA menandai kritis bila scene siklus baru tidak punya `shots`. Scene dengan `shots` dirender mesin R3 (bagian "Mesin R3" di bawah). T01-001 tetap dirender dengan mesin lama; T02-001 diproduksi ulang dengan R3 3D tetapi bukan acuan gaya.
@@ -461,7 +461,7 @@ node scripts/rilis/uji.mjs                                             # uji den
 - **Dashboard:** tiga halaman. *Pantau* (tab per track, angka ringkas, agenda per hari, siklus berjalan), *Siklus* (semua siklus, "Catat yang sudah tayang", arsip), *Pengaturan* (akun per track, penjadwal, jalan otomatis, alat uji). Tiap siklus punya tiga langkah: *Isi konten* (tersimpan otomatis), *Setujui dan kirim*, *Tugas dan URL*.
 - **Persiapan otomatis** (tahap `rilis`, `teks-rilis`, `rilis-teks` di akhir `run.mjs`, atau `node scripts/rilis/siapkan.mjs --track <ID> --siklus <NNN>`): membuat subtitle `publish/<item>.<en|id>.srt` dari caption dan narasi (`subtitle.mjs`; file yang ada tidak ditimpa; waktu Indonesia dibagi per scene, periksa sekilas), menulis `06-rilis.json`, lalu agen menulis `06-teks-rilis.json` (komentar, playlist, terjemahan; format di `scripts/pipeline/prompts/teks-rilis.md`) yang diterapkan ke rencana. Rencana yang sudah disetujui atau terunggah tidak diubah.
 - **Sumber teks:** naskah, lalu `06-publish-manual.md` bila ada (`panduan.mjs`: label `Judul:`, `Deskripsi:`, `Tag:`, `Komentar pin:` diikuti blok kode, di bawah `## Master` / `## Short ...`), lalu `06-teks-rilis.json`. Tombol "Isi ulang teks dari produksi" menimpa ulang. "Buat rencana" di dashboard juga membuat subtitle yang belum ada.
-- **`06-rilis.json`** (per siklus) memuat rencana, persetujuan, hasil, dan checklist. Persetujuan mengikat teks, jadwal, komentar, dan file; perubahan apa pun membatalkannya. QA otomatis `GAGAL` atau belum ada memblokir persetujuan. Status `05-qa.md` ditampilkan, tidak memblokir.
+- **`06-rilis.json`** (per siklus) memuat rencana, persetujuan, hasil, dan checklist. Persetujuan mengikat teks, jadwal, komentar, dan file; perubahan apa pun membatalkannya. QA otomatis `GAGAL` atau belum ada memblokir persetujuan. Selama masih ada yang belum terunggah, `05-qa.md` juga harus `LULUS` (atau `DILEWATI` atas permintaan kreator) untuk isi sekarang (bagian "Gate QA sebelum render").
 - **Kirim** mengunggah video (dapat dilanjutkan bila terputus), playlist, subtitle, dan thumbnail; jadwal memakai `publishAt`. Thumbnail Shorts menunggu pemrosesan YouTube (sampai 10 menit) lalu dipasang otomatis. Langkah yang sudah selesai dilewati.
 - **Penggunaan AI** (`containsSyntheticMedia`) tidak dikirim: keputusan kreator 2026-11-27, bidang itu dibiarkan kosong dan diisi di Studio bila perlu.
 - **Ubah jadwal:** jadwal rencana yang berbeda dari video terjadwal di YouTube (hasil alat atau unggahan manual) ditampilkan di langkah *Setujui dan kirim*; setelah disetujui, "Terapkan jadwal ke YouTube" (atau Kirim, atau `rilis.mjs jadwal`) mengubah `publishAt`. Hanya video privat yang belum tayang; judul, deskripsi, dan jadwal Facebook tidak diubah alat.

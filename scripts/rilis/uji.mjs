@@ -10,6 +10,7 @@ const besok = new Date(Date.now() + 3 * 864e5).toLocaleDateString("sv-SE", { tim
 tulis("hasil/tracks/T09-uji/TRACK.md", `---\nid: T09\nchannel: "Uji"\n---\n| Siklus | Topik | Status | Tanggal tayang | Catatan |\n| --- | --- | --- | --- | --- |\n| 001-contoh | x | siap-publish | ${besok} | - |\n`);
 tulis(`${C}/03-script.json`, JSON.stringify({ title_options: ["Judul uji"], promise: "Janji.", tags: ["satu", "dua"], scenes: [{ id: "s01", duration_ms: { en: 20000 } }, { id: "s02", duration_ms: { en: 20000 } }, { id: "s03", duration_ms: { en: 20000 } }], chapters: [{ scene: "s01", title: "A" }, { scene: "s02", title: "B" }, { scene: "s03", title: "C" }], shorts_cuts: [{ name: "S1", hook_override: "Kail" }] }));
 tulis(`${C}/05-qa.auto.json`, JSON.stringify({ verdict: "GAGAL", temuan: [] }));
+const { sidikIsi } = await import("../pipeline/qa-gate.mjs");
 tulis(`${C}/publish/master.en.srt`, "1\n00:00:00,000 --> 00:00:01,000\nhi\n");
 const UKURAN = 9 * 1024 * 1024; // dua potongan unggah
 for (const f of ["Master16x9-en.mp4", "Short9x16-S1-en.mp4"]) tulis(`produksi/render/T09/001/${f}`, Buffer.alloc(UKURAN, 1));
@@ -101,6 +102,11 @@ try {
     await assert.rejects(kirim(c, diam), /belum disetujui/); assert.equal(yt.panggilan.length, 0);
   });
   tulis(`${C}/05-qa.auto.json`, JSON.stringify({ verdict: "LULUS-OTOMATIS", temuan: [] }));
+  await uji("05-qa.md belum LULUS untuk isi sekarang memblokir persetujuan", () => {
+    assert.throws(() => inti.setujui(c, "SETUJU", "uji"), /05-qa.md belum LULUS/);
+    tulis(`${C}/05-qa.md`, "Keputusan: LULUS\nSidik isi: 000000000000\n"); assert.throws(() => inti.setujui(c, "SETUJU", "uji"), /berubah setelah QA/);
+    tulis(`${C}/05-qa.md`, `Keputusan: LULUS\nSidik isi: ${sidikIsi(path.join(R, C))}\n`);
+  });
   inti.sunting(c, "master", { komentar: "Pertanyaan?", playlist: "Seri", terjemahan: { judul: "Judul ID", deskripsi: "" } });
   await uji("persetujuan: kata harus tepat, perubahan teks atau file membatalkannya", () => {
     assert.throws(() => inti.setujui(c, "setuju", "uji"), /ketik SETUJU/);

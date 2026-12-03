@@ -9,7 +9,7 @@ Tujuan: dari `03-script.json` menghasilkan suara, caption, visual, dan render se
 ## Prasyarat
 
 - `.env` berisi `ELEVENLABS_API_KEY` dan `ELEVENLABS_VOICE_ID` (paket berbayar, karena paket gratis tidak boleh dipakai komersial).
-- Node.js dan satu proyek Remotion bersama di `produksi/remotion/` untuk semua track. Komposisi membaca `script.json` dari track dan siklus yang sedang diproduksi, jadi gaya visual boleh beda per track lewat props. Kalau belum ada, buat dengan `npx create-video@latest`, lalu pasang skill Remotion sesuai dokumentasi resmi (https://www.remotion.dev/docs/ai/claude-code). Perintah instalasinya pernah berubah, jadi cek dokumentasinya dulu.
+- Node.js dan proyek Remotion bersama di `produksi/remotion/` (sudah ada) untuk semua track. Komposisi membaca `script.json` dari track dan siklus yang sedang diproduksi.
 - Jangan pernah memanggil API ElevenLabs dari browser atau dari kode komposisi Remotion. Panggil dari skrip Node atau Python di terminal.
 
 ## 3a. Suara (ElevenLabs TTS)

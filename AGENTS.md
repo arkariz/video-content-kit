@@ -68,6 +68,8 @@ Naskah siklus baru tanpa `shots` per kalimat tidak boleh lanjut ke produksi; QA 
 
 Berlaku untuk **setiap sesi agent produksi** yang menulis atau mengubah kode adegan, merender still, menilai still, atau merender video, termasuk **produksi ulang dan revisi siklus lama**. Mode `otomatis` tidak menghapusnya.
 
+Riset, brief, naskah, dan arah visual cukup membaca baris "Urutan baca" tahap itu beserta file yang ditunjuk. Aturan nomor 1 di bawah berlaku untuk kode adegan, still, dan video.
+
 1. **Baca dulu, di sesi itu:** semua baris "Urutan baca" di `produksi/contoh-r3/P01b-s01-benchmark/EVALUASI.md` **beserta file yang ditunjuk** (riset dan brief di `produksi/contoh-r3/P01-tetes-air/`, `03-script.json`, `03-visual.json`, `04-shots.tsx`, riwayat di `04-still.json` dan gambarnya, `04-proses.jsonl`). Membaca `EVALUASI.md` saja tidak cukup. Laporan pertama menyebut file yang benar-benar dibaca.
 2. **Riset fakta:** `01-riset-viral.md` siklus punya bagian "Riset fakta": tabel klaim `C01…` dengan sumber, kutipan, status (`terverifikasi`, `disederhanakan`, `belum`), subjek yang digambar, dan miskonsepsi. Sumber yang tidak bisa dibuka ditulis apa adanya.
 3. **Kunci visual:** `03-visual.json` versi 2, dirujuk `visual_spec` di `03-script.json`; tiap subjek memakai `treatment` dan `claims`, metafora ditandai. Gambar tidak boleh menambah fakta yang tidak ada di spesifikasi.
@@ -79,7 +81,7 @@ Berlaku untuk **setiap sesi agent produksi** yang menulis atau mengubah kode ade
 Nilai `mode_gate` di STATE berlaku untuk semua track:
 
 - `tanya` (default): berhenti dan tunggu jawaban.
-- `otomatis`: pilih opsi yang kamu rekomendasikan, catat alasannya di log, lalu lanjut. Pengecualian yang tetap berhenti: memilih track untuk validasi, keputusan hasil validasi, QA yang `GAGAL`, publish, dan semua keputusan review portfolio.
+- `otomatis`: pilih opsi yang kamu rekomendasikan, catat alasannya di log, lalu lanjut. Pengecualian yang tetap berhenti: memilih track untuk validasi, keputusan hasil validasi, persetujuan still, QA yang `GAGAL`, publish, dan semua keputusan review portfolio.
 
 ## Produksi otomatis (langkah 05 sampai 07)
 

@@ -17,7 +17,7 @@ Alat utama: **alat rilis** (`scripts/rilis/`, dashboard). Cara pakai dan batasan
 
 1. **Persiapan** (otomatis di akhir pipeline, atau `node scripts/rilis/siapkan.mjs --track <ID> --siklus <NNN>`): subtitle, `06-rilis.json`, lalu agent menulis `06-teks-rilis.json` (komentar, playlist, terjemahan; format di `scripts/pipeline/prompts/teks-rilis.md`).
 2. **Periksa** di dashboard: tonton video, baca teks, isi jadwal. Jadwal kosong berarti tayang segera.
-3. **Setujui** (kreator mengetik `SETUJU`), lalu **Kirim**. Alat menolak judul yang sudah ada di channel atau Page.
+3. **Setujui** (kreator mengetik `SETUJU`; ditolak bila `05-qa.md` belum `LULUS`), lalu **Kirim**. Alat menolak judul yang sudah ada di channel atau Page.
 4. **Pasca-tayang**: penjadwal memposting komentar pertama. Pin dan tugas manual lain ada di checklist.
 5. **Catat**: unggahan manual dicatat lewat "Catat yang sudah tayang"; status siklus disamakan lewat "Samakan status TRACK.md".
 

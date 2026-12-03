@@ -7,8 +7,8 @@ tahap: validasi
 channel: "Money Plumbing"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 5.5
-siklus_aktif: 001-approved-not-paid
-langkah_berikutnya: "005: tayang terjadwal 29 Nov - 1 Des; 002: ganti unggahan terjadwal 2-4 Des dengan versi produksi ulang sebelum tayang, lalu pin komentar dan video terkait setelah tayang; analitik lengkap 001 2026-12-02, 004 2026-12-04"
+siklus_aktif: 005-qris-one-sticker
+langkah_berikutnya: "analitik lengkap 004 2026-12-04; 003 (uji V2 variasi C, target 2026-12-21): buat brief dan folder siklus. 002 pengganti terjadwal 2-4 Des, pin dan video terkait sudah dicentang di dashboard"
 profil_publish: "moneyplumbing"     # profil Upload-Post channel uang
 pengecualian_qa: []                 # syarat bukti kreator di layar dihapus untuk semua konten (2026-11-27)
 menunggu_keputusan: null

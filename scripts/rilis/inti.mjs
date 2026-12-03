@@ -4,6 +4,7 @@
 import fs from "node:fs"; import path from "node:path"; import crypto from "node:crypto";
 import { ROOT as REPO, readJson, writeJson } from "../produksi/lib.mjs";
 import { sceneStarts } from "../pipeline/kemasan.mjs";
+import { statusGate } from "../pipeline/qa-gate.mjs";
 import { bacaPanduan } from "./panduan.mjs";
 import { buatSubtitle } from "./subtitle.mjs";
 
@@ -136,6 +137,9 @@ export function masalah(c, r) {
   const m = [];
   const qa = readJson(path.join(c.dir, "05-qa.auto.json"), null);
   if (!qa) m.push("QA otomatis belum dijalankan"); else if (qa.verdict === "GAGAL") m.push("QA otomatis GAGAL");
+  // QA anti-slop hanya menahan unggahan baru; siklus yang sudah terunggah tetap bisa diubah jadwalnya.
+  const adaUnggahan = !r.kunci_manual && !(r.uji_alat && c.nama.endsWith("-uji-alat")) && r.items.some((i) => !r.hasil[i.nama]?.youtube?.videoId || (r.facebook?.aktif && !r.hasil[i.nama]?.facebook));
+  if (adaUnggahan) { const g = statusGate(c.dir); if (g.kode !== 0) m.push(`05-qa.md belum LULUS: ${g.pesan}`); }
   for (const i of r.items) {
     const p = (s) => m.push(`${i.nama}: ${s}`); const sudah = r.hasil[i.nama]?.youtube?.videoId;
     if (!sudah && !r.kunci_manual) {

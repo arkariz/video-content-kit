@@ -8,7 +8,7 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
-langkah_berikutnya: "005: kreator mengisi jadwal dan menyetujui rilis di dashboard (SETUJU); catatan: 005 di luar paket V2, Short C1 10 Des dan C2 14 Des masih perlu riset dan naskah"
+langkah_berikutnya: "006 (Short C1, 10 Des): draf di branch T02-006 (belum digabung ke main), menunggu persetujuan naskah; C2 14 Des perlu riset dan naskah. 005 tayang 3 Des"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 profil_publish: "default"     # nama API profil Upload-Post yang tampil sebagai "equatorlogic" (channel Asia Tenggara)
 menunggu_keputusan: "005: jadwal tayang dan SETUJU di dashboard rilis"
@@ -73,7 +73,7 @@ Catatan: 002 tayang sebelum jendela V2 (2026-12-07) dan menggantikan judul Jawa;
 | 002-gta6-download-9-hours | GTA 6: Singapore Is Already Playing. Indonesia Has 8 Hours Left. | tayang | 2026-11-27 | uji-V2, variasi B; master 8:47 + 2 Shorts + thumbnail dirender 2026-11-26; QA otomatis lulus, QA manual belum; master dan 2 Shorts tayang di YouTube (01.00, 03.00, 06.30 WIB), dicatat dari platform; platform lain belum tercatat; 05-qa.md tidak ada |
 | 003-why-half-lives-on-one-island | Why Half of Indonesia Lives on One Island | tayang | 2026-11-29 | uji-V2, variasi B; master 8:12 + 2 Shorts + thumbnail dirender 2026-11-26; QA manual belum; master dan 2 Shorts terjadwal di YouTube 28 Nov 01.00, 03.00, 06.30 WIB (dicatat dari platform); 05-qa.md tidak ada |
 | 004-karhutla-who-lit-the-match | Indonesia Is Burning. Who Lit the Match? | tayang | 2026-11-30 | di luar V2; permintaan kreator; topik sensitif, wajib cek fakta sebelum publish; 05-qa.md LULUS atas keputusan kreator 2026-11-27 tanpa pemeriksaan |
-| 005-who-pays-for-new-trains | Indonesia Rejected Japan's Old Trains. Who Pays for the New Ones? (judul kerja) | siap-publish | 2026-12-03 | di luar V2; brief versi 2 disetujui; naskah revisi 2 disetujui 2026-11-30; angka Rp193 miliar dipakai dengan dua sumber |
+| 005-who-pays-for-new-trains | Indonesia Rejected Japan's Old Trains. Who Pays for the New Ones? (judul kerja) | tayang | 2026-12-03 | di luar V2; brief versi 2 disetujui; naskah revisi 2 disetujui 2026-11-30; angka Rp193 miliar dipakai dengan dua sumber |
 
 Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, `dianalisis`.
 
@@ -196,3 +196,4 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-12-03: Kreator menyetujui draf video 005 ("Sudah oke"); persetujuan still dicatat lewat draf. Subtitle EN/ID, rencana rilis, dan teks (komentar, terjemahan, Facebook) disiapkan. Jadwal kosong; belum disetujui atau dikirim.
 - 2026-12-03: Status 004 disamakan dengan hasil di dashboard rilis: tayang (2026-11-30).
 - 2026-12-03: Status 005 disamakan dengan hasil di dashboard rilis: siap-publish (2026-12-03).
+- 2026-12-03: Status 005 disamakan dengan hasil di dashboard rilis: tayang (2026-12-03).
