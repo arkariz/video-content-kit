@@ -28,3 +28,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Temuan QA T1-T4 diperbaiki (suara s19, s32, s43; label s02, s19, s32). QA ulang LULUS. Menunggu persetujuan still empat adegan.
 - 2026-12-03: Kreator menyetujui still yang berubah. Render master dan Shorts dimulai.
 - 2026-12-03: Master EN selesai dirender (10:40, belum dicampur musik). Pipeline dijeda sebelum Shorts atas permintaan kreator.
+- 2026-12-03: Shorts, campuran musik (EN dan audio ID), thumbnail, QA otomatis, paket review, dan rencana rilis selesai. Ditemukan inti tertutup caption di Short S1; menunggu keputusan. Belum dipublikasikan.

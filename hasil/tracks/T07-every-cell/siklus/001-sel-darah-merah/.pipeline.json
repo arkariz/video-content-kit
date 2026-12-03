@@ -1,0 +1,58 @@
+{
+  "log": [
+    {
+      "tahap": "visual",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-03T09:41:39.927Z"
+    },
+    {
+      "tahap": "kontrak",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-03T09:41:40.134Z"
+    },
+    {
+      "tahap": "qa-pra",
+      "kode": 0,
+      "detik": 1,
+      "waktu": "2026-12-03T09:41:41.013Z"
+    },
+    {
+      "tahap": "campur-audio",
+      "kode": 0,
+      "detik": 22,
+      "waktu": "2026-12-03T10:24:28.988Z"
+    },
+    {
+      "tahap": "thumbnail",
+      "kode": 0,
+      "detik": 21,
+      "waktu": "2026-12-03T10:24:50.565Z"
+    },
+    {
+      "tahap": "qa",
+      "kode": 0,
+      "detik": 1,
+      "waktu": "2026-12-03T10:24:51.596Z"
+    },
+    {
+      "tahap": "paket-review",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-03T10:24:52.002Z"
+    },
+    {
+      "tahap": "rilis",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-03T10:34:05.548Z"
+    },
+    {
+      "tahap": "rilis-teks",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-03T10:35:06.509Z"
+    }
+  ]
+}

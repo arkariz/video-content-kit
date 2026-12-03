@@ -1,0 +1,50 @@
+{
+  "track": "T07",
+  "siklus": "001",
+  "tanggal": "2026-12-03",
+  "durasi": "10:38",
+  "verdict": "LULUS-OTOMATIS (menunggu pemeriksaan manual)",
+  "temuan": [
+    {
+      "layer": "Struktur",
+      "level": "sedang",
+      "id": "S2",
+      "msg": "jarak re-hook terpanjang 129 dtk mulai 1:55 (target 60-90)",
+      "fix": "ubah satu scene di rentang itu jadi re-hook"
+    },
+    {
+      "layer": "Audio",
+      "level": "sedang",
+      "id": "A3",
+      "msg": "jenis/lisensi suara belum dicatat (assets.voice.type)",
+      "fix": "catat: clone milik kreator atau voice berlisensi komersial, paket berbayar"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P1",
+      "msg": "pasangan terbaik 84/100: \"Why Would a Cell Delete Its Own DNA?\" + \"THREW OUT ITS BRAIN\" (no-number, duplicate)",
+      "fix": "pakai pasangan ini atau perbaiki temuannya; skor adalah saran, bukan gate"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P2",
+      "msg": "judul \"The Cell That Throws Away Its Own Nucleus\": mobile (a mobile feed shows about \"The Cell That Throws Away Its Own...\" - check the subject survives)",
+      "fix": "subjek harus terbaca di 40 karakter pertama (feed mobile)"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "sedang",
+      "id": "P3",
+      "msg": "semua pasangan judul-thumbnail mengulang kata yang sama",
+      "fix": "thumbnail harus mengatakan yang tidak dikatakan judul"
+    }
+  ],
+  "manual": [
+    "Dengarkan audio: nada, artefak TTS, pengucapan istilah (kemunculan pertama)",
+    "Tonton master dan Shorts: irama, kecepatan animasi, bubble tidak menutup isi",
+    "Periksa fakta tiap klaim terhadap sumber",
+    "Setujui thumbnail dan judul"
+  ]
+}
