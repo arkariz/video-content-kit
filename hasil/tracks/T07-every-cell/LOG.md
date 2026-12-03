@@ -7,3 +7,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Rencana V2 disetujui kreator dan dikunci.
 - 2026-12-03: Channel YouTube "Microcosm - Every Cell in Your Body" (@microcosmis) terhubung untuk analitik (izin baca). Nama ini adalah channel yang disebut rencana V2; rencana tidak diubah.
 - 2026-12-03: Izin tulis alat rilis untuk channel T07 diberikan kreator. Unggah belum diuji di channel ini.
+- 2026-12-03: Setup profil channel dimulai: tiga konsep identitas dan draf teks profil di `channel/channel.md`, menunggu pilihan kreator.
