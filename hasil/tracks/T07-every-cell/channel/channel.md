@@ -2,14 +2,14 @@
 
 ## Identitas (2026-12-03)
 
-Keputusan kreator: **konsep A (maskot aksolotl)**, dengan **foto profil dari konsep B (satu sel menyala)**. Aset di bawah menunggu pilihan varian. Belum diunggah ke platform.
+Keputusan kreator: **konsep A (maskot aksolotl)**, dengan **foto profil dari konsep B (satu sel menyala)**. **Disetujui kreator 2026-12-03: foto profil `profil-B-kerumunan.png`, banner `banner-A-senja.png`, dan lembar aksolotl.** Varian lain disimpan sebagai arsip. Belum diunggah ke platform.
 
 | File | Isi |
 | --- | --- |
 | `profil-A-dunia.png` (1080×1080) | sel menyala di atas dunia bulat berisi sel jaringan, kapiler menembusnya; paling dekat dengan susunan contoh |
-| `profil-B-kerumunan.png` (**rekomendasi**) | sel menyala di antara kerumunan redup berlapis, cincin dan busur |
+| `profil-B-kerumunan.png` (**dipakai**) | sel menyala di antara kerumunan redup berlapis, cincin dan busur |
 | `profil-C-pembuluh.png` | sel di rongga pembuluh (potongan melintang) dikelilingi sel jaringan |
-| `banner-A-senja.png` (2560×1440, **rekomendasi**) | aksolotl di atas kapiler, sel menyala, tengara sel saraf dan deret epitel, sel darah putih, pulau sel |
+| `banner-A-senja.png` (2560×1440, **dipakai**) | aksolotl di atas kapiler, sel menyala, tengara sel saraf dan deret epitel, sel darah putih, pulau sel |
 | `banner-B-lagun.png` | komposisi sama, latar siang kehijauan |
 | `pratinjau.png` | potongan bulat (270, 98, 32 px) dan potongan banner di HP |
 | `maskot/` | lembar karakter aksolotl |

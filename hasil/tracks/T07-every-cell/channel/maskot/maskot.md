@@ -1,6 +1,6 @@
 # Maskot T07: aksolotl (nama belum ditentukan)
 
-Konsep dipilih kreator 2026-12-03. Gambar lembar **menunggu persetujuan**. **Belum dipasang di mesin video.**
+Konsep dan lembar disetujui kreator 2026-12-03. **Belum dipasang di mesin video.**
 
 - `lembar.png`: badan, tiga benda (kaca pembesar, sel topik, pipet), 8 ekspresi.
 - Kode: `../Aksolotl.tsx`. Render: `node hasil/tracks/T07-every-cell/channel/maskot/render.mjs`.

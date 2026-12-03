@@ -11,7 +11,7 @@ Dilihat lewat salinan JPEG kecil, berdampingan dengan gambar target P01b.
 | Kaca pembesar menempel pada huruf M | judul terlalu dekat | judul digeser ke kanan |
 | Ekspresi "ide" sama dengan "santai" | beda hanya ukuran mata | alis terangkat dan kilau |
 
-Hasil putaran 2: sel terbaca cakram bercekung, bukan berlubang; aksolotl, judul, dan sel masuk area aman HP; kaca pembesar lepas dari judul; ekspresi "ide" terbedakan. Sisa kecil: di `lembar.png` ujung insang dan kaca sedikit melewati tepi kartu. Skor dan persetujuan: menunggu kreator.
+Hasil putaran 2: sel terbaca cakram bercekung, bukan berlubang; aksolotl, judul, dan sel masuk area aman HP; kaca pembesar lepas dari judul; ekspresi "ide" terbedakan. Sisa kecil: di `lembar.png` ujung insang dan kaca sedikit melewati tepi kartu. Dilanjutkan di putaran 3.
 
 ## Putaran 3 (2026-12-03): kreator menilai "kurang kaya", contoh: banner dan profil T02 v3
 
@@ -24,4 +24,4 @@ Hasil putaran 2: sel terbaca cakram bercekung, bukan berlubang; aksolotl, judul,
 | Inti sel darah putih terbaca mata dadu | lobus bulat terpisah | lobus lonjong tersambung leher tipis |
 | Keping darah terbaca biskuit | bentuk kotak membulat kuning | siluet bertonjolan runcing, merah muda pucat |
 
-Skor dan persetujuan: menunggu kreator.
+**Disetujui kreator 2026-12-03** (banner A senja, foto profil B, lembar aksolotl). Tidak diberi skor angka.
