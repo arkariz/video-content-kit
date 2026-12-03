@@ -1828,8 +1828,8 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "glow hangat dari celah tulang kiri atas"
+     "cahaya besar putih kebiruan kiri atas (SinarBesar) di luar tulang",
+     "sumber emas di rongga sumsum"
     ],
     "contact_shadows": [
      "bayangan sel di permukaan balok"
@@ -1959,10 +1959,10 @@
      "far": "kisi balok tulang sebagai siluet dua nada; daratan peta memudar",
      "mid": "gugus sel sumsum beragam ukuran; potongan ujung tulang dengan kisi",
      "subject": "kisi tulang lalu rongga berisi sumsum",
-     "fg": "sudut balok tulang gelap di kiri bawah; serpih cangkang tulang bergeser",
+     "fg": "tepi sel gelap biru malam kiri dan kanan (tulang utuh); dinding sel ungu hampir hitam kanan bawah (rongga sumsum)",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "palette": "malam biru dingin di luar tulang (lanjut dari senja s08), lalu sumsum magenta-plum dengan sumber emas di rongga",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -1979,19 +1979,19 @@
     }
    ],
    "composition": {
-    "camera": "turun dari peta, masuk kisi",
+    "camera": "tulang utuh di tengah, kamera mendekat ke ujung yang retak dan menyelam ke kisi (z 1 ke 2,7), zoom tembus ke satu rongga lalu tarik mundur pelan sambil memutar",
     "placement": "16:9: tulang x 0,50 tinggi 70%; rongga terpilih x 0,42 y 0,55. 9:16: tulang berdiri vertikal memenuhi y 0,15 sampai 0,72",
     "focal": "satu rongga merah",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "the coral cell on the route map hovers over the bone place, a question of light circling its missing nucleus",
+    "initial": "a whole bone stands under cool night light; its end cracks open toward the spongy lattice",
     "sequence": [
      "camera dives from the map toward the bone",
      "the shell slides aside and the lattice rotates slightly into view (kata: spongy)",
      "camera pushes into the pocket, cells jostle, flow moves in the vessel (kata: marrow)"
     ],
-    "camera_move": "dive lalu push ke rongga",
+    "camera_move": "tulang utuh di tengah, kamera mendekat ke ujung yang retak dan menyelam ke kisi (z 1 ke 2,7), zoom tembus ke satu rongga lalu tarik mundur pelan sambil memutar",
     "secondary": "aliran di pembuluh rongga",
     "transition": "push | jembatan gagasan: satu sel di rongga membelah",
     "final": "rongga penuh sel di sekitar pembuluh berkelok",
@@ -2027,8 +2027,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "glow hangat dari celah tulang kiri atas"
+     "sumber emas di rongga sumsum atas tengah"
     ],
     "contact_shadows": [
      "bayangan sel di permukaan balok"
@@ -2161,10 +2160,10 @@
      "far": "kisi balok tulang sebagai siluet dua nada; sumsum buram warna",
      "mid": "gugus sel sumsum beragam ukuran; rak balok dengan jalur samping menyala",
      "subject": "sel induk membelah",
-     "fg": "sudut balok tulang gelap di kiri bawah; balok kiri",
+     "fg": "dinding sel ungu hampir hitam kiri dan bawah",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "palette": "sumsum magenta-plum dengan emas",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -2180,7 +2179,7 @@
     }
    ],
    "composition": {
-    "camera": "dekat, geser mengikuti anak sel",
+    "camera": "dekat pada sel induk (z 1,55), ikut anak yang bergeser ke kanan sambil mundur, berhenti di pembanding ukuran; callout inti besar",
     "placement": "16:9: induk x 0,35; anak bergeser ke x 0,62; cakram pudar pembanding x 0,82. 9:16: induk y 0,30; anak y 0,55; pembanding y 0,70",
     "focal": "inti besar",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -2191,7 +2190,7 @@
      "cell stretches, pinches and divides, daughter slides away (kata: Parent)",
      "size ghost slides next to it, nucleus pulses (kata: nucleus, large)"
     ],
-    "camera_move": "push pelan dan lateral",
+    "camera_move": "dekat pada sel induk (z 1,55), ikut anak yang bergeser ke kanan sambil mundur, berhenti di pembanding ukuran; callout inti besar",
     "secondary": "untaian inti bergerak",
     "transition": "hold | jembatan gagasan: anak sel bergabung ke cincin",
     "final": "sel besar berinti di samping siluet cakram dua kali lebih kecil",
@@ -2225,8 +2224,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "glow hangat dari celah tulang kiri atas"
+     "sumber emas kanan atas rongga"
     ],
     "contact_shadows": [
      "bayangan sel di permukaan balok"
@@ -2390,10 +2388,10 @@
      "far": "kisi balok tulang sebagai siluet dua nada; pembuluh dan sel lemak",
      "mid": "gugus sel sumsum beragam ukuran; cincin sel muda di sekitar pusat",
      "subject": "makrofag besar bangkit di tengah",
-     "fg": "sudut balok tulang gelap di kiri bawah; balok tulang gelap bawah",
+     "fg": "dinding sel ungu hampir hitam di tiga tepi",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "palette": "sumsum magenta-plum dengan emas",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -2420,7 +2418,7 @@
     }
    ],
    "composition": {
-    "camera": "sedang, naik kecil saat makrofag muncul",
+    "camera": "lebar saat sel muda berenang ke cincin, dorong pelan ke makrofag yang naik, lalu dekat pada lengan yang merangkul",
     "placement": "16:9: makrofag x 0,48 y 0,50 tinggi 55%; enam sampai delapan sel muda melingkar. 9:16: makrofag y 0,45; cincin lonjong vertikal",
     "focal": "badan besar makrofag",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -2432,7 +2430,7 @@
      "body unfolds and breathes slowly (kata: macrophage)",
      "arms stretch one after another and touch each neighbour"
     ],
-    "camera_move": "push lalu orbit kecil",
+    "camera_move": "lebar saat sel muda berenang ke cincin, dorong pelan ke makrofag yang naik, lalu dekat pada lengan yang merangkul",
     "secondary": "lengan bergerak pelan, sel muda bernapas",
     "transition": "cut | jembatan gagasan: satu lengan menjadi jalur butir besi",
     "final": "lengan merangkul beberapa sel muda",
@@ -2466,8 +2464,8 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "glow hangat dari celah tulang kiri atas"
+     "sumber emas kanan atas rongga",
+     "pendar jingga manik besi"
     ],
     "contact_shadows": [
      "bayangan sel di permukaan balok"
@@ -2629,10 +2627,10 @@
      "far": "kisi balok tulang sebagai siluet dua nada; sel lain pudar",
      "mid": "gugus sel sumsum beragam ukuran; separuh cincin dekat lengan",
      "subject": "satu lengan dan satu sel muda",
-     "fg": "sudut balok tulang gelap di kiri bawah; ujung lengan kedua",
+     "fg": "dinding sel ungu hampir hitam kiri bawah dan kanan",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "palette": "sumsum magenta-plum dengan emas; manik besi cokelat bercahaya jingga",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -2659,7 +2657,7 @@
     }
    ],
    "composition": {
-    "camera": "dekat makro",
+    "camera": "dekat pada lengan makrofag, ikuti manik besi ke sel muda, tarik mundur saat sel membelah dan hemoglobin menumpuk",
     "placement": "16:9: lengan dari kiri; sel muda x 0,60 y 0,50. 9:16: lengan dari atas; sel y 0,52",
     "focal": "butir besi yang masuk",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -2670,7 +2668,7 @@
      "beads travel along the arm into the cell (kata: iron)",
      "two divisions in quick succession, coral fill rising (kata: hemoglobin)"
     ],
-    "camera_move": "tracking butir",
+    "camera_move": "dekat pada lengan makrofag, ikuti manik besi ke sel muda, tarik mundur saat sel membelah dan hemoglobin menumpuk",
     "secondary": "isi koral naik",
     "transition": "hold | jembatan gagasan: inti sel anak mulai memadat",
     "final": "dua sel anak berisi koral di cincin",
@@ -2704,8 +2702,8 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar dari pusat sel"
+     "pendar ungu dari inti",
+     "cahaya hangat kanan atas"
     ],
     "contact_shadows": [
      "bayangan lembut benda di bangku kerja"
@@ -2829,10 +2827,10 @@
      "far": "bentuk organel jauh sebagai siluet; membran jauh",
      "mid": "serat rangka dan kantong; serat rangka dan butir hemoglobin",
      "subject": "inti besar dengan untaian",
-     "fg": "lengkung membran gelap dekat kamera; membran gelap kiri",
+     "fg": "tepi membran sel merah tua hampir hitam di kiri dan kanan",
      "atmos": "partikel dalam"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; indigo, magenta, toska membran, koral isi",
+    "palette": "dalam sel muda: merah koral dengan inti ungu, emas di tepi",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -2849,7 +2847,7 @@
     }
    ],
    "composition": {
-    "camera": "iris masuk lalu diam dengan dolly kecil",
+    "camera": "iris masuk ke dalam sel, lalu dolly pelan ke inti yang memadat sampai garis luar ukuran awal hampir memenuhi bingkai",
     "placement": "16:9: inti x 0,50 y 0,48; garis bayang ukuran awal tetap. 9:16: inti y 0,42",
     "focal": "inti yang mengecil",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -2860,7 +2858,7 @@
      "threads sway loosely",
      "coils tighten and the sphere contracts inside the outline (kata: tenth)"
     ],
-    "camera_move": "dolly masuk pelan",
+    "camera_move": "iris masuk ke dalam sel, lalu dolly pelan ke inti yang memadat sampai garis luar ukuran awal hampir memenuhi bingkai",
     "secondary": "butir mengapung",
     "transition": "hold | jembatan gagasan: inti padat mulai bergeser ke samping",
     "final": "bola gelap kecil di dalam siluet ukuran awal",
@@ -2897,8 +2895,8 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "glow hangat dari celah tulang kiri atas"
+     "sumber emas di belakang sel hero",
+     "kilau kuning di leher saat putus"
     ],
     "contact_shadows": [
      "bayangan sel di permukaan balok"
@@ -3065,10 +3063,10 @@
      "far": "kisi balok tulang sebagai siluet dua nada; kisi tulang dan cincin sel lain",
      "mid": "gugus sel sumsum beragam ukuran; lengan makrofag di belakang kanan menunggu",
      "subject": "satu sel muda besar",
-     "fg": "sudut balok tulang gelap di kiri bawah; balok gelap kiri bawah",
+     "fg": "dinding sel ungu hampir hitam kiri bawah dan kanan",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "palette": "sumsum magenta lebih hangat, emas di belakang sel hero",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -3107,7 +3105,7 @@
     }
    ],
    "composition": {
-    "camera": "dekat sejajar, satu sudut tetap",
+    "camera": "satu shot panjang: mulai lebar dengan sedikit miring, dorong ke leher saat cincin mengencang, tahan, tarik mundur saat inti lepas; posisi x kamera tetap di sekitar sel supaya Short tegak tetap terbingkai",
     "placement": "16:9: sel x 0,45 y 0,46 tinggi 55%; inti bergeser ke kiri; label di langit rongga atas. 9:16: sel y 0,42 tinggi 34%; inti bergeser ke bawah; label atas",
     "focal": "leher bercincin",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -3119,7 +3117,7 @@
      "ring tightens like a drawstring, cell shape pulls into two unequal parts (kata: side, ring)",
      "bulge deforms, neck snaps, both pieces recoil with a damped wobble (kata: breaks)"
     ],
-    "camera_move": "push 8% sepanjang tiga kalimat",
+    "camera_move": "satu shot panjang: mulai lebar dengan sedikit miring, dorong ke leher saat cincin mengencang, tahan, tarik mundur saat inti lepas; posisi x kamera tetap di sekitar sel supaya Short tegak tetap terbingkai",
     "secondary": "sel gemetar halus, sel latar bernapas",
     "transition": "hold | jembatan gagasan: inti terbungkus melayang ke arah lengan",
     "final": "sel koral berlekuk di kanan, inti terbungkus di kiri",
@@ -3156,8 +3154,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "glow hangat dari celah tulang kiri atas"
+     "sumber emas atas tengah"
     ],
     "contact_shadows": [
      "bayangan sel di permukaan balok"
@@ -3324,10 +3321,10 @@
      "far": "kisi balok tulang sebagai siluet dua nada; banyak pulau sel lain",
      "mid": "gugus sel sumsum beragam ukuran; lengan dan badan makrofag di kanan",
      "subject": "inti bertanda",
-     "fg": "sudut balok tulang gelap di kiri bawah; balok tulang",
+     "fg": "dinding sel ungu hampir hitam kiri dan bawah; tulang spons gelap di tepi saat tarik mundur",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "palette": "sumsum magenta dengan emas; tanda kuning pada paket",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -3354,7 +3351,7 @@
     }
    ],
    "composition": {
-    "camera": "dekat lalu mundur lebar",
+    "camera": "ikuti paket bertanda ke lengan makrofag, lalu zoom tembus dan tarik mundur jauh ke banyak cincin sumsum dengan penghitung",
     "placement": "16:9: inti x 0,36; makrofag x 0,66; shot 3 banyak pulau, penghitung di balok kanan atas. 9:16: inti y 0,55; makrofag y 0,32; penghitung y 0,15",
     "focal": "tanda kuning lalu lengan",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -3366,7 +3363,7 @@
      "arm closes, membrane folds around the package and pulls it inside (kata: takes)",
      "swallows flicker across depth while the counter climbs (kata: million)"
     ],
-    "camera_move": "mengikuti inti masuk, lalu pull-out",
+    "camera_move": "ikuti paket bertanda ke lengan makrofag, lalu zoom tembus dan tarik mundur jauh ke banyak cincin sumsum dengan penghitung",
     "secondary": "tanda berkedip",
     "transition": "push | jembatan gagasan: lengan yang sama berhenti di depan sel muda",
     "final": "banyak penelanan berkedip di berbagai kedalaman",
@@ -3401,8 +3398,8 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "glow hangat dari celah tulang kiri atas"
+     "sumber emas kanan atas",
+     "pendar toska perisai"
     ],
     "contact_shadows": [
      "bayangan sel di permukaan balok"
@@ -3569,10 +3566,10 @@
      "far": "kisi balok tulang sebagai siluet dua nada; cincin sel",
      "mid": "gugus sel sumsum beragam ukuran; makrofag di tengah antara dua benda",
      "subject": "makrofag dengan dua lengan menimbang dua benda",
-     "fg": "sudut balok tulang gelap di kiri bawah; balok bawah",
+     "fg": "dinding sel ungu hampir hitam kiri dan kanan",
      "atmos": "partikel plasma halus naik pelan"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, magenta redup, gading tulang, koral untuk sel yang dibahas",
+    "palette": "sumsum plum dengan emas tua",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -3600,7 +3597,7 @@
     }
    ],
    "composition": {
-    "camera": "sedang frontal",
+    "camera": "geser antara paket di kiri dan sel muda di kanan mengikuti lengan yang ragu, lalu potong ke close-up perisai di permukaan sel",
     "placement": "16:9: inti bertanda kiri x 0,25; makrofag x 0,50; sel muda kanan x 0,75. 9:16: inti atas; makrofag tengah; sel muda bawah di atas pita caption",
     "focal": "perisai toska",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -3612,7 +3609,7 @@
      "arm hooks the tag, then relaxes as the cell passes (kata: signal)",
      "shield glows and the arm recoils softly (kata: alone)"
     ],
-    "camera_move": "diam lalu push ke permukaan sel muda",
+    "camera_move": "geser antara paket di kiri dan sel muda di kanan mengikuti lengan yang ragu, lalu potong ke close-up perisai di permukaan sel",
     "secondary": "lengan berayun",
     "transition": "cut | jembatan gagasan: sel muda yang dibiarkan berjalan pergi",
     "final": "lengan menarik diri dari perisai",

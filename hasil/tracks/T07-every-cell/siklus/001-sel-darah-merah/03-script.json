@@ -554,17 +554,17 @@
       "shots": [
         {
           "sentence": 1,
-          "show": "the coral cell on the route map hovers over the bone place, a question of light circling its missing nucleus",
+          "show": "a whole bone stands under cool night light; its end cracks open toward the spongy lattice",
           "scale": "map",
-          "motion": "camera dives from the map toward the bone",
-          "transition": "push"
+          "motion": "camera closes in on the bone end as it opens",
+          "transition": "iris"
         },
         {
           "sentence": 2,
           "show": "cutaway of a bone end: pale outer shell and a honeycomb lattice of struts inside with shadowed pockets",
           "scale": "object",
           "motion": "the shell slides aside and the lattice rotates slightly into view",
-          "transition": "wipe",
+          "transition": "hold",
           "labels": [
             {
               "text": "SPONGY BONE",
@@ -674,7 +674,7 @@
           "show": "young round cells drift in from the marrow pocket and settle into a ring around an empty center where a large shadow rises",
           "scale": "inside",
           "motion": "cells slide into a circle, the large shape rises between them",
-          "transition": "push"
+          "transition": "cut"
         },
         {
           "sentence": 2,
