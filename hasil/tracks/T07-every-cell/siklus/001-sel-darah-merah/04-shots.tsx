@@ -5,6 +5,7 @@
 // Render: node hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-kunci-visual/render.mjs
 import React from "react";
 import { bab1 } from "./parts/bab1";
+import { babA } from "./parts/babA";
 import { bab2 } from "./parts/bab2";
 import { bab3 } from "./parts/bab3";
 import { bab4 } from "./parts/bab4";
@@ -173,7 +174,8 @@ const Kv37L: React.FC = () => <Celah teks={false} label />;
 
 const satu = (C: React.FC, focus = 1010) => [shot(C, { labels: "own", drift: false, focus })];
 export default defineShots({
-  s01: bab1.s01, s02: bab1.s02, s03: bab1.s03, s04: bab1.s04, s05: bab1.s05, s06: bab1.s06, s07: bab1.s07, s08: bab1.s08, s09: bab1.s09,
+  // bab A ditulis ulang gaya sinema (04-rencana-sinema.md); bab lain menyusul
+  s01: babA.s01, s02: babA.s02, s03: babA.s03, s04: babA.s04, s05: babA.s05, s06: babA.s06, s07: babA.s07, s08: babA.s08, s09: bab1.s09,
   s10: bab2.s10, s11: bab2.s11, s12: bab2.s12, s13: bab2.s13, s14: bab2.s14, s15: bab2.s15, s16: bab2.s16, s17: bab2.s17, s18: bab2.s18, s19: bab2.s19, s20: bab2.s20, s21: bab2.s21,
   s22: bab3.s22, s23: bab3.s23, s24: bab3.s24, s25: bab3.s25, s26: bab3.s26, s27: bab3.s27, s28: bab3.s28, s29: bab3.s29, s30: bab3.s30, s31: bab3.s31, s32: bab3.s32,
   s33: bab4.s33, s34: bab4.s34, s35: bab4.s35, s36: bab4.s36, s37: bab4.s37, s38: bab4.s38, s39: bab4.s39, s40: bab4.s40, s41: bab4.s41, s42: bab4.s42, s43: bab4.s43,

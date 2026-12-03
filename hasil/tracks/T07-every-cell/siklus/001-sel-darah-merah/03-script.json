@@ -63,7 +63,7 @@
           "show": "the camera picks the yellow-rimmed cell out of the crowd and closes in; a faint textbook cell with a round central part is laid over it and the same spot on the red cell is empty",
           "scale": "object",
           "motion": "other cells fall back, camera pushes in, the ghost overlay appears and the empty centre pulses",
-          "transition": "push",
+          "transition": "hold",
           "labels": [
             {
               "text": "MISSING",
@@ -156,7 +156,7 @@
           "show": "the yellow-rimmed cell alone in the middle of a dark plum space, the cast-off centre drifting away into shadow",
           "scale": "object",
           "motion": "slow push toward the cell, a held beat before the question label",
-          "transition": "cut",
+          "transition": "silang",
           "labels": [
             {
               "text": "WHY?",

@@ -51,17 +51,26 @@ export const sabit = (x: number, y: number, rx: number, ry: number, a: number, b
 };
 
 /** latar: langit dalam dengan inti cahaya emas di S dan sinar lebar lembut (T25, T26) */
-export const Langit: React.FC<{ S: V2; t: number; kuat?: number }> = ({ S, t, kuat = 1 }) => { const id = useSid(); return (
+/**
+ * Palet langit per adegan (produksi ulang gaya sinema 2026-12-03, 04-rencana-sinema.md): 7 henti gradien dari sumber cahaya
+ * ke tepi, warna sinar, dan warna bayangan tepi (Gelap). Bawaan = palet sumsum lama (bab B), jadi adegan yang belum ditulis ulang tidak berubah.
+ */
+export type PaletLangit = { stops: [string, string, string, string, string, string, string]; sinar: string; gelap: [string, string, string] };
+export const PALET_SUMSUM: PaletLangit = { stops: ["#ffeab0", "#ffbb52", "#e8683c", "#8c2a66", "#461c72", "#1c1458", "#080628"], sinar: "#ffd27a", gelap: ["#120a46", "#1a0e52", "#0a0630"] };
+const PaletCtx = React.createContext<PaletLangit>(PALET_SUMSUM);
+export const Palet: React.FC<{ p: PaletLangit; children: React.ReactNode }> = ({ p, children }) => <PaletCtx.Provider value={p}>{children}</PaletCtx.Provider>;
+export const usePalet = () => React.useContext(PaletCtx);
+export const Langit: React.FC<{ S: V2; t: number; kuat?: number }> = ({ S, t, kuat = 1 }) => { const id = useSid(); const P = usePalet(); return (
   <g>
     <defs>
       <radialGradient id={`l${id}`} gradientUnits="userSpaceOnUse" cx={S[0]} cy={S[1]} r={1450}>
-        <stop offset={0} stopColor="#ffeab0" /><stop offset={0.07} stopColor="#ffbb52" /><stop offset={0.15} stopColor="#e8683c" /><stop offset={0.25} stopColor="#8c2a66" /><stop offset={0.38} stopColor="#461c72" /><stop offset={0.6} stopColor="#1c1458" /><stop offset={1} stopColor="#080628" />
+        {[0, 0.07, 0.15, 0.25, 0.38, 0.6, 1].map((o, i) => <stop key={i} offset={o} stopColor={P.stops[i]} />)}
       </radialGradient>
     </defs>
     <rect x={-1200} y={-700} width={4320} height={2480} fill={`url(#l${id})`} />
     <g opacity={kuat * 0.55}>
       <g transform={`translate(${S[0]} ${S[1]}) rotate(${t * 1.4})`}>{Array.from({ length: 13 }, (_, i) => { const a = (i / 13) * 6.283 + R(i, 3) * 0.3, h = 0.03 + R(i, 4) * 0.08;
-        return <path key={i} d={`M0 0L${f(Math.cos(a - h) * 1700)} ${f(Math.sin(a - h) * 1700)}L${f(Math.cos(a + h) * 1700)} ${f(Math.sin(a + h) * 1700)}Z`} fill="#ffd27a" opacity={0.04 + R(i, 5) * 0.07} />; })}</g>
+        return <path key={i} d={`M0 0L${f(Math.cos(a - h) * 1700)} ${f(Math.sin(a - h) * 1700)}L${f(Math.cos(a + h) * 1700)} ${f(Math.sin(a + h) * 1700)}Z`} fill={P.sinar} opacity={0.04 + R(i, 5) * 0.07} />; })}</g>
     </g>
   </g>); };
 
@@ -75,8 +84,8 @@ export const Butir: React.FC<{ S: V2; n: number; seed: number; t: number; r?: [n
 export const Tekstur: React.FC<{ o?: number }> = () => null;
 
 /** tekan tepi bingkai ke biru malam di sekitar sumber (bayangan dalam) */
-export const Gelap: React.FC<{ S: V2; o?: number }> = ({ S, o = 0.88 }) => { const id = useSid(); return (
-  <g><radialGradient id={`g${id}`} gradientUnits="userSpaceOnUse" cx={S[0] + 90} cy={S[1] + 80} r={1250}><stop offset={0.2} stopColor="#120a46" stopOpacity={0} /><stop offset={0.55} stopColor="#1a0e52" stopOpacity={0.34} /><stop offset={1} stopColor="#0a0630" stopOpacity={0.82} /></radialGradient><rect x={-1200} y={-700} width={4320} height={2480} fill={`url(#g${id})`} opacity={o} /></g>); };
+export const Gelap: React.FC<{ S: V2; o?: number }> = ({ S, o = 0.88 }) => { const id = useSid(); const G = usePalet().gelap; return (
+  <g><radialGradient id={`g${id}`} gradientUnits="userSpaceOnUse" cx={S[0] + 90} cy={S[1] + 80} r={1250}><stop offset={0.2} stopColor={G[0]} stopOpacity={0} /><stop offset={0.55} stopColor={G[1]} stopOpacity={0.34} /><stop offset={1} stopColor={G[2]} stopOpacity={0.82} /></radialGradient><rect x={-1200} y={-700} width={4320} height={2480} fill={`url(#g${id})`} opacity={o} /></g>); };
 
 /** makrofag: badan besar tak beraturan, juluran meruncing, vakuola berisi (C38, C39); bidang datar bertingkat */
 export const MakrofagKaya: React.FC<{ x: number; y: number; r: number; S: V2; t: number; seed?: number; redam?: number; lengan: [number, number, number][] }> = ({ x, y, r, S, t, seed = 5, redam = 0.34, lengan }) => {
