@@ -13,3 +13,14 @@ Ini uji arah (kreator 2026-12-03: dramatis dan sinematik, acuan R12 sampai R14, 
 | Cekungan sel menyerupai lubang donat (bertentangan C04) | cincin gelap kontras tinggi | cekungan dilunakkan | putaran 2 |
 | Garis laju seperti strip antarmuka; kurung ukuran mengganggu | garis lurus seragam; kurung di atas lidah sel | garis lengkung meruncing; kurung dibuang | putaran 2 |
 | Makrofag seperti virus kartun | lengan tipis seragam berujung bola | lengan meruncing, badan sebagian keluar bingkai | putaran 2 |
+
+## Putaran 2 (thumb A, still s37)
+
+Hasil putaran 1: judul tidak lagi menutup mata, leher terbaca, badan sel bervolume, dinding lebih tebal, cekungan tidak lagi seperti donat.
+
+| Masalah | Penyebab | Perbaikan | Hasil |
+| --- | --- | --- | --- |
+| Makrofag masih terbaca virus yang menyerang | badan kecil utuh dengan lengan lurus menyebar | di thumbnail: besar, sebagian keluar bingkai, dua lengan melengkung menjangkau inti; bawaan lengan lebih bengkok | putaran 3 |
+| Pita serat di limpa seperti klem pipa | pita digambar di depan bibir, sejajar dan rapi | pita dipindah ke dinding belakang, bibir depan polos | putaran 3 |
+| Serat latar depan seperti tongkat hitam | garis tajam | diburamkan (hanya latar depan ekstrem) | putaran 3 |
+| Inti terlontar mepet tepi bawah | sel terlalu rendah | sel dinaikkan sedikit, arah keluar lebih mendatar | putaran 3 |

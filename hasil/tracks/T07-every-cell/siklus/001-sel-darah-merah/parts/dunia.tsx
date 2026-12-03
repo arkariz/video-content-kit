@@ -22,6 +22,14 @@ export const gumpal = (x: number, y: number, rx: number, ry: number, seed: numbe
   const mid = (i: number) => [(p[i][0] + p[(i + 1) % n][0]) / 2, (p[i][1] + p[(i + 1) % n][1]) / 2];
   return `M${f(mid(n - 1)[0])} ${f(mid(n - 1)[1])}` + p.map((q, i) => `Q${f(q[0])} ${f(q[1])} ${f(mid(i)[0])} ${f(mid(i)[1])}`).join("") + "Z";
 };
+/** pita meruncing sepanjang kurva kuadrat dari (0,0) lewat m ke u: lebar w0 di pangkal, w1 di ujung */
+export const tirus = (m: V2, u: V2, w0: number, w1: number, n = 14) => {
+  const a: string[] = [], b: string[] = [];
+  for (let i = 0; i <= n; i++) { const q = i / n, v = 1 - q, x = 2 * v * q * m[0] + q * q * u[0], y = 2 * v * q * m[1] + q * q * u[1];
+    const dx = 2 * v * m[0] + 2 * q * (u[0] - m[0]), dy = 2 * v * m[1] + 2 * q * (u[1] - m[1]), l = Math.hypot(dx, dy) || 1, w = (w1 + (w0 - w1) * (1 - q) ** 1.6) / 2;
+    a.push(`${f(x - (dy / l) * w)} ${f(y + (dx / l) * w)}`); b.unshift(`${f(x + (dy / l) * w)} ${f(y - (dx / l) * w)}`); }
+  return `M${a.join("L")}L${b.join("L")}Z`;
+};
 export const redup = (t: Tones, k: number): Tones => t.map((c) => lerpColor(c, GELAP, k)) as Tones;
 
 export const Pendar: React.FC<{ x: number; y: number; r: number; c: string; o?: number }> = ({ x, y, r, c, o = 0.7 }) => { const id = useSid(); return (
@@ -85,7 +93,7 @@ export const Makrofag: React.FC<{ x: number; y: number; r: number; t: number; k?
       {lengan.map(([a, p, bengkok], i) => { const an = ((a + Math.sin(t * 0.9 + i * 1.7) * 4) * Math.PI) / 180, c = Math.cos(an), s = Math.sin(an), L = r * (1 + p * 0.62);
         const m: V2 = [c * L * 0.62 - s * r * bengkok, s * L * 0.62 + c * r * bengkok], u: V2 = [c * L, s * L];
         const d = `M0 0Q${f(m[0])} ${f(m[1])} ${f(u[0])} ${f(u[1])}`;
-        return <g key={i}>{garis(d, tn[0], r * 0.3)}{garis(d, tn[2], r * 0.21)}<g transform={`translate(${f(r * 0.03)} ${f(-r * 0.04)})`}>{garis(d, tn[3], r * 0.035, 0.85, `${r * 0.4} ${r * 0.22}`)}</g><circle cx={u[0]} cy={u[1]} r={r * 0.15} fill={tn[2]} /><circle cx={u[0] + r * 0.03} cy={u[1] - r * 0.04} r={r * 0.06} fill={tn[3]} /></g>; })}
+        return <g key={i}><path d={tirus(m, u, r * 0.74, r * 0.13)} fill={tn[0]} /><g transform={`translate(${f(r * 0.025)} ${f(-r * 0.035)})`}><path d={tirus(m, u, r * 0.58, r * 0.08)} fill={tn[2]} />{garis(d, tn[3], r * 0.03, 0.8, `${r * 0.35} ${r * 0.3}`)}</g><circle cx={u[0]} cy={u[1]} r={r * 0.075} fill={tn[2]} /></g>; })}
       <Shade d={gumpal(0, 0, r, r * 0.92, seed, 0.13, 11, t)} tones={tn} L={KUNCI} s={[r * 0.07, r * 0.22, r * 0.08]}>
         {Array.from({ length: 26 }, (_, i) => { const a = R(seed + i, 21) * 6.28, d = Math.sqrt(R(seed + i, 22)) * r * 0.82, kk = r * (0.035 + R(seed + i, 23) * 0.07); return <g key={i}><circle cx={Math.cos(a) * d} cy={Math.sin(a) * d} r={kk} fill={i % 3 ? tn[0] : tn[3]} opacity={0.8} /><circle cx={Math.cos(a) * d + kk * 0.25} cy={Math.sin(a) * d - kk * 0.3} r={kk * 0.35} fill={tn[3]} /></g>; })}
         <path d={bulat(-r * 0.18, r * 0.12, r * 0.31, r * 0.25)} fill={redup(INTI, k)[1]} /><path d={bulat(-r * 0.13, r * 0.07, r * 0.17, r * 0.13)} fill={redup(INTI, k)[2]} />
@@ -99,14 +107,14 @@ export const Makrofag: React.FC<{ x: number; y: number; r: number; t: number; k?
  */
 export const SelLontar: React.FC<{ r: number; e: number; arah: number; t: number; mata?: boolean }> = ({ r, e, arah, t, mata = false }) => {
   const a = (arah * Math.PI) / 180, c = Math.cos(a), s = Math.sin(a), nx = -s, ny = c;
-  const rn = r * 0.4, jarak = r * (0.35 + e * 1.38), cx = c * jarak, cy = s * jarak;
+  const rn = r * 0.4, jarak = r * (0.35 + e * 1.74), cx = c * jarak, cy = s * jarak;
   const di = (u: number, v: number) => `${f(c * u + nx * v)} ${f(s * u + ny * v)}`;
   // leher membran: dari badan ke bungkus inti, menyempit di tengah seiring e
-  const ujung = jarak - rn * 0.35, pinch = r * (0.34 - e * 0.22), tengah = (r * 0.72 + ujung) / 2;
+  const ujung = jarak - rn * 0.55, pinch = r * (0.34 - e * 0.22), tengah = (r * 0.9 + ujung) / 2;
   const leher = `M${di(r * 0.55, r * 0.5)}C${di(r * 0.95, r * 0.34)} ${di(tengah - r * 0.12, pinch)} ${di(tengah, pinch)}C${di(tengah + r * 0.14, pinch)} ${di(ujung - r * 0.12, rn * 0.8)} ${di(ujung, rn * 0.92)}L${di(ujung, -rn * 0.92)}C${di(ujung - r * 0.12, -rn * 0.8)} ${di(tengah + r * 0.14, -pinch)} ${di(tengah, -pinch)}C${di(tengah - r * 0.12, -pinch)} ${di(r * 0.95, -r * 0.34)} ${di(r * 0.55, -r * 0.5)}Z`;
   const badan = gumpal(0, 0, r, r * 0.95, 41, 0.055, 10, t);
   const guncang = Math.sin(t * 34) * r * 0.006 * e;
-  const bungkus = gumpal(cx, cy, rn * 1.24, rn * 1.2, 57, 0.06, 9, t);
+  const bungkus = gumpal(cx, cy, rn * 1.13, rn * 1.1, 57, 0.06, 9, t);
   return (
     <g transform={`translate(${guncang} ${-guncang})`}>
       <Pendar x={0} y={0} r={r * 2.15} c="#ff4668" o={0.55} />
@@ -125,13 +133,18 @@ export const SelLontar: React.FC<{ r: number; e: number; arah: number; t: number
       {garis(`M${cx - rn * 1.06} ${cy + rn * 0.15}Q${cx - rn * 0.86} ${cy + rn * 0.86} ${cx - rn * 0.2} ${cy + rn * 1.04}`, "#7ff4ff", rn * 0.08, 0.9)}
       {/* badan sel */}
       <Shade d={badan} tones={KORAL} L={KUNCI} s={[r * 0.07, r * 0.23, r * 0.085]}>
+        {/* cahaya dalam dari sisi kunci dan pantulan inti */}
+        <Pendar x={r * 0.36} y={-r * 0.5} r={r * 1.25} c="#ffb04a" o={0.95} />
+        <Pendar x={c * r * 0.92} y={s * r * 0.92} r={r * 0.85} c="#8a5cff" o={0.75} />
+        {[[-0.28, 0.42, 0.34, 0.27], [0.46, 0.3, 0.27, 0.33], [-0.5, -0.26, 0.2, 0.17]].map(([x, y, a, b], i) => <path key={i} d={gumpal(x * r, y * r, a * r, b * r, 120 + i, 0.16, 8, t)} fill="#ff8a66" opacity={0.34} />)}
         {/* ceruk bekas inti */}
         <path d={bulat(c * r * 0.34, s * r * 0.34, r * 0.5, r * 0.46)} fill={KORAL[0]} opacity={0.5} />
         <path d={bulat(c * r * 0.42, s * r * 0.42, r * 0.34, r * 0.31)} fill={KORAL[1]} opacity={0.75} />
         {/* gumpalan hemoglobin (C48), bukan jumlah literal */}
-        {Array.from({ length: 46 }, (_, i) => { const aa = i * 2.4, d = r * Math.sqrt((i + 3) / 52) * 0.9, kk = r * (0.016 + R(i, 91) * 0.036), x = Math.cos(aa) * d, y = Math.sin(aa) * d;
+        {Array.from({ length: 30 }, (_, i) => { const aa = i * 2.4, d = r * Math.sqrt((i + 8) / 40) * 0.9, kk = r * (0.012 + R(i, 91) ** 2 * 0.042), x = Math.cos(aa) * d, y = Math.sin(aa) * d;
           return i % 4 ? <circle key={i} cx={x} cy={y} r={kk} fill={y < x ? "#ffd27a" : KORAL[0]} opacity={0.6} /> : <path key={i} d={`M${x} ${y}l${kk * 2.6} ${kk * 0.9}`} stroke={KORAL[0]} strokeWidth={kk * 1.5} strokeLinecap="round" opacity={0.55} />; })}
-        {garis(bulat(0, 0, r * 0.83, r * 0.78), KORAL[3], r * 0.016, 0.45, `${r * 0.5} ${r * 0.3} ${r * 0.1} ${r * 0.6}`)}
+        {garis(bulat(0, 0, r * 0.86, r * 0.81), KORAL[3], r * 0.024, 0.7, `${r * 0.9} ${r * 0.22} ${r * 0.12} ${r * 0.5}`)}
+        {garis(bulat(0, 0, r * 0.79, r * 0.745), "#ff9a6a", r * 0.011, 0.55, `${r * 0.3} ${r * 0.34}`)}
       </Shade>
       {/* rim dingin sisi jauh (sebagian), kilap hangat sisi kunci */}
       {garis(`M${-r * 0.97} ${-r * 0.02}Q${-r * 0.93} ${r * 0.62} ${-r * 0.36} ${r * 0.88}`, "#59e8ff", r * 0.045, 0.95, `${r * 0.55} ${r * 0.12} ${r * 0.18} ${r * 0.1}`)}
@@ -177,8 +190,9 @@ export const SelTerobos: React.FC<{ r: number; gap: number; p: number; t: number
       <Pendar x={-r * 0.9} y={0} r={r * 2.2} c="#ff4668" o={0.45} />
       <Shade d={d} tones={KORAL} L={KUNCI} s={[r * 0.07, r * 0.22, r * 0.08]}>
         {/* cekungan bikonkaf yang tertarik memanjang (C04) */}
-        <path d={bulat(-r * 0.98, r * 0.04, r * 0.46, r * 0.37)} fill={KORAL[0]} opacity={0.55} />
-        <path d={bulat(-r * 0.9, r * 0.09, r * 0.34, r * 0.25)} fill={KORAL[2]} opacity={0.75} />
+        <Pendar x={-r * 0.5} y={-r * 0.55} r={r * 1.3} c="#ffa84a" o={0.85} />
+        <path d={bulat(-r * 0.98, r * 0.04, r * 0.5, r * 0.39)} fill={KORAL[1]} opacity={0.42} />
+        <path d={bulat(-r * 0.93, r * 0.09, r * 0.42, r * 0.3)} fill="#ff6a5e" opacity={0.8} />
         {[-0.5, -0.18, 0.22, 0.52].map((k, i) => <g key={i}>{garis(`M${-r * 1.4} ${r * k}C${-r * 0.7} ${r * k * 0.8} ${-r * 0.25} ${h * k * 1.4} ${r * 0.05} ${h * k * 1.3}S${ujung - kepala} ${kepala * k} ${ujung - kepala * 0.35} ${kepala * k * 0.9}`, i < 2 ? "#ffc27a" : KORAL[0], r * 0.032, 0.7, `${r * 0.34} ${r * 0.16}`)}</g>)}
       </Shade>
       {garis(`M${-r * 1.66} ${r * 0.12}Q${-r * 1.55} ${r * 0.74} ${-r * 0.98} ${r * 0.88}`, "#59e8ff", r * 0.05, 0.95, `${r * 0.5} ${r * 0.12}`)}
@@ -193,19 +207,20 @@ export const SelTerobos: React.FC<{ r: number; gap: number; p: number; t: number
 };
 
 /** dua bibir dinding sinus yang hampir bertemu di y=0 (C28). x = tengah celah. */
-export const Bibir: React.FC<{ gap: number; t: number; lebar?: number; tinggi?: number }> = ({ gap, t, lebar = 200, tinggi = 900 }) => {
+export const Bibir: React.FC<{ gap: number; t: number; lebar?: number; tinggi?: number; tones?: Tones; polos?: boolean }> = ({ gap, t, lebar = 200, tinggi = 900, tones = LIMPA, polos = false }) => {
   const g = gap / 2, w = lebar;
-  const atas = `M${-w * 1.25} ${-tinggi}C${-w * 0.6} ${-tinggi * 0.7} ${-w * 1.35} ${-g - 300} ${-w * 0.95} ${-g - 150}C${-w * 0.75} ${-g - 30} ${-w * 0.35} ${-g} 0 ${-g}C${w * 0.42} ${-g} ${w * 0.98} ${-g - 36} ${w * 1.1} ${-g - 170}C${w * 1.36} ${-g - 330} ${w * 0.7} ${-tinggi * 0.72} ${w * 1.3} ${-tinggi}Z`;
-  const bawah = `M${-w * 1.35} ${tinggi}C${-w * 0.7} ${tinggi * 0.7} ${-w * 1.4} ${g + 310} ${-w} ${g + 156}C${-w * 0.8} ${g + 32} ${-w * 0.38} ${g} 0 ${g}C${w * 0.44} ${g} ${w * 0.94} ${g + 38} ${w * 1.08} ${g + 174}C${w * 1.34} ${g + 340} ${w * 0.66} ${tinggi * 0.74} ${w * 1.26} ${tinggi}Z`;
+  const atas = `M${-w * 2.3} ${-tinggi}C${-w * 1.5} ${-tinggi * 0.62} ${-w * 1.35} ${-g - 300} ${-w * 0.95} ${-g - 150}C${-w * 0.75} ${-g - 30} ${-w * 0.35} ${-g} 0 ${-g}C${w * 0.42} ${-g} ${w * 0.98} ${-g - 36} ${w * 1.1} ${-g - 170}C${w * 1.36} ${-g - 330} ${w * 1.4} ${-tinggi * 0.62} ${w * 2.2} ${-tinggi}Z`;
+  const bawah = `M${-w * 2.4} ${tinggi}C${-w * 1.55} ${tinggi * 0.62} ${-w * 1.4} ${g + 310} ${-w} ${g + 156}C${-w * 0.8} ${g + 32} ${-w * 0.38} ${g} 0 ${g}C${w * 0.44} ${g} ${w * 0.94} ${g + 38} ${w * 1.08} ${g + 174}C${w * 1.34} ${g + 340} ${w * 1.38} ${tinggi * 0.62} ${w * 2.25} ${tinggi}Z`;
   return (
     <g>{[atas, bawah].map((d, i) => { const s = i ? 1 : -1; return (
       <g key={i}>
         {garis(d, "#ff4f86", 30, 0.18)}
-        <Shade d={d} tones={LIMPA} L={KUNCI} s={[14, 46, 18]}>
+        <Shade d={d} tones={tones} L={KUNCI} s={[14, 46, 18]}>
           {[1, 2, 3, 4].map((k) => <g key={k}>{garis(`M${-w * (1.15 - k * 0.05)} ${s * (g + 96 * k + 40)}C${-w * 0.7} ${s * (g + 96 * k - 40)} ${w * 0.6} ${s * (g + 96 * k - 48)} ${w * 1.12} ${s * (g + 96 * k + 50)}`, k % 2 ? "#c03468" : "#2c0622", 20 - k * 2, 0.9, `${120 + k * 40} ${26 + k * 6}`)}</g>)}
           {Array.from({ length: 40 }, (_, j) => <circle key={j} cx={(R(j + i * 50, 3) - 0.5) * w * 2.3} cy={s * (g + 50 + R(j + i * 50, 4) * 520)} r={4 + R(j, 5) * 11} fill={j % 3 ? "#2c0622" : "#e0527a"} opacity={0.75} />)}
           <path d={bulat(w * 0.1, s * (g + 215 + Math.sin(t + i) * 3), w * 0.46, 66)} fill="#2a1070" /><path d={bulat(w * 0.16, s * (g + 205), w * 0.24, 34)} fill="#7452e0" />
         </Shade>
+        {!polos && [0, 1].map((k) => { const y = s * (g + 190 + k * 230), d2 = `M${-w * 2.1} ${y + s * 60}C${-w * 0.9} ${y - s * 26} ${w * 0.9} ${y - s * 20} ${w * 2.1} ${y + s * 74}`; return <g key={k}>{garis(d2, "#1a0318", 40 - k * 8, 0.95)}{garis(d2, "#8e2358", 24 - k * 6)}{garis(d2, "#ff6f9c", 5, 0.8, "90 70 30 120")}</g>; })}
         {garis(`M${-w * 0.78} ${s * (g + 30)}C${-w * 0.45} ${s * (g + 9)} ${w * 0.46} ${s * (g + 9)} ${w * 0.86} ${s * (g + 48)}`, "#ffb0b8", 11, 0.95, "150 22 46 20")}
       </g>); })}
     </g>);

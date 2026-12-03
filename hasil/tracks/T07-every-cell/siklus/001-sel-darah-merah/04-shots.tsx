@@ -3,7 +3,7 @@
 // Render: node hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-kunci-visual/render.mjs
 import React from "react";
 import { Frame, defineShots, shot, useShot } from "@r3";
-import { Arus, Bibir, Busur, KORAL, Kilau, Latar, LIMPA, Makrofag, Massa, Pendar, SelJauh, SelLontar, SelTerobos, Serat, Sinar, TOSKA, garis, gumpal, redup } from "./parts/dunia";
+import { Arus, Bibir, Busur, KORAL, Kilau, Latar, LIMPA, Makrofag, Massa, Pendar, SelJauh, SelLontar, SelTerobos, Serat, Sinar, TOSKA, gumpal, redup, tirus } from "./parts/dunia";
 
 const KIRI_BAWAH = "M-420 700C-220 640 -40 690 90 760C250 760 330 850 330 930C470 950 600 1060 640 1300L-420 1300Z";
 const KANAN_ATAS = "M1500 -420C1480 -150 1580 -30 1690 20C1660 150 1760 250 1860 250C1880 380 2040 430 2320 400L2320 -420Z";
@@ -14,7 +14,7 @@ const Populasi: React.FC<{ t: number; daftar: number[][] }> = ({ t, daftar }) =>
 /** Pelontaran inti (C18). Satu karya untuk thumbnail A dan B (hanya kata yang beda) dan still hero s14. */
 const Lontar: React.FC<{ mata: boolean; teks: boolean }> = ({ mata, teks }) => {
   const { t, vertical } = useShot();
-  const h = vertical ? { x: 1010, y: 610, r: 200, arah: 108 } : teks ? { x: 1385, y: 600, r: 345, arah: 163 } : { x: 1180, y: 500, r: 310, arah: 158 };
+  const h = vertical ? { x: 1010, y: 610, r: 200, arah: 108 } : teks ? { x: 1400, y: 730, r: 318, arah: 164 } : { x: 1180, y: 500, r: 310, arah: 158 };
   return (
     <Frame vignette={0.75}>
       <Latar />
@@ -52,12 +52,13 @@ const Celah: React.FC<{ mata: boolean; teks: boolean }> = ({ mata, teks }) => {
       <g>{(vertical ? [[800, 380, 34, 0.6], [1240, 920, 44, 0.55]] : [[330, 330, 52, 0.62], [610, 905, 38, 0.7], [1760, 800, 60, 0.55], [840, 165, 28, 0.74]]).map(([x, y, r, k], i) => <SelJauh key={i} x={x} y={y} r={r} k={k} seed={i * 7 + 2} t={t} inti={false} />)}</g>
       <Arus a={vertical ? [700, 760] : [-100, 700]} k={[c.x - c.r * 2, c.y]} b={[c.x, c.y]} n={300} seed={17} c={["#ff5fb0", "#ffa53c", "#c03468"]} lebar={vertical ? 150 : 250} t={t * 2} s={6} />
       <g transform={`translate(${c.x} ${c.y})`}>
-        <Pendar x={c.w * 0.9} y={0} r={c.gap * 3.4} c="#ffe0a0" o={0.9} />
+        <g transform={`translate(${c.w * 0.95} 0) scale(1.08 1)`} opacity={0.9}><Bibir gap={c.gap * 1.35} t={t + 2} lebar={c.w * 0.8} tinggi={1000} tones={redup(LIMPA, 0.55)} polos /></g>
+        <Pendar x={c.w * 0.9} y={0} r={c.gap * 3.4} c="#ffe0a0" o={0.95} />
+        <Pendar x={c.w * 0.7} y={0} r={c.gap * 1.2} c="#fff6dc" o={0.9} />
         <SelTerobos r={c.r} gap={c.gap} p={0.78} t={t} mata={mata} />
         <Bibir gap={c.gap} t={t} lebar={c.w * 0.82} tinggi={1000} />
-        {/* kurung ukuran celah: perbandingan dengan lebar sel dilihat dari gambar */}
-        {!teks && !vertical && garis(`M${c.w * 1.02} ${-c.gap / 2}h34v${c.gap}h-34`, "#ffe24a", 9)}
-        {[0, 1, 2, 3, 4, 5].map((i) => <g key={i}>{garis(`M${-c.r * 2.45 - i * 14} ${(i - 2.5) * c.r * 0.34}h${-90 - (i % 3) * 60}`, "#ffb061", 9 - (i % 3) * 2, 0.6)}</g>)}
+        {/* jejak gerak: pita lengkung meruncing di belakang sel */}
+        {[-1.05, -0.62, -0.1, 0.55, 1.02].map((k, i) => <g key={i} transform={`translate(${-c.r * (1.85 + (i % 2) * 0.25)} ${k * c.r * 0.82})`}><path d={tirus([-c.r * 0.7, k * c.r * 0.1], [-c.r * (1.35 + (i % 3) * 0.4), k * c.r * 0.34], c.r * (0.09 - (i % 3) * 0.018), 1)} fill={i % 2 ? "#ff7a8a" : "#ffc27a"} opacity={0.75 - (i % 3) * 0.14} /></g>)}
         {Array.from({ length: 12 }, (_, i) => <Kilau key={i} x={c.w * 0.5 + ((i * 53) % 360)} y={((i * 97) % 260) - 130} r={6 + (i % 4) * 4} o={0.55} />)}
       </g>
       <g opacity={0.96}><Serat seed={61} n={vertical ? 2 : 5} c="#12030f" w={34} box={vertical ? [640, 1010, 600, 90] : [-200, 1000, 2000, 150]} /></g>
