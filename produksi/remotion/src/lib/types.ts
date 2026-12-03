@@ -13,4 +13,5 @@ export type SceneProps = {
   /** mesin R3 (gaya-visual.md): shot berwaktu dari render.mjs dan modul komponen adegan siklus */
   r3?: { module: string; track: string; shots: import("../r3/context").R3ShotSpec[]; transisi?: "halus" | "klasik" };
 };
-export type VideoProps = { trackId: string; lang: Lang; scenes: SceneProps[]; hookOverride?: string; captionMode?: "word" | "sentence" };
+export type VideoProps = { trackId: string; lang: Lang; scenes: SceneProps[]; hookOverride?: string; /** "none" = tanpa caption terbakar (master siklus baru; caption diunggah sebagai SRT/CC) */
+  captionMode?: "word" | "sentence" | "none" };

@@ -123,6 +123,8 @@ Setiap track punya palet sendiri (bagian 8), dan setiap scene punya palet turuna
 - Warna yang punya makna nyata dipertahankan: air bersih biru-cyan, darah merah, daun hijau. Warna semantik tidak boleh melawan warna nyata subjek.
 
 ### 3.3 Kontras dan keterbacaan
+- **Hierarki nilai (keputusan kreator 2026-12-03, dari video acuan):** adegan boleh kaya dan ramai, asalkan nilainya bertingkat: latar depan hampir hitam, sumber cahaya hampir putih, subjek di nilai tengah-terang dengan saturasi tertinggi, lingkungan di antaranya. Jangan semua tepi bernilai tengah.
+- **Palet per adegan:** setiap scene memilih satu keluarga analog (misalnya sore jingga-merah muda, malam biru-indigo, sumsum merah-ungu-emas) dari palet track; pergantian bab boleh berganti keluarga. Hindari satu campuran warna yang sama di setiap frame video.
 - Subjek utama adalah yang **paling jenuh dan paling kontras** di frame. Kontras lightness-nya terhadap latar di sekitarnya minimal sekitar 25 poin.
 - Teks label: kontras minimal 4,5:1 terhadap isian pilnya.
 - Satu aksen komplementer per frame, kecuali saat membandingkan dua pihak.
@@ -139,7 +141,7 @@ Setiap track punya palet sendiri (bagian 8), dan setiap scene punya palet turuna
 | Rim | Garis T2 berwarna sumber cahaya atau warna langit di tepi yang membelakangi cahaya. Memisahkan subjek dari latar gelap. |
 | Bayangan kontak dan jatuh | Wajib bila benda menyentuh permukaan. Datar, gelap, ber-opasitas, mengikuti alas. |
 | Oklusi | Lipatan, sudut dalam, dan bagian yang tertutup diberi nada bayangan inti |
-| Sumber cahaya nyata | Lampu, matahari, inti aktif: glow radial lembut + kilau 4 sudut; benda di dekatnya mendapat rim berwarna sumber |
+| Sumber cahaya nyata | Lampu, matahari, inti aktif: glow radial lembut + kilau 4 sudut; benda di dekatnya mendapat rim berwarna sumber. Adegan pembuka bab sebaiknya punya satu sumber cahaya **besar** (`SinarBesar`, boleh keluar bingkai) yang menjadi titik paling terang frame |
 | Suasana | Hangat (senja, matahari): cahaya kuning-oranye, bayangan ungu. Dingin (malam, dalam tubuh, laut): cahaya cyan, bayangan biru tua-ungu. |
 
 ### 4.2 Lapisan kedalaman
@@ -149,10 +151,10 @@ Setiap track punya palet sendiri (bagian 8), dan setiap scene punya palet turuna
 | 2. Lingkungan jauh | Siluet kota, bukit, hutan | L3, 1 sampai 2 nada, warna digeser **40 sampai 70%** ke warna langit |
 | 3. Lingkungan tengah | Struktur tempat (gedung dekat, dinding pembuluh, jalan) | L2, 3 nada, warna digeser **10 sampai 30%** ke langit |
 | 4. Subjek | Benda utama dan pendukung yang berinteraksi | L1/L2, rendering penuh, tidak digeser |
-| 5. Latar depan | Daun, batu, awan, benda yang lewat dekat kamera | Besar, gelap, kontras rendah, sebagian keluar bingkai. Blur hanya bila sangat dekat. |
+| 5. Latar depan | Daun, batu, awan, dinding sel, benda yang lewat dekat kamera | Besar, hampir hitam, sebagian keluar bingkai, di 2 sampai 3 tepi (`Bingkai`). Boleh kabur ringan (blur 5 sampai 9) karena sangat dekat kamera. |
 | 6. Atmosfer | Partikel, hujan, kabut, kilau | Tipis, tidak menutupi subjek |
 
-- **Perspektif udara** dibuat dengan menggeser warna ke langit, bukan dengan blur. Makin jauh, makin kecil, makin sedikit detail, dan makin dekat ke warna langit.
+- **Perspektif udara** dibuat dengan menggeser warna ke langit, bukan dengan blur. Pengecualian (keputusan kreator 2026-12-03, melonggarkan aturan P01b "kedalaman dari geser warna, bukan blur"): kabur boleh dipakai untuk lapisan latar depan, atau untuk seluruh bidang yang sengaja tidak fokus saat label tajam di atasnya. Kabur tidak dipakai pada subjek L1. Makin jauh, makin kecil, makin sedikit detail, dan makin dekat ke warna langit.
 - **Tumpang tindih** wajib di setiap frame.
 - **Parallax:** kecepatan geser tiap lapisan sebanding dengan kedekatannya ke kamera (angka di PIPELINE.md).
 - **Transisi skala:** lapisan subjek pada skala lama menjadi latar pada skala baru.
@@ -170,7 +172,8 @@ Setiap track punya palet sendiri (bagian 8), dan setiap scene punya palet turuna
 
 - **Satu fokus per frame.** Fokus diletakkan di titik sepertiga, atau di tengah bila subjek simetris atau sedang diperkenalkan.
 - **Struktur:** pakai diagonal, horizon melengkung, atau jalur berkelok yang membawa mata ke fokus.
-- **Pembingkai:** latar depan gelap di satu atau dua tepi.
+- **Pembingkai:** latar depan gelap di dua atau tiga tepi (`Bingkai`), satu hue dengan palet scene.
+- **Subjek kecil di dunia besar** boleh dipakai untuk skala; fokus tetap dijaga lewat nilai, saturasi, cahaya, dan gerak kamera.
 - **Ruang negatif** di arah gerak dan arah pandang subjek.
 - **Hierarki:** subjek > pendukung > lingkungan tengah > lingkungan jauh > latar, dibangun lewat ukuran, kontras, saturasi, dan detail.
 - **Sudut kamera bermakna:**
@@ -178,7 +181,7 @@ Setiap track punya palet sendiri (bagian 8), dan setiap scene punya palet turuna
   - dari atas untuk peta dan sistem;
   - dari bawah untuk skala besar dan ancaman;
   - potongan (cutaway) untuk isi dalam.
-- **Zona aman:** label dan benda penting di atas y 860 pada 16:9 (pita caption) dan di sepertiga tengah pada 9:16. Tepi 5% kosong dari teks.
+- **Zona aman:** label dan benda penting di atas y 860 pada 16:9 (pita caption; master siklus baru tanpa caption terbakar tetap memakai batas ini untuk CC dan Shorts) dan di sepertiga tengah pada 9:16. Tepi 5% kosong dari teks.
 - **Vertikal (9:16):** subjek ditumpuk tegak. Jangan memotong tengah 16:9 bila subjek atau label jadi keluar bingkai (cara reframe di PIPELINE.md).
 
 ## 6. Adaptasi per jenis subjek

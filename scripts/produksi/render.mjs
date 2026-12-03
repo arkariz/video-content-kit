@@ -45,7 +45,9 @@ const dubbed = [];
 if (o.dub) for (const s of scenes) { const ms = script.scenes.find((x) => x.id === s.id).duration_ms?.[o.dub]; if (!ms) throw new Error(`${s.id}: belum ada audio ${o.dub}`);
   s.audio = `audio/${o.track}/${o.siklus}/${o.dub}/${s.id}.mp3`; const rate = (ms / 1000) * FPS / (s.durationFrames - 2); if (rate > 1) { s.audioRate = Math.round(rate * 1000) / 1000; dubbed.push([s.id, s.audioRate]); } }
 // caption per kalimat untuk semua siklus; "word" hanya untuk siklus lama yang sudah dirender begitu
-const props = { trackId: o.track, lang, scenes, vertical: comp !== "Master16x9", captionMode: script.caption_mode ?? "sentence" };
+// Master siklus baru (gaya halus) tanpa caption terbakar: penonton memakai CC (SRT dari alat rilis). Shorts tetap bercaption. --caption memaksa caption.
+const tanpaCaption = comp === "Master16x9" && transisi === "halus" && !o.caption;
+const props = { trackId: o.track, lang, scenes, vertical: comp !== "Master16x9", captionMode: tanpaCaption ? "none" : script.caption_mode ?? "sentence" };
 const tmp = path.join(ROOT, "produksi/render", `.props-${o.track}-${o.siklus}${contoh ? "-contoh" : ""}.json`); writeJson(tmp, props);
 const tag = cut ? "-" + cut : o.scenes ? "-" + ids.join("-") : "";
 const outRel = o.dub ? `${outBase}/${comp}${tag}-audio-${o.dub}.m4a` : `${outBase}/${comp}${tag}-${lang}.mp4`; fs.mkdirSync(path.dirname(path.join(ROOT, "produksi", outRel)), { recursive: true });

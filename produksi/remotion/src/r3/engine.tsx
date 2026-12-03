@@ -1,16 +1,19 @@
 // Mesin R3: merender `shots` satu scene. Shot mulai di kata pertama kalimatnya (waktu dari render.mjs / scripts/produksi/r3.mjs),
-// label muncul di katanya. Transisi: gaya "halus" (bawaan, silang berkamera) atau "klasik" (siklus lama), PIPELINE.md "Transisi".
+// label muncul di katanya. Transisi: gaya "halus" (bawaan: potong keras, iris organik, panel geser, zoom tembus, silang)
+// atau "klasik" (siklus lama), PIPELINE.md "Transisi". Kamera berkunci (opts.kamera) dari film.tsx.
 import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import type { SceneProps } from "../lib/types";
 import { Backdrop, Bubble, Frame, H, Pill, SANS, W, clamp, mix, seg } from "./kit";
 import { R3Label, R3ShotSpec, R3Word, ShotProvider, labelP, makeCtx } from "./context";
 import { ShotDef, getShots, toDef } from "./registry";
+import { KAMERA_DIAM, gumpalan, kameraPada, waktuKunci } from "./film";
 
 /** Lama transisi (detik). Sama dengan TRANS_S di scripts/produksi/r3.mjs. */
-export const TRANS = { iris: 0.45, wipe: 0.4, push: 0.3, cut: 0, hold: 0 } as const;
-/** Gaya halus: setiap pergantian gambar disilang, berpusat di kata pertama kalimat. */
-export const TRANS_HALUS = { iris: 0.9, wipe: 0.8, push: 0.8, cut: 0.35, hold: 0 } as const;
+export const TRANS = { iris: 0.45, wipe: 0.4, push: 0.3, cut: 0, hold: 0, silang: 0 } as const;
+/** Gaya halus (keputusan kreator 2026-12-03): cut = potong keras untuk gambar yang bersambung; iris = gumpalan organik menutup ke hitam
+ *  lalu membuka; wipe = panel baru menggeser dari kanan; push = zoom menembus titik `from`; silang = larut (pergantian waktu). Berpusat di kata pertama. */
+export const TRANS_HALUS = { iris: 1.0, wipe: 0.75, push: 0.9, cut: 0, hold: 0, silang: 0.6 } as const;
 const isHalus = (s: SceneProps) => s.r3?.transisi !== "klasik";
 const LABEL_BG = ["#e2573d", "#2c8c86", "#3f7cac", "#8b6bb1", "#d8322b"];
 
@@ -36,7 +39,7 @@ export function buildSegments(s: SceneProps, fps: number, chained: boolean): Seg
       if (!on) g.transition = "cut";
     } else {
       const lo = segs[k - 1].start + 0.3;
-      if (halus) { g.enterA = d > 0 ? Math.max(lo, g.start - d / 2) : g.start; g.pivot = g.start; g.enterB = d > 0 ? Math.max(g.enterA, Math.min(g.enterA + d, g.end - 0.1)) : g.start; }
+      if (halus) { g.enterA = d > 0 ? Math.max(lo, g.start - d / 2) : g.start; g.enterB = d > 0 ? Math.max(g.enterA, Math.min(g.enterA + d, g.end - 0.1)) : g.start; g.pivot = (g.enterA + g.enterB) / 2; }
       else if (tr === "iris") { g.enterA = Math.max(lo, g.start - d); g.pivot = g.start; g.enterB = g.start; }
       else if (tr === "wipe") { g.enterA = Math.max(lo, g.start - d / 2); g.pivot = g.start; g.enterB = g.enterA + d; }
       else if (tr === "push") { g.enterA = g.start; g.pivot = g.start; g.enterB = g.start + 0.5; }
@@ -67,31 +70,42 @@ const SegView: React.FC<{ g: Seg; t: number; T: number; s: SceneProps; vertical:
   const owner = g.shots[0]; const opts = g.def?.opts ?? {}; const dur = g.end - g.start;
   const ctx = makeCtx({
     t, T, dur, sceneId: s.id, track: s.r3?.track ?? "", index: g.k, vertical, shot: owner, shots: g.shots, labels: g.labels, words: g.words,
-    faces: Object.assign({}, ...g.shots.map((x) => x.faces ?? {})), mood: g.shots.map((x) => x.mood).filter(Boolean).at(-1), bubble: g.shots.map((x) => x.bubble).filter(Boolean)[0],
+    faces: Object.assign({}, ...g.shots.map((x) => x.faces ?? {})), cam: KAMERA_DIAM, mood: g.shots.map((x) => x.mood).filter(Boolean).at(-1), bubble: g.shots.map((x) => x.bubble).filter(Boolean)[0],
   });
   const C = g.def?.C;
-  const drift = opts.drift === false ? "" : `translate(${Math.sin(t * 0.37 + g.k) * 9}px, ${Math.cos(t * 0.29 + g.k) * 6}px) scale(${1 + 0.045 * clamp(t / Math.max(1, dur + 0.6))})`;
+  if (opts.kamera) ctx.cam = kameraPada(t, waktuKunci(opts.kamera, ctx.word, dur));
+  const c = ctx.cam;
+  const drift = opts.kamera ? (opts.paralaks ? "" : `translate(${W / 2}px, ${H / 2}px) rotate(${c.r}deg) scale(${c.z}) translate(${-c.x}px, ${-c.y}px)`)
+    : opts.drift === false ? "" : `translate(${Math.sin(t * 0.37 + g.k) * 9}px, ${Math.cos(t * 0.29 + g.k) * 6}px) scale(${1 + 0.045 * clamp(t / Math.max(1, dur + 0.6))})`;
   const focus = vertical ? (opts.focus ?? W / 2) : W / 2;
   const fixed = opts.labels && opts.labels !== "own" ? opts.labels : {};
   const n = g.labels.length, bgs = opts.labelBg ?? LABEL_BG;
   const bubbleP = ctx.bubble && opts.bubble !== "own" ? seg(t, 0.6, 0.85, Easing.out(Easing.back(1.8))) * (1 - seg(t, g.out, g.out + 0.2)) : 0;
+  // kamera berkunci: label tidak ikut membesar; posisi tetapnya (koordinat dunia) dipetakan ke layar
+  const keLayar = (x: number, y: number): [number, number] => {
+    if (!opts.kamera) return [x, y];
+    const a = (c.r * Math.PI) / 180, dx = (x - c.x) * c.z, dy = (y - c.y) * c.z;
+    return [W / 2 + dx * Math.cos(a) - dy * Math.sin(a), H / 2 + dx * Math.sin(a) + dy * Math.cos(a)];
+  };
+  const overlay = (opts.labels !== "own" && n > 0) || bubbleP > 0 ? (
+    <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
+      {opts.labels !== "own" && g.labels.map((l, i) => {
+        const at = fixed[l.text], m = at ? keLayar(at[0], at[1]) : null;
+        const x0 = m ? m[0] : vertical ? focus : W / 2 + (i - (n - 1) / 2) * 540, y = m ? m[1] : vertical ? 260 + i * 120 : 150;
+        const half = l.text.length * 14 + 60, x = clamp(x0, focus - visW / 2 + half + 30, focus + visW / 2 - half - 30); // Shorts: tetap di dalam layar
+        return <Pill key={l.text + i} x={x} y={y} text={l.text} p={labelP(t, l)} bg={bgs[i % bgs.length]} ptr={at?.[2] ?? (at ? "down" : "none")} size={44} />;
+      })}
+      {bubbleP > 0 && <Bubble x={opts.bubbleAt?.[0] ?? 1380} y={opts.bubbleAt?.[1] ?? 360} text={ctx.bubble!} p={bubbleP} />}
+    </svg>
+  ) : null;
   return (
     <AbsoluteFill style={{ width: W, height: H, transform: `translateX(${W / 2 - focus}px)` }}>
-      <AbsoluteFill style={{ width: W, height: H, transform: drift, transformOrigin: "50% 50%" }}>
+      <AbsoluteFill style={{ width: W, height: H, transform: drift, transformOrigin: opts.kamera ? "0 0" : "50% 50%" }}>
         <ShotProvider value={ctx}>{C ? <C /> : <Placeholder id={s.id} spec={owner} t={t} />}</ShotProvider>
-        {/* label dan bubble otomatis ikut kamera melayang, jadi tetap menempel pada bendanya */}
-        {(opts.labels !== "own" && n > 0) || bubbleP > 0 ? (
-          <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
-            {opts.labels !== "own" && g.labels.map((l, i) => {
-              const at = fixed[l.text];
-              const x0 = at ? at[0] : vertical ? focus : W / 2 + (i - (n - 1) / 2) * 540, y = at ? at[1] : vertical ? 260 + i * 120 : 150;
-              const half = l.text.length * 14 + 60, x = clamp(x0, focus - visW / 2 + half + 30, focus + visW / 2 - half - 30); // Shorts: tetap di dalam layar
-              return <Pill key={l.text + i} x={x} y={y} text={l.text} p={labelP(t, l)} bg={bgs[i % bgs.length]} ptr={at?.[2] ?? (at ? "down" : "none")} size={44} />;
-            })}
-            {bubbleP > 0 && <Bubble x={opts.bubbleAt?.[0] ?? 1380} y={opts.bubbleAt?.[1] ?? 360} text={ctx.bubble!} p={bubbleP} />}
-          </svg>
-        ) : null}
+        {/* tanpa kamera berkunci, label dan bubble ikut kamera melayang supaya tetap menempel pada bendanya */}
+        {!opts.kamera && overlay}
       </AbsoluteFill>
+      {opts.kamera && overlay}
     </AbsoluteFill>
   );
 };
@@ -121,13 +135,29 @@ export const R3Scene: React.FC<{ s: SceneProps; prev?: SceneProps; vertical: boo
   const shift = (d?: ShotDef | null) => (vertical ? W / 2 - (d?.opts.focus ?? W / 2) : 0); // koordinat segmen → layar (Shorts)
   const o0 = g.def?.opts.from ?? [W / 2, H / 2]; const origin: [number, number] = [o0[0] + shift(g.def), o0[1]];
   if (halus && inTrans) {
-    // silang berkamera: tanpa garis, cincin, kilat, atau blur. Lapisan bawah selalu menutup penuh.
-    const p = seg(T, g.enterA, g.enterB, Easing.inOut(Easing.sin));
-    const layer = (key: string, x: Seg, isPrev: boolean, opacity: number, transform = "none") => <AbsoluteFill key={key} style={{ opacity, transform, transformOrigin: key === "a" || key === "b" ? "50% 50%" : `${origin[0]}px ${origin[1]}px` }}>{view(x, isPrev)}</AbsoluteFill>;
-    if (g.transition === "push") layers.push(layer("i", g, false, 1), layer("o", outgoing!, outIsPrev, 1 - p, `scale(${1 + 0.35 * p})`)); // menyelam menembus gambar lama
-    else if (g.transition === "wipe") layers.push(layer("a", g, false, 1, `translateX(${100 * (1 - p)}px) scale(${1.12 - 0.12 * p})`), layer("b", outgoing!, outIsPrev, 1 - p, `translateX(${-100 * p}px) scale(${1 + 0.12 * p})`)); // kamera bergeser
-    else if (g.transition === "iris") layers.push(layer("o", outgoing!, outIsPrev, 1), layer("i", g, false, p, `scale(${1.22 - 0.22 * p})`)); // gambar baru mengendap dari dekat
-    else layers.push(layer("o", outgoing!, outIsPrev, 1), layer("i", g, false, p)); // silang pendek
+    // tanpa garis, cincin, kilat, atau blur. Latar akar hitam, jadi celah iris dan tepi panel terbaca sebagai gelap.
+    const layer = (key: string, x: Seg, isPrev: boolean, style: React.CSSProperties = {}) => <AbsoluteFill key={key} style={style}>{view(x, isPrev)}</AbsoluteFill>;
+    const jauh = (c: [number, number]) => Math.max(...[[vx0, 0], [vx1, 0], [vx0, H], [vx1, H]].map(([x, y]) => Math.hypot(x - c[0], y - c[1]))) * 1.3;
+    const blob = (c: [number, number], r: number) => `path('${gumpalan(c[0], c[1], Math.max(0.5, r), 7 + g.k, 8, 0.13, T * 2)}')`;
+    if (g.transition === "iris") { // gumpalan menutup ke hitam di tengah gambar lama, lalu membuka dari titik `from` gambar baru
+      const tengah: [number, number] = [W / 2, H / 2];
+      if (T < g.pivot) layers.push(layer("o", outgoing!, outIsPrev, { clipPath: blob(tengah, mix(jauh(tengah), 0, seg(T, g.enterA, g.pivot, Easing.in(Easing.cubic)))) }));
+      else layers.push(layer("i", g, false, { clipPath: blob(origin, mix(0, jauh(origin), seg(T, g.pivot, g.enterB, Easing.out(Easing.cubic)))) }));
+    } else if (g.transition === "wipe") { // panel baru menggeser dari kanan menutupi gambar lama yang mundur dan meredup
+      const p = seg(T, g.enterA, g.enterB, Easing.inOut(Easing.cubic)), px = visW * (1 - p);
+      layers.push(layer("o", outgoing!, outIsPrev, { transform: `translateX(${-0.3 * visW * p}px)` }));
+      layers.push(<div key="dim" style={{ position: "absolute", inset: 0, background: "#000", opacity: 0.5 * p }} />);
+      layers.push(<div key="tepi" style={{ position: "absolute", top: 0, height: H, left: vx0 + px - 90, width: 90, background: "linear-gradient(to right, rgba(0,0,0,0), rgba(0,0,0,0.6))" }} />);
+      layers.push(layer("i", g, false, { transform: `translateX(${px}px)` }));
+    } else if (g.transition === "push") { // kamera menembus titik `from`: gambar lama membesar, gambar baru keluar dari lubang organik
+      const p = seg(T, g.enterA, g.enterB);
+      layers.push(layer("o", outgoing!, outIsPrev, { transform: `scale(${1 + 2.2 * Easing.in(Easing.cubic)(p)})`, transformOrigin: `${origin[0]}px ${origin[1]}px` }));
+      layers.push(<AbsoluteFill key="i" style={{ clipPath: blob(origin, mix(0, jauh(origin), Easing.in(Easing.quad)(seg(p, 0.15, 1)))) }}>
+        <AbsoluteFill style={{ transform: `scale(${mix(0.45, 1, Easing.out(Easing.cubic)(p))})`, transformOrigin: `${origin[0]}px ${origin[1]}px` }}>{view(g)}</AbsoluteFill>
+      </AbsoluteFill>);
+    } else { // silang: larut, untuk pergantian waktu atau tempat yang tidak bersambung
+      layers.push(layer("o", outgoing!, outIsPrev), layer("i", g, false, { opacity: seg(T, g.enterA, g.enterB, Easing.inOut(Easing.sin)) }));
+    }
   } else if (inTrans && g.transition === "iris") {
     const p = seg(T, g.enterA, g.pivot, Easing.in(Easing.quad));
     const r = mix(0, Math.hypot(visW, H) * 1.05, p);
@@ -161,7 +191,7 @@ export const R3Scene: React.FC<{ s: SceneProps; prev?: SceneProps; vertical: boo
   // efek suara: pop di label, whoosh di transisi
   const sfx: { at: number; name: string; v: number }[] = [];
   segs.forEach((x) => {
-    if (x.transition !== "cut" && (x.k > 0 || chained)) sfx.push({ at: Math.max(0, Math.round(x.enterA * fps)), name: "whoosh", v: halus ? 0.1 : 0.22 });
+    if (!["cut", "hold", "silang"].includes(x.transition) && (x.k > 0 || chained)) sfx.push({ at: Math.max(0, Math.round(x.enterA * fps)), name: "whoosh", v: halus ? 0.1 : 0.22 });
     x.labels.forEach((l) => sfx.push({ at: Math.max(0, Math.round((x.start + l.at) * fps)), name: "pop", v: 0.16 }));
   });
   return (

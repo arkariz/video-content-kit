@@ -36,6 +36,7 @@ Tahap LLM berjalan lewat `claude -p` bila CLI `claude` ada di PATH. Kalau tidak,
 - **Speech-to-text hanya untuk cek salah ucap (A2):** scene EN yang memuat istilah `pronunciations`, dan hanya bila audionya berubah. Hasilnya di `en.raw.json`. `<lang>.cache.json` (ikut di-commit) mencatat hash audio untuk caption dan transkrip, jadi menjalankan ulang tanpa perubahan audio tidak memanggil API dan perbaikan caption dengan tangan bertahan.
 - **Cadangan:** audio tanpa `align.json` (atau yang alignment-nya tidak cocok) dan belum punya caption untuk audio itu memakai speech-to-text. Siklus lama yang audio dan captionnya tidak berubah dibiarkan apa adanya.
 - **Mengulang:** `captions.mjs --lang en --scenes s01,s02` membatasi scene. Untuk membuat ulang suara, hapus mp3 scene itu lalu jalankan `tts.mjs` dan `captions.mjs`. Untuk menyusun ulang caption atau transkrip tanpa membuat ulang suara, hapus entri scene itu di `<lang>.cache.json` **dan** di `<lang>.json` / `en.raw.json`.
+- **Master tanpa caption terbakar** (keputusan kreator 2026-12-03, siklus baru): `render.mjs` memberi `captionMode: "none"` untuk `Master16x9` bergaya transisi halus; penonton memakai CC dari SRT yang diunggah alat rilis. Shorts tetap bercaption. `--caption` memaksa caption terbakar; siklus `KLASIK` tidak berubah.
 - **QA:** A2 membandingkan `en.raw.json` dengan istilahnya; A6 (kritis) bila transkrip scene berpronunciations belum ada atau berasal dari audio lama.
 - Uji tanpa kredit (API tiruan): `node scripts/produksi/uji-caption.mjs`.
 
@@ -49,7 +50,9 @@ Kode bersama ada di `produksi/remotion/src/r3/`:
 | --- | --- |
 | `kit.tsx` | primitif 2D SVG, waktu, warna, kamera 2D, parallax |
 | `count.tsx` | penghitung |
-| `engine.tsx` | waktu shot, transisi, label, efek suara, Shorts |
+| `engine.tsx` | waktu shot, transisi, label, efek suara, Shorts, kamera berkunci |
+| `film.tsx` | alat sinema: `KunciKamera`/`kameraPada`/`Lapis` (kamera dan parallax), `Bingkai` (latar depan organik gelap, boleh kabur), `SinarBesar`, `Debu`, `Kerumunan`, `Callout`, `gumpalan`, `Kabur` |
+| `akting.tsx` | akting: `kedip`, `napas`, `gestur`, `pose` berkunci, `Akting` (lompat, napas, angguk untuk maskot), `Orang` (sosok manusia datar dengan pose, kepala menoleh, bicara, garis tergambar) |
 | `registry.ts` | pemindai `04-shots.tsx` |
 | `cast/` | pemeran 2D per track |
 | `three/` (`@r3/three`) | lapisan 3D: `World`, `Post`, `s3` |
@@ -82,6 +85,13 @@ Logika waktu dan validasi di Node ada di `scripts/produksi/r3.mjs`, dipakai oleh
 
 ### 2. Kamera
 Kamera melayani penjelasan: setiap gerak kamera harus menjawab "apa yang sekarang perlu dilihat penonton". Gerak dekoratif hanya berupa drift bawaan.
+
+**Kamera berkunci (siklus baru, keputusan kreator 2026-12-03).** Drift 5% terlalu kecil; kamera boleh dan sebaiknya bergerak besar: tarik mundur dari close-up ke sosok utuh, dolly ke ujung benda lalu menembus, geser dari satu subjek ke subjek lain. Tulis di `shot(C, { kamera: [...] })`:
+- kunci `{ at, x, y, z, r, e }`: `at` detik shot atau kata narasi (`"cells"`, `"lattice+0.6"`, `"akhir"`); `x,y` titik dunia di tengah layar; `z` zoom (diinterpolasi geometris); `r` putar; `e` easing (`halus` bawaan, `keluar`, `masuk`, `rata`). Nilai yang tidak ditulis meneruskan kunci sebelumnya.
+- kamera berlanjut lewat shot `hold`, jadi satu gerak bisa melintasi dua atau tiga kalimat.
+- tanpa `paralaks`, mesin menggeser seluruh gambar. Dengan `paralaks: true`, komponen membaca `useShot().cam` dan membungkus lapisan dengan `<Lapis cam={cam} d={…}>`: langit 0,2 sampai 0,3, lingkungan 0,6, subjek 1, latar depan 1,15 sampai 1,35.
+- label posisi tetap (koordinat dunia) dipetakan ke layar dan tidak ikut membesar.
+- jaga tepi dunia: pada zoom `z`, pusat `x` harus berada dalam `960/z` dari tepi gambar yang tersedia.
 
 | Gerak | Kapan dipakai | 2D (`kit.tsx`) | 3D (`soft` / `three`) | Waktu dan easing |
 | --- | --- | --- | --- | --- |
@@ -116,6 +126,8 @@ Masing-masing berupa pasangan `[awal, akhir]` yang diinterpolasi sepanjang shot.
 | Morph | Perubahan keadaan pada benda yang sama (tetes → uap, bentuk A → B) lewat interpolasi titik path atau skala/opasitas silang 0,4 sampai 0,8 dtk. | `mix` per titik, `lerpColor` |
 | Squash and stretch | Hanya untuk benda lunak atau yang jatuh/memantul (tetes air, sel). Volume dijaga: `sx × sy ≈ 1`, maksimal 25%. | skala non-seragam dari kecepatan |
 | Partikel | Atmosfer (lapisan 5) tipis dan lambat; partikel bermakna (molekul, tetes hujan) punya arah sesuai fisika. | `Particles`, `Sparks`, `Flow` (`soft`) |
+| Akting tokoh | Tokoh (manusia, maskot, sel berwajah) tidak pernah beku: kedip acak 2,4 sampai 4,6 dtk, napas 0,25 Hz, gestur memakai antisipasi dan pantulan, muncul pertama boleh lewat garis putih yang tergambar lalu isi masuk. | `akting.tsx`: `Orang` (`aksi` pose berkunci, `lihat`, `bicara`, `muncul`), `Akting` (lompat squash/stretch, napas, angguk), `pose`, `kedip`, `napas` |
+| Kerumunan | Banyak benda sejenis (sel, partikel bermakna) bergerak dengan irama dan arah masing-masing, lalu bisa menuju formasi dengan kedatangan bertahap; badan meregang sedikit ke arah gerak. | `Kerumunan` (`formasi`, `tiba`, `dari`, `arus`) |
 | Acak terkendali | Semua variasi dari seed: `R(i, k)` dan `pick`. **Dilarang `Math.random`, state, dan efek.** Hasil render sama setiap kali dijalankan. | `R`, `pick` |
 
 Batas: maksimal tiga benda bergerak menonjol bersamaan; selebihnya bergerak kecil. Gerak yang tidak menjelaskan apa pun dibuang.
@@ -123,28 +135,24 @@ Batas: maksimal tiga benda bergerak menonjol bersamaan; selebihnya bergerak keci
 ### 4. Transisi
 Transisi dipilih menurut makna naratif (kolom `transition` di `shots`, rinciannya di `03-visual.json` `animation.transition`).
 
-**Gaya halus** (keputusan kreator 2026-12-03, bawaan semua siklus baru): setiap pergantian disilang dan berpusat di kata pertama kalimat. **Dilarang:** kilat putih, ledakan terang dengan blur, cincin atau garis putih di batas gambar. Karena dua gambar sempat tampak bersamaan, shot yang bersebelahan sebaiknya menaruh subjek di posisi yang bersambung dan `from` menunjuk benda yang dituju. Siklus yang sudah dirender sebelum keputusan ini (daftar `KLASIK` di `scripts/produksi/render.mjs`) tetap memakai gaya klasik; `--transisi halus|klasik` mengganti untuk satu render.
+**Gaya halus** (keputusan kreator 2026-12-03, bawaan semua siklus baru; direvisi hari yang sama setelah membandingkan dengan video acuan): sebagian besar pergantian adalah **potong keras yang bersambung** (subjek, posisi, atau gerak kamera berlanjut), lalu sedikit transisi bergaya: iris organik ke hitam, panel geser, dan zoom menembus. **Dilarang:** kilat putih, ledakan terang dengan blur, cincin atau garis putih di batas gambar. Siklus yang sudah dirender sebelum keputusan ini (daftar `KLASIK` di `scripts/produksi/render.mjs`) tetap memakai gaya klasik; `--transisi halus|klasik` mengganti untuk satu render. Periksa batas shot dengan lembar gerak (bagian 10), bukan hanya still.
 
-| Transisi | Makna | Status | Cara |
-| --- | --- | --- | --- |
-| `cut` | topik baru | ada | silang pendek 0,35 dtk |
-| `hold` | kalimat masih bicara gambar yang sama | ada | isi `null` di `04-shots.tsx`, label tetap muncul di katanya |
-| `iris` | masuk ke skala lebih kecil, atau kilas balik | ada | 0,9 dtk, gambar baru muncul silang sambil mengendap 1,22× ke 1× di titik `from` |
-| `wipe` | pindah tempat atau waktu di skala sama | ada | 0,8 dtk, kamera bergeser: gambar lama memudar ke kiri, gambar baru masuk dari kanan |
-| `push` | masuk ke dalam benda | ada | 0,8 dtk, gambar lama dibesarkan sampai 1,35× ke titik `from` sambil memudar menembus ke gambar baru |
-| Match cut | dua benda berbentuk sama di dua skala/tempat | dalam shot | posisi dan ukuran benda dikunci sama di akhir shot A dan awal shot B, transisi `cut` |
-| Shape morph | benda berubah jadi benda lain | dalam shot | morph (bagian 3) di akhir shot, lalu `hold` atau `cut` |
-| Scale transition | kota → pipa → tetes | dalam shot | dolly / push-through (bagian 2) dalam satu komponen yang menggambar dua skala |
-| Camera transition | kamera terus bergerak melintasi batas shot | dalam shot | satu komponen untuk dua kalimat (shot kedua `hold`) dengan kamera kontinu |
-| Mask reveal | konteks dibuka lewat bentuk | dalam shot | `clipPath` bentuk yang membesar, mengikuti benda |
-| Dissolve | perubahan waktu yang tenang | lewat `cut` | `cut` kini silang pendek 0,35 dtk; silang yang lebih panjang ditulis dalam satu komponen |
-| Environment transition | lingkungan berubah, subjek tetap | dalam shot | subjek di lapisan 3 tetap, lapisan 1 sampai 2 berganti dengan wipe lembut atau perubahan cahaya |
-| Object-based | benda yang lewat menutup layar | dalam shot | benda latar depan besar melintas, shot baru di baliknya (`hold` + kamera kontinu) |
+| Transisi | Makna | Cara (gaya halus) |
+| --- | --- | --- |
+| `cut` | gambar bersambung, atau topik baru yang tegas | potong keras. Sambungkan posisi subjek, warna, atau arah kamera antar shot |
+| `hold` | kalimat masih bicara gambar yang sama | isi `null` di `04-shots.tsx`; waktu dan kamera berlanjut, label tetap muncul di katanya |
+| `iris` | bab baru, pindah tempat jauh, kilas balik | 1,0 dtk: gumpalan organik menutup ke hitam di tengah gambar lama, lalu membuka dari titik `from` gambar baru |
+| `wipe` | tempat atau sudut lain di skala yang sama | 0,75 dtk: panel gambar baru menggeser masuk dari kanan dengan bayangan tepi gelap; gambar lama mundur ke kiri dan meredup |
+| `push` | masuk ke dalam benda | 0,9 dtk: kamera menembus titik `from` (gambar lama membesar sampai 3,2×), gambar baru keluar dari lubang organik sambil mengendap 0,45× ke 1×. Akhiri shot sebelumnya dengan kamera sudah dekat ke titik itu |
+| `silang` | pergantian waktu yang tenang | 0,6 dtk larut |
+| Match cut | dua benda berbentuk sama di dua skala/tempat | `cut` dengan posisi dan ukuran dikunci sama di akhir shot A dan awal shot B |
+| Camera transition | kamera terus bergerak melintasi batas kalimat | shot kedua `hold` dengan `kamera` berkunci |
+| Shape morph, mask reveal, object-based | benda berubah, konteks dibuka, benda menutup layar | ditulis dalam komponen (`clipPath` dari `gumpalan`, benda latar depan melintas) |
 
 Aturan:
 - Transisi shot pertama scene hanya berlaku bila scene sebelumnya juga R3; selain itu potong langsung.
 - Efek suara otomatis: `pop` di setiap label, `whoosh` pelan di setiap `iris`, `wipe`, dan `push` (dari pustaka ElevenLabs, bagian "Suara" di bawah).
-- Transisi "dalam shot" ditulis di komponen. Kontrak `transition` tidak berubah.
+- Kontrak `transition`: `cut`, `iris`, `wipe`, `push`, `hold`, `silang`. Pada gaya klasik `silang` sama dengan `cut`.
 
 ### 5. Cahaya dan atmosfer
 | Efek | 2D | 3D | Aturan |
@@ -153,7 +161,9 @@ Aturan:
 | Kunci + bayangan | shading datar bertingkat dengan `clipPath` (bagian 9), bayangan kontak | directional light + shadow map; `soft()` | satu arah per scene, bayangan memakai hue latar |
 | Rim | `GlowEdge` tipis | `soft(c, glow)` | memisahkan subjek dari latar gelap |
 | Glow | `Glow` (opsional `pulse`) | `glow` pada material | hanya sumber cahaya nyata atau sorotan |
-| Kabut / kedalaman | geser warna ke langit (`lerpColor`) per lapisan; `Blur` hanya untuk latar depan ekstrem | `fog` di `World`, DOF di `Post` | makin jauh makin dekat ke warna langit (STYLE.md 4.2) |
+| Sumber cahaya besar | `SinarBesar` (elips sangat terang, boleh keluar bingkai, garis putus berputar) + `Debu` | `glow` + bloom `Post` | satu per scene; arah bayangan semua benda menghadap ke sana |
+| Bingkai depan | `Bingkai` (gumpalan, daun, atau dinding sel hampir hitam di 2 sampai 3 tepi) pada `Lapis d` 1,15 sampai 1,35, `blur` 5 sampai 9 | benda dekat kamera + DOF | gelap, satu hue dengan palet scene; mengarahkan mata ke subjek, tidak menutupi label |
+| Kabut / kedalaman | geser warna ke langit (`lerpColor`) per lapisan; kabur (`Kabur`, `blur` di `Bingkai`) hanya untuk lapisan latar depan, karena kabur di seluruh layar memperlambat render | `fog` di `World`, DOF di `Post` | makin jauh makin dekat ke warna langit (STYLE.md 4.2) |
 | Partikel atmosfer | `Backdrop particles`, `Particles` | `Env` di `soft` | tipis, lambat, tidak menutupi subjek |
 | Langit / matahari / vinyet | `Backdrop`, `Frame vignette` | `Post` (gradien langit, matahari, vinyet) | vinyet 0,4 sampai 0,6 |
 
@@ -166,8 +176,9 @@ Aturan:
   - Angka yang dihitung memakai `count.tsx`: `Dots`, `Items`, `Timeline`, `Split`.
   - Catatan kaki memakai `Footnote`.
   - Bubble memakai `Bubble`, otomatis dari kontrak.
+- **Callout:** `Callout` (titik pada benda, garis yang tergambar, lingkaran pembesar dengan cincin berwarna) untuk memperlihatkan isi kecil tanpa memotong ke shot lain. Satu callout per shot.
 - **Zona aman:**
-  - 16:9: label di atas y 860.
+  - 16:9: label di atas y 860 (master tanpa caption terbakar tetap memakai batas ini supaya Shorts dan CC aman).
   - 9:16: label dijepit ke setengah lebar 303 px dari `focus`, dan tidak masuk sepertiga bawah.
 - **Animasi teks:** masuk dengan `pop`, keluar dengan `out`. Teks tidak diketik huruf demi huruf.
 
@@ -301,7 +312,8 @@ Engine tetap fokus pada waktu, kamera, dan render; ia tidak menjadi editor ilust
    - Still harus sudah tampak di-art-direct tanpa bantuan gerak, kamera, atau efek.
 3. **Nilai still** dengan rubrik di bawah, berdampingan dengan galeri acuan `produksi/acuan-visual/` (indeks di `STYLE.md` 10.1). Isi `04-still.json`: skor per dimensi, catatan, dan `lulus`. Minta kreator melihat still dan mengisi `kreator.disetujui`.
 4. **Animasi** hanya setelah still lulus. Gerak menghidupkan ilustrasi yang sudah bagus, bukan menutupi kekurangannya.
-5. **Render video** dan nilai ulang dimensi gerak.
+5. **Lembar gerak** (keputusan kreator 2026-12-03): `node scripts/pipeline/gerak.mjs --track <ID> --siklus <NNN> [--scenes ...]` merender 5 frame di setiap batas shot dan 5 frame sepanjang segmen terpanjang, disusun per scene di `produksi/render/<ID>/<NNN>/gerak/`. Lihat sebelum render penuh: transisi tanpa kilat atau garis, subjek bersambung di potong keras, kamera tidak memperlihatkan tepi dunia, label tidak tertutup bingkai depan.
+6. **Render video** dan nilai ulang dimensi gerak.
 
 **Rubrik kualitas visual** (skor 1 sampai 5):
 - 5 berarti siap produksi.

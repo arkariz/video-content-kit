@@ -51,7 +51,7 @@ Informasi tidak disalin antar lapisan: narasi hanya di `03-script.json`; klaim h
   - `show`: apa yang terlihat, konkret dan bisa digambar. Dilarang: "tokoh berdiri", "ikon", "teks".
   - `scale`: `map`, `place`, `object`, atau `inside` (lebih kecil dari benda).
   - `motion`: apa yang bergerak atau berubah. Wajib.
-  - `transition`: `cut`, `iris`, `wipe`, `push`, atau `hold` (makna di `produksi/PIPELINE.md` bagian 4).
+  - `transition`: `cut`, `iris`, `wipe`, `push`, `hold`, atau `silang` (makna di `produksi/PIPELINE.md` bagian 4).
   - `labels`: `[{ "text", "word" }]`, teks maksimal 3 kata, `word` diucapkan di kalimat itu.
   - `count` (opsional): `{ "value": 72, "as": "dots|items|timeline|split" }`.
   - `faces`, `mood`, `bubble` (maksimal 6 kata, sikap atau lelucon).

@@ -19,13 +19,13 @@ const Captions: React.FC<{ words: SceneProps["captions"]; big: boolean }> = ({ w
   );
 };
 
-const Scene: React.FC<{ s: SceneProps; prev?: SceneProps; trackId: string; vertical: boolean; captionMode?: "word" | "sentence" }> = ({ s, prev, trackId, vertical, captionMode }) => {
+const Scene: React.FC<{ s: SceneProps; prev?: SceneProps; trackId: string; vertical: boolean; captionMode?: VideoProps["captionMode"] }> = ({ s, prev, trackId, vertical, captionMode }) => {
   const t = themeFor(trackId);
   return (
     <AbsoluteFill style={{ background: t.bg, color: t.fg, fontFamily: t.font }}>
       {s.r3 && <R3Scene s={s} prev={prev} vertical={vertical} />}
       {s.audio && <Audio src={staticFile(s.audio)} playbackRate={s.audioRate ?? 1} />}
-      {captionMode === "sentence" ? <SentenceCaptions words={s.captions} vertical={vertical} /> : <Captions words={s.captions} big={vertical} />}
+      {captionMode === "none" ? null : captionMode === "sentence" ? <SentenceCaptions words={s.captions} vertical={vertical} /> : <Captions words={s.captions} big={vertical} />}
     </AbsoluteFill>
   );
 };

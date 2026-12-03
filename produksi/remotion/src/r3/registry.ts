@@ -3,6 +3,7 @@
 // jadi tidak ada daftar yang perlu diperbarui tangan. Kunci modul = path relatif dari root repo (dikirim render.mjs).
 import type React from "react";
 import type { Ptr } from "./kit";
+import type { KunciKamera } from "./film";
 
 export type ShotOpts = {
   /** "own" = komponen menggambar labelnya sendiri (useLabel + Pill). Atau posisi tetap per teks label: [x, y] atau [x, y, penunjuk]. */
@@ -17,6 +18,10 @@ export type ShotOpts = {
   focus?: number;
   /** titik asal iris/dorong saat shot ini masuk (logis 1920x1080). Default tengah. */
   from?: [number, number];
+  /** Kamera berkunci (film.tsx): gerak besar per shot, berlanjut lewat shot `hold`. Menggantikan kamera melayang. */
+  kamera?: KunciKamera[];
+  /** true = mesin tidak menggeser gambar; komponen memakai useShot().cam dengan <Lapis d> untuk parallax berlapis. */
+  paralaks?: boolean;
 };
 export type ShotDef = { C: React.FC; opts: ShotOpts };
 export type ShotEntry = React.FC | ShotDef | null | undefined;

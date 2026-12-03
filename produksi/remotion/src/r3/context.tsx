@@ -2,6 +2,7 @@
 import React from "react";
 import { Easing } from "remotion";
 import { seg } from "./kit";
+import type { Kamera } from "./film";
 
 export type R3Label = { text: string; word: string; at: number; out: number; found?: boolean };
 export type R3Word = { text: string; at: number; end: number };
@@ -24,6 +25,8 @@ export type ShotCtx = {
   shot: R3ShotSpec; shots: R3ShotSpec[];
   labels: R3Label[]; words: R3Word[];
   faces: Record<string, string>; mood?: string; bubble?: string;
+  /** keadaan kamera berkunci saat ini (diam bila shot tidak memakai `kamera`) */
+  cam: Kamera;
   /** detik (relatif shot) saat kata ini diucapkan; n = kemunculan ke-n. NaN bila tidak ada. */
   word: (text: string, n?: number) => number;
   /** keadaan label 0..1 (dengan pantulan) menurut waktu katanya. */

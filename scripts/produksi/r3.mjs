@@ -3,7 +3,7 @@
 import fs from "node:fs"; import path from "node:path"; import { ROOT } from "./lib.mjs";
 
 export const SCALES = ["map", "place", "object", "inside"];
-export const TRANSITIONS = ["cut", "iris", "wipe", "push", "hold"];
+export const TRANSITIONS = ["cut", "iris", "wipe", "push", "hold", "silang"];
 export const COUNT_AS = ["dots", "items", "timeline", "split"];
 export const ANCHOR_KINDS = ["map", "silhouette", "object"];
 export const MOODS = ["warm", "cool", "bright", "dark", "faded", "night", "dusk", "day", "danger", "calm"];
@@ -12,7 +12,7 @@ export const EXPR = ["neutral", "happy", "sad", "shock", "tired", "angry", "smug
 // Pemeran per track (produksi/STYLE.md). Tambah di sini DAN di produksi/remotion/src/r3/cast/ saat menambah tokoh.
 export const CAST = { _contoh: [], T01: ["you", "owner", "bank", "network", "terminal", "cash", "switch", "yourapp", "tourist", "centralbank", "peli"], T02: ["komo", "sepuh", "aturan", "cicak", "enggang"], T07: ["aksolotl"] };
 // Waktu transisi (detik) dari gaya-visual.md bagian 3. Komposisi (src/r3/engine.tsx) memakai angka yang sama.
-export const TRANS_S = { iris: 0.45, wipe: 0.4, push: 0.3, cut: 0, hold: 0 };
+export const TRANS_S = { iris: 0.45, wipe: 0.4, push: 0.3, cut: 0, hold: 0, silang: 0 };
 const BANNED_SHOW = [/\btokoh berdiri\b/i, /^\s*ikon\b/i, /^\s*teks\b/i, /\bicon\b/i, /\btext on screen\b/i];
 
 /** Pecah narasi menjadi kalimat: setelah . ! ? yang diikuti spasi dan huruf besar/angka. */

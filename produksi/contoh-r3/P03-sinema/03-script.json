@@ -1,0 +1,234 @@
+{
+  "cycle": "contoh",
+  "track": "T07",
+  "contoh": "P03-sinema: demo mesin R3 gaya sinema (kamera berkunci, transisi halus baru, bingkai depan, sinar besar, kerumunan, callout, akting). Narasi, audio, dan caption dipinjam dari T07 siklus 001 s01, s09, s10, s11; bukan konten rilis.",
+  "cast": [
+    "aksolotl"
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "role": "hook",
+      "chapter": "The missing piece",
+      "narration": {
+        "en": "Your blood is carrying oxygen right now. The cells doing it are missing something.",
+        "id": "Darahmu sedang mengantarkan oksigen saat ini. Sel yang mengerjakannya kehilangan sesuatu."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a stream of red cells through a broad vessel past rounded air sacs into tissue, one cell with a thin yellow rim leading as the protagonist, oxygen beads loading and unloading",
+          "scale": "place",
+          "motion": "cells already flowing on the first frame, beads load at the sacs and unload at the tissue",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "OXYGEN",
+              "word": "oxygen"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the camera picks the yellow-rimmed cell out of the crowd and closes in; a faint textbook cell with a round central part is laid over it and the same spot on the red cell is empty",
+          "scale": "object",
+          "motion": "other cells fall back, camera pushes in, the ghost overlay appears and the empty centre pulses",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "MISSING",
+              "word": "missing"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+          "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah",
+          "id": "C04"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+          "claim": "Oksigen berdifusi dari alveolus ke kapiler lalu ke sel darah merah dan diikat heme (bagian hemoglobin yang berisi besi)",
+          "id": "C45"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+          "claim": "Jaringan yang sangat aktif seperti otot cepat memakai oksigen untuk membuat ATP, dan oksigen lepas dari hemoglobin",
+          "id": "C46"
+        }
+      ],
+      "duration_ms": {
+        "en": 5526,
+        "id": 5433
+      }
+    },
+    {
+      "id": "s09",
+      "role": "rehook",
+      "chapter": "Day zero",
+      "narration": {
+        "en": "So where does a cell go to lose its nucleus? Crack open a spongy bone and you find a lattice full of small spaces. In some of those spaces sits red marrow, where your blood is made.",
+        "id": "Lalu di mana sebuah sel melepas intinya? Buka sepotong tulang spons dan kamu menemukan kisi penuh rongga kecil. Di sebagian rongga itu ada sumsum merah, tempat darahmu dibuat."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the coral cell on the route map hovers over the bone place, a question of light circling its missing nucleus",
+          "scale": "map",
+          "motion": "camera dives from the map toward the bone",
+          "transition": "iris"
+        },
+        {
+          "sentence": 2,
+          "show": "cutaway of a bone end: pale outer shell and a honeycomb lattice of struts inside with shadowed pockets",
+          "scale": "object",
+          "motion": "the shell slides aside and the lattice rotates slightly into view",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "SPONGY BONE",
+              "word": "spongy"
+            }
+          ]
+        },
+        {
+          "sentence": 3,
+          "show": "inside one pocket, red marrow packed with round cells of several sizes around a winding thin-walled vessel",
+          "scale": "inside",
+          "motion": "camera pushes into the pocket, cells jostle, flow moves in the vessel",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "RED MARROW",
+              "word": "marrow"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+          "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah",
+          "id": "C13"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+          "claim": "Sumsum merah mengisi rongga di tulang spons, tempat pembentukan darah",
+          "id": "C43"
+        }
+      ],
+      "duration_ms": {
+        "en": 13375,
+        "id": 11610
+      }
+    },
+    {
+      "id": "s10",
+      "role": "body",
+      "chapter": "Day zero",
+      "narration": {
+        "en": "Parent cells there keep dividing. One line of their offspring is headed for the job of red blood cell, and early on each of those is large, round, and built around a big nucleus.",
+        "id": "Sel induk di sana terus membelah. Satu garis keturunannya menuju tugas sebagai sel darah merah, dan pada awalnya masing-masing besar, bulat, dan berpusat pada inti yang besar."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a single rounded parent cell on a marrow ledge splits into two, then one daughter moves to a lit side path",
+          "scale": "inside",
+          "motion": "cell stretches, pinches and divides, daughter slides away",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "PARENT CELL",
+              "word": "Parent"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the daughter shown beside a faint finished disc for size: a big round cell about twice as wide with a large violet nucleus",
+          "scale": "object",
+          "motion": "size ghost slides next to it, nucleus pulses",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "BIG NUCLEUS",
+              "word": "nucleus"
+            },
+            {
+              "text": "2X WIDER",
+              "word": "large"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+          "claim": "Semua sel darah berasal dari sel punca di sumsum tulang merah",
+          "id": "C13"
+        },
+        {
+          "url": "https://www.ouhsc.edu/histology/Text%20Sections/Hematopoiesis.html",
+          "claim": "Ukuran tahap: proeritroblas 14-19 µm; eritroblas ortokromatik 8-12 µm dengan inti gelap padat; retikulosit 7-10 µm; eritrosit 7-8 µm tanpa inti",
+          "id": "C40"
+        }
+      ],
+      "duration_ms": {
+        "en": 14071,
+        "id": 12353
+      }
+    },
+    {
+      "id": "s11",
+      "role": "body",
+      "chapter": "Day zero",
+      "narration": {
+        "en": "These young cells often gather in a ring around one very large cell. That big one is a macrophage, a cell built to swallow and digest things. It reaches out with soft arms and holds the young cells close.",
+        "id": "Sel-sel muda ini sering berkumpul membentuk cincin di sekitar satu sel yang sangat besar. Si besar itu makrofag, sel yang bertugas menelan dan mencerna. Ia menjulurkan lengan lunak dan mendekap sel-sel muda itu."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "young round cells drift in from the marrow pocket and settle into a ring around an empty center where a large shadow rises",
+          "scale": "inside",
+          "motion": "cells slide into a circle, the large shape rises between them",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "the central macrophage revealed: very large irregular body with a pale cytoplasm, much bigger than the ringed cells",
+          "scale": "inside",
+          "motion": "body unfolds and breathes slowly",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "MACROPHAGE",
+              "word": "macrophage"
+            }
+          ]
+        },
+        {
+          "sentence": 3,
+          "show": "long cytoplasmic arms extend from the macrophage and cup several young cells",
+          "scale": "inside",
+          "motion": "arms stretch one after another and touch each neighbour",
+          "transition": "cut"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234703/",
+          "claim": "Makrofag pusat pulau eritroblas sangat besar (diameter sering lebih dari 15 µm) dan menjulurkan tonjolan sitoplasma ke cincin eritroblas",
+          "id": "C38"
+        }
+      ],
+      "duration_ms": {
+        "en": 17043,
+        "id": 14211
+      }
+    }
+  ]
+}
