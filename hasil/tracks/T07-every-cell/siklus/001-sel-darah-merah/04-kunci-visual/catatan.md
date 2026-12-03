@@ -185,3 +185,21 @@ Tulang lebih redup, cekungan sel dilunakkan (termasuk sel penerobos di putaran 1
 | Still s14 | tanpa garis, bidang datar bertingkat, fokus jelas | contoh punya lebih banyak detail terkendali di lingkungan; makrofag paling jenuh, bersaing dengan sel utama |
 | Still s37 | bentuk lunak, ruang tenang | sel dinding mirip pipa; sisi kiri kosong dibanding contoh |
 | Thumbnail dan Shorts | bersih dan terbaca | rim hangat pada sel utama hampir tidak terlihat |
+
+## Putaran 17: kreator meminta tiga kelemahan putaran 16 diperbaiki (2026-12-03)
+
+| Masalah | Penyebab | Perbaikan |
+| --- | --- | --- |
+| Lingkungan sumsum dan limpa lebih sepi daripada contoh | latar hanya tulang, pembuluh, dan beberapa sel | isi nyata dengan klaim: hamparan sel sumsum yang berdesakan, megakariosit, sel darah putih muda (C13, C56); di limpa limfosit, keping darah, makrofag menempel di serat, sel darah merah berlapis (C44, C57) |
+| Makrofag paling menyala, bersaing dengan sel utama | toska jenuh penuh dan pendar kuat | nada digeser ke warna latar, pendar dikurangi |
+| Sel dinding limpa seperti pipa; sisi kiri kosong | batang silinder lurus seragam | tepi bergelombang, inti menonjol di badan, juluran samping yang menyambung antar-sel sehingga terbentuk celah (C55); sisi kiri diisi pulpa merah |
+
+### Hasil putaran 17
+
+Sudah membaik: megakariosit dan sel darah putih muda mengisi sumsum; makrofag tidak lagi bersaing; dinding limpa terbaca sel berinti dengan juluran yang membentuk celah; pulpa merah berisi.
+
+| Masalah yang terlihat | Perbaikan | Hasil |
+| --- | --- | --- |
+| Hamparan sel sumsum jauh hampir tak terlihat | warna sedikit diangkat, ruang kosong di sekitar cahaya diperkecil, jumlah ditambah | putaran 18 |
+| Simpai bercabang dan juluran menambah banyak garis tipis (berisiko kembali "bergaris") | cabang dan garis putus simpai dibuang, juluran lebih sedikit dan lebih tebal | putaran 18 |
+| Ujung sel dinding berhenti di dalam bingkai | sel diperpanjang keluar bingkai | putaran 18 |

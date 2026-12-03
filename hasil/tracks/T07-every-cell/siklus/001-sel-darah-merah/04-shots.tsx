@@ -4,7 +4,8 @@
 // C26-C29 sel tua dan celah, C44 limpa, C55 dinding sinus (sel panjang sejajar bersimpai serat).
 // Render: node hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-kunci-visual/render.mjs
 import React from "react";
-import { Frame, defineShots, shot, useShot } from "@r3";
+import { Frame, R, defineShots, shot, useShot } from "@r3";
+import { Hamparan, Keping, Limfosit, Megakariosit, PutihMuda } from "./parts/penghuni";
 import type { V2 } from "@r3/art";
 import { DARAH, DindingSinus, Eritrosit, GADING, Pembuluh, Penanda, SelMuda, SelTua, SeratPulpa as Serat, TulangSpons } from "./parts/biologi";
 import { Arus } from "./parts/dunia";
@@ -23,6 +24,8 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
   return (
     <Frame vignette={0.5}>
       <Langit S={S} t={t} kuat={0.65} />
+      {/* paling jauh: sel sumsum berdesakan (C13, C43), lega di sekitar cahaya dan subjek */}
+      <Buram b={2} o={teks ? 0.75 : 0.95}><Hamparan S={S} t={t} seed={5} n={vertical ? 70 : 150} box={vertical ? [640, -40, 640, 1160] : [-80, -60, 2080, 1200]} kosong={[[S[0], S[1], vertical ? 190 : 330], [g.x, g.y, g.r * 1.15], [g.ix, g.iy, g.r * 0.75]]} k={0.6} r={vertical ? [15, 32] : [20, 44]} /></Buram>
       {/* jauh: kisi tulang spons dan sel darah merah, pudar ke arah cahaya (C43) */}
       <Buram b={2.5} o={0.82}>
         <TulangSpons p={[[-80, 210], [300, 360], [520, -20], [900, -90]]} w0={96} w1={50} S={S} seed={31} w={jauh} pori={14} />
@@ -53,6 +56,18 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
         <SelMuda x={55} y={130} r={84} tahap={1} S={S} t={t} seed={21} />
       </g>}
       {vertical && <g><SelMuda x={790} y={440} r={58} tahap={0} S={S} t={t} seed={3} /><SelMuda x={1255} y={880} r={62} tahap={2} S={S} t={t} seed={9} /></g>}
+      {/* tetangga di sumsum: megakariosit dan sel darah putih muda (C56) */}
+      {!vertical && !teks && <g>
+        <Megakariosit x={1655} y={585} r={132} S={S} t={t} />
+        <PutihMuda x={905} y={165} r={62} S={S} t={t} seed={61} k={0.34} />
+        <PutihMuda x={90} y={635} r={80} S={S} t={t} seed={67} />
+        <PutihMuda x={1480} y={800} r={58} S={S} t={t} seed={71} k={0.26} />
+        <SelMuda x={715} y={330} r={42} tahap={0} S={S} t={t} seed={73} />
+        <SelMuda x={1010} y={690} r={46} tahap={2} S={S} t={t} seed={77} />
+        <Eritrosit x={505} y={640} r={34} tilt={0.6} rot={20} S={S} t={t} seed={79} />
+      </g>}
+      {vertical && <g><Megakariosit x={1250} y={730} r={80} S={S} t={t} /><PutihMuda x={800} y={560} r={46} S={S} t={t} seed={61} /></g>}
+      {teks && !vertical && <g><Megakariosit x={1870} y={900} r={125} S={S} t={t} k={0.34} /><PutihMuda x={610} y={930} r={52} S={S} t={t} seed={67} k={0.32} /></g>}
       {/* pembuluh sumsum berisi sel darah merah yang sudah jadi (C13, C21) */}
       <Pembuluh p={vertical ? [[560, 910], [800, 950], [960, 1110], [1420, 950]] : teks ? [[-180, 780], [230, 700], [520, 1130], [1160, 1150]] : [[-190, 800], [330, 700], [760, 1130], [2100, 860]]} lebar={vertical ? 170 : teks ? 290 : 285} S={S} t={t} seed={7} n={vertical ? 5 : teks ? 6 : 10} />
       <HeroLontar x={g.x} y={g.y} r={g.r} ix={g.ix} iy={g.iy} S={S} t={t} />
@@ -75,6 +90,8 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
         <Penanda dari={[1600, 1010]} ke={[1640, 880]} teks="RED BLOOD CELL" />
         <Penanda dari={[1000, 420]} ke={[800, 605]} teks="EJECTED NUCLEUS" />
         <Penanda dari={[1480, 300]} ke={[1330, 380]} teks="YOUNG RED CELL" />
+        <Penanda dari={[1700, 800]} ke={[1660, 590]} teks="MEGAKARYOCYTE" />
+        <Penanda dari={[1130, 90]} ke={[920, 165]} teks="WHITE CELL" />
       </g>}
     </Frame>
   );
@@ -97,11 +114,23 @@ const Celah: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =>
       <Langit S={S} t={t} kuat={0.6} />
       {/* pulpa merah di sisi kiri: sel darah merah lain, pudar di kejauhan (C44) */}
       <Buram b={2} o={0.85}>{(vertical ? [[790, 300, 34, 0.3], [810, 970, 30, 0.7], [900, 180, 22, 0.5]] : [[330, 180, 46, 0.3], [640, 990, 52, 0.65], [120, 520, 34, 0.5], [760, 130, 30, 0.2], [420, 870, 28, 0.4]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 53} S={S} w={pudar(DARAH, "#6e2458", 0.4)} t={t} seed={i * 9 + 2} />)}</Buram>
+      {/* paling jauh: sel darah merah dan sel lain berdesakan di pulpa merah (C44, C57) */}
+      <Buram b={2.5} o={0.9}>{Array.from({ length: vertical ? 22 : 46 }, (_, i) => { const x = (vertical ? 660 : -60) + R(i, 301) * (vertical ? 320 : 1060), y = -40 + R(i, 302) * 1160, r = 16 + R(i, 303) * 24;
+        return i % 7 === 3 ? <Limfosit key={i} x={x} y={y} r={r * 0.9} S={S} t={t} seed={i + 5} k={0.66} /> : <Eritrosit key={i} x={x} y={y} r={r} tilt={0.15 + R(i, 304) * 0.65} rot={R(i, 305) * 360} S={S} w={pudar(DARAH, "#3a1458", 0.58 + R(i, 306) * 0.14)} t={t} seed={i + 40} />; })}</Buram>
       {/* jala serat retikuler pulpa merah (C44) */}
       <Buram b={1.5} o={0.8}><Serat S={S} seed={7} vertical={vertical} /></Buram>
       <Cahaya x={S[0]} y={S[1]} r={vertical ? 300 : 620} c="#ffae2a" o={0.8} />
       <Cahaya x={c.x + c.w * 1.1} y={c.y} r={vertical ? 130 : 240} c="#fff2c0" o={0.9} />
       <Gelap S={S} o={0.6} />
+      {/* penghuni pulpa merah: makrofag menempel di serat, limfosit, keping darah (C44, C57) */}
+      {!vertical && <g>
+        <MakrofagKaya x={teks ? 1000 : 785} y={teks ? 250 : 190} r={teks ? 56 : 72} S={S} t={t} seed={44} redam={0.55} lengan={[[150, 1.7, 0.5], [30, 1.4, -0.6], [100, 1.2, 0.5], [-120, 1.3, -0.4], [-20, 1.1, 0.4]]} />
+        <Limfosit x={teks ? 200 : 90} y={teks ? 930 : 330} r={58} S={S} t={t} seed={91} k={0.24} />
+        <Limfosit x={teks ? 800 : 780} y={teks ? 520 : 700} r={44} S={S} t={t} seed={93} k={0.36} />
+        <Limfosit x={teks ? 90 : 385} y={teks ? 640 : 945} r={36} S={S} t={t} seed={95} k={0.42} />
+        {(teks ? [[330, 800, 22], [900, 760, 18], [640, 500, 20]] : [[480, 205, 25], [560, 665, 30], [265, 560, 19], [820, 420, 22], [120, 900, 26], [690, 1020, 20], [900, 800, 17]]).map(([x, y, r], i) => <Keping key={i} x={x} y={y} r={r} S={S} t={t} seed={i * 13 + 7} />)}
+      </g>}
+      {vertical && <g><Limfosit x={850} y={640} r={36} S={S} t={t} seed={93} k={0.3} />{[[790, 420, 15], [900, 760, 18], [830, 900, 13]].map(([x, y, r], i) => <Keping key={i} x={x} y={y} r={r} S={S} t={t} seed={i * 13 + 7} />)}</g>}
       {/* sel darah merah antre menuju celah: bentuk cakram cekung terbaca (C04) */}
       {(vertical ? [[815, 510, 78, 0.3, -18], [800, 815, 56, 0.62, 22]] : teks ? [[470, 640, 130, 0.28, -16], [670, 920, 80, 0.6, 24]] : [[330, 400, 150, 0.26, -18], [620, 255, 92, 0.64, 20], [150, 700, 92, 0.5, 34]]).map(([x, y, r, k, rot], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={rot} S={S} t={t} seed={i * 4 + 11} />)}
       <Arus a={[c.x - c.r * 4.6, c.y + c.r * 0.5]} k={[c.x - c.r * 2, c.y]} b={[c.x - c.w * 0.4, c.y]} n={40} seed={17} c={["#ffa53c", "#ffe08a"]} lebar={c.r * 0.5} t={t * 2} s={4.5} />
@@ -123,6 +152,8 @@ const Celah: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =>
         <Penanda dari={[1630, 90]} ke={[c.x + c.vx * 0.36 + 60, 190]} teks="FIBER HOOP" />
         <Penanda dari={[1230, 1030]} ke={[tua[0] + 20, tua[1] + 10]} teks="OLD CELL, STUCK" />
         <Penanda dari={[240, 1030]} ke={[520, 950]} teks="MACROPHAGE" />
+        <Penanda dari={[210, 190]} ke={[95, 320]} teks="LYMPHOCYTE" />
+        <Penanda dari={[650, 580]} ke={[562, 662]} teks="PLATELET" />
       </g>}
     </Frame>
   );

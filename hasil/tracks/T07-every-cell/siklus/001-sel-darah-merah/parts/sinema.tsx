@@ -73,17 +73,17 @@ export const Gelap: React.FC<{ S: V2; o?: number }> = ({ S, o = 0.88 }) => { con
   <g style={{ mixBlendMode: "multiply" }}><defs><radialGradient id={`g${id}`} gradientUnits="userSpaceOnUse" cx={S[0] + 90} cy={S[1] + 80} r={1250}><stop offset={0.2} stopColor="#ffffff" /><stop offset={0.55} stopColor="#8c6cc8" /><stop offset={1} stopColor="#241a68" /></radialGradient></defs><rect x={-1200} y={-700} width={4320} height={2480} fill={`url(#g${id})`} opacity={o} /></g>); };
 
 /** makrofag: badan besar tak beraturan, juluran meruncing, vakuola berisi (C38, C39); bidang datar bertingkat */
-export const MakrofagKaya: React.FC<{ x: number; y: number; r: number; S: V2; t: number; seed?: number; lengan: [number, number, number][] }> = ({ x, y, r, S, t, seed = 5, lengan }) => {
-  const c = W.toska;
+export const MakrofagKaya: React.FC<{ x: number; y: number; r: number; S: V2; t: number; seed?: number; redam?: number; lengan: [number, number, number][] }> = ({ x, y, r, S, t, seed = 5, redam = 0.34, lengan }) => {
+  const c = pudar(W.toska, "#3c2470", redam);
   return (
     <g>
-      <Cahaya x={x} y={y} r={r * 2.1} c="#2ad8c0" o={0.3} />
+      <Cahaya x={x} y={y} r={r * 1.7} c="#2ab8b4" o={0.13} />
       {lengan.map(([a, p, bk], i) => { const an = ((a + Math.sin(t * 0.8 + i * 1.9) * 3.5) * Math.PI) / 180, cs = Math.cos(an), sn = Math.sin(an), L = r * p;
         const awal: V2 = [x + cs * r * 0.5, y + sn * r * 0.5];
         const m: V2 = [cs * L * 0.62 - sn * r * bk * 0.9, sn * L * 0.62 + cs * r * bk * 0.9], u: V2 = [cs * (r * 0.15 + L), sn * (r * 0.15 + L)];
         return <g key={i} transform={`translate(${f(awal[0])} ${f(awal[1])})`}><Organ d={tirus(m, u, r * 0.62, r * 0.11)} x={m[0]} y={m[1]} r={r * 0.3} w={c} S={[S[0] - awal[0], S[1] - awal[1]]} /><circle cx={u[0]} cy={u[1]} r={r * 0.075} fill={c[2]} /></g>; })}
       <Organ d={gumpal(x, y, r, r * 0.9, seed, 0.14, 13, t)} x={x} y={y} r={r} w={c} S={S} terang>
-        {Array.from({ length: 8 }, (_, i) => { const a = i * 2.4 + 0.5, q = r * Math.sqrt((i + 1.5) / 11) * 0.74, k = r * (0.09 + R(seed + i, 31) * 0.1), px = x + Math.cos(a) * q, py = y + Math.sin(a) * q, isi: Warna = [W.inti, W.zamrud, W.magenta, W.sian][i % 4];
+        {Array.from({ length: 8 }, (_, i) => { const a = i * 2.4 + 0.5, q = r * Math.sqrt((i + 1.5) / 11) * 0.74, k = r * (0.09 + R(seed + i, 31) * 0.1), px = x + Math.cos(a) * q, py = y + Math.sin(a) * q, isi: Warna = pudar([W.inti, W.zamrud, W.magenta, W.sian][i % 4], "#3c2470", redam * 0.8);
           return <g key={i}><path d={gumpal(px, py, k, k * 0.9, seed + i, 0.09, 8, t)} fill={c[0]} opacity={0.85} /><Organ d={gumpal(px + k * 0.08, py + k * 0.06, k * 0.7, k * 0.62, seed + i + 3, 0.16, 7)} x={px} y={py} r={k * 0.7} w={isi} S={S} /></g>; })}
         <Organ d={gumpal(x - r * 0.2, y + r * 0.1, r * 0.29, r * 0.23, seed + 77, 0.1, 8, t)} x={x - r * 0.2} y={y + r * 0.1} r={r * 0.3} w={W.inti} S={S} />
         {Array.from({ length: 26 }, (_, i) => { const a = R(seed + i, 41) * 6.283, q = Math.sqrt(R(seed + i, 42)) * r * 0.9; return <circle key={i} cx={x + Math.cos(a) * q} cy={y + Math.sin(a) * q} r={r * (0.008 + R(seed + i, 43) * 0.016)} fill={c[3]} opacity={0.55} />; })}

@@ -103,27 +103,42 @@ export const SelMuda: React.FC<{ x: number; y: number; r: number; tahap: 0 | 1 |
  * disimpai serat melingkar; celah di antaranya. baris = daftar [y pusat, tinggi]; x = bidang potong; (vx, vy) arah memanjang.
  */
 export const DindingSinus: React.FC<{ x: number; baris: [number, number][]; lebar: number; vx: number; vy: number; S: V2; t: number; simpai?: number[] }> = ({ x, baris, lebar, vx, vy, S, t, simpai = [0.34, 0.74] }) => {
-  const W_: Warna = ["#2a0430", "#741058", "#c42c70", "#ffb066"];
+  const W_: Warna = ["#30083a", "#6e165a", "#ae346e", "#f09a7a"];
   const urut = [...baris].sort((a, b) => (vy < 0 ? b[0] - a[0] : a[0] - b[0]));
   const atas = Math.min(...baris.map((b) => b[0] - b[1] / 2)), bawah = Math.max(...baris.map((b) => b[0] + b[1] / 2));
+  const pj = Math.hypot(vx, vy), nx = -vy / pj, ny = vx / pj; // normal ke arah "bawah" sel
+  /** tinggi setengah sel di posisi q: bergelombang, menggembung di tempat inti */
+  const tinggi = (i: number, q: number, h: number) => (h / 2) * (0.9 - q * 0.2) * (1 + Math.sin(q * 13 + i * 2.3) * 0.07 + Math.sin(q * 29 + i) * 0.035 + Math.exp(-((q - 0.4 - (i % 3) * 0.12) ** 2) / 0.006) * 0.17);
+  const garisTengah = (i: number, y: number, q: number): V2 => [x + vx * q + nx * Math.sin(q * 5.5 + i * 1.9) * 15 * q, y + vy * q + ny * Math.sin(q * 5.5 + i * 1.9) * 15 * q];
+  const tepi = (i: number, y: number, h: number, q: number, s: 1 | -1): V2 => { const [px, py] = garisTengah(i, y, q), a = tinggi(i, q, h); return [px + nx * s * a, py + ny * s * a]; };
   return (
     <g>
-      {urut.map(([y, h], i) => { const a = h / 2, rx = lebar / 2, e = `C${f(x - rx * 1.05)} ${f(y - a * 0.55)} ${f(x - rx * 0.62)} ${f(y - a)} ${f(x)} ${f(y - a)}`;
-        const badan = `M${f(x - rx)} ${f(y)}${e}L${f(x + vx)} ${f(y + vy - a * 0.8)}C${f(x + vx + rx)} ${f(y + vy - a * 0.8)} ${f(x + vx + rx)} ${f(y + vy + a * 0.8)} ${f(x + vx)} ${f(y + vy + a * 0.8)}L${f(x)} ${f(y + a)}C${f(x - rx * 0.62)} ${f(y + a)} ${f(x - rx * 1.05)} ${f(y + a * 0.55)} ${f(x - rx)} ${f(y)}Z`;
-        const muka = gumpal(x, y, rx, a, 60 + i, 0.025, 10, t);
+      {urut.map(([y, h], i) => {
+        const idx = baris.findIndex((b) => b[0] === y), a = h / 2, rx = lebar / 2, N = 24;
+        const sisiA = Array.from({ length: N + 1 }, (_, k) => tepi(idx, y, h, k / N, -1)), sisiB = Array.from({ length: N + 1 }, (_, k) => tepi(idx, y, h, k / N, 1)).reverse();
+        const badan = `M${f(x - rx)} ${f(y)}Q${f(x - rx * 0.8)} ${f(y - a * 0.92)} ${f(sisiA[0][0])} ${f(sisiA[0][1])}` + sisiA.slice(1).map((p) => `L${f(p[0])} ${f(p[1])}`).join("") + sisiB.map((p) => `L${f(p[0])} ${f(p[1])}`).join("") + `Q${f(x - rx * 0.8)} ${f(y + a * 0.92)} ${f(x - rx)} ${f(y)}Z`;
+        const muka = gumpal(x, y, rx, a * 0.9, 60 + idx, 0.07, 11, t);
+        const qi = 0.4 + (idx % 3) * 0.12, [ix, iy] = garisTengah(idx, y, qi), sudut = (Math.atan2(vy, vx) * 180) / Math.PI;
+        const bawahnya = baris[idx + 1];
         return <g key={i}>
-          <Organ d={badan} x={x + vx / 2} y={y + vy / 2} r={h * 0.5} w={W_} S={S}>
-            {[-0.42, 0.3].map((k, j) => <path key={j} d={tirus([vx * 0.5, vy * 0.5], [vx * 0.92, vy * 0.92], h * (0.09 - j * 0.03), 2)} transform={`translate(${f(x + rx * 0.5)} ${f(y + a * k)})`} fill={j ? W_[0] : W_[3]} opacity={0.35} />)}
+          {/* juluran samping yang menyambung ke sel di bawahnya: celah terbentuk di antaranya (C55) */}
+          {bawahnya && [0.2, 0.42, 0.63, 0.85].map((q0, j) => { const q = q0 + (R(idx * 9 + j, 3) - 0.5) * 0.09, p = tepi(idx, y, h, q, 1), u = tepi(idx + 1, bawahnya[0], bawahnya[1], q + 0.03, -1), m: V2 = [(u[0] - p[0]) * 0.5 + 18, (u[1] - p[1]) * 0.5], v: V2 = [u[0] - p[0], u[1] - p[1]], lb = h * (0.13 - q * 0.05);
+            return <g key={j} transform={`translate(${f(p[0])} ${f(p[1] - 6)})`}><path d={tirus(m, [v[0], v[1] + 12], lb, lb * 0.75)} fill={W_[1]} /><path d={tirus([m[0] + 5, m[1] - 3], [v[0] + 4, v[1] + 8], lb * 0.34, lb * 0.2)} fill={W_[2]} opacity={0.9} /></g>; })}
+          <Organ d={badan} x={x + vx / 2} y={y + vy / 2} r={h * 0.42} w={W_} S={S}>
+            {Array.from({ length: 16 }, (_, j) => { const q = R(idx * 50 + j, 11), [px, py] = garisTengah(idx, y, q), g = (R(idx * 50 + j, 12) - 0.5) * 1.5 * tinggi(idx, q, h); return <path key={j} d={gumpal(px + nx * g, py + ny * g, (7 + R(j, 13) * 16) * (1 - q * 0.4), 5 + R(j, 14) * 7, idx + j, 0.25, 6)} fill={j % 3 ? W_[0] : W_[3]} opacity={0.34} />; })}
+            <g transform={`rotate(${f(sudut)} ${f(ix)} ${f(iy)})`}><Organ d={bulat(ix, iy, h * 0.3 * (1 - qi * 0.4), h * 0.17 * (1 - qi * 0.4))} x={ix} y={iy} r={h * 0.2} w={pudar(W.inti, "#6e165a", 0.2)} S={S} /></g>
           </Organ>
-          <Organ d={muka} x={x} y={y} r={rx} w={W_} S={S} terang>
-            <path d={gumpal(x, y, rx * 0.74, a * 0.74, 90 + i, 0.05, 9)} fill={W_[1]} opacity={0.65} />
-            <Organ d={gumpal(x + rx * 0.06, y + a * 0.06, rx * 0.46, a * 0.4, 31 + i, 0.07, 8, t)} x={x} y={y} r={rx * 0.5} w={W.inti} S={S} />
-            {Array.from({ length: 8 }, (_, j) => { const an = R(i * 40 + j, 41) * 6.283, q = 0.56 + R(i * 40 + j, 42) * 0.34; return <circle key={j} cx={x + Math.cos(an) * rx * q} cy={y + Math.sin(an) * a * q} r={4 + R(i * 40 + j, 43) * 6} fill={j % 2 ? W_[3] : W_[0]} opacity={0.55} />; })}
+          <Organ d={muka} x={x} y={y} r={rx * 0.8} w={W_} S={S} terang>
+            <path d={gumpal(x + rx * 0.04, y, rx * 0.72, a * 0.64, 90 + idx, 0.12, 9)} fill={W_[1]} opacity={0.6} />
+            {idx % 2 === 0 && <Organ d={gumpal(x + rx * 0.08, y + a * 0.1, rx * 0.4, a * 0.3, 31 + idx, 0.09, 8, t)} x={x} y={y} r={rx * 0.4} w={W.inti} S={S} />}
+            {Array.from({ length: 11 }, (_, j) => { const an = R(idx * 40 + j, 41) * 6.283, q = 0.3 + R(idx * 40 + j, 42) * 0.55; return <circle key={j} cx={x + Math.cos(an) * rx * q} cy={y + Math.sin(an) * a * q * 0.9} r={4 + R(idx * 40 + j, 43) * 8} fill={j % 2 ? W_[3] : W_[0]} opacity={0.5} />; })}
           </Organ>
         </g>; })}
-      {/* simpai serat melingkari dinding seperti simpai tong */}
-      {simpai.map((k, i) => { const px = x + vx * k, py = vy * k, d = `M${f(px - 30)} ${f(atas + py - 30)}C${f(px + 66)} ${f(atas + py + (bawah - atas) * 0.28)} ${f(px + 66)} ${f(atas + py + (bawah - atas) * 0.72)} ${f(px - 30)} ${f(bawah + py + 30)}`, s = 1 - k * 0.28;
-        return <g key={i}>{garis(d, "#5c2c86", 32 * s)}<g transform="translate(6 -3)">{garis(d, "#c87ab0", 10 * s, 0.8)}</g></g>; })}
+      {/* simpai serat retikuler melingkari sisi luar dinding, tak rata dan bercabang pendek (C55) */}
+      {simpai.map((k, i) => { const px = x + vx * k, py = vy * k, s = 1 - k * 0.3, tg = bawah - atas;
+        const d = `M${f(px - 34)} ${f(atas + py - 20)}C${f(px + 38)} ${f(atas + py + tg * 0.14)} ${f(px + 16)} ${f(atas + py + tg * 0.3)} ${f(px + 60)} ${f(atas + py + tg * 0.46)}S${f(px + 18)} ${f(atas + py + tg * 0.76)} ${f(px + 44)} ${f(atas + py + tg * 0.84)}S${f(px - 8)} ${f(bawah + py + 8)} ${f(px - 36)} ${f(bawah + py + 36)}`;
+        return <g key={i}>{garis(d, "#4e2472", 24 * s)}{garis(d, "#8a4a8e", 24 * s, 0.85, `${70} ${190}`)}<g transform="translate(5 -3)">{garis(d, "#d68aa0", 7 * s, 0.65, `${120} ${60} ${30} ${90}`)}</g>
+          {[0.18, 0.5, 0.78].map((q, j) => <g key={j}>{garis(`M${f(px + 34 + (j % 2) * 14)} ${f(atas + py + tg * q)}q${f(46 * s)} ${f(14 - j * 12)} ${f(78 * s)} ${f(44 - j * 40)}`, "#4e2472", 9 * s)}</g>)}</g>; })}
     </g>);
 };
 
