@@ -275,7 +275,7 @@ const S09c: React.FC = () => {
 const o = (C: React.FC, labels?: Record<string, [number, number] | [number, number, "down" | "up" | "left" | "right" | "none"]>, focus?: number) => shot(C, { ...(labels ? { labels } : {}), ...(focus ? { focus } : {}) });
 export const bab1 = {
   s01: [o(S01a, { OXYGEN: [470, 300] }), o(S01b, { MISSING: [960, 190] })],
-  s02: [o(S02, { "CONTROL CENTER": [660, 560], "THE 'BRAIN'": [660, 350, "none"] })],
+  s02: [o(S02, { "CONTROL CENTER": [660, 560], "THE 'BRAIN'": [660, 350, "none"], "DNA INSIDE": [660, 870, "none"] })],
   s03: [o(S03a, { "WHY?": [1050, 220] }), o(S03b, { "INSIDE YOUR BONES": [960, 150, "none"] })],
   s04: [o(S04a, { NUCLEUS: [640, 150, "none"], DNA: [380, 300], PROTEINS: [1440, 560] }), null, o(S04b, { COPIES: [1030, 270] })],
   s05: [o(S05a, { "MONTHS WITHOUT IT": [960, 170, "none"] }), o(S05b, { COURIER: [960, 150, "none"], "CARBON DIOXIDE": [1500, 200, "none"] })],

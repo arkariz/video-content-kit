@@ -351,7 +351,7 @@ const S31b: React.FC = () => {
 
 /* s32: cincin hari, lalu pertanyaan terbuka */
 const S32a: React.FC = () => {
-  const { t, dur, word } = useShot(); const S: V2 = [960, 120]; const fo = kata(word, "forty", 3), tw = kata(word, "twenty", 5.6), diff = kata(word, "Different", 6.6);
+  const { t, dur, word } = useShot(); const S: V2 = [960, 120]; const fo = kata(word, "weeks", 3), tw = kata(word, "twenty", 5.6), diff = kata(word, "Different", 6.6);
   const jauh = seg(t, diff - 0.2, diff + 1.6);
   const x1 = mix(520, 420, jauh), x2 = mix(1320, 1450, jauh);
   return (
@@ -393,6 +393,6 @@ export const bab3 = {
   s29: [o(S29a, { "BENDS EASIER?": [570, 200, "none"] }), o(S29b, { "MORE ROOM?": [1450, 200, "none"] })],
   s30: [o(S30a), o(S30b, { "NUCLEUS KEPT": [640, 160, "none"] }), o(S30c, { "ONLY MAMMALS": [1500, 150, "none"] })],
   s31: [o(S31a, { SIMILAR: [960, 190, "none"] }), null, o(S31b, { POSSIBLY: [960, 160, "none"] })],
-  s32: [o(S32a, { "~40 DAYS": [470, 230, "none"], "~120 DAYS": [1390, 200, "none"] }), null, o(S32b, { "OPEN QUESTION": [1330, 150, "none"] })],
+  s32: [o(S32a, { "~6 WEEKS": [470, 230, "none"], "~120 DAYS": [1390, 200, "none"] }), null, o(S32b, { "OPEN QUESTION": [1330, 150, "none"] })],
 };
 export { Buram, DINDING, Lorong, garis, pudar, tirus };

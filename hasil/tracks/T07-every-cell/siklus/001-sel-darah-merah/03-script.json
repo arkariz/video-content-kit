@@ -117,6 +117,10 @@
             {
               "text": "THE 'BRAIN'",
               "word": "brain"
+            },
+            {
+              "text": "DNA INSIDE",
+              "word": "away"
             }
           ]
         }
@@ -1072,8 +1076,8 @@
       "role": "body",
       "chapter": "The finished courier",
       "narration": {
-        "en": "What comes out is a disc about seven or eight thousandths of a millimeter across, thick around the rim and thin in the middle. It has no hole, only a dent on each side. That shape gives gases more surface to cross than a ball of the same width would.",
-        "id": "Hasilnya sebuah cakram berdiameter sekitar tujuh atau delapan per seribu milimeter, tebal di tepi dan tipis di tengah. Tidak ada lubang, hanya cekungan di tiap sisi. Bentuk itu memberi gas permukaan lintas yang lebih luas daripada bola dengan lebar yang sama."
+        "en": "What comes out is a disc about seven or eight thousandths of a millimeter across, thick around the rim and thin in the middle. It has no hole, only a dent on each side. For the space inside it, that shape offers gases more surface to cross than a ball of the same width would.",
+        "id": "Hasilnya sebuah cakram berdiameter sekitar tujuh atau delapan per seribu milimeter, tebal di tepi dan tipis di tengah. Tidak ada lubang, hanya cekungan di tiap sisi. Dibanding ruang di dalamnya, bentuk itu memberi gas permukaan lintas yang lebih luas daripada bola dengan lebar yang sama."
       },
       "shots": [
         {
@@ -1116,6 +1120,10 @@
             {
               "text": "MORE SURFACE",
               "word": "surface"
+            },
+            {
+              "text": "PER VOLUME",
+              "word": "surface"
             }
           ]
         }
@@ -1125,11 +1133,16 @@
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
           "claim": "Diameter sekitar 7 sampai 8 µm; cakram bikonkaf, tebal di tepi dan sangat tipis di tengah",
           "id": "C04"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+          "claim": "Bentuk bikonkaf memberi luas permukaan lebih besar per volume daripada bola berdiameter sama, membantu pertukaran gas",
+          "id": "C06"
         }
       ],
       "duration_ms": {
-        "en": 18762,
-        "id": 17461
+        "en": 20016,
+        "id": 20944
       }
     },
     {
@@ -1775,8 +1788,8 @@
       "role": "body",
       "chapter": "Why delete it",
       "narration": {
-        "en": "Bird red cells also have a shorter run, around forty days against your hundred and twenty. Different animals differ in many ways, so that proves nothing by itself. Why mammals alone throw the nucleus out is still an open question.",
-        "id": "Sel darah merah burung juga berumur lebih pendek, sekitar empat puluh hari dibanding seratus dua puluh harimu. Hewan yang berbeda berbeda dalam banyak hal, jadi itu sendiri tidak membuktikan apa pun. Kenapa hanya mamalia yang membuang intinya masih menjadi pertanyaan terbuka."
+        "en": "Bird red cells also have a shorter run, usually about six weeks or less, against your hundred and twenty days. Different animals differ in many ways, so that proves nothing by itself. Why mammals alone throw the nucleus out is still an open question.",
+        "id": "Umur sel darah merah burung juga lebih pendek, umumnya enam minggu atau kurang, dibanding seratus dua puluh harimu. Hewan yang berbeda berbeda dalam banyak hal, jadi itu sendiri tidak membuktikan apa pun. Kenapa hanya mamalia yang membuang intinya masih menjadi pertanyaan terbuka."
       },
       "shots": [
         {
@@ -1787,8 +1800,8 @@
           "transition": "wipe",
           "labels": [
             {
-              "text": "~40 DAYS",
-              "word": "forty"
+              "text": "~6 WEEKS",
+              "word": "weeks"
             },
             {
               "text": "~120 DAYS",
@@ -1823,13 +1836,13 @@
       "sources": [
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199785/",
-          "claim": "Umur paruh sel darah merah burung sekitar 40 hari, manusia sekitar 120 hari",
+          "claim": "Sel darah merah burung berumur lebih pendek, umumnya sekitar enam minggu atau kurang; manusia sekitar 120 hari",
           "id": "C42"
         }
       ],
       "duration_ms": {
-        "en": 17508,
-        "id": 17090
+        "en": 18204,
+        "id": 16161
       }
     },
     {
@@ -2379,8 +2392,8 @@
       "role": "cta",
       "chapter": "The answer",
       "narration": {
-        "en": "Next, a splinter breaks your skin and lets bacteria in. Watch that one to meet the cell your body sends after them.",
-        "id": "Berikutnya, serpihan kayu menembus kulitmu dan bakteri masuk. Tonton video itu untuk bertemu sel yang mengejarnya."
+        "en": "Next, a splinter breaks your skin and lets bacteria in. That story is next: meet the cell your body sends after them.",
+        "id": "Berikutnya, serpihan kayu menembus kulitmu dan bakteri masuk. Itu cerita berikutnya: kenalan dengan sel yang dikirim tubuhmu untuk mengejarnya."
       },
       "shots": [
         {
@@ -2409,8 +2422,8 @@
       ],
       "sources": [],
       "duration_ms": {
-        "en": 8452,
-        "id": 6269
+        "en": 9845,
+        "id": 9660
       }
     }
   ],
@@ -2783,7 +2796,7 @@
     {
       "scene": "s32",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3199785/",
-      "claim": "Umur paruh sel darah merah burung sekitar 40 hari, manusia sekitar 120 hari"
+      "claim": "Sel darah merah burung berumur lebih pendek, umumnya sekitar enam minggu atau kurang; manusia sekitar 120 hari"
     },
     {
       "scene": "s34",

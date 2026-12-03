@@ -56,7 +56,7 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 - "Sekitar satu menit per putaran" dihitung dari curah jantung dan volume darah (C12).
 - "Tidak ada protein baru" adalah inferensi dari hilangnya inti dan ribosom (C24).
 - "Tanda makan aku" mewakili fosfatidilserin; "tanda jangan" mewakili protein permukaan (C20, C33).
-- Umur sel burung "sekitar empat puluh hari" dari satu ulasan, berbeda antar jenis (C42); naskah tidak menarik sebab-akibat.
+- Umur sel burung disebut "sekitar enam minggu atau kurang": angkanya berbeda antar jenis dan istilah sumber (C42); naskah tidak menarik sebab-akibat.
 - Tidak ada peninjau berlatar biologi (risiko diterima kreator 2026-12-03).
 
 ## Naskah
@@ -199,8 +199,8 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 **s19** (body)
 
-- EN: What comes out is a disc about seven or eight thousandths of a millimeter across, thick around the rim and thin in the middle. It has no hole, only a dent on each side. That shape gives gases more surface to cross than a ball of the same width would.
-- ID: Hasilnya sebuah cakram berdiameter sekitar tujuh atau delapan per seribu milimeter, tebal di tepi dan tipis di tengah. Tidak ada lubang, hanya cekungan di tiap sisi. Bentuk itu memberi gas permukaan lintas yang lebih luas daripada bola dengan lebar yang sama.
+- EN: What comes out is a disc about seven or eight thousandths of a millimeter across, thick around the rim and thin in the middle. It has no hole, only a dent on each side. For the space inside it, that shape offers gases more surface to cross than a ball of the same width would.
+- ID: Hasilnya sebuah cakram berdiameter sekitar tujuh atau delapan per seribu milimeter, tebal di tepi dan tipis di tengah. Tidak ada lubang, hanya cekungan di tiap sisi. Dibanding ruang di dalamnya, bentuk itu memberi gas permukaan lintas yang lebih luas daripada bola dengan lebar yang sama.
 - Gambar: the finished coral disc turns slowly on a twilight plinth of tissue, thick rim and dented center clear in side light
 - Klaim: C04
 
@@ -294,8 +294,8 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 **s32** (body)
 
-- EN: Bird red cells also have a shorter run, around forty days against your hundred and twenty. Different animals differ in many ways, so that proves nothing by itself. Why mammals alone throw the nucleus out is still an open question.
-- ID: Sel darah merah burung juga berumur lebih pendek, sekitar empat puluh hari dibanding seratus dua puluh harimu. Hewan yang berbeda berbeda dalam banyak hal, jadi itu sendiri tidak membuktikan apa pun. Kenapa hanya mamalia yang membuang intinya masih menjadi pertanyaan terbuka.
+- EN: Bird red cells also have a shorter run, usually about six weeks or less, against your hundred and twenty days. Different animals differ in many ways, so that proves nothing by itself. Why mammals alone throw the nucleus out is still an open question.
+- ID: Umur sel darah merah burung juga lebih pendek, umumnya enam minggu atau kurang, dibanding seratus dua puluh harimu. Hewan yang berbeda berbeda dalam banyak hal, jadi itu sendiri tidak membuktikan apa pun. Kenapa hanya mamalia yang membuang intinya masih menjadi pertanyaan terbuka.
 - Gambar: two day rings laid on the ground: a short one for the bird with the oval cell, a long one for the human disc
 - Klaim: C42
 
@@ -377,7 +377,7 @@ Catatan: dinilai dengan aturan skill `video-anti-slop` lapisan Teks oleh penulis
 
 **s43** (cta)
 
-- EN: Next, a splinter breaks your skin and lets bacteria in. Watch that one to meet the cell your body sends after them.
-- ID: Berikutnya, serpihan kayu menembus kulitmu dan bakteri masuk. Tonton video itu untuk bertemu sel yang mengejarnya.
+- EN: Next, a splinter breaks your skin and lets bacteria in. That story is next: meet the cell your body sends after them.
+- ID: Berikutnya, serpihan kayu menembus kulitmu dan bakteri masuk. Itu cerita berikutnya: kenalan dengan sel yang dikirim tubuhmu untuk mengejarnya.
 - Gambar: a splinter pierces a layered skin surface seen in cutaway and a few small rod bacteria slip in
 - Klaim: tanpa klaim (ajakan)
