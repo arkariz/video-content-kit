@@ -128,7 +128,7 @@ Dirinci di `03-visual.json` versi 2 setelah naskah. Cerita yang disetujui tidak 
 
 ## Uji "visualkan mekanisme": s10 sampai s13 (2026-12-03, disetujui kreator untuk diuji; narasi boleh diubah)
 
-Status: peta sebab-akibat dan alternatif, **menunggu pilihan kreator**. Naskah, spec, dan kode s10-s13 belum diubah.
+Status: **alternatif dipilih kreator 2026-12-03 (s10 B, s11 A, s12 A, s13 A)**; beda narasi di bawah menunggu persetujuan. Naskah, spec, dan kode s10-s13 belum diubah.
 
 ### Peta sebab-akibat
 
@@ -173,4 +173,35 @@ Urutan memilih: akurat, lalu mudah dipahami, baru menarik.
 ### Ukuran lulus uji
 
 Klip s10-s13 tanpa suara: orang awam bisa menyebut tiga sumber, bahwa sebagian uang menunggu pekerjaan, dan ke mana ujungnya. Dibandingkan dengan versi sekarang.
+
+### Beda narasi yang diusulkan (belum masuk `03-script.json`)
+
+| Scene | Sekarang | Usulan |
+| --- | --- | --- |
+| s10 kalimat 2 | EN: "That money passes through several institutions before it becomes a train you can board." | EN: "It comes from three directions, and it passes through several institutions before it becomes a train you can board." |
+| | ID: "Uang itu melewati beberapa lembaga sebelum menjadi kereta yang bisa kamu naiki." | ID: "Uang itu datang dari tiga arah, lalu melewati beberapa lembaga sebelum menjadi kereta yang bisa kamu naiki." |
+| s11 | tetap | tetap |
+| s12 tambah kalimat 4 | (tidak ada) | EN: "The payment terms themselves aren't in the sources used here." |
+| | (tidak ada) | ID: "Isi termin pembayarannya tidak ada di sumber yang dipakai di sini." |
+| s13 kalimat 1 | EN: "Follow one coin along the route." | EN: "Picture one coin riding the whole route, as a stand-in, since real money can't be traced coin by coin." |
+| | ID: "Ikuti satu keping uang di sepanjang jalurnya." | ID: "Bayangkan satu keping uang menempuh seluruh jalur, sebagai perumpamaan, karena uang asli tidak bisa dilacak per keping." |
+
+Sekitar 30 kata Inggris bertambah. Kedua Short tidak memakai s10-s13.
+
+### Beat visual per kalimat (satu dunia)
+
+| Scene, kalimat | Beat | Yang tidak boleh terbaca |
+| --- | --- | --- |
+| s10.1 | kamera mundur dari palang harga; tiga jalur rel tersibak dari kabut | uang disembunyikan |
+| s10.2 | tiga gerobak koin bergerak menuju satu wesel di depan depo operator | datang serentak (gerobak berangkat bergiliran) |
+| s10.3 | di wesel, papan jumlah program menyala, ditandai pernyataan Dirut KAI | angka kontrak 16 rangkaian |
+| s11.1 | di halaman depo, 100 peti bertanda koin; 58 bergeser membentuk blok negara | peti sebagai barang |
+| s11.2 | 40 ke blok bank, 2 ke kotak kas operator | porsi kecil diperbesar |
+| s12.1 | gerobak berhenti di palang perlintasan menuju pabrik | jadwal bayar pasti |
+| s12.2 | satu gerobak bermuatan 41% dari tumpukan 2025 sudah lewat palang | pembagian dana program lain |
+| s12.3 | sisa menunggu; rangka kereta bertambah, palang terangkat sedikit | termin per kereta (palang tanpa hitungan) |
+| s12.4 | map termin tertutup tergantung di tiang palang | isinya disembunyikan dengan sengaja |
+| s13.1 | satu koin membesar, tepinya bergaris putus (perumpamaan) | koin bisa dilacak |
+| s13.2 | kamera mengikuti: sumber, depo, pabrik, komponen, kereta masuk peron | dana terpetakan ke komponen tertentu |
+| s13.3 | tiap perpindahan memunculkan jam dan tanda tanya kecil | tuduhan pada satu pihak (semua sama) |
 
