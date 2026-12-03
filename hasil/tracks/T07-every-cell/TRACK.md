@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
-langkah_berikutnya: "siklus 001: putuskan Short S1; kreator menonton master dan Shorts serta mendengar audio EN dan ID; catat jenis suara (A3); publish hanya dengan SETUJU kreator di alat rilis; multi audio ID dan A/B judul dipasang manual di Studio"
-menunggu_keputusan: "Short S1: inti yang terperas tertutup caption (detik 18,5 sampai 21). Perbaiki lalu render ulang S1 saja (disarankan), atau terima apa adanya"
+langkah_berikutnya: "siklus 001: kreator menonton master dan Shorts serta mendengar audio EN dan ID; catat jenis suara (A3); publish hanya dengan SETUJU kreator di alat rilis; multi audio ID dan A/B judul dipasang manual di Studio. Video berikutnya memakai transisi halus; sambungkan posisi subjek antar shot"
+menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
