@@ -158,3 +158,16 @@ export const Penanda: React.FC<{ dari: V2; ke: V2; teks: string }> = ({ dari, ke
     </g>);
 };
 export { Cahaya, pudar };
+
+/** jala serat retikuler pulpa merah limpa: serat tipis bercabang yang tersambung, di sisi korda (C44) */
+export const SeratPulpa: React.FC<{ S: V2; seed: number; vertical?: boolean }> = ({ S, seed, vertical }) => {
+  const kol = vertical ? 3 : 5, brs = 5, x0 = vertical ? 660 : -120, x1 = vertical ? 980 : 1010;
+  const simpul = Array.from({ length: kol * brs }, (_, i) => [x0 + ((i % kol) + 0.1 + R(seed + i, 2) * 0.8) * ((x1 - x0) / kol), -80 + (Math.floor(i / kol) + 0.1 + R(seed + i, 3) * 0.8) * 260] as V2);
+  const sisi: [V2, V2][] = [];
+  simpul.forEach((p, i) => { if (i % kol < kol - 1) sisi.push([p, simpul[i + 1]]); if (i + kol < simpul.length) sisi.push([p, simpul[i + kol]]); });
+  return (
+    <g>{sisi.map(([p, q], i) => { const mx = (p[0] + q[0]) / 2 + (R(seed + i, 5) - 0.5) * 110, my = (p[1] + q[1]) / 2 + (R(seed + i, 6) - 0.5) * 110, d = `M${f(p[0])} ${f(p[1])}Q${f(mx)} ${f(my)} ${f(q[0])} ${f(q[1])}`, k = 8 + R(seed + i, 7) * 12;
+      const dx = S[0] - mx, dy = S[1] - my, l = Math.hypot(dx, dy) || 1;
+      return <g key={i}>{garis(d, "#1c0430", k * 1.5)}{garis(d, "#722260", k)}<g transform={`translate(${f((dx / l) * k * 0.3)} ${f((dy / l) * k * 0.3)})`}>{garis(d, "#ff9a70", k * 0.17, 0.75)}</g></g>; })}
+      {simpul.map(([x, y], i) => <g key={i}><circle cx={x} cy={y} r={13} fill="#1c0430" /><circle cx={x + 3} cy={y - 3} r={8} fill="#8a2c68" /></g>)}</g>);
+};

@@ -144,3 +144,13 @@ Sudah terbaca: sel darah merah cakram cekung (besar dan di dalam pembuluh), makr
 | --- | --- | --- |
 | Tulang spons terbaca satu pita berpori, bukan kisi | balok penghubung yang membentuk rongga | putaran 13 |
 | Sisi kiri celah limpa kosong, tidak terbaca jaringan limpa | serat retikuler pulpa merah samar | putaran 13 |
+
+### Putaran 13 (semua gambar dan versi berlabel)
+
+Tulang menjadi kisi, sisi korda limpa berisi serat retikuler. Versi berlabel (`kv14label`, `kv37label`) dipakai untuk memeriksa bahwa tiap benda utama punya nama.
+
+| Gambar | Yang terbaca | Yang masih lemah (penilaian agent) |
+| --- | --- | --- |
+| Still s14 | tulang, makrofag dengan sel muda, pembuluh berisi cakram, inti terlontar, sel muda merah | makrofag masih bergaya makhluk bertentakel; balok tulang belum rapat seperti spons |
+| Still s37 | cakram cekung, celah, sel dinding bersimpai, sel tua tersangkut, makrofag, jala serat | simpai terbaca pagar; proporsi celah dibuat lebih lebar dari nyata agar sel penerobos terlihat |
+| Thumbnail dan Shorts | sel darah merah khas hadir di tiap gambar | thumbnail A/B tidak memuat makrofag; sengaja agar sederhana |

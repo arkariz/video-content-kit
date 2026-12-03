@@ -6,7 +6,7 @@
 import React from "react";
 import { Frame, defineShots, shot, useShot } from "@r3";
 import type { V2 } from "@r3/art";
-import { DARAH, DindingSinus, Eritrosit, GADING, Pembuluh, Penanda, SelMuda, SelTua, TulangSpons } from "./parts/biologi";
+import { DARAH, DindingSinus, Eritrosit, GADING, Pembuluh, Penanda, SelMuda, SelTua, SeratPulpa as Serat, TulangSpons } from "./parts/biologi";
 import { Arus } from "./parts/dunia";
 import { Buram, Butir, Cahaya, Gelap, HeroLontar, Langit, MakrofagKaya, SelTerobosKaya, Tekstur, pudar } from "./parts/sinema";
 
@@ -33,7 +33,14 @@ const Lontar: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =
       <Cahaya x={S[0]} y={S[1]} r={vertical ? 230 : 440} c="#ffae2a" o={0.75} />
       <Cahaya x={S[0]} y={S[1]} r={vertical ? 90 : 170} c="#fff2c0" o={0.9} />
       <Gelap S={S} o={0.62} />
-      {/* tulang spons depan: bingkai kanan atas (tengara sumsum) */}
+      {/* tulang spons depan: kisi balok saling tersambung membentuk rongga di kanan atas (tengara sumsum) */}
+      {!vertical && <g>
+        <TulangSpons p={[[1640, 110], [1600, 300], [1700, 430], [1860, 500]]} w0={66} w1={88} S={S} seed={14} pori={9} />
+        <TulangSpons p={[[1780, 150], [1900, 250], [1960, 260], [2090, 230]]} w0={70} w1={96} S={S} seed={17} pori={7} />
+        <TulangSpons p={[[1850, 720], [1960, 760], [2000, 840], [2100, 860]]} w0={72} w1={100} S={S} seed={19} pori={6} />
+        {teks && <TulangSpons p={[[1230, -90], [1330, 70], [1480, 40], [1560, 120]]} w0={80} w1={74} S={S} seed={23} pori={8} />}
+      </g>}
+      {vertical && <TulangSpons p={[[1170, 120], [1190, 280], [1260, 330], [1420, 300]]} w0={58} w1={80} S={S} seed={14} pori={7} />}
       <TulangSpons p={vertical ? [[1110, -90], [1180, 120], [1320, 150], [1420, 430]] : [[1370, -170], [1530, 190], [1850, 110], [2080, 560]]} w0={vertical ? 105 : 170} w1={vertical ? 100 : 190} S={S} seed={4} pori={vertical ? 14 : 24} />
       {!vertical && <TulangSpons p={[[1860, 330], [1770, 590], [1930, 800], [1800, 1180]]} w0={90} w1={150} S={S} seed={11} pori={16} />}
       {/* pulau sel: makrofag dikelilingi sel muda pada tahap berbeda (C16, C38, C40) */}
@@ -89,6 +96,8 @@ const Celah: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =>
       <Langit S={S} t={t} kuat={0.6} />
       {/* pulpa merah di sisi kiri: sel darah merah lain, pudar di kejauhan (C44) */}
       <Buram b={5} o={0.9}>{(vertical ? [[790, 300, 34, 0.3], [810, 970, 30, 0.7], [900, 180, 22, 0.5]] : [[330, 180, 46, 0.3], [640, 990, 52, 0.65], [120, 520, 34, 0.5], [760, 130, 30, 0.2], [420, 870, 28, 0.4]]).map(([x, y, r, k], i) => <Eritrosit key={i} x={x} y={y} r={r} tilt={k} rot={i * 53} S={S} w={pudar(DARAH, "#6e2458", 0.4)} t={t} seed={i * 9 + 2} />)}</Buram>
+      {/* jala serat retikuler pulpa merah (C44) */}
+      <Buram b={2.5} o={0.8}><Serat S={S} seed={7} vertical={vertical} /></Buram>
       <Cahaya x={S[0]} y={S[1]} r={vertical ? 300 : 620} c="#ffae2a" o={0.8} />
       <Cahaya x={c.x + c.w * 1.1} y={c.y} r={vertical ? 130 : 240} c="#fff2c0" o={0.9} />
       <Gelap S={S} o={0.6} />
@@ -108,7 +117,7 @@ const Celah: React.FC<{ teks: boolean; label?: boolean }> = ({ teks, label }) =>
       <Tekstur o={0.24} />
       {label && <g>
         <Penanda dari={[300, 130]} ke={[330, 360]} teks="RED BLOOD CELL" />
-        <Penanda dari={[1620, 1000]} ke={[1370, 780]} teks="SPLEEN WALL CELLS" />
+        <Penanda dari={[1700, 1040]} ke={[1445, 905]} teks="SPLEEN WALL CELLS" />
         <Penanda dari={[820, 130]} ke={[c.x - 10, c.y - 40]} teks="SQUEEZING THROUGH" />
         <Penanda dari={[1630, 90]} ke={[c.x + c.vx * 0.36 + 60, 190]} teks="FIBER HOOP" />
         <Penanda dari={[1230, 1030]} ke={[tua[0] + 20, tua[1] + 10]} teks="OLD CELL, STUCK" />

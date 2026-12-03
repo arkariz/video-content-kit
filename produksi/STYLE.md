@@ -222,6 +222,7 @@ Plum dan indigo senja (latar, mis. #2a1240), koral #ff6b6b (sel yang dibahas), t
 | Rendering | 2D lukisan tangan: bayangan berlapis, peralihan warna halus, garis tepi bersih berwarna gelap sewarna (bukan hitam), tekstur halus, bagian dalam yang dirancang |
 | Bentuk | tiap jenis struktur punya siluet, lapisan permukaan, dan isi sendiri; tidak ada bentuk generik yang diulang |
 | Hindari | foto realistis, model 3D generik, infografik datar, kartun sederhana (termasuk sel bermata), keramaian berlebihan |
+| Keterbacaan biologi | **mengalahkan hiasan** (kreator 2026-12-03): tiap benda di bingkai punya nama dan klaim; adegan tentang sel darah merah selalu memperlihatkan cakram cekungnya; tempat dikenali dari ciri aslinya (tulang berpori gading, pembuluh berdinding sel berisi sel darah, sel panjang bersimpai di limpa). Tabung, jalinan, atau sel hias tanpa arti dibuang. Cek: buat versi berlabel; benda yang tidak bisa diberi label dihapus atau digambar ulang |
 | Thumbnail | T24: judul besar di sisi gelap, satu subjek raksasa di depan cahaya pusat. Huruf judul **putih saja, berat sedang, tanpa garis luar, bayangan, atau kemiringan** (`"gaya": "polos"`, keputusan kreator 2026-12-03) |
 
 ### Contoh (`produksi/contoh-r3/`)

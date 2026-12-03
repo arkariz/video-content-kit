@@ -2,7 +2,7 @@
  "version": 2,
  "cycle": "001",
  "claims_file": "01-riset-viral.md",
- "_catatan": "Arah dramatis dan sinematik (STYLE.md 8 T07, acuan T21-T28; uji gambar di 04-kunci-visual/, aset di parts/sinema.tsx). Satu subjek dominan per frame; momen besar diberi tahan, gelombang kejut, percikan. Palet track T07 (STYLE.md 8). Warna inti ungu adalah konvensi pewarnaan, bukan warna asli. Sel darah merah: koral terang beroksigen, merah anggur sesudah melepasnya, tidak pernah biru (C11). Subjek yang sama memakai satu komponen dengan parameter keadaan.",
+ "_catatan": "Keterbacaan biologi mengalahkan hiasan: tiap benda punya nama dan klaim, cakram cekung hadir di adegan sel darah merah. Arah dramatis dan sinematik (STYLE.md 8 T07, acuan T21-T28; uji gambar di 04-kunci-visual/, aset di parts/sinema.tsx dan parts/biologi.tsx). Satu subjek dominan per frame; momen besar diberi tahan, gelombang kejut, percikan. Palet track T07 (STYLE.md 8). Warna inti ungu adalah konvensi pewarnaan, bukan warna asli. Sel darah merah: koral terang beroksigen, merah anggur sesudah melepasnya, tidak pernah biru (C11). Subjek yang sama memakai satu komponen dengan parameter keadaan.",
  "palette": {
   "bg": [
    "#03021a",
@@ -441,13 +441,13 @@
     }
    ],
    "environment": {
-    "setting": "rongga sumsum merah di dalam tulang spons, pulau sel mengelilingi makrofag di samping pembuluh berdinding tipis",
-    "landmark": "satu balok tulang spons gading melengkung di sepertiga kanan",
+    "setting": "sumsum merah: kisi tulang spons gading, pembuluh sumsum berdinding sel berisi sel darah merah, dan pulau sel muda mengelilingi makrofag",
+    "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
-     "balok tulang berpori",
-     "pembuluh berdinding tipis",
-     "gugus sel muda berbagai ukuran",
-     "sel lemak pucat besar"
+     "balok tulang spons berpori",
+     "pembuluh berdinding sel berinti",
+     "makrofag dengan sel muda tiga tahap",
+     "sel darah merah cakram"
     ],
     "life": [
      "sel muda bergoyang dan sesekali membelah di lapisan tengah",
@@ -1946,13 +1946,13 @@
     }
    ],
    "environment": {
-    "setting": "rongga sumsum merah di dalam tulang spons, pulau sel mengelilingi makrofag di samping pembuluh berdinding tipis",
-    "landmark": "satu balok tulang spons gading melengkung di sepertiga kanan",
+    "setting": "sumsum merah: kisi tulang spons gading, pembuluh sumsum berdinding sel berisi sel darah merah, dan pulau sel muda mengelilingi makrofag",
+    "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
-     "balok tulang berpori",
-     "pembuluh berdinding tipis",
-     "gugus sel muda berbagai ukuran",
-     "sel lemak pucat besar"
+     "balok tulang spons berpori",
+     "pembuluh berdinding sel berinti",
+     "makrofag dengan sel muda tiga tahap",
+     "sel darah merah cakram"
     ],
     "life": [
      "sel muda bergoyang dan sesekali membelah di lapisan tengah",
@@ -2145,13 +2145,13 @@
     }
    ],
    "environment": {
-    "setting": "rongga sumsum merah di dalam tulang spons, pulau sel mengelilingi makrofag di samping pembuluh berdinding tipis",
-    "landmark": "satu balok tulang spons gading melengkung di sepertiga kanan",
+    "setting": "sumsum merah: kisi tulang spons gading, pembuluh sumsum berdinding sel berisi sel darah merah, dan pulau sel muda mengelilingi makrofag",
+    "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
-     "balok tulang berpori",
-     "pembuluh berdinding tipis",
-     "gugus sel muda berbagai ukuran",
-     "sel lemak pucat besar"
+     "balok tulang spons berpori",
+     "pembuluh berdinding sel berinti",
+     "makrofag dengan sel muda tiga tahap",
+     "sel darah merah cakram"
     ],
     "life": [
      "sel muda bergoyang dan sesekali membelah di lapisan tengah",
@@ -2371,13 +2371,13 @@
     }
    ],
    "environment": {
-    "setting": "rongga sumsum merah di dalam tulang spons, pulau sel mengelilingi makrofag di samping pembuluh berdinding tipis",
-    "landmark": "satu balok tulang spons gading melengkung di sepertiga kanan",
+    "setting": "sumsum merah: kisi tulang spons gading, pembuluh sumsum berdinding sel berisi sel darah merah, dan pulau sel muda mengelilingi makrofag",
+    "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
-     "balok tulang berpori",
-     "pembuluh berdinding tipis",
-     "gugus sel muda berbagai ukuran",
-     "sel lemak pucat besar"
+     "balok tulang spons berpori",
+     "pembuluh berdinding sel berinti",
+     "makrofag dengan sel muda tiga tahap",
+     "sel darah merah cakram"
     ],
     "life": [
      "sel muda bergoyang dan sesekali membelah di lapisan tengah",
@@ -2607,13 +2607,13 @@
     }
    ],
    "environment": {
-    "setting": "rongga sumsum merah di dalam tulang spons, pulau sel mengelilingi makrofag di samping pembuluh berdinding tipis",
-    "landmark": "satu balok tulang spons gading melengkung di sepertiga kanan",
+    "setting": "sumsum merah: kisi tulang spons gading, pembuluh sumsum berdinding sel berisi sel darah merah, dan pulau sel muda mengelilingi makrofag",
+    "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
-     "balok tulang berpori",
-     "pembuluh berdinding tipis",
-     "gugus sel muda berbagai ukuran",
-     "sel lemak pucat besar"
+     "balok tulang spons berpori",
+     "pembuluh berdinding sel berinti",
+     "makrofag dengan sel muda tiga tahap",
+     "sel darah merah cakram"
     ],
     "life": [
      "sel muda bergoyang dan sesekali membelah di lapisan tengah",
@@ -3040,13 +3040,13 @@
     }
    ],
    "environment": {
-    "setting": "rongga sumsum merah di dalam tulang spons, pulau sel mengelilingi makrofag di samping pembuluh berdinding tipis",
-    "landmark": "satu balok tulang spons gading melengkung di sepertiga kanan",
+    "setting": "sumsum merah: kisi tulang spons gading, pembuluh sumsum berdinding sel berisi sel darah merah, dan pulau sel muda mengelilingi makrofag",
+    "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
-     "balok tulang berpori",
-     "pembuluh berdinding tipis",
-     "gugus sel muda berbagai ukuran",
-     "sel lemak pucat besar"
+     "balok tulang spons berpori",
+     "pembuluh berdinding sel berinti",
+     "makrofag dengan sel muda tiga tahap",
+     "sel darah merah cakram"
     ],
     "life": [
      "sel muda bergoyang dan sesekali membelah di lapisan tengah",
@@ -3296,13 +3296,13 @@
     }
    ],
    "environment": {
-    "setting": "rongga sumsum merah di dalam tulang spons, pulau sel mengelilingi makrofag di samping pembuluh berdinding tipis",
-    "landmark": "satu balok tulang spons gading melengkung di sepertiga kanan",
+    "setting": "sumsum merah: kisi tulang spons gading, pembuluh sumsum berdinding sel berisi sel darah merah, dan pulau sel muda mengelilingi makrofag",
+    "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
-     "balok tulang berpori",
-     "pembuluh berdinding tipis",
-     "gugus sel muda berbagai ukuran",
-     "sel lemak pucat besar"
+     "balok tulang spons berpori",
+     "pembuluh berdinding sel berinti",
+     "makrofag dengan sel muda tiga tahap",
+     "sel darah merah cakram"
     ],
     "life": [
      "sel muda bergoyang dan sesekali membelah di lapisan tengah",
@@ -3538,13 +3538,13 @@
     }
    ],
    "environment": {
-    "setting": "rongga sumsum merah di dalam tulang spons, pulau sel mengelilingi makrofag di samping pembuluh berdinding tipis",
-    "landmark": "satu balok tulang spons gading melengkung di sepertiga kanan",
+    "setting": "sumsum merah: kisi tulang spons gading, pembuluh sumsum berdinding sel berisi sel darah merah, dan pulau sel muda mengelilingi makrofag",
+    "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
-     "balok tulang berpori",
-     "pembuluh berdinding tipis",
-     "gugus sel muda berbagai ukuran",
-     "sel lemak pucat besar"
+     "balok tulang spons berpori",
+     "pembuluh berdinding sel berinti",
+     "makrofag dengan sel muda tiga tahap",
+     "sel darah merah cakram"
     ],
     "life": [
      "sel muda bergoyang dan sesekali membelah di lapisan tengah",
@@ -7854,36 +7854,41 @@
     },
     {
      "id": "slit",
-     "name": "celah dinding sinus limpa",
+     "name": "dinding sinus limpa dengan celah antar-sel",
      "detail_level": "L1",
      "treatment": "simplified",
-     "anatomy": "dua sel dinding memanjang gelap yang hampir bertemu, menyisakan celah sempit jauh lebih tipis dari diameter sel, dijepit serat jaringan",
-     "scale_ref": "tinggi celah digambar sekitar sepersepuluh diameter sel (rata-rata 0,65 µm); lebar 2 sampai 3 µm",
+     "anatomy": "deretan sel endotel panjang sejajar yang dipotong melintang, muka potong berinti di depan dan badan memanjang ke belakang, disimpai serat melingkar, dengan celah sempit di antara sel",
+     "scale_ref": "tinggi celah digambar jauh lebih kecil dari diameter sel darah merah (rata-rata 0,65 µm); lebar sel dinding tidak berskala",
      "must_show": [
+      "sel panjang sejajar",
+      "simpai serat",
       "celah jauh lebih tipis dari sel"
      ],
      "must_not": [
-      "gerigi",
+      "dua tiang polos",
       "pintu mekanis",
+      "gerigi",
       "celah selebar sel"
      ],
      "claims": [
       "C28",
-      "C29"
+      "C29",
+      "C55"
      ],
-     "silhouette": "dua bibir melengkung tebal seperti bantalan yang saling merapat",
-     "proportions": "tinggi celah 1 banding 11 terhadap diameter sel",
+     "silhouette": "tumpukan batang bulat sejajar miring ke kanan atas, tiap ujung depan berupa potongan lonjong berinti, dua simpai tegak melingkarinya",
+     "proportions": "empat sampai lima sel dinding terlihat; celah utama sekitar sepersepuluh sampai seperlima diameter sel di gambar",
      "material": {
       "type": "organic",
-      "surface": "serat dan bintik",
+      "surface": "garis memanjang pada badan sel dan bintik pada muka potong",
       "transparency": 1.0,
-      "highlight": "sabit lembut pada bibir",
+      "highlight": "tepi terang dari cahaya di balik celah",
       "notes": ""
      },
      "details": [
-      "bibir celah berbayang",
-      "serat retikuler pengikat",
-      "kurung ukuran sebagai garis tipis"
+      "muka potong berinti ungu",
+      "garis serat memanjang",
+      "dua simpai melingkar",
+      "cahaya menembus celah"
      ]
     },
     {
@@ -7942,13 +7947,14 @@
     }
    ],
    "environment": {
-    "setting": "pulpa merah limpa: jala serat dengan sel mengalir lambat menuju dinding sinus bercelah",
-    "landmark": "dinding sinus panjang dengan celah di pusat frame",
+    "setting": "pulpa merah limpa: jala serat retikuler di sisi korda dan dinding sinus tersusun sel panjang sejajar bersimpai serat",
+    "landmark": "dinding sinus dari sel panjang sejajar bersimpai di sisi kanan frame",
     "types": [
      "serat retikuler",
-     "dinding sinus",
-     "makrofag diam",
-     "cakram darah lambat"
+     "sel dinding sinus",
+     "makrofag",
+     "sel darah merah cakram",
+     "sel tua tersangkut"
     ],
     "life": [
      "cakram lain terjepit lalu lolos jauh di belakang",
@@ -8113,47 +8119,53 @@
     },
     {
      "id": "slit",
-     "name": "celah dinding sinus limpa",
+     "name": "dinding sinus limpa dengan celah antar-sel",
      "detail_level": "L1",
      "treatment": "simplified",
-     "anatomy": "dua sel dinding memanjang gelap yang hampir bertemu, menyisakan celah sempit jauh lebih tipis dari diameter sel, dijepit serat jaringan",
-     "scale_ref": "tinggi celah digambar sekitar sepersepuluh diameter sel (rata-rata 0,65 µm); lebar 2 sampai 3 µm",
+     "anatomy": "deretan sel endotel panjang sejajar yang dipotong melintang, muka potong berinti di depan dan badan memanjang ke belakang, disimpai serat melingkar, dengan celah sempit di antara sel",
+     "scale_ref": "tinggi celah digambar jauh lebih kecil dari diameter sel darah merah (rata-rata 0,65 µm); lebar sel dinding tidak berskala",
      "must_show": [
+      "sel panjang sejajar",
+      "simpai serat",
       "celah jauh lebih tipis dari sel"
      ],
      "must_not": [
-      "gerigi",
+      "dua tiang polos",
       "pintu mekanis",
+      "gerigi",
       "celah selebar sel"
      ],
      "claims": [
       "C28",
-      "C29"
+      "C29",
+      "C55"
      ],
-     "silhouette": "dua bibir melengkung tebal seperti bantalan yang saling merapat",
-     "proportions": "tinggi celah 1 banding 11 terhadap diameter sel",
+     "silhouette": "tumpukan batang bulat sejajar miring ke kanan atas, tiap ujung depan berupa potongan lonjong berinti, dua simpai tegak melingkarinya",
+     "proportions": "empat sampai lima sel dinding terlihat; celah utama sekitar sepersepuluh sampai seperlima diameter sel di gambar",
      "material": {
       "type": "organic",
-      "surface": "serat dan bintik",
+      "surface": "garis memanjang pada badan sel dan bintik pada muka potong",
       "transparency": 1.0,
-      "highlight": "sabit lembut pada bibir",
+      "highlight": "tepi terang dari cahaya di balik celah",
       "notes": ""
      },
      "details": [
-      "bibir celah berbayang",
-      "serat retikuler pengikat",
-      "kurung ukuran sebagai garis tipis"
+      "muka potong berinti ungu",
+      "garis serat memanjang",
+      "dua simpai melingkar",
+      "cahaya menembus celah"
      ]
     }
    ],
    "environment": {
-    "setting": "pulpa merah limpa: jala serat dengan sel mengalir lambat menuju dinding sinus bercelah",
-    "landmark": "dinding sinus panjang dengan celah di pusat frame",
+    "setting": "pulpa merah limpa: jala serat retikuler di sisi korda dan dinding sinus tersusun sel panjang sejajar bersimpai serat",
+    "landmark": "dinding sinus dari sel panjang sejajar bersimpai di sisi kanan frame",
     "types": [
      "serat retikuler",
-     "dinding sinus",
-     "makrofag diam",
-     "cakram darah lambat"
+     "sel dinding sinus",
+     "makrofag",
+     "sel darah merah cakram",
+     "sel tua tersangkut"
     ],
     "life": [
      "cakram lain terjepit lalu lolos jauh di belakang",
@@ -8373,13 +8385,14 @@
     }
    ],
    "environment": {
-    "setting": "pulpa merah limpa: jala serat dengan sel mengalir lambat menuju dinding sinus bercelah",
-    "landmark": "dinding sinus panjang dengan celah di pusat frame",
+    "setting": "pulpa merah limpa: jala serat retikuler di sisi korda dan dinding sinus tersusun sel panjang sejajar bersimpai serat",
+    "landmark": "dinding sinus dari sel panjang sejajar bersimpai di sisi kanan frame",
     "types": [
      "serat retikuler",
-     "dinding sinus",
-     "makrofag diam",
-     "cakram darah lambat"
+     "sel dinding sinus",
+     "makrofag",
+     "sel darah merah cakram",
+     "sel tua tersangkut"
     ],
     "life": [
      "cakram lain terjepit lalu lolos jauh di belakang",
@@ -8615,13 +8628,14 @@
     }
    ],
    "environment": {
-    "setting": "pulpa merah limpa: jala serat dengan sel mengalir lambat menuju dinding sinus bercelah",
-    "landmark": "dinding sinus panjang dengan celah di pusat frame",
+    "setting": "pulpa merah limpa: jala serat retikuler di sisi korda dan dinding sinus tersusun sel panjang sejajar bersimpai serat",
+    "landmark": "dinding sinus dari sel panjang sejajar bersimpai di sisi kanan frame",
     "types": [
      "serat retikuler",
-     "dinding sinus",
-     "makrofag diam",
-     "cakram darah lambat"
+     "sel dinding sinus",
+     "makrofag",
+     "sel darah merah cakram",
+     "sel tua tersangkut"
     ],
     "life": [
      "cakram lain terjepit lalu lolos jauh di belakang",
@@ -9202,13 +9216,13 @@
     }
    ],
    "environment": {
-    "setting": "rongga sumsum merah di dalam tulang spons, pulau sel mengelilingi makrofag di samping pembuluh berdinding tipis",
-    "landmark": "satu balok tulang spons gading melengkung di sepertiga kanan",
+    "setting": "sumsum merah: kisi tulang spons gading, pembuluh sumsum berdinding sel berisi sel darah merah, dan pulau sel muda mengelilingi makrofag",
+    "landmark": "kisi balok tulang spons gading berpori di kanan atas",
     "types": [
-     "balok tulang berpori",
-     "pembuluh berdinding tipis",
-     "gugus sel muda berbagai ukuran",
-     "sel lemak pucat besar"
+     "balok tulang spons berpori",
+     "pembuluh berdinding sel berinti",
+     "makrofag dengan sel muda tiga tahap",
+     "sel darah merah cakram"
     ],
     "life": [
      "sel muda bergoyang dan sesekali membelah di lapisan tengah",
