@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
-langkah_berikutnya: "siklus 001: setelah still disetujui (isi kreator.disetujui), render master dan Shorts, campur musik, audio ID, thumbnail, QA otomatis, paket review; publish hanya dengan SETUJU kreator"
+langkah_berikutnya: "siklus 001 (dijeda atas permintaan kreator setelah master): render 2 Shorts dengan render.mjs --comp Short9x16 --cut (jangan render ulang master; tahap render pipeline akan dianggap selesai), lalu run.mjs --from campur-audio, audio ID, paket review; publish hanya dengan SETUJU kreator"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
