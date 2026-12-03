@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 001-sel-darah-merah
-langkah_berikutnya: "siklus 001 produksi (instruksi/05): baca EVALUASI.md baris 4-5 dan gambar target, persetujuan arah kunci visual, TTS dan caption, lengkapi 04-shots.tsx, putaran still (hero s01, s02, s14, s37 lebih dulu); A/B judul dipasang di Studio setelah tayang"
-menunggu_keputusan: null
+langkah_berikutnya: "siklus 001: setelah still disetujui, isi kreator.disetujui di 04-still.json, QA anti-slop (05-qa.md LULUS), render master dan Shorts, campur musik dramatis, audio ID; publish hanya dengan SETUJU kreator; A/B judul dipasang di Studio setelah tayang"
+menunggu_keputusan: "Persetujuan still siklus 001 (43 adegan, produksi/render/T07/001/lembar/): setujui, atau sebut adegan yang perlu diubah"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---

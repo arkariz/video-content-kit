@@ -238,7 +238,7 @@ const S39b: React.FC = () => {
     <Layar t={t} dur={dur} z={vertical ? [1, 1.02] : [1.1, 1]} c={vertical ? [960, 560] : [800, 560]}>
       <g>
         <Lembah S={S} t={t} tegak={vertical}>
-          {Array.from({ length: 34 }, (_, i) => { const [x, y] = titik(i), k = (t * 1.1 + R(i, 5) * 1.6) % 1.6; if (k > 0.9 || t < 0.3 + (i / 34) * 2) return null; return <g key={i}><circle cx={x} cy={y} r={14 + k * 34} fill="#5ff0dc" opacity={0.65 * (1 - k)} /><circle cx={x} cy={y} r={9 * (1 - k)} fill="#e01c30" /></g>; })}
+          {Array.from({ length: 34 }, (_, i) => { const [x, y] = titik(i), k = (t * 1.1 + R(i, 5) * 1.6) % 1.6; if (k > 0.9 || t < 0.3 + (i / 34) * 2) return null; return <g key={i}><circle cx={x} cy={y} r={(14 + k * 34) * (vertical ? 0.4 : 1)} fill="#5ff0dc" opacity={(vertical ? 0.4 : 0.65) * (1 - k)} /><circle cx={x} cy={y} r={9 * (1 - k) * (vertical ? 0.55 : 1)} fill="#e01c30" /></g>; })}
         </Lembah>
       </g>
       {t > 0.4 && <Angka x={960} y={vertical ? 330 : 250} teks={`${Math.round(seg(t, 0.4, b + 0.4) * 100)} billion+`} s={vertical ? 76 : 112} c="#ffe24a" />}

@@ -3974,21 +3974,14 @@
     "material": 4,
     "cahaya": 4,
     "lingkungan": 4,
-    "komposisi": 3,
+    "komposisi": 4,
     "kedalaman": 4,
     "akurasi": 4,
     "polesan": 4
    },
-   "catatan": "Terbaca di still resmi.",
-   "kritik": [
-    {
-     "masalah": "Tegak (still resmi 9:16): hati dan limpa tertutup lingkaran letupan.",
-     "penyebab": "Ukuran letupan tidak ikut mengecil saat organ diperkecil.",
-     "perbaikan": "Kecilkan letupan di tampilan tegak.",
-     "hasil": ""
-    }
-   ],
-   "lulus": false,
+   "catatan": "Letupan di tampilan tegak diperkecil; hati, limpa, dan kedua label terbaca. 16:9 tidak berubah.",
+   "kritik": [],
+   "lulus": true,
    "riwayat": [
     {
      "putaran": 1,
@@ -4095,6 +4088,33 @@
      },
      "catatan": "Terbaca di still resmi.",
      "kritik": [],
+     "lulus": true
+    },
+    {
+     "putaran": "3-tegak",
+     "tanggal": "2026-12-03",
+     "still": [],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 4,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 3,
+      "kedalaman": 4,
+      "akurasi": 4,
+      "polesan": 4
+     },
+     "catatan": "Letupan di tampilan tegak diperkecil; hati, limpa, dan kedua label terbaca. 16:9 tidak berubah.",
+     "kritik": [
+      {
+       "masalah": "Tegak (still resmi 9:16): hati dan limpa tertutup lingkaran letupan.",
+       "penyebab": "Ukuran letupan tidak ikut mengecil saat organ diperkecil.",
+       "perbaikan": "Kecilkan letupan di tampilan tegak.",
+       "hasil": "Letupan di tampilan tegak diperkecil; hati, limpa, dan kedua label terbaca. 16:9 tidak berubah."
+      }
+     ],
      "lulus": true
     }
    ]

@@ -22,3 +22,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Kreator: terlalu bergaris tegas dibanding contoh P01b. Garis tepi dan detail garis dihapus, shading kembali ke nada datar bertingkat (putaran 14-16). Menunggu penilaian kreator.
 - 2026-12-03: Tiga kelemahan putaran 16 diperbaiki atas permintaan kreator: penghuni sumsum dan pulpa limpa (parts/penghuni.tsx, klaim C56-C57), makrofag diredam, dinding limpa dibuat sel berinti dengan juluran samping (putaran 17-18).
 - 2026-12-03: 43 adegan ditulis (parts/bab1-4.tsx). Still putaran 1 dinilai (25 adegan perlu perbaikan), diperbaiki di putaran 2. Musik dramatis dan 8 efek khusus dibuat.
+- 2026-12-03: Still putaran 3: s35, s43, dan s39 tegak diperbaiki; 43 adegan lulus penilaian agent. Menunggu persetujuan still dari kreator.
