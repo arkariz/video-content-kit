@@ -72,3 +72,12 @@ Sudah cocok: cahaya emas di pusat, tabung dan membran menyilang diagonal, strukt
 | Sel kecil bertonjolan terbaca virus corona | jenis `granul` punya 13 paku berbutir | paku dibuang, siluet tak beraturan | putaran 6 |
 | Gumpalan hemoglobin seperti bunga berulang; titik tepi seperti manik | satu pola diulang 15 kali; deret manik di semua tepi | bercak lembut beragam ukuran, manik dikurangi | putaran 6 |
 | Thumbnail: judul menutup sel dan cahaya | sel tinggi | sel dan sumber diturunkan, latar judul digelapkan | putaran 6 |
+
+### Putaran 6 (still s14, thumb A)
+
+Hasil putaran 5: sel utama jadi fokus terang, bayangan ungu-biru dalam, tanpa bentuk mirip virus.
+
+| Masalah yang terlihat | Penyebab di kode | Perbaikan | Hasil |
+| --- | --- | --- | --- |
+| Isi sel utama terbaca seperti wajah tertidur | dua tumpukan lengkung berpasangan di atas satu butir bulat | tumpukan lengkung dipindah ke tepi, arah dan panjang berbeda | putaran 7 |
+| Toska dan zamrud pudar jadi biru; warna kurang terpisah | penggelapan tepi diterapkan di atas semua lapisan | penggelapan hanya untuk lapisan jauh; makrofag dan tabung dinaikkan cahayanya | putaran 7 |

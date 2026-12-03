@@ -4,7 +4,7 @@
 import React from "react";
 import { Blur, Frame, defineShots, shot, useShot } from "@r3";
 import type { V2 } from "@r3/art";
-import { Buram, Butir, Cahaya, HeroLontar, Jalinan, Langit, MakrofagKaya, Membran, SelKaya, Tabung, Tekstur, W, pudar } from "./parts/sinema";
+import { Buram, Butir, Cahaya, Gelap, HeroLontar, Jalinan, Langit, MakrofagKaya, Membran, SelKaya, Tabung, Tekstur, W, pudar } from "./parts/sinema";
 import { Arus, Balok, Bibir, Busur, KORAL, Kilau, Latar, LIMPA, Makrofag, Massa, Pendar, SelJauh, SelLontar, SelTerobos, Serat, Sinar, Sinus, TOSKA, gumpal, redup, tirus } from "./parts/dunia";
 
 const KIRI_BAWAH = "M-420 700C-220 640 -40 690 90 760C250 760 330 850 330 930C470 950 600 1060 640 1300L-420 1300Z";
@@ -16,23 +16,23 @@ const Populasi: React.FC<{ t: number; daftar: number[][] }> = ({ t, daftar }) =>
 /** Pelontaran inti di sumsum (C18, C43). Satu karya untuk thumbnail A dan B (hanya kata yang beda) dan still hero s14. */
 const Lontar: React.FC<{ teks: boolean }> = ({ teks }) => {
   const { t, vertical } = useShot();
-  const g = vertical ? { S: [930, 500] as V2, x: 1075, y: 545, r: 196, ix: 925, iy: 845 } : teks ? { S: [985, 480] as V2, x: 1345, y: 650, r: 305, ix: 760, iy: 855 } : { S: [930, 420] as V2, x: 1240, y: 495, r: 285, ix: 665, iy: 725 };
+  const g = vertical ? { S: [955, 405] as V2, x: 1075, y: 550, r: 196, ix: 920, iy: 840 } : teks ? { S: [1050, 520] as V2, x: 1370, y: 705, r: 300, ix: 790, iy: 880 } : { S: [965, 295] as V2, x: 1225, y: 505, r: 290, ix: 655, iy: 735 };
   const S = g.S;
-  const jauh = pudar(W.nila, "#a4306a", 0.34);
+  const jauh = pudar(W.nila, "#8a2468", 0.28);
   return (
     <Frame vignette={0.55}>
       <Langit S={S} t={t} />
       {/* jauh: jalinan balok berpori sumsum (C43) dan sel kecil, pudar ke arah cahaya */}
-      <Buram b={9} o={0.62}><Jalinan S={S} seed={3} rMin={230} rMax={760} n={34} tebal={30} w={jauh} /></Buram>
-      <Buram b={5} o={0.9}>{(vertical ? [[800, 330, 30], [1200, 300, 24], [770, 640, 22], [1230, 760, 34]] : [[700, 290, 34], [1190, 170, 40], [1580, 400, 30], [560, 520, 26], [1050, 850, 38], [830, 130, 22], [1470, 880, 26]]).map(([x, y, r], i) => <SelKaya key={i} x={x} y={y} r={r} jenis={(["inti", "cakram", "granul"] as const)[i % 3]} w={pudar([W.magenta, W.koral, W.sian][i % 3], "#c0486a", 0.28)} S={S} t={t} seed={i * 7 + 2} />)}</Buram>
+      <Buram b={7} o={0.5}><Jalinan S={S} seed={3} rMin={230} rMax={760} n={34} tebal={30} w={jauh} /></Buram>
+      <Buram b={5} o={0.9}>{(vertical ? [[800, 330, 30], [1200, 300, 24], [770, 640, 22], [1230, 760, 34]] : [[700, 290, 34], [1190, 170, 40], [1580, 400, 30], [560, 520, 26], [1050, 850, 38], [830, 130, 22], [1470, 880, 26]]).map(([x, y, r], i) => <SelKaya key={i} x={x} y={y} r={r} jenis={(["inti", "cakram", "granul"] as const)[i % 3]} w={pudar([W.magenta, W.koral, W.sian][i % 3], "#7a2060", 0.3)} S={S} t={t} seed={i * 7 + 2} />)}</Buram>
       <Buram b={2.5}><Jalinan S={S} seed={21} rMin={640} rMax={1080} n={22} tebal={58} w={W.nila} /></Buram>
       {/* tengah jauh: dua pembuluh menyilang menuju cahaya (T28) */}
       <Buram b={3}>
         <Tabung p={vertical ? [[1500, 1000], [1330, 760], [1090, 800], [965, 540]] : [[2120, 800], [1760, 900], [1330, 330], [1000, 450]]} w0={vertical ? 90 : 170} w1={14} w={W.zamrud} S={S} t={t} seed={4} />
         <Tabung p={vertical ? [[560, 300], [760, 270], [770, 520], [915, 505]] : [[-160, 150], [260, -40], [560, 560], [950, 470]]} w0={vertical ? 76 : 150} w1={12} w={W.sian} S={S} t={t} seed={9} />
       </Buram>
-      <Cahaya x={S[0]} y={S[1]} r={vertical ? 330 : 520} c="#ffd25a" o={0.85} />
-      <Cahaya x={S[0]} y={S[1]} r={vertical ? 130 : 200} c="#fffbe0" o={0.95} />
+      <Cahaya x={S[0]} y={S[1]} r={vertical ? 280 : 430} c="#ffb32a" o={0.82} />
+      <Cahaya x={S[0]} y={S[1]} r={vertical ? 120 : 185} c="#fff6c8" o={0.95} />
       {/* tengah: sel beragam */}
       {!vertical && <>
         <SelKaya x={1775} y={215} r={165} jenis="lemak" w={pudar(W.magenta, "#40206c", 0.2)} S={S} t={t} seed={31} />
@@ -50,6 +50,8 @@ const Lontar: React.FC<{ teks: boolean }> = ({ teks }) => {
       <Tabung p={vertical ? [[620, 900], [760, 1010], [960, 990], [1180, 1180]] : [[-220, 720], [200, 640], [330, 1070], [1010, 1190]]} w0={vertical ? 130 : teks ? 200 : 235} w1={vertical ? 90 : 130} w={W.anggur} S={S} t={t} seed={14} isi cincin={9} />
       {/* makrofag menunggu, juluran ke arah inti (C38, C39) */}
       {!vertical && <MakrofagKaya x={teks ? 105 : 185} y={teks ? 690 : 290} r={teks ? 150 : 168} S={S} t={t} lengan={teks ? [[-2, 2.1, 0.55], [44, 1.5, -0.6], [-62, 1.1, 0.6], [112, 1.3, -0.5], [182, 1.1, 0.4], [-128, 1.0, -0.5]] : [[46, 1.55, -0.55], [4, 1.35, 0.6], [95, 1.5, 0.5], [-48, 1.0, -0.6], [160, 1.1, 0.5], [-140, 0.9, -0.4]]} />}
+      {/* tepi bingkai ditekan ke biru malam supaya fokus di tengah */}
+      <Gelap S={S} />
       <HeroLontar x={g.x} y={g.y} r={g.r} ix={g.ix} iy={g.iy} S={S} t={t} />
       <Butir S={S} n={vertical ? 90 : 190} seed={5} t={t} r={[1.6, 7]} />
       {/* depan raksasa: membran dan cabang sebagian di luar bingkai (skala) */}
@@ -61,7 +63,7 @@ const Lontar: React.FC<{ teks: boolean }> = ({ teks }) => {
         {vertical && <Tabung p={[[1180, -90], [1230, 90], [1330, 120], [1420, 300]]} w0={130} w1={90} w={pudar(W.nila, "#12063a", 0.25)} S={S} t={t} seed={33} cincin={4} />}
       </Buram>
       <Butir S={S} n={22} seed={61} t={t * 1.4} r={[9, 26]} bokeh o={0.75} />
-      {teks && <Cahaya x={vertical ? 1010 : 200} y={vertical ? 80 : -20} r={vertical ? 520 : 1050} c="#04021a" o={0.95} layar={false} />}
+      {teks && <Cahaya x={vertical ? 1010 : 300} y={vertical ? 100 : -20} r={vertical ? 560 : 1200} c="#02010f" o={1} layar={false} />}
       <Tekstur o={0.3} />
     </Frame>
   );

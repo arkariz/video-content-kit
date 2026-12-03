@@ -28,7 +28,7 @@ export const Cahaya: React.FC<{ x: number; y: number; r: number; c: string; o?: 
  * Badan organik berlukis: gradien menuju sumber cahaya, bayangan dalam lembut, pantulan hangat,
  * garis tepi sewarna, rim terang di sisi cahaya dan rim dingin di sisi jauh (T25, T27).
  */
-export const Organ: React.FC<{ d: string; x: number; y: number; r: number; w: Warna; S: V2; children?: React.ReactNode; tepi?: number; rim?: number; dingin?: string; op?: number }> = ({ d, x, y, r, w, S, children, tepi = 0.05, rim = 1, dingin = "#4fd8ff", op = 1 }) => {
+export const Organ: React.FC<{ d: string; x: number; y: number; r: number; w: Warna; S: V2; children?: React.ReactNode; tepi?: number; rim?: number; dingin?: string; op?: number; terang?: boolean }> = ({ d, x, y, r, w, S, children, tepi = 0.05, rim = 1, dingin = "#4fd8ff", op = 1, terang }) => {
   const id = useSid(), [lx, ly] = arahKe(x, y, S);
   const a: V2 = [x + lx * r, y + ly * r], b: V2 = [x - lx * r, y - ly * r];
   const g = (n: string, stops: [number, string, number][]) => <linearGradient id={`${n}${id}`} gradientUnits="userSpaceOnUse" x1={a[0]} y1={a[1]} x2={b[0]} y2={b[1]}>{stops.map(([o, c, q], i) => <stop key={i} offset={o} stopColor={c} stopOpacity={q} />)}</linearGradient>;
@@ -36,17 +36,17 @@ export const Organ: React.FC<{ d: string; x: number; y: number; r: number; w: Wa
     <g opacity={op}>
       <defs>
         <clipPath id={`k${id}`}><path d={d} /></clipPath>
-        {g("i", [[0, w[3], 1], [0.2, w[2], 1], [0.56, w[1], 1], [1, w[0], 1]])}
+        {g("i", terang ? [[0, "#ffe08a", 1], [0.14, w[3], 1], [0.42, w[2], 1], [0.74, w[1], 1], [1, w[0], 1]] : [[0, w[3], 1], [0.2, w[2], 1], [0.56, w[1], 1], [1, w[0], 1]])}
         {g("m", [[0, "#fff2c0", 1], [0.2, w[3], 0.95], [0.46, w[3], 0]])}
         {g("n", [[0.62, dingin, 0], [0.86, dingin, 0.75], [1, dingin, 0.95]])}
-        <radialGradient id={`s${id}`} gradientUnits="userSpaceOnUse" cx={x - lx * r * 0.5} cy={y - ly * r * 0.5} r={r * 1.15}><stop offset={0} stopColor={w[0]} stopOpacity={0.85} /><stop offset={0.55} stopColor={w[0]} stopOpacity={0.35} /><stop offset={1} stopColor={w[0]} stopOpacity={0} /></radialGradient>
+        <radialGradient id={`s${id}`} gradientUnits="userSpaceOnUse" cx={x - lx * r * 0.5} cy={y - ly * r * 0.5} r={r * 1.15}><stop offset={0} stopColor={w[0]} stopOpacity={terang ? 0.6 : 0.85} /><stop offset={0.55} stopColor={w[0]} stopOpacity={terang ? 0.18 : 0.35} /><stop offset={1} stopColor={w[0]} stopOpacity={0} /></radialGradient>
         <radialGradient id={`h${id}`} gradientUnits="userSpaceOnUse" cx={x + lx * r * 0.72} cy={y + ly * r * 0.72} r={r * 0.82}><stop offset={0} stopColor="#fff0b4" stopOpacity={0.9} /><stop offset={0.45} stopColor={w[3]} stopOpacity={0.45} /><stop offset={1} stopColor={w[3]} stopOpacity={0} /></radialGradient>
       </defs>
       <path d={d} fill={`url(#i${id})`} />
       <g clipPath={`url(#k${id})`}>
         <path d={d} fill={`url(#s${id})`} />
         {children}
-        <path d={d} fill={`url(#h${id})`} style={{ mixBlendMode: "screen" }} opacity={0.75 * rim} />
+        <path d={d} fill={`url(#h${id})`} style={{ mixBlendMode: "screen" }} opacity={(terang ? 1 : 0.75) * rim} />
         <path d={d} fill="none" stroke={`url(#m${id})`} strokeWidth={r * 0.17} opacity={0.75 * rim} />
         <path d={d} fill="none" stroke={`url(#n${id})`} strokeWidth={r * 0.1} opacity={0.8} />
       </g>
@@ -68,14 +68,13 @@ export type JenisSel = "inti" | "lemak" | "granul" | "lobus" | "cakram";
 export const SelKaya: React.FC<{ x: number; y: number; r: number; jenis: JenisSel; w: Warna; S: V2; t: number; seed: number; rot?: number }> = ({ x, y, r, jenis, w, S, t, seed, rot = 0 }) => {
   const dy = Math.sin(t * (0.6 + R(seed, 2) * 0.5) + seed) * r * 0.07, Y = y + dy;
   const gy = jenis === "cakram" ? 0.66 : jenis === "lemak" ? 0.96 : 0.9;
-  const d = gumpal(x, Y, r, r * gy, seed, jenis === "granul" ? 0.09 : jenis === "lobus" ? 0.13 : 0.045, jenis === "lobus" ? 11 : 9, t);
-  const n = Math.round(Math.min(56, Math.max(18, r * 0.34)));
+  const d = gumpal(x, Y, r, r * gy, seed, jenis === "granul" ? 0.12 : jenis === "lobus" ? 0.13 : 0.045, jenis === "lobus" ? 11 : jenis === "granul" ? 8 : 9, t);
+  const n = Math.round(Math.min(40, Math.max(14, r * 0.22)));
   return (
     <g transform={rot ? `rotate(${rot} ${x} ${Y})` : undefined}>
-      {jenis === "granul" && Array.from({ length: 13 }, (_, i) => { const a = (i / 13) * 6.283 + R(seed + i, 3) * 0.3, p = tirus([Math.cos(a + 0.2) * r * 0.3, Math.sin(a + 0.2) * r * 0.3], [Math.cos(a) * r * 0.55, Math.sin(a) * r * 0.55], r * 0.17, r * 0.045); return <g key={i} transform={`translate(${x + Math.cos(a) * r * 0.86} ${Y + Math.sin(a) * r * 0.78})`}><path d={p} fill={w[1]} stroke={w[0]} strokeWidth={r * 0.03} /><circle cx={Math.cos(a) * r * 0.55} cy={Math.sin(a) * r * 0.55} r={r * 0.04} fill={w[3]} /></g>; })}
       <Organ d={d} x={x} y={Y} r={r} w={w} S={S} tepi={0.055}>
         {/* membran dalam bergerigi: deret kepala lipid (T27) */}
-        {jenis !== "cakram" && Array.from({ length: n }, (_, i) => { const a = (i / n) * 6.283; return <circle key={i} cx={x + Math.cos(a) * r * 0.86} cy={Y + Math.sin(a) * r * gy * 0.86} r={r * 0.032} fill={w[3]} opacity={0.5 + R(seed + i, 5) * 0.3} />; })}
+        {jenis !== "cakram" && Array.from({ length: n }, (_, i) => { const a = (i / n) * 6.283; return <circle key={i} cx={x + Math.cos(a) * r * 0.86} cy={Y + Math.sin(a) * r * gy * 0.86} r={r * 0.032} fill={w[3]} opacity={0.22 + R(seed + i, 5) * 0.3} />; })}
         {jenis !== "cakram" && garis(bulat(x, Y, r * 0.8, r * gy * 0.8), w[0], r * 0.022, 0.55)}
         {jenis === "inti" && <>
           <Organ d={gumpal(x - r * 0.16, Y + r * 0.1, r * 0.45, r * 0.42, seed + 7, 0.05, 8, t)} x={x - r * 0.16} y={Y + r * 0.1} r={r * 0.45} w={W.inti} S={S} tepi={0.1}>{Array.from({ length: 7 }, (_, i) => <path key={i} d={gumpal(x - r * 0.16 + (R(seed + i, 8) - 0.5) * r * 0.62, Y + r * 0.1 + (R(seed + i, 9) - 0.5) * r * 0.56, r * 0.09, r * 0.065, i + seed, 0.25, 6)} fill={W.inti[0]} opacity={0.85} />)}</Organ>
@@ -140,7 +139,7 @@ export const Langit: React.FC<{ S: V2; t: number; kuat?: number }> = ({ S, t, ku
   <g>
     <defs>
       <radialGradient id={`l${id}`} gradientUnits="userSpaceOnUse" cx={S[0]} cy={S[1]} r={1450}>
-        <stop offset={0} stopColor="#fff2b8" /><stop offset={0.07} stopColor="#ffbc3e" /><stop offset={0.16} stopColor="#ee5e30" /><stop offset={0.28} stopColor="#972660" /><stop offset={0.43} stopColor="#46186c" /><stop offset={0.66} stopColor="#17104c" /><stop offset={1} stopColor="#060420" />
+        <stop offset={0} stopColor="#fff2b8" /><stop offset={0.06} stopColor="#ffc23a" /><stop offset={0.13} stopColor="#f25a22" /><stop offset={0.22} stopColor="#8e1a56" /><stop offset={0.34} stopColor="#36106a" /><stop offset={0.55} stopColor="#0f0b44" /><stop offset={1} stopColor="#03021a" />
       </radialGradient>
       <radialGradient id={`s${id}`} gradientUnits="userSpaceOnUse" cx={S[0]} cy={S[1]} r={1300}><stop offset={0} stopColor="#ffe6a0" stopOpacity={0.55} /><stop offset={0.4} stopColor="#ff8a4a" stopOpacity={0.18} /><stop offset={1} stopColor="#ff8a4a" stopOpacity={0} /></radialGradient>
     </defs>
@@ -227,7 +226,7 @@ export const HeroLontar: React.FC<{ x: number; y: number; r: number; ix: number;
   const ujung = jarak - rn * 0.5, tengah = (r * 0.92 + ujung) / 2, pinch = r * 0.135;
   const leher = `M${di(r * 0.52, r * 0.6)}C${di(r * 0.98, r * 0.42)} ${di(tengah - r * 0.14, pinch)} ${di(tengah, pinch)}C${di(tengah + r * 0.14, pinch)} ${di(ujung - r * 0.14, rn * 0.84)} ${di(ujung, rn * 0.98)}L${di(ujung, -rn * 0.98)}C${di(ujung - r * 0.14, -rn * 0.84)} ${di(tengah + r * 0.14, -pinch)} ${di(tengah, -pinch)}C${di(tengah - r * 0.14, -pinch)} ${di(r * 0.98, -r * 0.42)} ${di(r * 0.52, -r * 0.6)}Z`;
   const badan = gumpal(x, y, r, r * 0.94, 41, 0.065, 11, t);
-  const nb = Math.round(r * 0.22), tx = x + c * tengah, ty = y + s * tengah, sudut = (Math.atan2(s, c) * 180) / Math.PI;
+  const nb = Math.round(r * 0.2), tx = x + c * tengah, ty = y + s * tengah, sudut = (Math.atan2(s, c) * 180) / Math.PI;
   return (
     <g>
       <Cahaya x={x} y={y} r={r * 2} c="#ff3f6e" o={0.5} />
@@ -246,21 +245,25 @@ export const HeroLontar: React.FC<{ x: number; y: number; r: number; ix: number;
         {Array.from({ length: 16 }, (_, i) => { const a = (i / 16) * 6.283 + 0.2; return <g key={i}><circle cx={ix + Math.cos(a) * rn * 0.81} cy={iy + Math.sin(a) * rn * 0.77} r={rn * 0.042} fill={W.inti[0]} /><circle cx={ix + Math.cos(a) * rn * 0.81} cy={iy + Math.sin(a) * rn * 0.77} r={rn * 0.017} fill="#b6f1ff" /></g>; })}
       </Organ>
       {/* badan sel */}
-      <Organ d={badan} x={x} y={y} r={r} w={W.koral} S={S} tepi={0.04} dingin="#58e4ff">
+      <Organ d={badan} x={x} y={y} r={r} w={["#4a0640", "#c8164e", "#ff5a52", "#ffb458"]} S={S} tepi={0.04} dingin="#58e4ff" terang>
         {/* ceruk bekas inti dengan pantulan ungu */}
         <Buram b={r * 0.055}><path d={gumpal(x + c * r * 0.46, y + s * r * 0.46, r * 0.5, r * 0.45, 9, 0.08, 9, t)} fill={W.koral[0]} opacity={0.7} /></Buram>
         <Cahaya x={x + c * r * 0.9} y={y + s * r * 0.9} r={r * 0.72} c="#8a5cff" o={0.85} />
-        {/* gumpalan hemoglobin berkelompok (C48) */}
-        {Array.from({ length: 15 }, (_, i) => { const a = i * 2.4 + 1, q = r * Math.sqrt((i + 1.2) / 17) * 0.8, px = x + Math.cos(a) * q, py = y + Math.sin(a) * q, k = r * (0.062 + R(i, 91) * 0.05);
-          return <g key={i} transform={`rotate(${R(i, 92) * 180} ${px} ${py})`}>{[[0, -0.5], [0.5, 0.12], [0, 0.55], [-0.5, 0.04]].map(([a2, b2], j) => <g key={j}><circle cx={px + a2 * k} cy={py + b2 * k} r={k * 0.46} fill={W.koral[1]} /><circle cx={px + a2 * k + k * 0.1} cy={py + b2 * k - k * 0.12} r={k * 0.26} fill="#ff8a62" /></g>)}<circle cx={px} cy={py} r={k * 0.16} fill="#ffe08a" /></g>; })}
+        {/* hemoglobin menumpuk sebagai awan bercak lembut beragam (C48) */}
+        <Buram b={r * 0.028}>{Array.from({ length: 13 }, (_, i) => { const a = i * 2.4 + 1, q = r * Math.sqrt((i + 1.2) / 15) * 0.78, px = x + Math.cos(a) * q, py = y + Math.sin(a) * q, k = r * (0.07 + R(i, 91) ** 1.5 * 0.17);
+          return <path key={i} d={gumpal(px, py, k, k * (0.55 + R(i, 94) * 0.4), 140 + i, 0.3, 7, t)} fill={["#ff8a4e", "#a80c4a", "#ffb866", "#e83468"][i % 4]} opacity={0.5 + R(i, 93) * 0.3} />; })}</Buram>
+        {Array.from({ length: 16 }, (_, i) => { const a = i * 2.4 + 0.3, q = r * Math.sqrt((i + 2) / 20) * 0.76, px = x + Math.cos(a) * q, py = y + Math.sin(a) * q, k = r * (0.014 + R(i, 111) ** 2 * 0.062);
+          return <g key={i}><circle cx={px} cy={py} r={k} fill={i % 3 ? "#ffc27a" : "#7a0840"} opacity={0.72} /><circle cx={px} cy={py} r={k} fill="none" stroke="#ffe2b0" strokeWidth={r * 0.006} opacity={0.8} /><circle cx={px + k * 0.34} cy={py - k * 0.34} r={k * 0.26} fill="#fff4d8" opacity={0.9} /></g>; })}
         {/* organel yang masih ada pada sel muda (C22) */}
         <Mito x={x - r * 0.08} y={y - r * 0.58} s={r * 0.145} rot={-18} S={S} w={W.zamrud} /><Mito x={x + r * 0.55} y={y - r * 0.08} s={r * 0.13} rot={64} S={S} w={W.magenta} /><Mito x={x + r * 0.16} y={y + r * 0.6} s={r * 0.12} rot={14} S={S} w={W.toska} />
         {[[-0.55, -0.12, 0.3], [0.28, 0.2, 0.25], [0.08, -0.22, 0.2]].map(([a, b, k], i) => <g key={i}>{[0, 1, 2].map((j) => <g key={j}>{garis(`M${x + a * r} ${y + b * r + j * r * 0.052}q${k * r * 0.5} ${-k * r * 0.5 + j * 4} ${k * r} ${-k * r * 0.12 + j * 7}`, j === 1 ? "#ffc07a" : W.koral[0], r * 0.021, 0.8)}</g>)}</g>)}
         {Array.from({ length: 70 }, (_, i) => { const a = R(i, 101) * 6.283, q = Math.sqrt(R(i, 102)) * r * 0.86; return <circle key={i} cx={x + Math.cos(a) * q} cy={y + Math.sin(a) * q} r={r * (0.004 + R(i, 103) * 0.011)} fill={i % 3 ? "#ffd08a" : W.koral[0]} opacity={0.75} />; })}
         {/* membran berlapis */}
-        {Array.from({ length: nb }, (_, i) => { const a = (i / nb) * 6.283; return <circle key={i} cx={x + Math.cos(a) * r * 0.9} cy={y + Math.sin(a) * r * 0.845} r={r * 0.017} fill="#ffd9a0" opacity={0.75} />; })}
+        {Array.from({ length: nb }, (_, i) => { const a = (i / nb) * 6.283; return <circle key={i} cx={x + Math.cos(a) * r * 0.9} cy={y + Math.sin(a) * r * 0.845} r={r * (0.006 + R(i, 121) * 0.01)} fill="#ffd9a0" opacity={0.6} />; })}
         {garis(bulat(x, y, r * 0.85, r * 0.8), W.koral[0], r * 0.012, 0.6, `${r * 0.8} ${r * 0.16}`)}
       </Organ>
+      <path d={`M${x - r * 0.1} ${y - r * 0.87}Q${x + r * 0.5} ${y - r * 0.84} ${x + r * 0.76} ${y - r * 0.46}`} stroke="#fff2cc" strokeWidth={r * 0.042} strokeLinecap="round" strokeDasharray={`${r * 0.52} ${r * 0.1}`} fill="none" opacity={0.92} />
+      <circle cx={x - r * 0.26} cy={y - r * 0.84} r={r * 0.028} fill="#fff2cc" />
       {/* cincin benang yang mengencang di leher (C18, C19; disederhanakan) */}
       <g transform={`translate(${f(tx)} ${f(ty)}) rotate(${f(sudut)})`}>
         <Buram b={9} layar><ellipse rx={r * 0.07} ry={pinch + r * 0.07} fill="none" stroke="#ffd23f" strokeWidth={r * 0.11} /></Buram>
@@ -275,3 +278,7 @@ export const HeroLontar: React.FC<{ x: number; y: number; r: number; ix: number;
       </g>
     </g>);
 };
+
+/** tekan tepi bingkai ke biru malam di sekitar sumber (bayangan dalam) */
+export const Gelap: React.FC<{ S: V2; o?: number }> = ({ S, o = 0.88 }) => { const id = useSid(); return (
+  <g style={{ mixBlendMode: "multiply" }}><defs><radialGradient id={`g${id}`} gradientUnits="userSpaceOnUse" cx={S[0] + 90} cy={S[1] + 80} r={1250}><stop offset={0.2} stopColor="#ffffff" /><stop offset={0.52} stopColor="#7e5cc0" /><stop offset={1} stopColor="#171052" /></radialGradient></defs><rect x={-1200} y={-700} width={4320} height={2480} fill={`url(#g${id})`} opacity={o} /></g>); };
