@@ -24,3 +24,12 @@ Hasil putaran 1: judul tidak lagi menutup mata, leher terbaca, badan sel bervolu
 | Pita serat di limpa seperti klem pipa | pita digambar di depan bibir, sejajar dan rapi | pita dipindah ke dinding belakang, bibir depan polos | putaran 3 |
 | Serat latar depan seperti tongkat hitam | garis tajam | diburamkan (hanya latar depan ekstrem) | putaran 3 |
 | Inti terlontar mepet tepi bawah | sel terlalu rendah | sel dinaikkan sedikit, arah keluar lebih mendatar | putaran 3 |
+
+## Putaran 3 (semua gambar)
+
+Hasil putaran 2: makrofag terbaca sel besar yang menunggu di tepi, dinding limpa terbaca penghalang, judul terbaca pada lebar 320 px.
+
+| Masalah | Penyebab | Perbaikan | Hasil |
+| --- | --- | --- | --- |
+| Still s14 terbaca planet di ruang angkasa, bukan sumsum | busur konsentris dan sinar tanpa tengara sumsum | versi video: balok tulang spons sebagai tengara, pembuluh sinus, sel muda berinti di tengah jarak; busur dan sinar dikurangi (thumbnail tetap) | putaran 4 |
+| Short S1: inti di wilayah yang tertutup antarmuka Shorts | sel terlalu rendah | sel dinaikkan | putaran 4 |

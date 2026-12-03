@@ -86,7 +86,7 @@ export const Massa: React.FC<{ d: string; sel: [number, number, number, number][
   </g>);
 
 /** makrofag: badan besar bertonjolan panjang (C38), tanpa wajah dan tanpa mulut */
-export const Makrofag: React.FC<{ x: number; y: number; r: number; t: number; k?: number; seed?: number; lengan?: [number, number, number][] }> = ({ x, y, r, t, k = 0, seed = 3, lengan = [[-160, 1.7, 0.3], [150, 1.5, -0.35], [195, 1.9, 0.2], [60, 1.35, 0.3], [-80, 1.5, -0.25], [-10, 1.2, 0.2]] }) => {
+export const Makrofag: React.FC<{ x: number; y: number; r: number; t: number; k?: number; seed?: number; lengan?: [number, number, number][] }> = ({ x, y, r, t, k = 0, seed = 3, lengan = [[-160, 1.5, 0.75], [150, 1.2, -0.8], [190, 1.75, -0.6], [55, 1.15, 0.7], [-75, 1.3, -0.75], [-5, 0.8, 0.55]] }) => {
   const tn = redup(TOSKA, k);
   return (
     <g transform={`translate(${x} ${y})`}>

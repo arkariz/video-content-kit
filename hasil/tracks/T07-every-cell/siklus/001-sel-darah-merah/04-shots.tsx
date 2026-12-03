@@ -2,7 +2,7 @@
 // Adegan 43 scene BELUM ditulis. Klaim: C04, C17-C19, C28, C29, C36, C38, C44, C48 (01-riset-viral.md).
 // Render: node hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-kunci-visual/render.mjs
 import React from "react";
-import { Frame, defineShots, shot, useShot } from "@r3";
+import { Blur, Frame, defineShots, shot, useShot } from "@r3";
 import { Arus, Bibir, Busur, KORAL, Kilau, Latar, LIMPA, Makrofag, Massa, Pendar, SelJauh, SelLontar, SelTerobos, Serat, Sinar, TOSKA, gumpal, redup, tirus } from "./parts/dunia";
 
 const KIRI_BAWAH = "M-420 700C-220 640 -40 690 90 760C250 760 330 850 330 930C470 950 600 1060 640 1300L-420 1300Z";
@@ -14,7 +14,7 @@ const Populasi: React.FC<{ t: number; daftar: number[][] }> = ({ t, daftar }) =>
 /** Pelontaran inti (C18). Satu karya untuk thumbnail A dan B (hanya kata yang beda) dan still hero s14. */
 const Lontar: React.FC<{ mata: boolean; teks: boolean }> = ({ mata, teks }) => {
   const { t, vertical } = useShot();
-  const h = vertical ? { x: 1010, y: 610, r: 200, arah: 108 } : teks ? { x: 1400, y: 730, r: 318, arah: 164 } : { x: 1180, y: 500, r: 310, arah: 158 };
+  const h = vertical ? { x: 1010, y: 610, r: 200, arah: 108 } : teks ? { x: 1405, y: 700, r: 318, arah: 168 } : { x: 1180, y: 500, r: 310, arah: 158 };
   return (
     <Frame vignette={0.75}>
       <Latar />
@@ -24,8 +24,9 @@ const Lontar: React.FC<{ mata: boolean; teks: boolean }> = ({ mata, teks }) => {
       <Populasi t={t} daftar={vertical
         ? [[790, 360, 52, 0.62, 0], [1235, 330, 40, 0.7, 1], [775, 790, 44, 0.66, 1], [1250, 900, 66, 0.55, 0], [860, 150, 26, 0.75, 0]]
         : [[640, 640, 46, 0.68, 0], [1840, 880, 78, 0.5, 0], [905, 1010, 62, 0.58, 1], [1840, 470, 44, 0.66, 1], [1150, 120, 34, 0.72, 0], [240, 600, 38, 0.74, 1], [760, 540, 22, 0.8, 0], [1020, 905, 27, 0.76, 0]]} />
-      <Makrofag x={vertical ? 800 : teks ? 150 : 250} y={vertical ? 1030 : teks ? 700 : 330} r={vertical ? 105 : 150} t={t} k={vertical ? 0.2 : 0.3}
-        lengan={[[-8, 1.9, 0.35], [38, 1.4, -0.3], [-70, 1.2, 0.3], [150, 1.2, 0.2], [210, 1.4, -0.2], [95, 1.1, 0.25]]} />
+      {/* makrofag menunggu: besar, sebagian keluar bingkai, dua lengan melengkung ke arah inti (C38, C39) */}
+      <Makrofag x={vertical ? 770 : teks ? -70 : 60} y={vertical ? 1070 : teks ? 720 : 360} r={vertical ? 125 : 285} t={t} k={0.26}
+        lengan={[[-34, 1.9, 0.75], [34, 1.75, -0.8], [-80, 0.9, 0.5], [78, 0.8, -0.5], [6, 0.35, 0.3]]} />
       <Arus a={vertical ? [760, 1130] : [-120, 1060]} k={vertical ? [1060, 900] : [620, 1090]} b={[h.x, h.y]} n={520} seed={7} c={["#ff5fb0", "#ffa53c", "#ffd27a", "#7b5cff"]} lebar={vertical ? 130 : 190} t={t} s={6} />
       <Arus a={vertical ? [1300, 80] : [1980, 40]} k={vertical ? [1150, 330] : [1700, 220]} b={[h.x, h.y]} n={170} seed={31} c={["#59e8ff", "#8ff7c8"]} lebar={120} t={t} o={0.7} s={5} />
       <g transform={`translate(${h.x} ${h.y})`}><SelLontar r={h.r} e={0.86} arah={h.arah} t={t} mata={mata} /></g>
@@ -52,16 +53,16 @@ const Celah: React.FC<{ mata: boolean; teks: boolean }> = ({ mata, teks }) => {
       <g>{(vertical ? [[800, 380, 34, 0.6], [1240, 920, 44, 0.55]] : [[330, 330, 52, 0.62], [610, 905, 38, 0.7], [1760, 800, 60, 0.55], [840, 165, 28, 0.74]]).map(([x, y, r, k], i) => <SelJauh key={i} x={x} y={y} r={r} k={k} seed={i * 7 + 2} t={t} inti={false} />)}</g>
       <Arus a={vertical ? [700, 760] : [-100, 700]} k={[c.x - c.r * 2, c.y]} b={[c.x, c.y]} n={300} seed={17} c={["#ff5fb0", "#ffa53c", "#c03468"]} lebar={vertical ? 150 : 250} t={t * 2} s={6} />
       <g transform={`translate(${c.x} ${c.y})`}>
-        <g transform={`translate(${c.w * 0.95} 0) scale(1.08 1)`} opacity={0.9}><Bibir gap={c.gap * 1.35} t={t + 2} lebar={c.w * 0.8} tinggi={1000} tones={redup(LIMPA, 0.55)} polos /></g>
+        <g transform={`translate(${c.w * 0.95} 0) scale(1.08 1)`} opacity={0.9}><Bibir gap={c.gap * 1.35} t={t + 2} lebar={c.w * 0.8} tinggi={1000} tones={redup(LIMPA, 0.5)} /></g>
         <Pendar x={c.w * 0.9} y={0} r={c.gap * 3.4} c="#ffe0a0" o={0.95} />
         <Pendar x={c.w * 0.7} y={0} r={c.gap * 1.2} c="#fff6dc" o={0.9} />
         <SelTerobos r={c.r} gap={c.gap} p={0.78} t={t} mata={mata} />
-        <Bibir gap={c.gap} t={t} lebar={c.w * 0.82} tinggi={1000} />
+        <Bibir gap={c.gap} t={t} lebar={c.w * 0.82} tinggi={1000} polos />
         {/* jejak gerak: pita lengkung meruncing di belakang sel */}
         {[-1.05, -0.62, -0.1, 0.55, 1.02].map((k, i) => <g key={i} transform={`translate(${-c.r * (1.85 + (i % 2) * 0.25)} ${k * c.r * 0.82})`}><path d={tirus([-c.r * 0.7, k * c.r * 0.1], [-c.r * (1.35 + (i % 3) * 0.4), k * c.r * 0.34], c.r * (0.09 - (i % 3) * 0.018), 1)} fill={i % 2 ? "#ff7a8a" : "#ffc27a"} opacity={0.75 - (i % 3) * 0.14} /></g>)}
         {Array.from({ length: 12 }, (_, i) => <Kilau key={i} x={c.w * 0.5 + ((i * 53) % 360)} y={((i * 97) % 260) - 130} r={6 + (i % 4) * 4} o={0.55} />)}
       </g>
-      <g opacity={0.96}><Serat seed={61} n={vertical ? 2 : 5} c="#12030f" w={34} box={vertical ? [640, 1010, 600, 90] : [-200, 1000, 2000, 150]} /></g>
+      <Blur b={10}><Serat seed={61} n={vertical ? 2 : 5} c="#12030f" w={34} box={vertical ? [640, 1010, 600, 90] : [-200, 1000, 2000, 150]} /></Blur>
       {vertical && <path d={gumpal(1360, 1080, 140, 110, 4, 0.2)} fill={redup(LIMPA, 0.4)[1]} />}
     </Frame>
   );
