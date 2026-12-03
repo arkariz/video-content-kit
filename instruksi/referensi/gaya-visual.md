@@ -61,6 +61,12 @@ Ditetapkan kreator 2026-11-30, dari teknik di video proses "How to Make a Kurzge
 | Kepadatan | per scene: latar depan, tengah, dan jauh yang berbeda dari scene lain; benda pendukung bersiluet beragam, **masing-masing dengan posisi di bingkai** (`composition.placement`) |
 | Pustaka dan gambar khusus | aset berulang memakai satu komponen; subjek utama tiap topik digambar khusus, bukan hanya rakitan pustaka |
 
+**Diagram dan angka sebagai benda di dalam dunia** (ditetapkan kreator 2026-12-03, dari uji s01 T02 siklus 005). Scene hitungan, perbandingan, garis waktu, atau alur dirancang sejak spec sebagai benda yang berada di lingkungan:
+- punya tempat dan penopang nyata (alas, jalur, rak, lantai, meja), bayangan kontak, dan arah cahaya yang sama dengan lingkungannya;
+- satuan yang dihitung adalah benda dari dunia itu (mis. rangkaian di jalur depo), tersusun berkedalaman; keadaan (ada, belum ada) terlihat pada benda dan tempatnya;
+- kamera yang membuat susunannya terbaca (naik, mundur, tampak atas); dunia tidak diredupkan untuk menaruh panel datar di atasnya;
+- ditulis di `environment`, `composition.placement` (16:9 dan 9:16 masing-masing), dan `behavior`. Spec yang hanya menyebut "kisi" atau "panel" dikembalikan.
+
 **Revisi:** still dinilai berdampingan dengan satu still acuan di `produksi/acuan-visual/`, dikritik, diperbaiki, dan diulang (`produksi/PIPELINE.md`, "Mesin R3"). Spec yang kaya di teks belum berarti kaya di gambar; kekurangan yang terlihat di still dikembalikan ke `03-visual.json`.
 
 ## 3. Template scene (A sampai I)
@@ -375,4 +381,4 @@ Yang dibuat gagal oleh gate pada contoh ini: menggambar bakteri *S. aureus* di s
   - [ ] Setiap scene lulus gate kesiapan visual (bagian 7).
   - [ ] Tanpa papan teks; bubble jarang dan bukan pengulang narasi.
   - [ ] Orang awam bisa menjelaskan ulang prosesnya hanya dari gambar.
-  - [ ] Proses bagian 2a dijalankan: riset bentuk berklaim, jembatan gagasan, prioritas hero, `RIG`, `SUARA`, dan posisi tiap benda pendukung.
+  - [ ] Proses bagian 2a dijalankan: riset bentuk berklaim, jembatan gagasan, prioritas hero, `RIG`, `SUARA`, posisi tiap benda pendukung, dan diagram yang dirancang sebagai benda di dalam dunia.

@@ -205,7 +205,7 @@ Setiap track punya palet sendiri (bagian 8), dan setiap scene punya palet turuna
 Krem #fff4da, hijau uang #2f8f6b, koin #ffd23f, biru malam #172447, koral #e4572e. Peran: latar krem/biru malam; primer hijau uang; aksen koin; koral untuk pembeli dan biaya.
 
 ### T02 (Asia Tenggara)
-Krem hangat #fff6dc, senja #f3a15f → #6d3f7a, malam #1c1f4a → #3b1f5e; livery KRL merah #d83c33 dan kuning #f2b632; teal #2c8c86. Sumber: uji pemeran 2026-11-26.
+Krem hangat #fff6dc, senja #f3a15f → #6d3f7a, malam #1c1f4a → #3b1f5e; teal #2c8c86. KRL memakai warna aslinya per jenis (dari klaim riset siklus): KRL baru INKA CLI-225 perak #cfd6df dengan oranye-merah #dc4430 dan penyapu rintangan #f0602c, tanpa kuning; KRL bekas dan ilustrasi lama merah #d83c33 dan kuning #f2b632. Sumber: uji pemeran 2026-11-26; koreksi CLI-225 atas keputusan kreator 2026-12-03 (T02 siklus 005, C45).
 
 ### Contoh (`produksi/contoh-r3/`)
 Contoh di luar track boleh punya palet sendiri, ditulis di `03-visual.json` contoh itu.
