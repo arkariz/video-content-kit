@@ -23,5 +23,14 @@
     "paket": "starter",
     "en": "ELEVENLABS_VOICE_ID (.env)",
     "dibuat": "2026-11-25"
+  },
+  "ucapan_diterima": {
+    "tanggal": "2026-12-03",
+    "scenes": [
+      "s15",
+      "s20",
+      "s31"
+    ],
+    "catatan": "Kreator menjawab 'sudah sesuai' setelah dikirimi cek-pelafalan.mp3 (s15, s20, s31, s12)."
   }
 }

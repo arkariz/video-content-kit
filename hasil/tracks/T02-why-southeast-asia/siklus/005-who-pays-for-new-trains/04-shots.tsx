@@ -13,6 +13,7 @@ import { moneyShots } from "./parts/money-shots";
 import { act1 } from "./parts/act1";
 import { act2 } from "./parts/act2";
 import { act3 } from "./parts/act3";
+import { vert } from "./parts/vertical";
 
 const { Enggang } = cast.T02;
 const tw = (x: number, fb: number) => (Number.isFinite(x) ? x : fb);
@@ -171,10 +172,10 @@ const Question: React.FC = () => {
 export default defineShots({
   s02: act1.s02,
   s03: act1.s03,
-  s04: act1.s04,
+  s04: vert.s04,
   s05: act1.s05,
   s06: act1.s06,
-  s07: act1.s07,
+  s07: vert.s07,
   s38: act1.s38,
   s08: act1.s08,
   s09: act1.s09,
@@ -182,14 +183,14 @@ export default defineShots({
   s11: moneyShots.s11,
   s12: moneyShots.s12,
   s13: moneyShots.s13,
-  s14: act2.s14,
+  s14: vert.s14,
   s15: act2.s15,
   s16: act2.s16,
   s17: act2.s17,
-  s18: act2.s18,
-  s19: act2.s19,
+  s18: vert.s18,
+  s19: vert.s19,
   s20: act2.s20,
-  s21: act2.s21,
+  s21: vert.s21,
   s22: act2.s22,
   s23: act2.s23,
   s24: act3.s24,

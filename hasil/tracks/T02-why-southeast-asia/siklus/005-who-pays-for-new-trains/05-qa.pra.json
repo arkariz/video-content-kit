@@ -2,9 +2,9 @@
   "track": "T02",
   "siklus": "005",
   "tanggal": "2026-12-03",
-  "durasi": "10:53",
+  "durasi": "10:55",
   "footage_pct": 0,
-  "verdict": "GAGAL",
+  "verdict": "LULUS-OTOMATIS (menunggu pemeriksaan manual)",
   "temuan": [
     {
       "layer": "Struktur",
@@ -15,31 +15,24 @@
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s15: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s15: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap); DITERIMA kreator 2026-12-03 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s20: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s20: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap); DITERIMA kreator 2026-12-03 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s26: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
-    },
-    {
-      "layer": "Audio",
-      "level": "kritis",
-      "id": "A2",
-      "msg": "s31: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s31: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap); DITERIMA kreator 2026-12-03 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Kemasan",
