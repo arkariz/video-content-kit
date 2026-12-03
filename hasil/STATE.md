@@ -5,7 +5,7 @@ batas_track_aktif: 2             # maksimal track di tahap "aktif" sekaligus
 batas_track_validasi: 2          # maksimal track di tahap "validasi" sekaligus
 track_fokus: T01                # track yang dikerjakan bila kreator hanya bilang "mulai", contoh T01
 langkah_berikutnya: "T02: 005 siap-publish, menunggu jadwal dan SETUJU (004 dibiarkan tayang 2-4 Des); T01: 005 tayang 29 Nov-1 Des, analitik 001 12-02, ganti unggahan 002 dengan versi baru sebelum 2 Des"
-menunggu_keputusan: null
+menunggu_keputusan: "Usulan niche Every Cell in Your Body: pilih P1-P7 di hasil/00-riset-niche/verifikasi-every-cell-2026-12-03.md bagian 5"
 review_portfolio_berikutnya: null   # tanggal ISO
 terakhir_diperbarui: 2026-12-03
 ---
@@ -110,3 +110,4 @@ Tahap: `usulan` → `validasi` → `aktif` ⇄ `jeda` → `drop`. Lihat `instruk
 - 2026-11-30: T02 siklus 005 dibuka (di luar V2): riset fakta dan brief draf. Dokumen kreator menyebut 004 ditahan, jadwal platform 004 belum diubah.
 - 2026-11-30: Kreator memutuskan T02 siklus 004 dibiarkan tayang sesuai jadwal 2-4 Des.
 - 2026-11-30: T02 siklus 005 brief versi 2 disetujui kreator.
+- 2026-12-03: Riset eksternal (ChatGPT) niche biologi sel "Every Cell in Your Body" diverifikasi dan dipetakan ke kit. Belum ada track; menunggu keputusan P1-P7.
