@@ -3645,8 +3645,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar hangat dari ujung lorong"
+     "cahaya besar putih kebiruan di dinding pembuluh kanan atas"
     ],
     "contact_shadows": [
      "bayangan cakram pada dinding bawah"
@@ -3754,10 +3753,10 @@
      "far": "cabang pembuluh pucat; kisi tulang memudar",
      "mid": "dinding pembuluh atas dan bawah bergelombang; dinding pembuluh dengan bukaan dari sumsum di kiri",
      "subject": "sel muda benjol dengan isi terlihat",
-     "fg": "dua cakram blur besar melintas cepat; cakram dewasa melintas",
+     "fg": "dinding sel mawar gelap kiri bawah, lalu dinding pembuluh atas dan bawah",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "palette": "fajar mawar-persik dengan aksen sian pucat; cahaya putih kebiruan dari pembuluh",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -3784,7 +3783,7 @@
     }
    ],
    "composition": {
-    "camera": "mengikuti keluar lalu potongan",
+    "camera": "ikut sel muda dari cincin sumsum ke dinding pembuluh yang terang, lalu panel geser ke aliran darah dan dolly ke isi sisa",
     "placement": "16:9: bukaan x 0,18; sel bergerak ke x 0,52. 9:16: bukaan bawah; sel naik ke y 0,40",
     "focal": "pembangkit berbentuk kacang",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -3795,7 +3794,7 @@
      "cell wobbles away, ring closes behind it (kata: finished)",
      "cell slides into the flow and turns, revealing its insides (kata: leftover, power)"
     ],
-    "camera_move": "tracking",
+    "camera_move": "ikut sel muda dari cincin sumsum ke dinding pembuluh yang terang, lalu panel geser ke aliran darah dan dolly ke isi sisa",
     "secondary": "sisa organel berputar",
     "transition": "wipe | jembatan gagasan: satu kantong mulai membungkus sisa",
     "final": "sel muda di aliran, isi dalam jelas",
@@ -3830,8 +3829,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar hangat dari ujung lorong"
+     "cahaya putih kebiruan kanan atas"
     ],
     "contact_shadows": [
      "bayangan cakram pada dinding bawah"
@@ -3961,10 +3959,10 @@
      "far": "cabang pembuluh pucat; cabang",
      "mid": "dinding pembuluh atas dan bawah bergelombang; penanda dua hari berupa dua lampu di dinding",
      "subject": "sel yang dibersihkan",
-     "fg": "dua cakram blur besar melintas cepat; cakram blur",
+     "fg": "dinding pembuluh mawar gelap di dua tepi",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "palette": "fajar mawar-persik dengan aksen sian pucat; cahaya putih kebiruan dari pembuluh",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -3990,7 +3988,7 @@
     }
    ],
    "composition": {
-    "camera": "dekat",
+    "camera": "dekat di dalam sel saat gelembung keluar satu per satu lalu mundur; serpih membran keluar sebagai debu saat bentuk merapat",
     "placement": "16:9: sel x 0,46 y 0,48; lampu hari di dinding atas. 9:16: sel y 0,44; lampu atas",
     "focal": "kantong yang keluar",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -4001,7 +3999,7 @@
      "builders and power stations are wrapped and expelled one after another (kata: two)",
      "rim sheds pieces and the silhouette tightens (kata: thirty)"
     ],
-    "camera_move": "dolly masuk",
+    "camera_move": "dekat di dalam sel saat gelembung keluar satu per satu lalu mundur; serpih membran keluar sebagai debu saat bentuk merapat",
     "secondary": "serpih membran melayang",
     "transition": "cut | jembatan gagasan: siluet halus menjadi cakram hero",
     "final": "cakram halus bercekung",
@@ -4039,8 +4037,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "lampu butir kuning kiri atas"
+     "cahaya samping besar putih kebiruan kanan atas"
     ],
     "contact_shadows": [
      "elips gelap di bawah tiap benda pada alas"
@@ -4132,10 +4129,10 @@
      "far": "gerbang dan bukit jaringan pucat; gerbang jaringan",
      "mid": "alas dan rak batu; alas batu dengan dua tempat",
      "subject": "cakram berputar",
-     "fg": "daun serat gelap di sudut; serat gelap kiri",
+     "fg": "lengkung jaringan gelap kiri bawah",
      "atmos": "debu cahaya miring"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, batu ungu, kuning #ffe24a lampu, koral subjek",
+    "palette": "fajar mawar-persik dengan aksen sian pucat; cahaya putih kebiruan dari pembuluh",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -4161,7 +4158,7 @@
     }
    ],
    "composition": {
-    "camera": "orbit kecil, potongan, lalu sejajar dua benda",
+    "camera": "dekat pada cakram yang berputar di alas, dorong ke tepi tebal, kembali ke potongan; panel ke bola pembanding dengan geser ke cakram",
     "placement": "16:9: cakram x 0,45 y 0,48 tinggi 40%; bola pucat x 0,70 di shot 3. 9:16: cakram y 0,38; bola y 0,62",
     "focal": "cekungan tengah",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -4173,7 +4170,7 @@
      "cut opens and a light line traces the unbroken center (kata: hole)",
      "beads arrive at both, the disc takes them in faster (kata: surface)"
     ],
-    "camera_move": "orbit 20 derajat",
+    "camera_move": "dekat pada cakram yang berputar di alas, dorong ke tepi tebal, kembali ke potongan; panel ke bola pembanding dengan geser ke cakram",
     "secondary": "butir gas mengambang",
     "transition": "push | jembatan gagasan: satu butir menempel dan menjadi bayangan pertanyaan",
     "final": "cakram menerima butir lebih cepat daripada bola",
@@ -4207,8 +4204,8 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar hangat dari ujung lorong"
+     "cahaya putih kebiruan kanan atas",
+     "percikan emas gula di dalam sel"
     ],
     "contact_shadows": [
      "bayangan cakram pada dinding bawah"
@@ -4336,10 +4333,10 @@
      "far": "cabang pembuluh pucat; cabang",
      "mid": "dinding pembuluh atas dan bawah bergelombang; cakram hero dan bayangannya",
      "subject": "cakram penuh butir",
-     "fg": "dua cakram blur besar melintas cepat; cakram blur",
+     "fg": "dinding pembuluh mawar gelap atas dan bawah",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "palette": "fajar mawar-persik dengan aksen sian pucat; cahaya putih kebiruan dari pembuluh",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -4355,7 +4352,7 @@
     }
    ],
    "composition": {
-    "camera": "samping lalu iris masuk",
+    "camera": "dari hantu di kiri ke sel asli yang lewat; iris ke dalam sel, geser dari ladang hemoglobin ke percikan gula lalu mundur",
     "placement": "16:9: bayangan x 0,32; cakram nyata x 0,60. 9:16: bayangan y 0,28; nyata y 0,55",
     "focal": "butir yang tetap utuh",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -4367,14 +4364,15 @@
      "a stroke wipes the ghost, solid cell glides through (kata: none)",
      "spark flickers on its own while beads remain seated"
     ],
-    "camera_move": "lateral lalu masuk",
+    "camera_move": "dari hantu di kiri ke sel asli yang lewat; iris ke dalam sel, geser dari ladang hemoglobin ke percikan gula lalu mundur",
     "secondary": "percikan kecil di dalam",
     "transition": "iris | jembatan gagasan: masuk ke dalam menuju hemoglobin",
     "final": "percikan kecil jauh dari hemoglobin yang tetap penuh",
     "deformation": "bayangan larut"
    },
    "simplifications": [
-    "Glikolisis anaerob digambar sebagai percikan kecil tanpa nama."
+    "Glikolisis anaerob digambar sebagai percikan kecil tanpa nama.",
+    "teks huruf kecil di layar (energy from sugar, oxygen stays on board) dihapus; maknanya dibawa narasi"
    ],
    "assets": [
     "PRIORITAS: standar",
@@ -4404,8 +4402,8 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar dari pusat sel"
+     "pendar emas di belakang hemoglobin dekat",
+     "matahari siang di atas peta"
     ],
     "contact_shadows": [
      "bayangan lembut benda di bangku kerja"
@@ -4567,10 +4565,10 @@
      "far": "bentuk organel jauh sebagai siluet; titik hemoglobin",
      "mid": "serat rangka dan kantong; barisan hemoglobin ke dalam",
      "subject": "satu hemoglobin dengan empat kursi; shot 3 peta",
-     "fg": "lengkung membran gelap dekat kamera; satu lobus besar",
+     "fg": "tepi membran gelap kiri dan kanan; daun gelap di peta",
      "atmos": "partikel dalam"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; indigo, magenta, toska membran, koral isi",
+    "palette": "di dalam sel: merah koral; peta siang putih-emas",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -4597,7 +4595,7 @@
     }
    ],
    "composition": {
-    "camera": "terbang maju lalu keluar ke peta",
+    "camera": "terbang maju di antara barisan hemoglobin, satu dekat dengan empat kursi, tarik mundur saat ladang menyala; panel ke peta siang",
     "placement": "16:9: hemoglobin x 0,45; shot 3 peta penuh dengan sel meninggalkan tulang kiri. 9:16: hemoglobin y 0,40; peta cincin y 0,50",
     "focal": "empat butir",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -4609,14 +4607,15 @@
      "four beads seat one by one, then a wave of light spreads (kata: four, billion)",
      "disc pushes off into the flow, first peg lights (kata: begun)"
     ],
-    "camera_move": "fly-through, wipe ke peta",
+    "camera_move": "terbang maju di antara barisan hemoglobin, satu dekat dengan empat kursi, tarik mundur saat ladang menyala; panel ke peta siang",
     "secondary": "gelombang cahaya",
     "transition": "wipe | jembatan gagasan: sel di peta menuju paru",
     "final": "pasak hari pertama menyala",
     "deformation": "lobus mengembang"
    },
    "simplifications": [
-    "Angka 300 pada penghitung berarti juta; barisan tidak literal."
+    "Angka 300 pada penghitung berarti juta; barisan tidak literal.",
+    "teks 'oxygen molecules' dihapus; angka 1,000,000,000+ tetap"
    ],
    "assets": [
     "PRIORITAS: standar",
@@ -4645,8 +4644,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "cahaya udara terang dari dalam kantong"
+     "cahaya besar putih dingin kanan atas"
     ],
     "contact_shadows": [
      "bayangan kapiler di dinding kantong"
@@ -4787,10 +4785,10 @@
      "far": "rumpun kantong pucat; rumpun kantong",
      "mid": "kapiler berkelok; kapiler berkelok di dinding kantong",
      "subject": "cakram dalam kapiler",
-     "fg": "serat gelap di sudut bawah; serat gelap bawah",
+     "fg": "kantong udara gelap kiri bawah",
      "atmos": "butir udara berkilau"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; merah muda, indigo, toska oksigen, koral",
+    "palette": "paru biru-toska dingin; dinding tipis biru pucat di atas, darah merah di bawah",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -4816,7 +4814,7 @@
     }
    ],
    "composition": {
-    "camera": "lebar, iris ke dinding, mundur",
+    "camera": "turun ke gugus kantong udara mengikuti cakram; iris ke potongan dinding tipis, dorong ke cakram saat oksigen mengunci, mundur saat aliran menjadi merah terang",
     "placement": "16:9: kantong raksasa kanan; kapiler melintang y 0,55. 9:16: kantong atas; kapiler vertikal tengah",
     "focal": "butir menyeberang",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -4828,7 +4826,7 @@
      "beads cross and click into place (kata: locks)",
      "color spreads along the stream (kata: bright)"
     ],
-    "camera_move": "push, iris, tarik",
+    "camera_move": "turun ke gugus kantong udara mengikuti cakram; iris ke potongan dinding tipis, dorong ke cakram saat oksigen mengunci, mundur saat aliran menjadi merah terang",
     "secondary": "napas kantong",
     "transition": "hold | jembatan gagasan: deret cakram terang masuk jantung",
     "final": "aliran koral terang meninggalkan paru",
@@ -4863,9 +4861,8 @@
      "side": "kiri"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pasak hari menyala",
-     "matahari senja rendah"
+     "cahaya hangat kanan atas dalam aula jantung",
+     "matahari siang di atas peta"
     ],
     "contact_shadows": [
      "bayangan tiap tengara di daratan"
@@ -5021,10 +5018,10 @@
      "far": "bukit jaringan jauh; bukit",
      "mid": "daratan antar tengara dengan semak serat; ruang jantung di tengah cincin",
      "subject": "cakram melaju satu putaran",
-     "fg": "tepi batu gelap melengkung; tepi batu",
+     "fg": "dinding jantung gelap di tiga tepi; daun gelap di peta",
      "atmos": "kabut tipis di atas saluran"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, toska air, koral penanda, kuning pasak",
+    "palette": "jantung merah tua sebagai aula; peta siang",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #ffe24a sisi kiri"
    },
    "behavior": [
@@ -5050,7 +5047,7 @@
     }
    ],
    "composition": {
-    "camera": "dekat jantung lalu naik ke peta",
+    "camera": "dekat pada jantung yang meremas, ikut cakram terlontar ke kanan; zoom tembus ke peta siang dengan jam pasir",
     "placement": "16:9: jantung memenuhi shot 1; shot 2 cincin pusat dengan jam pasir kanan x 0,80. 9:16: jantung y 0,45; jam pasir y 0,22",
     "focal": "jam pasir dan sel",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -5061,7 +5058,7 @@
      "wall squeezes and launches the disc forward (kata: heart)",
      "disc completes a lap, dial flips, rings accumulate (kata: minute)"
     ],
-    "camera_move": "cut ke peta, naik",
+    "camera_move": "dekat pada jantung yang meremas, ikut cakram terlontar ke kanan; zoom tembus ke peta siang dengan jam pasir",
     "secondary": "denyut",
     "transition": "push | jembatan gagasan: cakram dari cincin masuk pembuluh lebar",
     "final": "cincin putaran bertumpuk",
@@ -5097,8 +5094,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar hangat dari ujung lorong"
+     "cahaya hangat jingga kanan atas di sisi otot"
     ],
     "contact_shadows": [
      "bayangan cakram pada dinding bawah"
@@ -5228,10 +5224,10 @@
      "far": "cabang pembuluh pucat; serat otot mulai tampak",
      "mid": "dinding pembuluh atas dan bawah bergelombang; pembuluh meruncing ke kanan",
      "subject": "tumpukan lalu satu cakram di mulut sempit",
-     "fg": "dua cakram blur besar melintas cepat; cakram blur",
+     "fg": "dinding pembuluh gelap atas dan bawah; jaringan otot gelap kiri",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "palette": "pembuluh lebar merah anggur; otot kuning tembaga ke merah",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -5257,7 +5253,7 @@
     }
    ],
    "composition": {
-    "camera": "tracking meruncing",
+    "camera": "geser panjang sepanjang tumpukan koin; zoom tembus ke kapiler, dolly mengikuti cakram ke penyempitan dan braket",
     "placement": "16:9: lebar di kiri, sempit di kanan x 0,72; kurung ukuran vertikal. 9:16: lebar di atas, sempit di bawah y 0,62",
     "focal": "kurung ukuran",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -5268,7 +5264,7 @@
      "discs clap together into stacks and glide (kata: stack)",
      "walls narrow, stacks break apart, bracket snaps onto both (kata: capillaries, narrower)"
     ],
-    "camera_move": "tracking dan push",
+    "camera_move": "geser panjang sepanjang tumpukan koin; zoom tembus ke kapiler, dolly mengikuti cakram ke penyempitan dan braket",
     "secondary": "serat otot berkontraksi jauh",
     "transition": "push | jembatan gagasan: cakram berhenti di mulut kapiler",
     "final": "cakram jelas lebih lebar daripada kapiler",
@@ -5303,8 +5299,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar hangat dari serat aktif"
+     "cahaya hangat di ujung kapiler"
     ],
     "contact_shadows": [
      "bayangan kapiler di serat bawah"
@@ -5430,10 +5425,10 @@
      "far": "serat jauh sebagai pita nilai; serat pita",
      "mid": "kapiler dan serat tengah; kapiler tembus",
      "subject": "cakram melipat",
-     "fg": "ujung serat gelap dekat kamera; serat gelap atas",
+     "fg": "jaringan otot gelap kiri",
      "atmos": "partikel hangat naik"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; anggur, plum, koral, toska butir",
+    "palette": "otot kuning tembaga ke merah",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -5450,7 +5445,7 @@
     }
    ],
    "composition": {
-    "camera": "dekat sejajar kapiler",
+    "camera": "dekat pada mulut kapiler; ikut cakram melipat, lewat, dan memantul",
     "placement": "16:9: kapiler horizontal y 0,55; cakram masuk dari kiri. 9:16: kapiler vertikal; cakram turun dari atas",
     "focal": "jaring meregang",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -5461,7 +5456,7 @@
      "front edge deforms against the rim",
      "net stretches, cell folds, slides through and rebounds with a damped wobble (kata: fold, spring)"
     ],
-    "camera_move": "tracking pelan",
+    "camera_move": "dekat pada mulut kapiler; ikut cakram melipat, lewat, dan memantul",
     "secondary": "serat berdenyut",
     "transition": "push | jembatan gagasan: cakram keluar ke samping otot",
     "final": "cakram kembali bulat di sisi lain",
@@ -5496,8 +5491,7 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar hangat dari serat aktif"
+     "cahaya hangat dari atas"
     ],
     "contact_shadows": [
      "bayangan kapiler di serat bawah"
@@ -5638,10 +5632,10 @@
      "far": "serat jauh sebagai pita nilai; serat pita",
      "mid": "kapiler dan serat tengah; kapiler di antara dua serat",
      "subject": "butir meninggalkan cakram",
-     "fg": "ujung serat gelap dekat kamera; ujung serat dekat",
+     "fg": "jaringan otot gelap kiri dan kanan",
      "atmos": "partikel hangat naik"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; anggur, plum, koral, toska butir",
+    "palette": "otot kuning tembaga ke merah",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -5667,7 +5661,7 @@
     }
    ],
    "composition": {
-    "camera": "sedang lalu iris dinding",
+    "camera": "lebar, dorong ke serat atas saat manik habis, turun ke kapiler saat hemoglobin melepas, mundur saat serat menyala",
     "placement": "16:9: serat atas dan bawah; kapiler y 0,52. 9:16: serat kiri kanan; kapiler vertikal",
     "focal": "butir menyeberang dinding",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -5678,7 +5672,7 @@
      "fibers contract rhythmically, beads dim and vanish (kata: fast)",
      "beads detach, drift across, fiber surges (kata: lets)"
     ],
-    "camera_move": "push ke dinding",
+    "camera_move": "lebar, dorong ke serat atas saat manik habis, turun ke kapiler saat hemoglobin melepas, mundur saat serat menyala",
     "secondary": "kontraksi irama",
     "transition": "hold | jembatan gagasan: cakram menggelap saat berbalik",
     "final": "serat menyala menerima butir",
@@ -5714,8 +5708,8 @@
      "side": "kanan"
     },
     "sources": [
-     "inti cahaya emas-jingga di dalam dunia",
-     "pendar hangat dari ujung lorong"
+     "pendar redup dari arah paru di kiri",
+     "matahari siang di atas peta"
     ],
     "contact_shadows": [
      "bayangan cakram pada dinding bawah"
@@ -5847,10 +5841,10 @@
      "far": "cabang pembuluh pucat; cabang",
      "mid": "dinding pembuluh atas dan bawah bergelombang; pembuluh balik",
      "subject": "cakram anggur, bayangan biru, lalu peta",
-     "fg": "dua cakram blur besar melintas cepat; cakram blur",
+     "fg": "dinding pembuluh gelap atas-kanan dan bawah; daun gelap di peta",
      "atmos": "butir plasma mengalir"
     },
-    "palette": "bayangan ungu tua dan biru malam, cahaya pusat jingga-emas, toska, sian, zamrud, aksen magenta dan koral; plum, koral, toska rim",
+    "palette": "pembuluh balik merah anggur gelap; peta siang",
     "lighting": "kunci sumber emas di dekat pusat lingkungan #ffc23a, bayangan #160b48, rim #3ed6c4 sisi kanan"
    },
    "behavior": [
@@ -5877,7 +5871,7 @@
     }
    ],
    "composition": {
-    "camera": "mengikuti, lalu ke peta",
+    "camera": "ikut cakram gelap kembali ke kiri, potong ke hantu biru yang dicoret, panel ke peta dengan cincin putaran",
     "placement": "16:9: cakram x 0,45; bayangan biru x 0,68; shot 3 peta pusat. 9:16: cakram y 0,40; bayangan y 0,62; peta y 0,50",
     "focal": "warna anggur",
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
@@ -5889,7 +5883,7 @@
      "ghost fades in, a stroke crosses it, it dissolves (kata: blue)",
      "marker advances many pegs, rings thicken (kata: day)"
     ],
-    "camera_move": "tracking, wipe",
+    "camera_move": "ikut cakram gelap kembali ke kiri, potong ke hantu biru yang dicoret, panel ke peta dengan cincin putaran",
     "secondary": "riak",
     "transition": "wipe | jembatan gagasan: penanda hari di peta menjadi pertanyaan",
     "final": "cincin putaran menebal",

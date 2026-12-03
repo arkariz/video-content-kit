@@ -17,7 +17,7 @@ const DINDING: Warna = ["#4a0c44", "#7c1a5e", "#b83674", "#ee7a70"];
 const GELAP_DARAH: Warna = ["#26020f", "#560622", "#8e1238", "#c8485c"];
 
 /** dua dinding kapiler: pita atas dan bawah; celah = tinggi rongga di sisi kanan */
-const Kapiler: React.FC<{ y: number; kiri: number; kanan: number; mulai: number; ujung: number; S: V2; tebal?: number }> = ({ y, kiri, kanan, mulai, ujung, S, tebal = 130 }) => (
+export const Kapiler: React.FC<{ y: number; kiri: number; kanan: number; mulai: number; ujung: number; S: V2; tebal?: number }> = ({ y, kiri, kanan, mulai, ujung, S, tebal = 130 }) => (
   <g>{([-1, 1] as const).map((s) => { const a = y + s * kiri / 2, b = y + s * kanan / 2;
     const d = `M-420 ${a}H${mulai}C${(mulai + ujung) / 2} ${a} ${(mulai + ujung) / 2} ${b} ${ujung} ${b}H2340V${b + s * tebal}H${ujung}C${(mulai + ujung) / 2} ${b + s * tebal} ${(mulai + ujung) / 2} ${a + s * tebal} ${mulai} ${a + s * tebal}H-420Z`;
     return <g key={s}><Organ d={d} x={960} y={(a + b) / 2 + s * tebal / 2} r={tebal * 0.7} w={DINDING} S={S} />
@@ -122,7 +122,7 @@ const S24b: React.FC = () => {
 };
 
 /* s25 */
-const Lipat: React.FC<{ x: number; y: number; r: number; tinggi: number; lipat: number; S: V2; t: number; jaring?: number }> = ({ x, y, r, tinggi, lipat, S, t, jaring = 0 }) => {
+export const Lipat: React.FC<{ x: number; y: number; r: number; tinggi: number; lipat: number; S: V2; t: number; jaring?: number }> = ({ x, y, r, tinggi, lipat, S, t, jaring = 0 }) => {
   const h = mix(r, tinggi * 0.46, lipat), w = mix(r, r * 1.5, lipat), ekor = lipat * r * 0.5;
   const d = `M${x + w} ${y}C${x + w} ${y - h * 0.62} ${x + w * 0.45} ${y - h} ${x - w * 0.1} ${y - h}C${x - w * 0.7} ${y - h} ${x - w - ekor * 0.2} ${y - h * 0.98} ${x - w - ekor} ${y - h * 0.86}C${x - w * 0.62} ${y - h * 0.5 * (1 - lipat * 0.4)} ${x - w * 0.62} ${y + h * 0.5 * (1 - lipat * 0.4)} ${x - w - ekor} ${y + h * 0.86}C${x - w - ekor * 0.2} ${y + h * 0.98} ${x - w * 0.7} ${y + h} ${x - w * 0.1} ${y + h}C${x + w * 0.45} ${y + h} ${x + w} ${y + h * 0.62} ${x + w} ${y}Z`;
   return (

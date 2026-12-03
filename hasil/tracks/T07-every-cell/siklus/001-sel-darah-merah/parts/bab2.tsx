@@ -221,7 +221,7 @@ const S16b: React.FC = () => {
 };
 
 /* s17: re-hook, sel muda keluar */
-const Retik: React.FC<{ x: number; y: number; r: number; S: V2; t: number; sisa?: number; kulit?: number; isi?: boolean }> = ({ x, y, r, S, t, sisa = 1, kulit = 1, isi }) => {
+export const Retik: React.FC<{ x: number; y: number; r: number; S: V2; t: number; sisa?: number; kulit?: number; isi?: boolean }> = ({ x, y, r, S, t, sisa = 1, kulit = 1, isi }) => {
   const d = gumpal(x, y, r * (1 + kulit * 0.06), r * (0.78 + kulit * 0.12), 77, 0.02 + kulit * 0.14, 11, t);
   return (
     <g>
@@ -289,7 +289,7 @@ const S18b: React.FC = () => {
 };
 
 /* s19: bentuk akhir */
-const Potongan: React.FC<{ x: number; y: number; s: number; S: V2 }> = ({ x, y, s, S }) => {
+export const Potongan: React.FC<{ x: number; y: number; s: number; S: V2 }> = ({ x, y, s, S }) => {
   const d = `M${x - s} ${y}C${x - s} ${y - s * 0.34} ${x - s * 0.62} ${y - s * 0.36} ${x - s * 0.4} ${y - s * 0.24}C${x - s * 0.18} ${y - s * 0.12} ${x + s * 0.18} ${y - s * 0.12} ${x + s * 0.4} ${y - s * 0.24}C${x + s * 0.62} ${y - s * 0.36} ${x + s} ${y - s * 0.34} ${x + s} ${y}C${x + s} ${y + s * 0.34} ${x + s * 0.62} ${y + s * 0.36} ${x + s * 0.4} ${y + s * 0.24}C${x + s * 0.18} ${y + s * 0.12} ${x - s * 0.18} ${y + s * 0.12} ${x - s * 0.4} ${y + s * 0.24}C${x - s * 0.62} ${y + s * 0.36} ${x - s} ${y + s * 0.34} ${x - s} ${y}Z`;
   return <g><Organ d={d} x={x} y={y} r={s * 0.34} w={DARAH} S={S} terang />{Array.from({ length: 40 }, (_, i) => { const u = -0.9 + (i / 39) * 1.8, h = Math.abs(u) > 0.4 ? 0.24 : 0.09; return <circle key={i} cx={x + u * s} cy={y + (R(i, 5) - 0.5) * s * h * 1.7} r={s * 0.012 + R(i, 6) * s * 0.01} fill="#ff8a62" opacity={0.7} />; })}</g>;
 };
