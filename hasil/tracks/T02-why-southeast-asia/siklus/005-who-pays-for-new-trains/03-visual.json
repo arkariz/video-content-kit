@@ -5262,7 +5262,8 @@
     "final": "sebelas slot, palang berkabut"
    },
    "simplifications": [
-    "Asal negara kapal tidak digambar; kabut berarti tidak dapat diyakini, bukan terbukti mahal."
+    "Asal negara kapal tidak digambar; kabut berarti tidak dapat diyakini, bukan terbukti mahal.",
+    "Sebelas rangkaian digambar sebagai isi berkas pengadaan, bukan kereta yang sudah tiba; sumber tidak menyebut status pengirimannya di sini."
    ],
    "assets": [
     "slot: satu komponen dipakai ulang di semua scene",
@@ -6941,7 +6942,8 @@
     "final": "garis rencana putus di atas rel nyata kosong"
    },
    "simplifications": [
-    "Sumber memberi bulan, bukan tanggal, kecuali target 1 Des dan uji 11 Nov."
+    "Sumber memberi bulan, bukan tanggal, kecuali target 1 Des dan uji 11 Nov.",
+    "Tujuh rangkaian April-Juli 2027 dikelompokkan di bawah satu kurung; pembagian per bulan tidak diketahui."
    ],
    "assets": [
     "garis-waktu: satu komponen dipakai ulang di semua scene",

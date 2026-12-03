@@ -8,10 +8,10 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
-langkah_berikutnya: "005: tulis kode adegan scene yang tersisa di sesi baru, hero dulu (s04, s07, s38, s08, lalu s18, s20, s22), still berputar; lalu TTS sisanya, QA, render; perapian dokumen di sesi portfolio terpisah"
+langkah_berikutnya: "005: pelafalan INKA diputuskan kreator, lalu render draf penuh, campur audio, dan review kreator"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 profil_publish: "default"     # nama API profil Upload-Post yang tampil sebagai "equatorlogic" (channel Asia Tenggara)
-menunggu_keputusan: null
+menunggu_keputusan: "005: QA pra-render GAGAL hanya karena pelafalan INKA belum terverifikasi; dengar dulu atau render draf dan dengar di dalamnya"
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---
@@ -190,3 +190,5 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 - 2026-12-03: Still uji s10-s13 putaran 3: lapangan diisi (rumput, pelat, perabot jalur, kampung), gerobak dipisah, halaman peti dan lantai pabrik dipoles. Menurut agent komposisi dan lingkungan 4; material dan polesan masih 3, jadi belum lulus. Klip belum dirender.
 - 2026-12-03: Atas keputusan kreator, klip uji s10-s13 (92,6 dtk, 16:9, audio hening, waktu caption perkiraan; versi dengan dan tanpa caption) dirender sebelum still lulus dan sebelum QA; bahan uji, bukan rilis. Lembar frame: irisan 744B baru terbelah sekitar 2 dtk sebelum adegan berganti. File di produksi/render/_contoh/005-who-pays-for-new-trains/.
 - 2026-12-03: Kreator menyatakan sudah menguji klip s10-s13 dan meminta proses dilanjutkan; jawaban penguji tidak disampaikan, dan still belum disetujui formal di 04-still.json. Pemisahan 744B di s12 dimajukan ke kata "seven"; koin yang melewati palang diperbesar. TTS ElevenLabs dan caption asli dibuat untuk s01 dan s10-s13; still dengan waktu asli diperiksa, klip tidak dirender ulang. Pelafalan INKA dan KAI perlu didengar kreator (transkrip STT s12 membaca KAI sebagai KRE).
+- 2026-12-03: Kreator meminta 005 langsung dikerjakan dengan alur sekali review (usulan agent di sesi ini), khusus siklus ini: narasi terkunci; still dinilai agent, maksimal 2 putaran per scene, material dan polesan 3 diterima dan dicatat; persetujuan still dipindah ke review draf video penuh (`kreator.disetujui` tidak diisi agent); tanpa klip uji. QA anti-slop sebelum render tetap berlaku; publish tetap menunggu SETUJU. AGENTS.md tidak diubah.
+- 2026-12-03: 005 alur sekali review: 38 adegan, audio ElevenLabs (10,4 mnt), caption, musik baru, thumbnail selesai; QA R3 G1-G7 lolos. QA anti-slop pra-render GAGAL (pelafalan INKA belum terverifikasi). Draf belum dirender. Penggambaran 11 kereta impor (s16) dan jadwal April-Juli (s22) disesuaikan agar tidak menambah fakta.

@@ -1,0 +1,27 @@
+{
+  "footage": [],
+  "renders": [
+    {
+      "file": "render/T02/005/Thumbnail-A.png",
+      "comp": "Thumbnail"
+    },
+    {
+      "file": "render/T02/005/Thumbnail-B.png",
+      "comp": "Thumbnail"
+    },
+    {
+      "file": "render/T02/005/Thumbnail-Short-S1-auditor-found.png",
+      "comp": "ThumbnailShort"
+    },
+    {
+      "file": "render/T02/005/Thumbnail-Short-S2-eight-a-year.png",
+      "comp": "ThumbnailShort"
+    }
+  ],
+  "voice": {
+    "type": "elevenlabs-non-clone",
+    "paket": "starter",
+    "en": "ELEVENLABS_VOICE_ID (.env)",
+    "dibuat": "2026-11-25"
+  }
+}

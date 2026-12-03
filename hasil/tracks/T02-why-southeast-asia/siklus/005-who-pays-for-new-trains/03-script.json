@@ -19,23 +19,19 @@
  "pronunciations": [
   {
    "term": "INKA",
-   "say_as": "EEN-kah"
+   "say_as": "Inka"
   },
   {
    "term": "KAI",
-   "say_as": "kah-ah-ee"
+   "say_as": "K.A.I."
   },
   {
    "term": "PEFINDO",
    "say_as": "peh-FIN-doh"
   },
   {
-   "term": "Danantara",
-   "say_as": "dah-nahn-TAH-rah"
-  },
-  {
    "term": "Manggarai",
-   "say_as": "mahng-gah-RAI"
+   "say_as": "Manggarai"
   }
  ],
  "anchor": {
@@ -121,7 +117,7 @@
     }
    ],
    "duration_ms": {
-    "en": 17786
+    "en": 16951
    }
   },
   {
@@ -185,7 +181,10 @@
      "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)",
      "id": "C34"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 12399
+   }
   },
   {
    "id": "s03",
@@ -233,7 +232,10 @@
      "claim": "Penawaran INKA diloloskan walau melampaui HPS dan kontrak diteken di atas HPS; Rp193 miliar disebut berpotensi pemborosan / berpotensi merugikan KCI",
      "id": "C37"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 14907
+   }
   },
   {
    "id": "s04",
@@ -277,7 +279,10 @@
      "claim": "LHP BPK (kepatuhan PT KAI 2024, 24 Sep 2025): perencanaan dan pengadaan KRL baru tidak sesuai pedoman pengadaan",
      "id": "C36"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 10867
+   }
   },
   {
    "id": "s05",
@@ -320,7 +325,10 @@
      "claim": "PMN 2024 Rp2 T terserap; PMN 2025 Rp1,8 T diteruskan ke KCI 20 Mei 2026, Rp744,46 miliar dibayarkan ke INKA, sisa mengikuti progres 9 rangkaian; PMN 2026 Rp1,5 T proyeksi",
      "id": "C28"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 7802
+   }
   },
   {
    "id": "s06",
@@ -381,7 +389,10 @@
      "claim": "Sekitar 349 juta pengguna KRL Jabodetabek pada 2025",
      "id": "C19"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 16393
+   }
   },
   {
    "id": "s07",
@@ -447,7 +458,10 @@
      "claim": "27 Juli: 7 rangkaian beroperasi, 9 masih produksi, uji, sertifikasi, persiapan",
      "id": "C04"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 24660
+   }
   },
   {
    "id": "s38",
@@ -506,7 +520,10 @@
      "claim": "Monitor Indonesia: BPK menyimpulkan HPS 16 rangkaian baru Rp3,63 T (dan pengadaan 11 impor USD181 juta) tidak didukung data andal, serta potensi pemborosan Rp193,8 M",
      "id": "C44"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 28514
+   }
   },
   {
    "id": "s08",
@@ -556,7 +573,10 @@
      "claim": "Retrofit: penawaran Rp2,347 triliun di atas HPS Rp2,235 triliun (selisih Rp111,85 miliar)",
      "id": "C38"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 17972
+   }
   },
   {
    "id": "s09",
@@ -593,7 +613,10 @@
      "claim": "Retrofit: penawaran Rp2,347 triliun di atas HPS Rp2,235 triliun (selisih Rp111,85 miliar)",
      "id": "C38"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 11842
+   }
   },
   {
    "id": "s10",
@@ -640,7 +663,7 @@
     }
    ],
    "duration_ms": {
-    "en": 20387
+    "en": 20480
    }
   },
   {
@@ -772,7 +795,7 @@
     }
    ],
    "duration_ms": {
-    "en": 27074
+    "en": 28003
    }
   },
   {
@@ -869,7 +892,10 @@
      ]
     }
    ],
-   "sources": []
+   "sources": [],
+   "duration_ms": {
+    "en": 14443
+   }
   },
   {
    "id": "s15",
@@ -895,7 +921,10 @@
      "transition": "cut"
     }
    ],
-   "sources": []
+   "sources": [],
+   "duration_ms": {
+    "en": 11331
+   }
   },
   {
    "id": "s16",
@@ -914,9 +943,9 @@
     },
     {
      "sentence": 2,
-     "show": "kapal menurunkan sebelas rangkaian di dermaga, palang batas harga di sampingnya diselimuti kabut sehingga posisinya tidak terbaca",
+     "show": "berkas pengadaan berisi sebelas gambar rangkaian di dermaga, kapal di laut belakangnya, palang batas harga di sampingnya diselimuti kabut sehingga posisinya tidak terbaca",
      "scale": "place",
-     "motion": "rangkaian turun satu per satu, kabut menutup palang",
+     "motion": "sebelas gambar rangkaian muncul satu per satu di berkas, kabut bergeser di depan palang",
      "transition": "cut",
      "labels": [
       {
@@ -940,7 +969,10 @@
      "claim": "Auditor juga menilai pengadaan 11 rangkaian impor baru (USD181 juta) tidak dapat diyakini kewajarannya",
      "id": "C40"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 14907
+   }
   },
   {
    "id": "s17",
@@ -987,7 +1019,10 @@
      "claim": "Auditor juga menilai pengadaan 11 rangkaian impor baru (USD181 juta) tidak dapat diyakini kewajarannya",
      "id": "C40"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 15139
+   }
   },
   {
    "id": "s18",
@@ -1039,7 +1074,10 @@
      "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)",
      "id": "C34"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 11006
+   }
   },
   {
    "id": "s19",
@@ -1088,7 +1126,10 @@
      "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)",
      "id": "C34"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 11099
+   }
   },
   {
    "id": "s20",
@@ -1161,7 +1202,10 @@
      "claim": "Rangkaian ke-8: uji akhir dijadwalkan 11 Nov, target beroperasi 1 Des",
      "id": "C06"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 22384
+   }
   },
   {
    "id": "s21",
@@ -1198,7 +1242,10 @@
      "claim": "24 Agu: Direktur KAI Commuter menyatakan ada kontrak, dan denda serta penalti akan dikenakan bila tidak dipenuhi; nilai tidak disebut",
      "id": "C42"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 10356
+   }
   },
   {
    "id": "s22",
@@ -1261,7 +1308,10 @@
      "claim": "Rangkaian ke-8: uji akhir dijadwalkan 11 Nov, target beroperasi 1 Des",
      "id": "C06"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 25170
+   }
   },
   {
    "id": "s23",
@@ -1308,7 +1358,10 @@
      "claim": "4 Sep 2026: dua anjlokan KRL INKA iE305 (Jakarta Kota, Manggarai); 17 perjalanan dibatalkan",
      "id": "C23"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 15929
+   }
   },
   {
    "id": "s24",
@@ -1354,7 +1407,10 @@
      "claim": "September: 7 rangkaian ditarik setelah masalah komponen rangka bawah pada satu rangkaian",
      "id": "C24"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 14443
+   }
   },
   {
    "id": "s25",
@@ -1404,7 +1460,10 @@
      "claim": "September: 7 rangkaian ditarik setelah masalah komponen rangka bawah pada satu rangkaian",
      "id": "C24"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 14861
+   }
   },
   {
    "id": "s27",
@@ -1439,7 +1498,10 @@
      "claim": "5 Okt: dari 7 rangkaian dalam perawatan, 6 sudah kembali",
      "id": "C05"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 9613
+   }
   },
   {
    "id": "s26",
@@ -1520,7 +1582,10 @@
      "claim": "Baru lebih murah atau mahal dari bekas sepanjang umur",
      "id": "C21"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 34133
+   }
   },
   {
    "id": "s28",
@@ -1562,7 +1627,10 @@
      "claim": "PEFINDO menurunkan peringkat INKA dari idBB ke idB, prospek negatif, rilis 6 Nov 2026",
      "id": "C09"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 16115
+   }
   },
   {
    "id": "s29",
@@ -1610,7 +1678,10 @@
      "claim": "Alasan: likuiditas tertekan, modal kerja terbatas, sulit membayar pemasok, proyek terlambat, bergantung pada satu pelanggan",
      "id": "C10"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 16858
+   }
   },
   {
    "id": "s30",
@@ -1654,7 +1725,10 @@
      "claim": "PMN 2024 Rp2 T terserap; PMN 2025 Rp1,8 T diteruskan ke KCI 20 Mei 2026, Rp744,46 miliar dibayarkan ke INKA, sisa mengikuti progres 9 rangkaian; PMN 2026 Rp1,5 T proyeksi",
      "id": "C28"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 8963
+   }
   },
   {
    "id": "s31",
@@ -1700,7 +1774,10 @@
      "claim": "Danantara mengkaji suntikan modal ke INKA, besaran belum disebut",
      "id": "C31"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 15047
+   }
   },
   {
    "id": "s37",
@@ -1777,7 +1854,10 @@
      "claim": "24 Agu: Direktur KAI Commuter menyatakan ada kontrak, dan denda serta penalti akan dikenakan bila tidak dipenuhi; nilai tidak disebut",
      "id": "C42"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 23359
+   }
   },
   {
    "id": "s32",
@@ -1828,7 +1908,10 @@
      "claim": "10 Nov: kontrak 23 rangkaian tambahan direncanakan Desember 2026; sisa kontrak 16: satu pada Desember, satu awal Januari 2027, tujuh April-Juli 2027",
      "id": "C43"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 9427
+   }
   },
   {
    "id": "s33",
@@ -1873,7 +1956,10 @@
      "claim": "Sekitar 349 juta pengguna KRL Jabodetabek pada 2025",
      "id": "C19"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 11099
+   }
   },
   {
    "id": "s34",
@@ -1953,7 +2039,10 @@
      "claim": "INKA diproyeksikan membuat 8 rangkaian per tahun, kenyataannya 2-3; 9 dari 16 belum diterima, terlambat lebih dari setahun (per 23 Sep)",
      "id": "C34"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 20155
+   }
   },
   {
    "id": "s35",
@@ -1994,7 +2083,10 @@
      "claim": "Penawaran INKA diloloskan walau melampaui HPS dan kontrak diteken di atas HPS; Rp193 miliar disebut berpotensi pemborosan / berpotensi merugikan KCI",
      "id": "C37"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 10774
+   }
   },
   {
    "id": "s36",
@@ -2034,7 +2126,10 @@
      "claim": "5 Nov 2026 KAI membatalkan impor KRL bekas; pasokan dari dalam negeri",
      "id": "C16"
     }
-   ]
+   ],
+   "duration_ms": {
+    "en": 12817
+   }
   }
  ],
  "shorts_cuts": [

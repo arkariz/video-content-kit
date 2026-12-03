@@ -1,0 +1,79 @@
+{
+  "track": "T02",
+  "siklus": "005",
+  "tanggal": "2026-12-03",
+  "durasi": "10:53",
+  "footage_pct": 0,
+  "verdict": "GAGAL",
+  "temuan": [
+    {
+      "layer": "Struktur",
+      "level": "sedang",
+      "id": "S2",
+      "msg": "jarak re-hook terpanjang 103 dtk mulai 1:06 (target 60-90)",
+      "fix": "ubah satu scene di rentang itu jadi re-hook"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s15: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s20: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s26: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s31: transkrip balik tidak memuat \"INKA\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P1",
+      "msg": "pasangan terbaik 80/100: \"Jakarta's New Trains: What the State Auditor Found\" + \"WHO CHECKED THE PRICE?\" (mobile, no-number)",
+      "fix": "pakai pasangan ini atau perbaiki temuannya; skor adalah saran, bukan gate"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P2",
+      "msg": "judul \"Indonesia's Auditor Flagged Its New Train Deal. Who Pays?\": mobile (a mobile feed shows about \"Indonesia's Auditor Flagged Its New...\" - check the subject survives)",
+      "fix": "subjek harus terbaca di 40 karakter pertama (feed mobile)"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P2",
+      "msg": "judul \"Jakarta's New Trains: What the State Auditor Found\": mobile (a mobile feed shows about \"Jakarta's New Trains: What the State...\" - check the subject survives)",
+      "fix": "subjek harus terbaca di 40 karakter pertama (feed mobile)"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P2",
+      "msg": "judul \"Indonesia Rejected Japan's Old Trains. Who Pays for the New Ones?\": length (65 characters - desktop search cuts near 60); mobile (a mobile feed shows about \"Indonesia Rejected Japan's Old Trains....\" - check the subject survives)",
+      "fix": "subjek harus terbaca di 40 karakter pertama (feed mobile)"
+    }
+  ],
+  "manual": [
+    "Dengarkan audio: nada, artefak TTS, pengucapan istilah (kemunculan pertama)",
+    "Tonton master dan Shorts: irama, kecepatan animasi, bubble tidak menutup isi",
+    "Periksa fakta tiap klaim terhadap sumber",
+    "Setujui thumbnail dan judul"
+  ]
+}

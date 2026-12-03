@@ -2,470 +2,2158 @@
   "s01": [
     {
       "text": "You're",
-      "startMs": 120,
-      "endMs": 617
+      "startMs": 140,
+      "endMs": 613
     },
     {
       "text": "waiting",
-      "startMs": 617,
-      "endMs": 1186
+      "startMs": 613,
+      "endMs": 1153
     },
     {
       "text": "on",
-      "startMs": 1186,
-      "endMs": 1399
+      "startMs": 1153,
+      "endMs": 1356
     },
     {
       "text": "a",
-      "startMs": 1399,
-      "endMs": 1541
+      "startMs": 1356,
+      "endMs": 1491
     },
     {
       "text": "Jakarta",
-      "startMs": 1541,
-      "endMs": 2110
+      "startMs": 1491,
+      "endMs": 2031
     },
     {
       "text": "platform",
-      "startMs": 2110,
-      "endMs": 2750
+      "startMs": 2031,
+      "endMs": 2639
     },
     {
       "text": "for",
-      "startMs": 2750,
-      "endMs": 3034
+      "startMs": 2639,
+      "endMs": 2909
     },
     {
       "text": "a",
-      "startMs": 3034,
-      "endMs": 3176
+      "startMs": 2909,
+      "endMs": 3044
     },
     {
       "text": "new",
-      "startMs": 3176,
-      "endMs": 3460
+      "startMs": 3044,
+      "endMs": 3314
     },
     {
       "text": "train",
-      "startMs": 3460,
-      "endMs": 3886
+      "startMs": 3314,
+      "endMs": 3719
     },
     {
       "text": "that",
-      "startMs": 3886,
-      "endMs": 4241
+      "startMs": 3719,
+      "endMs": 4057
     },
     {
       "text": "public",
-      "startMs": 4241,
-      "endMs": 4738
+      "startMs": 4057,
+      "endMs": 4530
     },
     {
       "text": "money",
-      "startMs": 4738,
-      "endMs": 5164
+      "startMs": 4530,
+      "endMs": 4935
     },
     {
       "text": "helped",
-      "startMs": 5164,
-      "endMs": 5661
+      "startMs": 4935,
+      "endMs": 5408
     },
     {
       "text": "buy.",
-      "startMs": 5661,
-      "endMs": 6016
+      "startMs": 5408,
+      "endMs": 5746
     },
     {
       "text": "The",
-      "startMs": 6016,
-      "endMs": 6300
+      "startMs": 5746,
+      "endMs": 6016
     },
     {
       "text": "state",
-      "startMs": 6300,
-      "endMs": 6726
+      "startMs": 6016,
+      "endMs": 6421
     },
     {
       "text": "auditor",
-      "startMs": 6726,
-      "endMs": 7295
+      "startMs": 6421,
+      "endMs": 6961
     },
     {
       "text": "has",
-      "startMs": 7295,
-      "endMs": 7579
+      "startMs": 6961,
+      "endMs": 7231
     },
     {
       "text": "questioned",
-      "startMs": 7579,
-      "endMs": 8361
+      "startMs": 7231,
+      "endMs": 7974
     },
     {
       "text": "how",
-      "startMs": 8361,
-      "endMs": 8645
+      "startMs": 7974,
+      "endMs": 8244
     },
     {
       "text": "new",
-      "startMs": 8645,
-      "endMs": 8929
+      "startMs": 8244,
+      "endMs": 8514
     },
     {
       "text": "trains",
-      "startMs": 8929,
-      "endMs": 9426
+      "startMs": 8514,
+      "endMs": 8987
     },
     {
       "text": "were",
-      "startMs": 9426,
-      "endMs": 9781
+      "startMs": 8987,
+      "endMs": 9325
     },
     {
       "text": "bought,",
-      "startMs": 9781,
-      "endMs": 10350
+      "startMs": 9325,
+      "endMs": 9865
     },
     {
       "text": "and",
-      "startMs": 10350,
-      "endMs": 10634
+      "startMs": 9865,
+      "endMs": 10135
     },
     {
       "text": "by",
-      "startMs": 10634,
-      "endMs": 10847
+      "startMs": 10135,
+      "endMs": 10338
     },
     {
       "text": "late",
-      "startMs": 10847,
-      "endMs": 11202
+      "startMs": 10338,
+      "endMs": 10676
     },
     {
       "text": "September,",
-      "startMs": 11202,
-      "endMs": 11984
+      "startMs": 10676,
+      "endMs": 11419
     },
     {
       "text": "nine",
-      "startMs": 11984,
-      "endMs": 12339
+      "startMs": 11419,
+      "endMs": 11757
     },
     {
       "text": "of",
-      "startMs": 12339,
-      "endMs": 12552
+      "startMs": 11757,
+      "endMs": 11960
     },
     {
       "text": "sixteen",
-      "startMs": 12552,
-      "endMs": 13121
+      "startMs": 11960,
+      "endMs": 12500
     },
     {
       "text": "ordered",
-      "startMs": 13121,
-      "endMs": 13690
+      "startMs": 12500,
+      "endMs": 13040
     },
     {
       "text": "from",
-      "startMs": 13690,
-      "endMs": 14045
+      "startMs": 13040,
+      "endMs": 13378
     },
     {
       "text": "the",
-      "startMs": 14045,
-      "endMs": 14329
+      "startMs": 13378,
+      "endMs": 13648
     },
     {
       "text": "Indonesian",
-      "startMs": 14329,
-      "endMs": 15111
+      "startMs": 13648,
+      "endMs": 14391
     },
     {
       "text": "maker",
-      "startMs": 15111,
-      "endMs": 15537
+      "startMs": 14391,
+      "endMs": 14796
     },
     {
       "text": "INKA",
-      "startMs": 15537,
-      "endMs": 15892
+      "startMs": 14796,
+      "endMs": 15134
     },
     {
       "text": "still",
-      "startMs": 15892,
-      "endMs": 16318
+      "startMs": 15134,
+      "endMs": 15539
     },
     {
       "text": "hadn't",
-      "startMs": 16318,
-      "endMs": 16815
+      "startMs": 15539,
+      "endMs": 16012
     },
     {
       "text": "arrived.",
-      "startMs": 16815,
-      "endMs": 17455
+      "startMs": 16012,
+      "endMs": 16620
+    }
+  ],
+  "s02": [
+    {
+      "text": "In",
+      "startMs": 80,
+      "endMs": 180
+    },
+    {
+      "text": "September,",
+      "startMs": 240,
+      "endMs": 800
+    },
+    {
+      "text": "some",
+      "startMs": 1440,
+      "endMs": 1580
+    },
+    {
+      "text": "that",
+      "startMs": 1620,
+      "endMs": 1720
+    },
+    {
+      "text": "were",
+      "startMs": 1760,
+      "endMs": 1880
+    },
+    {
+      "text": "already",
+      "startMs": 1960,
+      "endMs": 2300
+    },
+    {
+      "text": "running",
+      "startMs": 2380,
+      "endMs": 2880
+    },
+    {
+      "text": "were",
+      "startMs": 2920,
+      "endMs": 3020
+    },
+    {
+      "text": "pulled",
+      "startMs": 3080,
+      "endMs": 3300
+    },
+    {
+      "text": "for",
+      "startMs": 3340,
+      "endMs": 3440
+    },
+    {
+      "text": "repairs.",
+      "startMs": 3480,
+      "endMs": 4120
+    },
+    {
+      "text": "So",
+      "startMs": 4820,
+      "endMs": 4940
+    },
+    {
+      "text": "what",
+      "startMs": 5000,
+      "endMs": 5140
+    },
+    {
+      "text": "happens",
+      "startMs": 5200,
+      "endMs": 5620
+    },
+    {
+      "text": "when",
+      "startMs": 5900,
+      "endMs": 6060
+    },
+    {
+      "text": "public",
+      "startMs": 6100,
+      "endMs": 6420
+    },
+    {
+      "text": "money",
+      "startMs": 6480,
+      "endMs": 6820
+    },
+    {
+      "text": "is",
+      "startMs": 6900,
+      "endMs": 6980
+    },
+    {
+      "text": "already",
+      "startMs": 7040,
+      "endMs": 7340
+    },
+    {
+      "text": "committed,",
+      "startMs": 7400,
+      "endMs": 7840
+    },
+    {
+      "text": "but",
+      "startMs": 8400,
+      "endMs": 8480
+    },
+    {
+      "text": "the",
+      "startMs": 8520,
+      "endMs": 8600
+    },
+    {
+      "text": "trains",
+      "startMs": 8680,
+      "endMs": 9260
+    },
+    {
+      "text": "aren't",
+      "startMs": 9320,
+      "endMs": 9500
+    },
+    {
+      "text": "arriving",
+      "startMs": 9560,
+      "endMs": 10080
+    },
+    {
+      "text": "or",
+      "startMs": 10420,
+      "endMs": 10520
+    },
+    {
+      "text": "performing",
+      "startMs": 10560,
+      "endMs": 11240
+    },
+    {
+      "text": "as",
+      "startMs": 11320,
+      "endMs": 11400
+    },
+    {
+      "text": "expected?",
+      "startMs": 11460,
+      "endMs": 12020
+    }
+  ],
+  "s03": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 180
+    },
+    {
+      "text": "story",
+      "startMs": 240,
+      "endMs": 540
+    },
+    {
+      "text": "starts",
+      "startMs": 660,
+      "endMs": 1080
+    },
+    {
+      "text": "with",
+      "startMs": 1300,
+      "endMs": 1400
+    },
+    {
+      "text": "an",
+      "startMs": 1440,
+      "endMs": 1580
+    },
+    {
+      "text": "audit",
+      "startMs": 1660,
+      "endMs": 1940
+    },
+    {
+      "text": "finding,",
+      "startMs": 2020,
+      "endMs": 2440
+    },
+    {
+      "text": "which",
+      "startMs": 3060,
+      "endMs": 3180
+    },
+    {
+      "text": "is",
+      "startMs": 3220,
+      "endMs": 3280
+    },
+    {
+      "text": "a",
+      "startMs": 3340,
+      "endMs": 3380
+    },
+    {
+      "text": "flag",
+      "startMs": 3440,
+      "endMs": 3840
+    },
+    {
+      "text": "raised",
+      "startMs": 3920,
+      "endMs": 4500
+    },
+    {
+      "text": "on",
+      "startMs": 4560,
+      "endMs": 4640
+    },
+    {
+      "text": "a",
+      "startMs": 4680,
+      "endMs": 4740
+    },
+    {
+      "text": "process.",
+      "startMs": 4800,
+      "endMs": 5440
+    },
+    {
+      "text": "It",
+      "startMs": 6400,
+      "endMs": 6460
+    },
+    {
+      "text": "is",
+      "startMs": 6500,
+      "endMs": 6600
+    },
+    {
+      "text": "neither",
+      "startMs": 6680,
+      "endMs": 6920
+    },
+    {
+      "text": "a",
+      "startMs": 6980,
+      "endMs": 7040
+    },
+    {
+      "text": "court",
+      "startMs": 7120,
+      "endMs": 7360
+    },
+    {
+      "text": "ruling",
+      "startMs": 7420,
+      "endMs": 7740
+    },
+    {
+      "text": "nor",
+      "startMs": 8440,
+      "endMs": 8680
+    },
+    {
+      "text": "a",
+      "startMs": 8740,
+      "endMs": 8820
+    },
+    {
+      "text": "final",
+      "startMs": 8900,
+      "endMs": 9220
+    },
+    {
+      "text": "figure",
+      "startMs": 9300,
+      "endMs": 9560
+    },
+    {
+      "text": "for",
+      "startMs": 9600,
+      "endMs": 9740
+    },
+    {
+      "text": "money",
+      "startMs": 9800,
+      "endMs": 10060
+    },
+    {
+      "text": "lost.",
+      "startMs": 10160,
+      "endMs": 10560
+    },
+    {
+      "text": "So",
+      "startMs": 11220,
+      "endMs": 11340
+    },
+    {
+      "text": "the",
+      "startMs": 11400,
+      "endMs": 11500
+    },
+    {
+      "text": "useful",
+      "startMs": 11600,
+      "endMs": 11940
+    },
+    {
+      "text": "question",
+      "startMs": 12000,
+      "endMs": 12440
+    },
+    {
+      "text": "is",
+      "startMs": 12980,
+      "endMs": 13080
+    },
+    {
+      "text": "what",
+      "startMs": 13140,
+      "endMs": 13280
+    },
+    {
+      "text": "exactly",
+      "startMs": 13320,
+      "endMs": 13800
+    },
+    {
+      "text": "got",
+      "startMs": 13880,
+      "endMs": 14060
+    },
+    {
+      "text": "flagged?",
+      "startMs": 14120,
+      "endMs": 14560
+    }
+  ],
+  "s04": [
+    {
+      "text": "Indonesia's",
+      "startMs": 80,
+      "endMs": 620
+    },
+    {
+      "text": "state",
+      "startMs": 720,
+      "endMs": 940
+    },
+    {
+      "text": "auditor",
+      "startMs": 1060,
+      "endMs": 1420
+    },
+    {
+      "text": "questioned",
+      "startMs": 1920,
+      "endMs": 2400
+    },
+    {
+      "text": "how",
+      "startMs": 2520,
+      "endMs": 2820
+    },
+    {
+      "text": "Jakarta's",
+      "startMs": 2920,
+      "endMs": 3520
+    },
+    {
+      "text": "new",
+      "startMs": 3580,
+      "endMs": 3760
+    },
+    {
+      "text": "trains",
+      "startMs": 3840,
+      "endMs": 4240
+    },
+    {
+      "text": "were",
+      "startMs": 4280,
+      "endMs": 4420
+    },
+    {
+      "text": "bought.",
+      "startMs": 4460,
+      "endMs": 4820
+    },
+    {
+      "text": "The",
+      "startMs": 5400,
+      "endMs": 5500
+    },
+    {
+      "text": "finding,",
+      "startMs": 5560,
+      "endMs": 6000
+    },
+    {
+      "text": "as",
+      "startMs": 6180,
+      "endMs": 6280
+    },
+    {
+      "text": "reported,",
+      "startMs": 6340,
+      "endMs": 6800
+    },
+    {
+      "text": "is",
+      "startMs": 7300,
+      "endMs": 7400
+    },
+    {
+      "text": "that",
+      "startMs": 7440,
+      "endMs": 7540
+    },
+    {
+      "text": "the",
+      "startMs": 7580,
+      "endMs": 7660
+    },
+    {
+      "text": "purchase",
+      "startMs": 7720,
+      "endMs": 8140
+    },
+    {
+      "text": "did",
+      "startMs": 8420,
+      "endMs": 8560
+    },
+    {
+      "text": "not",
+      "startMs": 8600,
+      "endMs": 8800
+    },
+    {
+      "text": "follow",
+      "startMs": 8860,
+      "endMs": 9120
+    },
+    {
+      "text": "procurement",
+      "startMs": 9200,
+      "endMs": 9700
+    },
+    {
+      "text": "guidelines.",
+      "startMs": 9780,
+      "endMs": 10560
+    }
+  ],
+  "s05": [
+    {
+      "text": "Start",
+      "startMs": 120,
+      "endMs": 400
+    },
+    {
+      "text": "with",
+      "startMs": 440,
+      "endMs": 540
+    },
+    {
+      "text": "a",
+      "startMs": 580,
+      "endMs": 620
+    },
+    {
+      "text": "house.",
+      "startMs": 700,
+      "endMs": 1080
+    },
+    {
+      "text": "You",
+      "startMs": 1540,
+      "endMs": 1620
+    },
+    {
+      "text": "set",
+      "startMs": 1700,
+      "endMs": 1820
+    },
+    {
+      "text": "a",
+      "startMs": 1880,
+      "endMs": 1940
+    },
+    {
+      "text": "budget,",
+      "startMs": 1980,
+      "endMs": 2340
+    },
+    {
+      "text": "a",
+      "startMs": 2840,
+      "endMs": 2880
+    },
+    {
+      "text": "builder",
+      "startMs": 2940,
+      "endMs": 3200
+    },
+    {
+      "text": "bids",
+      "startMs": 3260,
+      "endMs": 3420
+    },
+    {
+      "text": "above",
+      "startMs": 3480,
+      "endMs": 3700
+    },
+    {
+      "text": "it,",
+      "startMs": 3740,
+      "endMs": 3840
+    },
+    {
+      "text": "you",
+      "startMs": 4260,
+      "endMs": 4360
+    },
+    {
+      "text": "sign",
+      "startMs": 4420,
+      "endMs": 4660
+    },
+    {
+      "text": "anyway,",
+      "startMs": 4720,
+      "endMs": 5120
+    },
+    {
+      "text": "and",
+      "startMs": 5600,
+      "endMs": 5700
+    },
+    {
+      "text": "you",
+      "startMs": 5740,
+      "endMs": 5840
+    },
+    {
+      "text": "pay",
+      "startMs": 5920,
+      "endMs": 6300
+    },
+    {
+      "text": "as",
+      "startMs": 6380,
+      "endMs": 6460
+    },
+    {
+      "text": "the",
+      "startMs": 6520,
+      "endMs": 6600
+    },
+    {
+      "text": "walls",
+      "startMs": 6680,
+      "endMs": 7040
+    },
+    {
+      "text": "go",
+      "startMs": 7100,
+      "endMs": 7240
+    },
+    {
+      "text": "up.",
+      "startMs": 7340,
+      "endMs": 7540
+    }
+  ],
+  "s06": [
+    {
+      "text": "A",
+      "startMs": 80,
+      "endMs": 120
+    },
+    {
+      "text": "buyer",
+      "startMs": 200,
+      "endMs": 520
+    },
+    {
+      "text": "here",
+      "startMs": 600,
+      "endMs": 820
+    },
+    {
+      "text": "draws",
+      "startMs": 1220,
+      "endMs": 1580
+    },
+    {
+      "text": "that",
+      "startMs": 1640,
+      "endMs": 1780
+    },
+    {
+      "text": "line",
+      "startMs": 1840,
+      "endMs": 2100
+    },
+    {
+      "text": "first,",
+      "startMs": 2240,
+      "endMs": 2660
+    },
+    {
+      "text": "its",
+      "startMs": 3200,
+      "endMs": 3380
+    },
+    {
+      "text": "own",
+      "startMs": 3480,
+      "endMs": 3740
+    },
+    {
+      "text": "estimate",
+      "startMs": 3820,
+      "endMs": 4240
+    },
+    {
+      "text": "of",
+      "startMs": 4580,
+      "endMs": 4620
+    },
+    {
+      "text": "a",
+      "startMs": 4660,
+      "endMs": 4720
+    },
+    {
+      "text": "fair",
+      "startMs": 4800,
+      "endMs": 5020
+    },
+    {
+      "text": "price.",
+      "startMs": 5100,
+      "endMs": 5540
+    },
+    {
+      "text": "The",
+      "startMs": 6140,
+      "endMs": 6220
+    },
+    {
+      "text": "supplier",
+      "startMs": 6260,
+      "endMs": 6780
+    },
+    {
+      "text": "then",
+      "startMs": 7240,
+      "endMs": 7440
+    },
+    {
+      "text": "names",
+      "startMs": 7500,
+      "endMs": 7820
+    },
+    {
+      "text": "its",
+      "startMs": 7860,
+      "endMs": 8020
+    },
+    {
+      "text": "price,",
+      "startMs": 8060,
+      "endMs": 8440
+    },
+    {
+      "text": "called",
+      "startMs": 8980,
+      "endMs": 9500
+    },
+    {
+      "text": "the",
+      "startMs": 9560,
+      "endMs": 9640
+    },
+    {
+      "text": "bid.",
+      "startMs": 9680,
+      "endMs": 9960
+    },
+    {
+      "text": "The",
+      "startMs": 10740,
+      "endMs": 10820
+    },
+    {
+      "text": "buyer",
+      "startMs": 10880,
+      "endMs": 11220
+    },
+    {
+      "text": "is",
+      "startMs": 11280,
+      "endMs": 11420
+    },
+    {
+      "text": "KAI",
+      "startMs": 11500,
+      "endMs": 12520
+    },
+    {
+      "text": "Commuter,",
+      "startMs": 12600,
+      "endMs": 13080
+    },
+    {
+      "text": "which",
+      "startMs": 13820,
+      "endMs": 13980
+    },
+    {
+      "text": "runs",
+      "startMs": 14040,
+      "endMs": 14340
+    },
+    {
+      "text": "Jakarta's",
+      "startMs": 14400,
+      "endMs": 14900
+    },
+    {
+      "text": "commuter",
+      "startMs": 14980,
+      "endMs": 15360
+    },
+    {
+      "text": "trains.",
+      "startMs": 15460,
+      "endMs": 16040
+    }
+  ],
+  "s07": [
+    {
+      "text": "According",
+      "startMs": 80,
+      "endMs": 810
+    },
+    {
+      "text": "to",
+      "startMs": 810,
+      "endMs": 1029
+    },
+    {
+      "text": "iNews,",
+      "startMs": 1029,
+      "endMs": 1540
+    },
+    {
+      "text": "which",
+      "startMs": 1540,
+      "endMs": 1978
+    },
+    {
+      "text": "reported",
+      "startMs": 1978,
+      "endMs": 2635
+    },
+    {
+      "text": "the",
+      "startMs": 2635,
+      "endMs": 2927
+    },
+    {
+      "text": "audit,",
+      "startMs": 2927,
+      "endMs": 3438
+    },
+    {
+      "text": "INKA's",
+      "startMs": 3438,
+      "endMs": 3949
+    },
+    {
+      "text": "bid",
+      "startMs": 3949,
+      "endMs": 4241
+    },
+    {
+      "text": "came",
+      "startMs": 4241,
+      "endMs": 4606
+    },
+    {
+      "text": "in",
+      "startMs": 4606,
+      "endMs": 4825
+    },
+    {
+      "text": "above",
+      "startMs": 4825,
+      "endMs": 5263
+    },
+    {
+      "text": "the",
+      "startMs": 5263,
+      "endMs": 5555
+    },
+    {
+      "text": "buyer's",
+      "startMs": 5555,
+      "endMs": 6139
+    },
+    {
+      "text": "own",
+      "startMs": 6139,
+      "endMs": 6431
+    },
+    {
+      "text": "price",
+      "startMs": 6431,
+      "endMs": 6869
+    },
+    {
+      "text": "estimate,",
+      "startMs": 6869,
+      "endMs": 7599
+    },
+    {
+      "text": "passed",
+      "startMs": 7599,
+      "endMs": 8110
+    },
+    {
+      "text": "evaluation",
+      "startMs": 8110,
+      "endMs": 8913
+    },
+    {
+      "text": "anyway,",
+      "startMs": 8913,
+      "endMs": 9497
+    },
+    {
+      "text": "and",
+      "startMs": 9497,
+      "endMs": 9789
+    },
+    {
+      "text": "the",
+      "startMs": 9789,
+      "endMs": 10081
+    },
+    {
+      "text": "contract",
+      "startMs": 10081,
+      "endMs": 10738
+    },
+    {
+      "text": "was",
+      "startMs": 10738,
+      "endMs": 11030
+    },
+    {
+      "text": "signed",
+      "startMs": 11030,
+      "endMs": 11541
+    },
+    {
+      "text": "above",
+      "startMs": 11541,
+      "endMs": 11979
+    },
+    {
+      "text": "it",
+      "startMs": 11979,
+      "endMs": 12198
+    },
+    {
+      "text": "too.",
+      "startMs": 12198,
+      "endMs": 12563
+    },
+    {
+      "text": "That",
+      "startMs": 12563,
+      "endMs": 12928
+    },
+    {
+      "text": "contract",
+      "startMs": 12928,
+      "endMs": 13585
+    },
+    {
+      "text": "covered",
+      "startMs": 13585,
+      "endMs": 14169
+    },
+    {
+      "text": "sixteen",
+      "startMs": 14169,
+      "endMs": 14753
+    },
+    {
+      "text": "trainsets,",
+      "startMs": 14753,
+      "endMs": 15556
+    },
+    {
+      "text": "each",
+      "startMs": 15556,
+      "endMs": 15921
+    },
+    {
+      "text": "a",
+      "startMs": 15921,
+      "endMs": 16067
+    },
+    {
+      "text": "unit",
+      "startMs": 16067,
+      "endMs": 16432
+    },
+    {
+      "text": "of",
+      "startMs": 16432,
+      "endMs": 16651
+    },
+    {
+      "text": "twelve",
+      "startMs": 16651,
+      "endMs": 17162
+    },
+    {
+      "text": "cars,",
+      "startMs": 17162,
+      "endMs": 17600
+    },
+    {
+      "text": "for",
+      "startMs": 17600,
+      "endMs": 17892
+    },
+    {
+      "text": "almost",
+      "startMs": 17892,
+      "endMs": 18403
+    },
+    {
+      "text": "three",
+      "startMs": 18403,
+      "endMs": 18841
+    },
+    {
+      "text": "point",
+      "startMs": 18841,
+      "endMs": 19279
+    },
+    {
+      "text": "eight",
+      "startMs": 19279,
+      "endMs": 19717
+    },
+    {
+      "text": "three",
+      "startMs": 19717,
+      "endMs": 20155
+    },
+    {
+      "text": "trillion",
+      "startMs": 20155,
+      "endMs": 20812
+    },
+    {
+      "text": "rupiah,",
+      "startMs": 20812,
+      "endMs": 21396
+    },
+    {
+      "text": "and",
+      "startMs": 21396,
+      "endMs": 21688
+    },
+    {
+      "text": "in",
+      "startMs": 21688,
+      "endMs": 21907
+    },
+    {
+      "text": "July",
+      "startMs": 21907,
+      "endMs": 22272
+    },
+    {
+      "text": "seven",
+      "startMs": 22272,
+      "endMs": 22710
+    },
+    {
+      "text": "of",
+      "startMs": 22710,
+      "endMs": 22929
+    },
+    {
+      "text": "them",
+      "startMs": 22929,
+      "endMs": 23294
+    },
+    {
+      "text": "were",
+      "startMs": 23294,
+      "endMs": 23659
+    },
+    {
+      "text": "running.",
+      "startMs": 23659,
+      "endMs": 24316
+    }
+  ],
+  "s38": [
+    {
+      "text": "As",
+      "startMs": 80,
+      "endMs": 306
+    },
+    {
+      "text": "Monitor",
+      "startMs": 306,
+      "endMs": 908
+    },
+    {
+      "text": "Indonesia",
+      "startMs": 908,
+      "endMs": 1660
+    },
+    {
+      "text": "reported",
+      "startMs": 1660,
+      "endMs": 2337
+    },
+    {
+      "text": "it,",
+      "startMs": 2337,
+      "endMs": 2638
+    },
+    {
+      "text": "the",
+      "startMs": 2638,
+      "endMs": 2939
+    },
+    {
+      "text": "auditor",
+      "startMs": 2939,
+      "endMs": 3541
+    },
+    {
+      "text": "found",
+      "startMs": 3541,
+      "endMs": 3992
+    },
+    {
+      "text": "that",
+      "startMs": 3992,
+      "endMs": 4368
+    },
+    {
+      "text": "the",
+      "startMs": 4368,
+      "endMs": 4669
+    },
+    {
+      "text": "estimate",
+      "startMs": 4669,
+      "endMs": 5346
+    },
+    {
+      "text": "for",
+      "startMs": 5346,
+      "endMs": 5647
+    },
+    {
+      "text": "those",
+      "startMs": 5647,
+      "endMs": 6098
+    },
+    {
+      "text": "new",
+      "startMs": 6098,
+      "endMs": 6399
+    },
+    {
+      "text": "trains,",
+      "startMs": 6399,
+      "endMs": 7001
+    },
+    {
+      "text": "about",
+      "startMs": 7001,
+      "endMs": 7452
+    },
+    {
+      "text": "three",
+      "startMs": 7452,
+      "endMs": 7903
+    },
+    {
+      "text": "point",
+      "startMs": 7903,
+      "endMs": 8354
+    },
+    {
+      "text": "six",
+      "startMs": 8354,
+      "endMs": 8655
+    },
+    {
+      "text": "three",
+      "startMs": 8655,
+      "endMs": 9106
+    },
+    {
+      "text": "trillion",
+      "startMs": 9106,
+      "endMs": 9783
+    },
+    {
+      "text": "rupiah,",
+      "startMs": 9783,
+      "endMs": 10385
+    },
+    {
+      "text": "wasn't",
+      "startMs": 10385,
+      "endMs": 10912
+    },
+    {
+      "text": "supported",
+      "startMs": 10912,
+      "endMs": 11664
+    },
+    {
+      "text": "by",
+      "startMs": 11664,
+      "endMs": 11890
+    },
+    {
+      "text": "reliable",
+      "startMs": 11890,
+      "endMs": 12567
+    },
+    {
+      "text": "data.",
+      "startMs": 12567,
+      "endMs": 13018
+    },
+    {
+      "text": "Monitor",
+      "startMs": 13018,
+      "endMs": 13620
+    },
+    {
+      "text": "Indonesia",
+      "startMs": 13620,
+      "endMs": 14372
+    },
+    {
+      "text": "and",
+      "startMs": 14372,
+      "endMs": 14673
+    },
+    {
+      "text": "iNews",
+      "startMs": 14673,
+      "endMs": 15124
+    },
+    {
+      "text": "both",
+      "startMs": 15124,
+      "endMs": 15500
+    },
+    {
+      "text": "report",
+      "startMs": 15500,
+      "endMs": 16027
+    },
+    {
+      "text": "potential",
+      "startMs": 16027,
+      "endMs": 16779
+    },
+    {
+      "text": "waste",
+      "startMs": 16779,
+      "endMs": 17230
+    },
+    {
+      "text": "of",
+      "startMs": 17230,
+      "endMs": 17456
+    },
+    {
+      "text": "about",
+      "startMs": 17456,
+      "endMs": 17907
+    },
+    {
+      "text": "one",
+      "startMs": 17907,
+      "endMs": 18208
+    },
+    {
+      "text": "hundred",
+      "startMs": 18208,
+      "endMs": 18810
+    },
+    {
+      "text": "and",
+      "startMs": 18810,
+      "endMs": 19111
+    },
+    {
+      "text": "ninety-three",
+      "startMs": 19111,
+      "endMs": 20089
+    },
+    {
+      "text": "billion",
+      "startMs": 20089,
+      "endMs": 20691
+    },
+    {
+      "text": "rupiah,",
+      "startMs": 20691,
+      "endMs": 21293
+    },
+    {
+      "text": "which",
+      "startMs": 21293,
+      "endMs": 21744
+    },
+    {
+      "text": "iNews",
+      "startMs": 21744,
+      "endMs": 22195
+    },
+    {
+      "text": "ties",
+      "startMs": 22195,
+      "endMs": 22571
+    },
+    {
+      "text": "to",
+      "startMs": 22571,
+      "endMs": 22797
+    },
+    {
+      "text": "those",
+      "startMs": 22797,
+      "endMs": 23248
+    },
+    {
+      "text": "sixteen",
+      "startMs": 23248,
+      "endMs": 23850
+    },
+    {
+      "text": "trains.",
+      "startMs": 23850,
+      "endMs": 24452
+    },
+    {
+      "text": "Potential",
+      "startMs": 24452,
+      "endMs": 25204
+    },
+    {
+      "text": "waste",
+      "startMs": 25204,
+      "endMs": 25655
+    },
+    {
+      "text": "is",
+      "startMs": 25655,
+      "endMs": 25881
+    },
+    {
+      "text": "still",
+      "startMs": 25881,
+      "endMs": 26332
+    },
+    {
+      "text": "short",
+      "startMs": 26332,
+      "endMs": 26783
+    },
+    {
+      "text": "of",
+      "startMs": 26783,
+      "endMs": 27009
+    },
+    {
+      "text": "a",
+      "startMs": 27009,
+      "endMs": 27159
+    },
+    {
+      "text": "proven",
+      "startMs": 27159,
+      "endMs": 27686
+    },
+    {
+      "text": "loss.",
+      "startMs": 27686,
+      "endMs": 28137
+    }
+  ],
+  "s08": [
+    {
+      "text": "For",
+      "startMs": 100,
+      "endMs": 401
+    },
+    {
+      "text": "a",
+      "startMs": 401,
+      "endMs": 551
+    },
+    {
+      "text": "second",
+      "startMs": 551,
+      "endMs": 1077
+    },
+    {
+      "text": "job,",
+      "startMs": 1077,
+      "endMs": 1453
+    },
+    {
+      "text": "rebuilding",
+      "startMs": 1453,
+      "endMs": 2280
+    },
+    {
+      "text": "older",
+      "startMs": 2280,
+      "endMs": 2731
+    },
+    {
+      "text": "trains,",
+      "startMs": 2731,
+      "endMs": 3333
+    },
+    {
+      "text": "iNews",
+      "startMs": 3333,
+      "endMs": 3784
+    },
+    {
+      "text": "gives",
+      "startMs": 3784,
+      "endMs": 4235
+    },
+    {
+      "text": "both",
+      "startMs": 4235,
+      "endMs": 4611
+    },
+    {
+      "text": "numbers:",
+      "startMs": 4611,
+      "endMs": 5288
+    },
+    {
+      "text": "an",
+      "startMs": 5288,
+      "endMs": 5514
+    },
+    {
+      "text": "estimate",
+      "startMs": 5514,
+      "endMs": 6191
+    },
+    {
+      "text": "of",
+      "startMs": 6191,
+      "endMs": 6417
+    },
+    {
+      "text": "about",
+      "startMs": 6417,
+      "endMs": 6868
+    },
+    {
+      "text": "two",
+      "startMs": 6868,
+      "endMs": 7169
+    },
+    {
+      "text": "point",
+      "startMs": 7169,
+      "endMs": 7620
+    },
+    {
+      "text": "two",
+      "startMs": 7620,
+      "endMs": 7921
+    },
+    {
+      "text": "four",
+      "startMs": 7921,
+      "endMs": 8297
+    },
+    {
+      "text": "trillion",
+      "startMs": 8297,
+      "endMs": 8974
+    },
+    {
+      "text": "rupiah,",
+      "startMs": 8974,
+      "endMs": 9576
+    },
+    {
+      "text": "and",
+      "startMs": 9576,
+      "endMs": 9877
+    },
+    {
+      "text": "a",
+      "startMs": 9877,
+      "endMs": 10027
+    },
+    {
+      "text": "bid",
+      "startMs": 10027,
+      "endMs": 10328
+    },
+    {
+      "text": "of",
+      "startMs": 10328,
+      "endMs": 10554
+    },
+    {
+      "text": "about",
+      "startMs": 10554,
+      "endMs": 11005
+    },
+    {
+      "text": "two",
+      "startMs": 11005,
+      "endMs": 11306
+    },
+    {
+      "text": "point",
+      "startMs": 11306,
+      "endMs": 11757
+    },
+    {
+      "text": "three",
+      "startMs": 11757,
+      "endMs": 12208
+    },
+    {
+      "text": "five",
+      "startMs": 12208,
+      "endMs": 12584
+    },
+    {
+      "text": "trillion.",
+      "startMs": 12584,
+      "endMs": 13336
+    },
+    {
+      "text": "It",
+      "startMs": 13336,
+      "endMs": 13562
+    },
+    {
+      "text": "says",
+      "startMs": 13562,
+      "endMs": 13938
+    },
+    {
+      "text": "the",
+      "startMs": 13938,
+      "endMs": 14239
+    },
+    {
+      "text": "procurement",
+      "startMs": 14239,
+      "endMs": 15141
+    },
+    {
+      "text": "team",
+      "startMs": 15141,
+      "endMs": 15517
+    },
+    {
+      "text": "judged",
+      "startMs": 15517,
+      "endMs": 16043
+    },
+    {
+      "text": "that",
+      "startMs": 16043,
+      "endMs": 16419
+    },
+    {
+      "text": "bid",
+      "startMs": 16419,
+      "endMs": 16720
+    },
+    {
+      "text": "acceptable.",
+      "startMs": 16720,
+      "endMs": 17620
+    }
+  ],
+  "s09": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 365
+    },
+    {
+      "text": "gap",
+      "startMs": 365,
+      "endMs": 630
+    },
+    {
+      "text": "is",
+      "startMs": 630,
+      "endMs": 829
+    },
+    {
+      "text": "about",
+      "startMs": 829,
+      "endMs": 1227
+    },
+    {
+      "text": "one",
+      "startMs": 1227,
+      "endMs": 1492
+    },
+    {
+      "text": "hundred",
+      "startMs": 1492,
+      "endMs": 2022
+    },
+    {
+      "text": "and",
+      "startMs": 2022,
+      "endMs": 2287
+    },
+    {
+      "text": "ten",
+      "startMs": 2287,
+      "endMs": 2552
+    },
+    {
+      "text": "billion",
+      "startMs": 2552,
+      "endMs": 3082
+    },
+    {
+      "text": "rupiah.",
+      "startMs": 3082,
+      "endMs": 3612
+    },
+    {
+      "text": "It",
+      "startMs": 3612,
+      "endMs": 3811
+    },
+    {
+      "text": "is",
+      "startMs": 3811,
+      "endMs": 4010
+    },
+    {
+      "text": "a",
+      "startMs": 4010,
+      "endMs": 4143
+    },
+    {
+      "text": "difference",
+      "startMs": 4143,
+      "endMs": 4872
+    },
+    {
+      "text": "between",
+      "startMs": 4872,
+      "endMs": 5402
+    },
+    {
+      "text": "a",
+      "startMs": 5402,
+      "endMs": 5535
+    },
+    {
+      "text": "bid",
+      "startMs": 5535,
+      "endMs": 5800
+    },
+    {
+      "text": "and",
+      "startMs": 5800,
+      "endMs": 6065
+    },
+    {
+      "text": "an",
+      "startMs": 6065,
+      "endMs": 6264
+    },
+    {
+      "text": "estimate,",
+      "startMs": 6264,
+      "endMs": 6927
+    },
+    {
+      "text": "and",
+      "startMs": 6927,
+      "endMs": 7192
+    },
+    {
+      "text": "on",
+      "startMs": 7192,
+      "endMs": 7391
+    },
+    {
+      "text": "its",
+      "startMs": 7391,
+      "endMs": 7656
+    },
+    {
+      "text": "own",
+      "startMs": 7656,
+      "endMs": 7921
+    },
+    {
+      "text": "it",
+      "startMs": 7921,
+      "endMs": 8120
+    },
+    {
+      "text": "is",
+      "startMs": 8120,
+      "endMs": 8319
+    },
+    {
+      "text": "neither",
+      "startMs": 8319,
+      "endMs": 8849
+    },
+    {
+      "text": "a",
+      "startMs": 8849,
+      "endMs": 8982
+    },
+    {
+      "text": "proven",
+      "startMs": 8982,
+      "endMs": 9446
+    },
+    {
+      "text": "loss",
+      "startMs": 9446,
+      "endMs": 9777
+    },
+    {
+      "text": "nor",
+      "startMs": 9777,
+      "endMs": 10042
+    },
+    {
+      "text": "proof",
+      "startMs": 10042,
+      "endMs": 10440
+    },
+    {
+      "text": "of",
+      "startMs": 10440,
+      "endMs": 10639
+    },
+    {
+      "text": "overpricing.",
+      "startMs": 10639,
+      "endMs": 11500
     }
   ],
   "s10": [
     {
       "text": "So",
       "startMs": 100,
-      "endMs": 304
+      "endMs": 305
     },
     {
       "text": "whose",
-      "startMs": 304,
-      "endMs": 713
+      "startMs": 305,
+      "endMs": 715
     },
     {
       "text": "money",
-      "startMs": 713,
-      "endMs": 1122
+      "startMs": 715,
+      "endMs": 1125
     },
     {
       "text": "is",
-      "startMs": 1122,
-      "endMs": 1326
+      "startMs": 1125,
+      "endMs": 1330
     },
     {
       "text": "waiting",
-      "startMs": 1326,
-      "endMs": 1871
+      "startMs": 1330,
+      "endMs": 1876
     },
     {
       "text": "on",
-      "startMs": 1871,
-      "endMs": 2075
+      "startMs": 1876,
+      "endMs": 2081
     },
     {
       "text": "the",
-      "startMs": 2075,
-      "endMs": 2347
+      "startMs": 2081,
+      "endMs": 2354
     },
     {
       "text": "other",
-      "startMs": 2347,
-      "endMs": 2756
+      "startMs": 2354,
+      "endMs": 2764
     },
     {
       "text": "side",
-      "startMs": 2756,
-      "endMs": 3097
+      "startMs": 2764,
+      "endMs": 3105
     },
     {
       "text": "of",
-      "startMs": 3097,
-      "endMs": 3301
+      "startMs": 3105,
+      "endMs": 3310
     },
     {
       "text": "that",
-      "startMs": 3301,
-      "endMs": 3642
+      "startMs": 3310,
+      "endMs": 3651
     },
     {
       "text": "line?",
-      "startMs": 3642,
-      "endMs": 4051
+      "startMs": 3651,
+      "endMs": 4061
     },
     {
       "text": "It",
-      "startMs": 4051,
-      "endMs": 4255
+      "startMs": 4061,
+      "endMs": 4266
     },
     {
       "text": "comes",
-      "startMs": 4255,
-      "endMs": 4664
+      "startMs": 4266,
+      "endMs": 4676
     },
     {
       "text": "from",
-      "startMs": 4664,
-      "endMs": 5005
+      "startMs": 4676,
+      "endMs": 5017
     },
     {
       "text": "three",
-      "startMs": 5005,
-      "endMs": 5414
+      "startMs": 5017,
+      "endMs": 5427
     },
     {
       "text": "directions,",
-      "startMs": 5414,
-      "endMs": 6231
+      "startMs": 5427,
+      "endMs": 6246
     },
     {
       "text": "and",
-      "startMs": 6231,
-      "endMs": 6503
+      "startMs": 6246,
+      "endMs": 6519
     },
     {
       "text": "it",
-      "startMs": 6503,
-      "endMs": 6707
+      "startMs": 6519,
+      "endMs": 6724
     },
     {
       "text": "passes",
-      "startMs": 6707,
-      "endMs": 7184
+      "startMs": 6724,
+      "endMs": 7202
     },
     {
       "text": "through",
-      "startMs": 7184,
-      "endMs": 7729
+      "startMs": 7202,
+      "endMs": 7748
     },
     {
       "text": "several",
-      "startMs": 7729,
-      "endMs": 8274
+      "startMs": 7748,
+      "endMs": 8294
     },
     {
       "text": "institutions",
-      "startMs": 8274,
-      "endMs": 9160
+      "startMs": 8294,
+      "endMs": 9181
     },
     {
       "text": "before",
-      "startMs": 9160,
-      "endMs": 9637
+      "startMs": 9181,
+      "endMs": 9659
     },
     {
       "text": "it",
-      "startMs": 9637,
-      "endMs": 9841
+      "startMs": 9659,
+      "endMs": 9864
     },
     {
       "text": "becomes",
-      "startMs": 9841,
-      "endMs": 10386
+      "startMs": 9864,
+      "endMs": 10410
     },
     {
       "text": "a",
-      "startMs": 10386,
-      "endMs": 10522
+      "startMs": 10410,
+      "endMs": 10547
     },
     {
       "text": "train",
-      "startMs": 10522,
-      "endMs": 10931
+      "startMs": 10547,
+      "endMs": 10957
     },
     {
       "text": "you",
-      "startMs": 10931,
-      "endMs": 11203
+      "startMs": 10957,
+      "endMs": 11230
     },
     {
       "text": "can",
-      "startMs": 11203,
-      "endMs": 11475
+      "startMs": 11230,
+      "endMs": 11503
     },
     {
       "text": "board.",
-      "startMs": 11475,
-      "endMs": 11952
+      "startMs": 11503,
+      "endMs": 11981
     },
     {
       "text": "The",
-      "startMs": 11952,
-      "endMs": 12224
+      "startMs": 11981,
+      "endMs": 12254
     },
     {
       "text": "wider",
-      "startMs": 12224,
-      "endMs": 12633
+      "startMs": 12254,
+      "endMs": 12664
     },
     {
       "text": "train",
-      "startMs": 12633,
-      "endMs": 13042
+      "startMs": 12664,
+      "endMs": 13074
     },
     {
       "text": "program",
-      "startMs": 13042,
-      "endMs": 13587
+      "startMs": 13074,
+      "endMs": 13620
     },
     {
       "text": "was",
-      "startMs": 13587,
-      "endMs": 13859
+      "startMs": 13620,
+      "endMs": 13893
     },
     {
       "text": "put",
-      "startMs": 13859,
-      "endMs": 14131
+      "startMs": 13893,
+      "endMs": 14166
     },
     {
       "text": "at",
-      "startMs": 14131,
-      "endMs": 14335
+      "startMs": 14166,
+      "endMs": 14371
     },
     {
       "text": "about",
-      "startMs": 14335,
-      "endMs": 14744
+      "startMs": 14371,
+      "endMs": 14781
     },
     {
       "text": "nine",
-      "startMs": 14744,
-      "endMs": 15085
+      "startMs": 14781,
+      "endMs": 15122
     },
     {
       "text": "point",
-      "startMs": 15085,
-      "endMs": 15494
+      "startMs": 15122,
+      "endMs": 15532
     },
     {
       "text": "one",
-      "startMs": 15494,
-      "endMs": 15766
+      "startMs": 15532,
+      "endMs": 15805
     },
     {
       "text": "eight",
-      "startMs": 15766,
-      "endMs": 16175
+      "startMs": 15805,
+      "endMs": 16215
     },
     {
       "text": "trillion",
-      "startMs": 16175,
-      "endMs": 16788
+      "startMs": 16215,
+      "endMs": 16829
     },
     {
       "text": "rupiah,",
-      "startMs": 16788,
-      "endMs": 17333
+      "startMs": 16829,
+      "endMs": 17375
     },
     {
       "text": "as",
-      "startMs": 17333,
-      "endMs": 17537
+      "startMs": 17375,
+      "endMs": 17580
     },
     {
       "text": "KAI's",
-      "startMs": 17537,
-      "endMs": 17946
+      "startMs": 17580,
+      "endMs": 17990
     },
     {
       "text": "chief",
-      "startMs": 17946,
-      "endMs": 18355
+      "startMs": 17990,
+      "endMs": 18400
     },
     {
       "text": "told",
-      "startMs": 18355,
-      "endMs": 18696
+      "startMs": 18400,
+      "endMs": 18741
     },
     {
       "text": "parliament",
-      "startMs": 18696,
-      "endMs": 19445
+      "startMs": 18741,
+      "endMs": 19492
     },
     {
       "text": "in",
-      "startMs": 19445,
-      "endMs": 19649
+      "startMs": 19492,
+      "endMs": 19697
     },
     {
       "text": "June.",
-      "startMs": 19649,
-      "endMs": 20058
+      "startMs": 19697,
+      "endMs": 20100
     }
   ],
   "s11": [
@@ -663,313 +2351,313 @@
   "s12": [
     {
       "text": "Then",
-      "startMs": 100,
-      "endMs": 455
+      "startMs": 120,
+      "endMs": 487
     },
     {
       "text": "the",
-      "startMs": 455,
-      "endMs": 739
+      "startMs": 487,
+      "endMs": 781
     },
     {
       "text": "money",
-      "startMs": 739,
-      "endMs": 1166
+      "startMs": 781,
+      "endMs": 1222
     },
     {
       "text": "moves",
-      "startMs": 1166,
-      "endMs": 1593
+      "startMs": 1222,
+      "endMs": 1663
     },
     {
       "text": "in",
-      "startMs": 1593,
-      "endMs": 1806
+      "startMs": 1663,
+      "endMs": 1883
     },
     {
       "text": "steps.",
-      "startMs": 1806,
-      "endMs": 2304
+      "startMs": 1883,
+      "endMs": 2397
     },
     {
       "text": "State",
-      "startMs": 2304,
-      "endMs": 2731
+      "startMs": 2397,
+      "endMs": 2838
     },
     {
       "text": "capital",
-      "startMs": 2731,
-      "endMs": 3300
+      "startMs": 2838,
+      "endMs": 3426
     },
     {
       "text": "from",
-      "startMs": 3300,
-      "endMs": 3655
+      "startMs": 3426,
+      "endMs": 3793
     },
     {
       "text": "twenty",
-      "startMs": 3655,
-      "endMs": 4153
+      "startMs": 3793,
+      "endMs": 4307
     },
     {
       "text": "twenty-five,",
-      "startMs": 4153,
-      "endMs": 5077
+      "startMs": 4307,
+      "endMs": 5262
     },
     {
       "text": "one",
-      "startMs": 5077,
-      "endMs": 5361
+      "startMs": 5262,
+      "endMs": 5556
     },
     {
       "text": "point",
-      "startMs": 5361,
-      "endMs": 5788
+      "startMs": 5556,
+      "endMs": 5997
     },
     {
       "text": "eight",
-      "startMs": 5788,
-      "endMs": 6215
+      "startMs": 5997,
+      "endMs": 6438
     },
     {
       "text": "trillion",
-      "startMs": 6215,
-      "endMs": 6855
+      "startMs": 6438,
+      "endMs": 7099
     },
     {
       "text": "rupiah,",
-      "startMs": 6855,
-      "endMs": 7424
+      "startMs": 7099,
+      "endMs": 7687
     },
     {
       "text": "reached",
-      "startMs": 7424,
-      "endMs": 7993
+      "startMs": 7687,
+      "endMs": 8275
     },
     {
       "text": "KAI",
-      "startMs": 7993,
-      "endMs": 8277
+      "startMs": 8275,
+      "endMs": 8569
     },
     {
       "text": "Commuter",
-      "startMs": 8277,
-      "endMs": 8917
+      "startMs": 8569,
+      "endMs": 9230
     },
     {
       "text": "in",
-      "startMs": 8917,
-      "endMs": 9130
+      "startMs": 9230,
+      "endMs": 9450
     },
     {
       "text": "May,",
-      "startMs": 9130,
-      "endMs": 9485
+      "startMs": 9450,
+      "endMs": 9817
     },
     {
       "text": "and",
-      "startMs": 9485,
-      "endMs": 9769
+      "startMs": 9817,
+      "endMs": 10111
     },
     {
       "text": "from",
-      "startMs": 9769,
-      "endMs": 10124
+      "startMs": 10111,
+      "endMs": 10478
     },
     {
       "text": "there",
-      "startMs": 10124,
-      "endMs": 10551
+      "startMs": 10478,
+      "endMs": 10919
     },
     {
       "text": "about",
-      "startMs": 10551,
-      "endMs": 10978
+      "startMs": 10919,
+      "endMs": 11360
     },
     {
       "text": "seven",
-      "startMs": 10978,
-      "endMs": 11405
+      "startMs": 11360,
+      "endMs": 11801
     },
     {
       "text": "hundred",
-      "startMs": 11405,
-      "endMs": 11974
+      "startMs": 11801,
+      "endMs": 12389
     },
     {
       "text": "forty-four",
-      "startMs": 11974,
-      "endMs": 12756
+      "startMs": 12389,
+      "endMs": 13197
     },
     {
       "text": "billion",
-      "startMs": 12756,
-      "endMs": 13325
+      "startMs": 13197,
+      "endMs": 13785
     },
     {
       "text": "had",
-      "startMs": 13325,
-      "endMs": 13609
+      "startMs": 13785,
+      "endMs": 14079
     },
     {
       "text": "been",
-      "startMs": 13609,
-      "endMs": 13964
+      "startMs": 14079,
+      "endMs": 14446
     },
     {
       "text": "paid",
-      "startMs": 13964,
-      "endMs": 14319
+      "startMs": 14446,
+      "endMs": 14813
     },
     {
       "text": "to",
-      "startMs": 14319,
-      "endMs": 14532
+      "startMs": 14813,
+      "endMs": 15033
     },
     {
       "text": "INKA.",
-      "startMs": 14532,
-      "endMs": 14959
+      "startMs": 15033,
+      "endMs": 15474
     },
     {
       "text": "The",
-      "startMs": 14959,
-      "endMs": 15243
+      "startMs": 15474,
+      "endMs": 15768
     },
     {
       "text": "rest",
-      "startMs": 15243,
-      "endMs": 15598
+      "startMs": 15768,
+      "endMs": 16135
     },
     {
       "text": "follows",
-      "startMs": 15598,
-      "endMs": 16167
+      "startMs": 16135,
+      "endMs": 16723
     },
     {
       "text": "progress",
-      "startMs": 16167,
-      "endMs": 16807
+      "startMs": 16723,
+      "endMs": 17384
     },
     {
       "text": "on",
-      "startMs": 16807,
-      "endMs": 17020
+      "startMs": 17384,
+      "endMs": 17604
     },
     {
       "text": "nine",
-      "startMs": 17020,
-      "endMs": 17375
+      "startMs": 17604,
+      "endMs": 17971
     },
     {
       "text": "trains",
-      "startMs": 17375,
-      "endMs": 17873
+      "startMs": 17971,
+      "endMs": 18485
     },
     {
       "text": "still",
-      "startMs": 17873,
-      "endMs": 18300
+      "startMs": 18485,
+      "endMs": 18926
     },
     {
       "text": "being",
-      "startMs": 18300,
-      "endMs": 18727
+      "startMs": 18926,
+      "endMs": 19367
     },
     {
       "text": "delivered,",
-      "startMs": 18727,
-      "endMs": 19509
+      "startMs": 19367,
+      "endMs": 20175
     },
     {
       "text": "so",
-      "startMs": 19509,
-      "endMs": 19722
+      "startMs": 20175,
+      "endMs": 20395
     },
     {
       "text": "the",
-      "startMs": 19722,
-      "endMs": 20006
+      "startMs": 20395,
+      "endMs": 20689
     },
     {
       "text": "next",
-      "startMs": 20006,
-      "endMs": 20361
+      "startMs": 20689,
+      "endMs": 21056
     },
     {
       "text": "payments",
-      "startMs": 20361,
-      "endMs": 21001
+      "startMs": 21056,
+      "endMs": 21717
     },
     {
       "text": "wait",
-      "startMs": 21001,
-      "endMs": 21356
+      "startMs": 21717,
+      "endMs": 22084
     },
     {
       "text": "for",
-      "startMs": 21356,
-      "endMs": 21640
+      "startMs": 22084,
+      "endMs": 22378
     },
     {
       "text": "the",
-      "startMs": 21640,
-      "endMs": 21924
+      "startMs": 22378,
+      "endMs": 22672
     },
     {
       "text": "work.",
-      "startMs": 21924,
-      "endMs": 22351
+      "startMs": 22672,
+      "endMs": 23113
     },
     {
       "text": "The",
-      "startMs": 22351,
-      "endMs": 22635
+      "startMs": 23113,
+      "endMs": 23407
     },
     {
       "text": "payment",
-      "startMs": 22635,
-      "endMs": 23204
+      "startMs": 23407,
+      "endMs": 23995
     },
     {
       "text": "terms",
-      "startMs": 23204,
-      "endMs": 23631
+      "startMs": 23995,
+      "endMs": 24436
     },
     {
       "text": "themselves",
-      "startMs": 23631,
-      "endMs": 24413
+      "startMs": 24436,
+      "endMs": 25244
     },
     {
       "text": "aren't",
-      "startMs": 24413,
-      "endMs": 24911
+      "startMs": 25244,
+      "endMs": 25758
     },
     {
       "text": "in",
-      "startMs": 24911,
-      "endMs": 25124
+      "startMs": 25758,
+      "endMs": 25978
     },
     {
       "text": "the",
-      "startMs": 25124,
-      "endMs": 25408
+      "startMs": 25978,
+      "endMs": 26272
     },
     {
       "text": "sources",
-      "startMs": 25408,
-      "endMs": 25977
+      "startMs": 26272,
+      "endMs": 26860
     },
     {
       "text": "used",
-      "startMs": 25977,
-      "endMs": 26332
+      "startMs": 26860,
+      "endMs": 27227
     },
     {
       "text": "here.",
-      "startMs": 26332,
-      "endMs": 26759
+      "startMs": 27227,
+      "endMs": 27660
     }
   ],
   "s13": [
@@ -1257,6 +2945,4259 @@
       "text": "when.",
       "startMs": 23180,
       "endMs": 23480
+    }
+  ],
+  "s14": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 401
+    },
+    {
+      "text": "operator",
+      "startMs": 401,
+      "endMs": 1078
+    },
+    {
+      "text": "has",
+      "startMs": 1078,
+      "endMs": 1379
+    },
+    {
+      "text": "an",
+      "startMs": 1379,
+      "endMs": 1605
+    },
+    {
+      "text": "answer.",
+      "startMs": 1605,
+      "endMs": 2207
+    },
+    {
+      "text": "On",
+      "startMs": 2207,
+      "endMs": 2433
+    },
+    {
+      "text": "July",
+      "startMs": 2433,
+      "endMs": 2809
+    },
+    {
+      "text": "twenty-third,",
+      "startMs": 2809,
+      "endMs": 3863
+    },
+    {
+      "text": "KAI",
+      "startMs": 3863,
+      "endMs": 4164
+    },
+    {
+      "text": "Commuter",
+      "startMs": 4164,
+      "endMs": 4841
+    },
+    {
+      "text": "said",
+      "startMs": 4841,
+      "endMs": 5217
+    },
+    {
+      "text": "the",
+      "startMs": 5217,
+      "endMs": 5518
+    },
+    {
+      "text": "finding",
+      "startMs": 5518,
+      "endMs": 6120
+    },
+    {
+      "text": "had",
+      "startMs": 6120,
+      "endMs": 6421
+    },
+    {
+      "text": "already",
+      "startMs": 6421,
+      "endMs": 7023
+    },
+    {
+      "text": "been",
+      "startMs": 7023,
+      "endMs": 7399
+    },
+    {
+      "text": "answered",
+      "startMs": 7399,
+      "endMs": 8076
+    },
+    {
+      "text": "and",
+      "startMs": 8076,
+      "endMs": 8377
+    },
+    {
+      "text": "followed",
+      "startMs": 8377,
+      "endMs": 9054
+    },
+    {
+      "text": "up",
+      "startMs": 9054,
+      "endMs": 9280
+    },
+    {
+      "text": "by",
+      "startMs": 9280,
+      "endMs": 9506
+    },
+    {
+      "text": "its",
+      "startMs": 9506,
+      "endMs": 9807
+    },
+    {
+      "text": "parent,",
+      "startMs": 9807,
+      "endMs": 10409
+    },
+    {
+      "text": "KAI,",
+      "startMs": 10409,
+      "endMs": 10785
+    },
+    {
+      "text": "in",
+      "startMs": 10785,
+      "endMs": 11011
+    },
+    {
+      "text": "line",
+      "startMs": 11011,
+      "endMs": 11387
+    },
+    {
+      "text": "with",
+      "startMs": 11387,
+      "endMs": 11763
+    },
+    {
+      "text": "the",
+      "startMs": 11763,
+      "endMs": 12064
+    },
+    {
+      "text": "auditor's",
+      "startMs": 12064,
+      "endMs": 12817
+    },
+    {
+      "text": "recommendations.",
+      "startMs": 12817,
+      "endMs": 14097
+    }
+  ],
+  "s15": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 384
+    },
+    {
+      "text": "public",
+      "startMs": 384,
+      "endMs": 881
+    },
+    {
+      "text": "statement",
+      "startMs": 881,
+      "endMs": 1591
+    },
+    {
+      "text": "seen",
+      "startMs": 1591,
+      "endMs": 1946
+    },
+    {
+      "text": "here",
+      "startMs": 1946,
+      "endMs": 2301
+    },
+    {
+      "text": "doesn't",
+      "startMs": 2301,
+      "endMs": 2869
+    },
+    {
+      "text": "spell",
+      "startMs": 2869,
+      "endMs": 3295
+    },
+    {
+      "text": "out",
+      "startMs": 3295,
+      "endMs": 3579
+    },
+    {
+      "text": "which",
+      "startMs": 3579,
+      "endMs": 4005
+    },
+    {
+      "text": "steps",
+      "startMs": 4005,
+      "endMs": 4431
+    },
+    {
+      "text": "were",
+      "startMs": 4431,
+      "endMs": 4786
+    },
+    {
+      "text": "taken.",
+      "startMs": 4786,
+      "endMs": 5283
+    },
+    {
+      "text": "No",
+      "startMs": 5283,
+      "endMs": 5496
+    },
+    {
+      "text": "reply",
+      "startMs": 5496,
+      "endMs": 5922
+    },
+    {
+      "text": "from",
+      "startMs": 5922,
+      "endMs": 6277
+    },
+    {
+      "text": "INKA",
+      "startMs": 6277,
+      "endMs": 6632
+    },
+    {
+      "text": "on",
+      "startMs": 6632,
+      "endMs": 6845
+    },
+    {
+      "text": "the",
+      "startMs": 6845,
+      "endMs": 7129
+    },
+    {
+      "text": "price",
+      "startMs": 7129,
+      "endMs": 7555
+    },
+    {
+      "text": "question",
+      "startMs": 7555,
+      "endMs": 8194
+    },
+    {
+      "text": "turned",
+      "startMs": 8194,
+      "endMs": 8691
+    },
+    {
+      "text": "up",
+      "startMs": 8691,
+      "endMs": 8904
+    },
+    {
+      "text": "in",
+      "startMs": 8904,
+      "endMs": 9117
+    },
+    {
+      "text": "the",
+      "startMs": 9117,
+      "endMs": 9401
+    },
+    {
+      "text": "search",
+      "startMs": 9401,
+      "endMs": 9898
+    },
+    {
+      "text": "for",
+      "startMs": 9898,
+      "endMs": 10182
+    },
+    {
+      "text": "this",
+      "startMs": 10182,
+      "endMs": 10537
+    },
+    {
+      "text": "video.",
+      "startMs": 10537,
+      "endMs": 11034
+    }
+  ],
+  "s16": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 358
+    },
+    {
+      "text": "auditor",
+      "startMs": 358,
+      "endMs": 874
+    },
+    {
+      "text": "also",
+      "startMs": 874,
+      "endMs": 1197
+    },
+    {
+      "text": "went",
+      "startMs": 1197,
+      "endMs": 1520
+    },
+    {
+      "text": "further",
+      "startMs": 1520,
+      "endMs": 2036
+    },
+    {
+      "text": "than",
+      "startMs": 2036,
+      "endMs": 2359
+    },
+    {
+      "text": "the",
+      "startMs": 2359,
+      "endMs": 2617
+    },
+    {
+      "text": "local",
+      "startMs": 2617,
+      "endMs": 3004
+    },
+    {
+      "text": "trains.",
+      "startMs": 3004,
+      "endMs": 3520
+    },
+    {
+      "text": "As",
+      "startMs": 3520,
+      "endMs": 3714
+    },
+    {
+      "text": "Monitor",
+      "startMs": 3714,
+      "endMs": 4230
+    },
+    {
+      "text": "Indonesia",
+      "startMs": 4230,
+      "endMs": 4876
+    },
+    {
+      "text": "reported",
+      "startMs": 4876,
+      "endMs": 5457
+    },
+    {
+      "text": "it,",
+      "startMs": 5457,
+      "endMs": 5715
+    },
+    {
+      "text": "the",
+      "startMs": 5715,
+      "endMs": 5973
+    },
+    {
+      "text": "auditor",
+      "startMs": 5973,
+      "endMs": 6489
+    },
+    {
+      "text": "could",
+      "startMs": 6489,
+      "endMs": 6876
+    },
+    {
+      "text": "not",
+      "startMs": 6876,
+      "endMs": 7134
+    },
+    {
+      "text": "confirm",
+      "startMs": 7134,
+      "endMs": 7650
+    },
+    {
+      "text": "that",
+      "startMs": 7650,
+      "endMs": 7973
+    },
+    {
+      "text": "a",
+      "startMs": 7973,
+      "endMs": 8102
+    },
+    {
+      "text": "one",
+      "startMs": 8102,
+      "endMs": 8360
+    },
+    {
+      "text": "hundred",
+      "startMs": 8360,
+      "endMs": 8876
+    },
+    {
+      "text": "eighty-one",
+      "startMs": 8876,
+      "endMs": 9586
+    },
+    {
+      "text": "million",
+      "startMs": 9586,
+      "endMs": 10102
+    },
+    {
+      "text": "dollar",
+      "startMs": 10102,
+      "endMs": 10554
+    },
+    {
+      "text": "purchase",
+      "startMs": 10554,
+      "endMs": 11135
+    },
+    {
+      "text": "of",
+      "startMs": 11135,
+      "endMs": 11329
+    },
+    {
+      "text": "eleven",
+      "startMs": 11329,
+      "endMs": 11781
+    },
+    {
+      "text": "new",
+      "startMs": 11781,
+      "endMs": 12039
+    },
+    {
+      "text": "imported",
+      "startMs": 12039,
+      "endMs": 12620
+    },
+    {
+      "text": "trains",
+      "startMs": 12620,
+      "endMs": 13072
+    },
+    {
+      "text": "was",
+      "startMs": 13072,
+      "endMs": 13330
+    },
+    {
+      "text": "reasonably",
+      "startMs": 13330,
+      "endMs": 14040
+    },
+    {
+      "text": "priced.",
+      "startMs": 14040,
+      "endMs": 14556
+    }
+  ],
+  "s17": [
+    {
+      "text": "So",
+      "startMs": 100,
+      "endMs": 335
+    },
+    {
+      "text": "the",
+      "startMs": 335,
+      "endMs": 648
+    },
+    {
+      "text": "question",
+      "startMs": 648,
+      "endMs": 1353
+    },
+    {
+      "text": "reaches",
+      "startMs": 1353,
+      "endMs": 1979
+    },
+    {
+      "text": "imported",
+      "startMs": 1979,
+      "endMs": 2684
+    },
+    {
+      "text": "and",
+      "startMs": 2684,
+      "endMs": 2997
+    },
+    {
+      "text": "local",
+      "startMs": 2997,
+      "endMs": 3467
+    },
+    {
+      "text": "trains",
+      "startMs": 3467,
+      "endMs": 4015
+    },
+    {
+      "text": "alike.",
+      "startMs": 4015,
+      "endMs": 4563
+    },
+    {
+      "text": "Buying",
+      "startMs": 4563,
+      "endMs": 5111
+    },
+    {
+      "text": "at",
+      "startMs": 5111,
+      "endMs": 5346
+    },
+    {
+      "text": "home",
+      "startMs": 5346,
+      "endMs": 5737
+    },
+    {
+      "text": "is",
+      "startMs": 5737,
+      "endMs": 5972
+    },
+    {
+      "text": "now",
+      "startMs": 5972,
+      "endMs": 6285
+    },
+    {
+      "text": "the",
+      "startMs": 6285,
+      "endMs": 6598
+    },
+    {
+      "text": "plan:",
+      "startMs": 6598,
+      "endMs": 7068
+    },
+    {
+      "text": "after",
+      "startMs": 7068,
+      "endMs": 7538
+    },
+    {
+      "text": "cancelling",
+      "startMs": 7538,
+      "endMs": 8399
+    },
+    {
+      "text": "an",
+      "startMs": 8399,
+      "endMs": 8634
+    },
+    {
+      "text": "import",
+      "startMs": 8634,
+      "endMs": 9182
+    },
+    {
+      "text": "of",
+      "startMs": 9182,
+      "endMs": 9417
+    },
+    {
+      "text": "used",
+      "startMs": 9417,
+      "endMs": 9808
+    },
+    {
+      "text": "trains",
+      "startMs": 9808,
+      "endMs": 10356
+    },
+    {
+      "text": "on",
+      "startMs": 10356,
+      "endMs": 10591
+    },
+    {
+      "text": "November",
+      "startMs": 10591,
+      "endMs": 11296
+    },
+    {
+      "text": "fifth,",
+      "startMs": 11296,
+      "endMs": 11844
+    },
+    {
+      "text": "KAI",
+      "startMs": 11844,
+      "endMs": 12157
+    },
+    {
+      "text": "said",
+      "startMs": 12157,
+      "endMs": 12548
+    },
+    {
+      "text": "supply",
+      "startMs": 12548,
+      "endMs": 13096
+    },
+    {
+      "text": "would",
+      "startMs": 13096,
+      "endMs": 13566
+    },
+    {
+      "text": "come",
+      "startMs": 13566,
+      "endMs": 13957
+    },
+    {
+      "text": "from",
+      "startMs": 13957,
+      "endMs": 14348
+    },
+    {
+      "text": "home.",
+      "startMs": 14348,
+      "endMs": 14818
+    }
+  ],
+  "s18": [
+    {
+      "text": "Jakarta's",
+      "startMs": 80,
+      "endMs": 600
+    },
+    {
+      "text": "train",
+      "startMs": 660,
+      "endMs": 900
+    },
+    {
+      "text": "maker",
+      "startMs": 960,
+      "endMs": 1300
+    },
+    {
+      "text": "was",
+      "startMs": 1680,
+      "endMs": 1780
+    },
+    {
+      "text": "expected",
+      "startMs": 1820,
+      "endMs": 2380
+    },
+    {
+      "text": "to",
+      "startMs": 2420,
+      "endMs": 2500
+    },
+    {
+      "text": "build",
+      "startMs": 2560,
+      "endMs": 2820
+    },
+    {
+      "text": "eight",
+      "startMs": 3000,
+      "endMs": 3280
+    },
+    {
+      "text": "trains",
+      "startMs": 3360,
+      "endMs": 3720
+    },
+    {
+      "text": "a",
+      "startMs": 3780,
+      "endMs": 3820
+    },
+    {
+      "text": "year.",
+      "startMs": 3940,
+      "endMs": 4280
+    },
+    {
+      "text": "In",
+      "startMs": 4940,
+      "endMs": 5040
+    },
+    {
+      "text": "September,",
+      "startMs": 5100,
+      "endMs": 5620
+    },
+    {
+      "text": "KAI's",
+      "startMs": 6120,
+      "endMs": 6780
+    },
+    {
+      "text": "chief",
+      "startMs": 6840,
+      "endMs": 7140
+    },
+    {
+      "text": "told",
+      "startMs": 7520,
+      "endMs": 7820
+    },
+    {
+      "text": "parliament",
+      "startMs": 7920,
+      "endMs": 8320
+    },
+    {
+      "text": "it",
+      "startMs": 8740,
+      "endMs": 8800
+    },
+    {
+      "text": "had",
+      "startMs": 8840,
+      "endMs": 8940
+    },
+    {
+      "text": "managed",
+      "startMs": 9000,
+      "endMs": 9520
+    },
+    {
+      "text": "only",
+      "startMs": 9600,
+      "endMs": 9880
+    },
+    {
+      "text": "two",
+      "startMs": 9940,
+      "endMs": 10120
+    },
+    {
+      "text": "to",
+      "startMs": 10180,
+      "endMs": 10300
+    },
+    {
+      "text": "three.",
+      "startMs": 10340,
+      "endMs": 10700
+    }
+  ],
+  "s19": [
+    {
+      "text": "By",
+      "startMs": 100,
+      "endMs": 299
+    },
+    {
+      "text": "September",
+      "startMs": 299,
+      "endMs": 961
+    },
+    {
+      "text": "twenty-third,",
+      "startMs": 961,
+      "endMs": 1888
+    },
+    {
+      "text": "nine",
+      "startMs": 1888,
+      "endMs": 2219
+    },
+    {
+      "text": "of",
+      "startMs": 2219,
+      "endMs": 2418
+    },
+    {
+      "text": "the",
+      "startMs": 2418,
+      "endMs": 2683
+    },
+    {
+      "text": "sixteen",
+      "startMs": 2683,
+      "endMs": 3213
+    },
+    {
+      "text": "had",
+      "startMs": 3213,
+      "endMs": 3478
+    },
+    {
+      "text": "not",
+      "startMs": 3478,
+      "endMs": 3743
+    },
+    {
+      "text": "arrived,",
+      "startMs": 3743,
+      "endMs": 4339
+    },
+    {
+      "text": "more",
+      "startMs": 4339,
+      "endMs": 4670
+    },
+    {
+      "text": "than",
+      "startMs": 4670,
+      "endMs": 5001
+    },
+    {
+      "text": "a",
+      "startMs": 5001,
+      "endMs": 5133
+    },
+    {
+      "text": "year",
+      "startMs": 5133,
+      "endMs": 5464
+    },
+    {
+      "text": "behind.",
+      "startMs": 5464,
+      "endMs": 5994
+    },
+    {
+      "text": "For",
+      "startMs": 5994,
+      "endMs": 6259
+    },
+    {
+      "text": "riders,",
+      "startMs": 6259,
+      "endMs": 6789
+    },
+    {
+      "text": "that",
+      "startMs": 6789,
+      "endMs": 7120
+    },
+    {
+      "text": "means",
+      "startMs": 7120,
+      "endMs": 7517
+    },
+    {
+      "text": "promised",
+      "startMs": 7517,
+      "endMs": 8113
+    },
+    {
+      "text": "trains",
+      "startMs": 8113,
+      "endMs": 8576
+    },
+    {
+      "text": "still",
+      "startMs": 8576,
+      "endMs": 8973
+    },
+    {
+      "text": "missing",
+      "startMs": 8973,
+      "endMs": 9503
+    },
+    {
+      "text": "from",
+      "startMs": 9503,
+      "endMs": 9834
+    },
+    {
+      "text": "the",
+      "startMs": 9834,
+      "endMs": 10099
+    },
+    {
+      "text": "platform.",
+      "startMs": 10099,
+      "endMs": 10760
+    }
+  ],
+  "s20": [
+    {
+      "text": "A",
+      "startMs": 80,
+      "endMs": 226
+    },
+    {
+      "text": "train",
+      "startMs": 226,
+      "endMs": 663
+    },
+    {
+      "text": "passes",
+      "startMs": 663,
+      "endMs": 1173
+    },
+    {
+      "text": "several",
+      "startMs": 1173,
+      "endMs": 1756
+    },
+    {
+      "text": "milestones:",
+      "startMs": 1756,
+      "endMs": 2631
+    },
+    {
+      "text": "contract",
+      "startMs": 2631,
+      "endMs": 3287
+    },
+    {
+      "text": "signed,",
+      "startMs": 3287,
+      "endMs": 3870
+    },
+    {
+      "text": "built,",
+      "startMs": 3870,
+      "endMs": 4380
+    },
+    {
+      "text": "delivered",
+      "startMs": 4380,
+      "endMs": 5109
+    },
+    {
+      "text": "to",
+      "startMs": 5109,
+      "endMs": 5328
+    },
+    {
+      "text": "the",
+      "startMs": 5328,
+      "endMs": 5620
+    },
+    {
+      "text": "operator,",
+      "startMs": 5620,
+      "endMs": 6349
+    },
+    {
+      "text": "tested,",
+      "startMs": 6349,
+      "endMs": 6932
+    },
+    {
+      "text": "and",
+      "startMs": 6932,
+      "endMs": 7224
+    },
+    {
+      "text": "only",
+      "startMs": 7224,
+      "endMs": 7588
+    },
+    {
+      "text": "then",
+      "startMs": 7588,
+      "endMs": 7952
+    },
+    {
+      "text": "carrying",
+      "startMs": 7952,
+      "endMs": 8608
+    },
+    {
+      "text": "riders.",
+      "startMs": 8608,
+      "endMs": 9191
+    },
+    {
+      "text": "On",
+      "startMs": 9191,
+      "endMs": 9410
+    },
+    {
+      "text": "November",
+      "startMs": 9410,
+      "endMs": 10066
+    },
+    {
+      "text": "twenty-third,",
+      "startMs": 10066,
+      "endMs": 11086
+    },
+    {
+      "text": "INKA",
+      "startMs": 11086,
+      "endMs": 11450
+    },
+    {
+      "text": "said",
+      "startMs": 11450,
+      "endMs": 11814
+    },
+    {
+      "text": "trains",
+      "startMs": 11814,
+      "endMs": 12324
+    },
+    {
+      "text": "nine",
+      "startMs": 12324,
+      "endMs": 12688
+    },
+    {
+      "text": "through",
+      "startMs": 12688,
+      "endMs": 13271
+    },
+    {
+      "text": "sixteen",
+      "startMs": 13271,
+      "endMs": 13854
+    },
+    {
+      "text": "had",
+      "startMs": 13854,
+      "endMs": 14146
+    },
+    {
+      "text": "not",
+      "startMs": 14146,
+      "endMs": 14438
+    },
+    {
+      "text": "yet",
+      "startMs": 14438,
+      "endMs": 14730
+    },
+    {
+      "text": "been",
+      "startMs": 14730,
+      "endMs": 15094
+    },
+    {
+      "text": "delivered,",
+      "startMs": 15094,
+      "endMs": 15896
+    },
+    {
+      "text": "and",
+      "startMs": 15896,
+      "endMs": 16188
+    },
+    {
+      "text": "that",
+      "startMs": 16188,
+      "endMs": 16552
+    },
+    {
+      "text": "the",
+      "startMs": 16552,
+      "endMs": 16844
+    },
+    {
+      "text": "operator",
+      "startMs": 16844,
+      "endMs": 17500
+    },
+    {
+      "text": "wants",
+      "startMs": 17500,
+      "endMs": 17937
+    },
+    {
+      "text": "them",
+      "startMs": 17937,
+      "endMs": 18301
+    },
+    {
+      "text": "in",
+      "startMs": 18301,
+      "endMs": 18520
+    },
+    {
+      "text": "commercial",
+      "startMs": 18520,
+      "endMs": 19322
+    },
+    {
+      "text": "service",
+      "startMs": 19322,
+      "endMs": 19905
+    },
+    {
+      "text": "by",
+      "startMs": 19905,
+      "endMs": 20124
+    },
+    {
+      "text": "July",
+      "startMs": 20124,
+      "endMs": 20488
+    },
+    {
+      "text": "twenty",
+      "startMs": 20488,
+      "endMs": 20998
+    },
+    {
+      "text": "twenty-seven.",
+      "startMs": 20998,
+      "endMs": 22018
+    }
+  ],
+  "s21": [
+    {
+      "text": "KAI",
+      "startMs": 120,
+      "endMs": 680
+    },
+    {
+      "text": "Commuter's",
+      "startMs": 760,
+      "endMs": 1160
+    },
+    {
+      "text": "director",
+      "startMs": 1200,
+      "endMs": 1660
+    },
+    {
+      "text": "said",
+      "startMs": 2100,
+      "endMs": 2240
+    },
+    {
+      "text": "in",
+      "startMs": 2280,
+      "endMs": 2400
+    },
+    {
+      "text": "August",
+      "startMs": 2500,
+      "endMs": 2920
+    },
+    {
+      "text": "that",
+      "startMs": 3280,
+      "endMs": 3380
+    },
+    {
+      "text": "there",
+      "startMs": 3440,
+      "endMs": 3560
+    },
+    {
+      "text": "is",
+      "startMs": 3600,
+      "endMs": 3660
+    },
+    {
+      "text": "a",
+      "startMs": 3700,
+      "endMs": 3740
+    },
+    {
+      "text": "contract",
+      "startMs": 3800,
+      "endMs": 4340
+    },
+    {
+      "text": "and",
+      "startMs": 4780,
+      "endMs": 4860
+    },
+    {
+      "text": "that",
+      "startMs": 4880,
+      "endMs": 5000
+    },
+    {
+      "text": "fines",
+      "startMs": 5080,
+      "endMs": 5420
+    },
+    {
+      "text": "and",
+      "startMs": 5460,
+      "endMs": 5560
+    },
+    {
+      "text": "penalties",
+      "startMs": 5620,
+      "endMs": 6040
+    },
+    {
+      "text": "will",
+      "startMs": 6080,
+      "endMs": 6220
+    },
+    {
+      "text": "follow",
+      "startMs": 6280,
+      "endMs": 6600
+    },
+    {
+      "text": "if",
+      "startMs": 7000,
+      "endMs": 7060
+    },
+    {
+      "text": "it",
+      "startMs": 7080,
+      "endMs": 7180
+    },
+    {
+      "text": "isn't",
+      "startMs": 7240,
+      "endMs": 7480
+    },
+    {
+      "text": "met.",
+      "startMs": 7540,
+      "endMs": 7800
+    },
+    {
+      "text": "No",
+      "startMs": 8420,
+      "endMs": 8740
+    },
+    {
+      "text": "amount",
+      "startMs": 8820,
+      "endMs": 9160
+    },
+    {
+      "text": "was",
+      "startMs": 9500,
+      "endMs": 9640
+    },
+    {
+      "text": "given.",
+      "startMs": 9700,
+      "endMs": 9980
+    }
+  ],
+  "s22": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 389
+    },
+    {
+      "text": "schedule",
+      "startMs": 389,
+      "endMs": 1040
+    },
+    {
+      "text": "reported",
+      "startMs": 1040,
+      "endMs": 1691
+    },
+    {
+      "text": "on",
+      "startMs": 1691,
+      "endMs": 1908
+    },
+    {
+      "text": "November",
+      "startMs": 1908,
+      "endMs": 2559
+    },
+    {
+      "text": "tenth",
+      "startMs": 2559,
+      "endMs": 2993
+    },
+    {
+      "text": "had",
+      "startMs": 2993,
+      "endMs": 3282
+    },
+    {
+      "text": "one",
+      "startMs": 3282,
+      "endMs": 3571
+    },
+    {
+      "text": "more",
+      "startMs": 3571,
+      "endMs": 3933
+    },
+    {
+      "text": "train",
+      "startMs": 3933,
+      "endMs": 4367
+    },
+    {
+      "text": "starting",
+      "startMs": 4367,
+      "endMs": 5018
+    },
+    {
+      "text": "service",
+      "startMs": 5018,
+      "endMs": 5597
+    },
+    {
+      "text": "in",
+      "startMs": 5597,
+      "endMs": 5814
+    },
+    {
+      "text": "December,",
+      "startMs": 5814,
+      "endMs": 6537
+    },
+    {
+      "text": "one",
+      "startMs": 6537,
+      "endMs": 6826
+    },
+    {
+      "text": "in",
+      "startMs": 6826,
+      "endMs": 7043
+    },
+    {
+      "text": "early",
+      "startMs": 7043,
+      "endMs": 7477
+    },
+    {
+      "text": "January,",
+      "startMs": 7477,
+      "endMs": 8128
+    },
+    {
+      "text": "and",
+      "startMs": 8128,
+      "endMs": 8417
+    },
+    {
+      "text": "the",
+      "startMs": 8417,
+      "endMs": 8706
+    },
+    {
+      "text": "last",
+      "startMs": 8706,
+      "endMs": 9068
+    },
+    {
+      "text": "seven",
+      "startMs": 9068,
+      "endMs": 9502
+    },
+    {
+      "text": "between",
+      "startMs": 9502,
+      "endMs": 10081
+    },
+    {
+      "text": "April",
+      "startMs": 10081,
+      "endMs": 10515
+    },
+    {
+      "text": "and",
+      "startMs": 10515,
+      "endMs": 10804
+    },
+    {
+      "text": "July",
+      "startMs": 10804,
+      "endMs": 11166
+    },
+    {
+      "text": "of",
+      "startMs": 11166,
+      "endMs": 11383
+    },
+    {
+      "text": "twenty",
+      "startMs": 11383,
+      "endMs": 11889
+    },
+    {
+      "text": "twenty-seven.",
+      "startMs": 11889,
+      "endMs": 12902
+    },
+    {
+      "text": "The",
+      "startMs": 12902,
+      "endMs": 13191
+    },
+    {
+      "text": "eighth",
+      "startMs": 13191,
+      "endMs": 13697
+    },
+    {
+      "text": "train",
+      "startMs": 13697,
+      "endMs": 14131
+    },
+    {
+      "text": "had",
+      "startMs": 14131,
+      "endMs": 14420
+    },
+    {
+      "text": "a",
+      "startMs": 14420,
+      "endMs": 14565
+    },
+    {
+      "text": "target",
+      "startMs": 14565,
+      "endMs": 15071
+    },
+    {
+      "text": "of",
+      "startMs": 15071,
+      "endMs": 15288
+    },
+    {
+      "text": "December",
+      "startMs": 15288,
+      "endMs": 15939
+    },
+    {
+      "text": "first,",
+      "startMs": 15939,
+      "endMs": 16445
+    },
+    {
+      "text": "with",
+      "startMs": 16445,
+      "endMs": 16807
+    },
+    {
+      "text": "a",
+      "startMs": 16807,
+      "endMs": 16952
+    },
+    {
+      "text": "final",
+      "startMs": 16952,
+      "endMs": 17386
+    },
+    {
+      "text": "test",
+      "startMs": 17386,
+      "endMs": 17748
+    },
+    {
+      "text": "scheduled",
+      "startMs": 17748,
+      "endMs": 18471
+    },
+    {
+      "text": "for",
+      "startMs": 18471,
+      "endMs": 18760
+    },
+    {
+      "text": "November",
+      "startMs": 18760,
+      "endMs": 19411
+    },
+    {
+      "text": "eleventh.",
+      "startMs": 19411,
+      "endMs": 20134
+    },
+    {
+      "text": "These",
+      "startMs": 20134,
+      "endMs": 20568
+    },
+    {
+      "text": "are",
+      "startMs": 20568,
+      "endMs": 20857
+    },
+    {
+      "text": "plans,",
+      "startMs": 20857,
+      "endMs": 21363
+    },
+    {
+      "text": "and",
+      "startMs": 21363,
+      "endMs": 21652
+    },
+    {
+      "text": "only",
+      "startMs": 21652,
+      "endMs": 22014
+    },
+    {
+      "text": "service",
+      "startMs": 22014,
+      "endMs": 22593
+    },
+    {
+      "text": "on",
+      "startMs": 22593,
+      "endMs": 22810
+    },
+    {
+      "text": "the",
+      "startMs": 22810,
+      "endMs": 23099
+    },
+    {
+      "text": "rails",
+      "startMs": 23099,
+      "endMs": 23533
+    },
+    {
+      "text": "can",
+      "startMs": 23533,
+      "endMs": 23822
+    },
+    {
+      "text": "confirm",
+      "startMs": 23822,
+      "endMs": 24401
+    },
+    {
+      "text": "them.",
+      "startMs": 24401,
+      "endMs": 24835
+    }
+  ],
+  "s23": [
+    {
+      "text": "Delivery",
+      "startMs": 80,
+      "endMs": 743
+    },
+    {
+      "text": "is",
+      "startMs": 743,
+      "endMs": 964
+    },
+    {
+      "text": "only",
+      "startMs": 964,
+      "endMs": 1332
+    },
+    {
+      "text": "the",
+      "startMs": 1332,
+      "endMs": 1627
+    },
+    {
+      "text": "first",
+      "startMs": 1627,
+      "endMs": 2069
+    },
+    {
+      "text": "test,",
+      "startMs": 2069,
+      "endMs": 2511
+    },
+    {
+      "text": "because",
+      "startMs": 2511,
+      "endMs": 3100
+    },
+    {
+      "text": "a",
+      "startMs": 3100,
+      "endMs": 3247
+    },
+    {
+      "text": "train",
+      "startMs": 3247,
+      "endMs": 3689
+    },
+    {
+      "text": "also",
+      "startMs": 3689,
+      "endMs": 4057
+    },
+    {
+      "text": "has",
+      "startMs": 4057,
+      "endMs": 4352
+    },
+    {
+      "text": "to",
+      "startMs": 4352,
+      "endMs": 4573
+    },
+    {
+      "text": "stay",
+      "startMs": 4573,
+      "endMs": 4941
+    },
+    {
+      "text": "in",
+      "startMs": 4941,
+      "endMs": 5162
+    },
+    {
+      "text": "service.",
+      "startMs": 5162,
+      "endMs": 5825
+    },
+    {
+      "text": "On",
+      "startMs": 5825,
+      "endMs": 6046
+    },
+    {
+      "text": "September",
+      "startMs": 6046,
+      "endMs": 6782
+    },
+    {
+      "text": "fourth,",
+      "startMs": 6782,
+      "endMs": 7371
+    },
+    {
+      "text": "detikcom",
+      "startMs": 7371,
+      "endMs": 8034
+    },
+    {
+      "text": "reported",
+      "startMs": 8034,
+      "endMs": 8697
+    },
+    {
+      "text": "two",
+      "startMs": 8697,
+      "endMs": 8992
+    },
+    {
+      "text": "derailments",
+      "startMs": 8992,
+      "endMs": 9876
+    },
+    {
+      "text": "of",
+      "startMs": 9876,
+      "endMs": 10097
+    },
+    {
+      "text": "INKA",
+      "startMs": 10097,
+      "endMs": 10465
+    },
+    {
+      "text": "trains,",
+      "startMs": 10465,
+      "endMs": 11054
+    },
+    {
+      "text": "at",
+      "startMs": 11054,
+      "endMs": 11275
+    },
+    {
+      "text": "Jakarta",
+      "startMs": 11275,
+      "endMs": 11864
+    },
+    {
+      "text": "Kota",
+      "startMs": 11864,
+      "endMs": 12232
+    },
+    {
+      "text": "and",
+      "startMs": 12232,
+      "endMs": 12527
+    },
+    {
+      "text": "Manggarai,",
+      "startMs": 12527,
+      "endMs": 13337
+    },
+    {
+      "text": "and",
+      "startMs": 13337,
+      "endMs": 13632
+    },
+    {
+      "text": "seventeen",
+      "startMs": 13632,
+      "endMs": 14368
+    },
+    {
+      "text": "cancelled",
+      "startMs": 14368,
+      "endMs": 15104
+    },
+    {
+      "text": "trips.",
+      "startMs": 15104,
+      "endMs": 15620
+    }
+  ],
+  "s24": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 180
+    },
+    {
+      "text": "report",
+      "startMs": 220,
+      "endMs": 620
+    },
+    {
+      "text": "used",
+      "startMs": 720,
+      "endMs": 920
+    },
+    {
+      "text": "here",
+      "startMs": 980,
+      "endMs": 1200
+    },
+    {
+      "text": "gives",
+      "startMs": 1260,
+      "endMs": 1460
+    },
+    {
+      "text": "no",
+      "startMs": 1560,
+      "endMs": 1700
+    },
+    {
+      "text": "cause",
+      "startMs": 1820,
+      "endMs": 2160
+    },
+    {
+      "text": "for",
+      "startMs": 2200,
+      "endMs": 2280
+    },
+    {
+      "text": "the",
+      "startMs": 2320,
+      "endMs": 2380
+    },
+    {
+      "text": "derailments.",
+      "startMs": 2420,
+      "endMs": 3120
+    },
+    {
+      "text": "In",
+      "startMs": 3820,
+      "endMs": 3880
+    },
+    {
+      "text": "a",
+      "startMs": 3920,
+      "endMs": 3980
+    },
+    {
+      "text": "separate",
+      "startMs": 4059,
+      "endMs": 4340
+    },
+    {
+      "text": "account",
+      "startMs": 4400,
+      "endMs": 4720
+    },
+    {
+      "text": "of",
+      "startMs": 4760,
+      "endMs": 4840
+    },
+    {
+      "text": "that",
+      "startMs": 4900,
+      "endMs": 5080
+    },
+    {
+      "text": "month,",
+      "startMs": 5140,
+      "endMs": 5440
+    },
+    {
+      "text": "CNBC",
+      "startMs": 6180,
+      "endMs": 7080
+    },
+    {
+      "text": "Indonesia",
+      "startMs": 7180,
+      "endMs": 7680
+    },
+    {
+      "text": "reported",
+      "startMs": 7740,
+      "endMs": 8280
+    },
+    {
+      "text": "that",
+      "startMs": 8800,
+      "endMs": 8900
+    },
+    {
+      "text": "a",
+      "startMs": 8940,
+      "endMs": 9000
+    },
+    {
+      "text": "problem",
+      "startMs": 9060,
+      "endMs": 9460
+    },
+    {
+      "text": "with",
+      "startMs": 9520,
+      "endMs": 9620
+    },
+    {
+      "text": "an",
+      "startMs": 9660,
+      "endMs": 9800
+    },
+    {
+      "text": "underframe",
+      "startMs": 9880,
+      "endMs": 10520
+    },
+    {
+      "text": "part",
+      "startMs": 10600,
+      "endMs": 10840
+    },
+    {
+      "text": "on",
+      "startMs": 10920,
+      "endMs": 11080
+    },
+    {
+      "text": "one",
+      "startMs": 11200,
+      "endMs": 11380
+    },
+    {
+      "text": "train",
+      "startMs": 11460,
+      "endMs": 11820
+    },
+    {
+      "text": "led",
+      "startMs": 12480,
+      "endMs": 12660
+    },
+    {
+      "text": "to",
+      "startMs": 12720,
+      "endMs": 12840
+    },
+    {
+      "text": "seven",
+      "startMs": 12960,
+      "endMs": 13300
+    },
+    {
+      "text": "being",
+      "startMs": 13360,
+      "endMs": 13640
+    },
+    {
+      "text": "pulled.",
+      "startMs": 13700,
+      "endMs": 14140
+    }
+  ],
+  "s25": [
+    {
+      "text": "A",
+      "startMs": 80,
+      "endMs": 140
+    },
+    {
+      "text": "recalled",
+      "startMs": 200,
+      "endMs": 700
+    },
+    {
+      "text": "train",
+      "startMs": 780,
+      "endMs": 1140
+    },
+    {
+      "text": "goes",
+      "startMs": 1400,
+      "endMs": 1640
+    },
+    {
+      "text": "to",
+      "startMs": 1680,
+      "endMs": 1760
+    },
+    {
+      "text": "the",
+      "startMs": 1800,
+      "endMs": 1880
+    },
+    {
+      "text": "workshop,",
+      "startMs": 1940,
+      "endMs": 2500
+    },
+    {
+      "text": "and",
+      "startMs": 2920,
+      "endMs": 3040
+    },
+    {
+      "text": "while",
+      "startMs": 3080,
+      "endMs": 3220
+    },
+    {
+      "text": "it",
+      "startMs": 3260,
+      "endMs": 3360
+    },
+    {
+      "text": "sits",
+      "startMs": 3420,
+      "endMs": 3660
+    },
+    {
+      "text": "there,",
+      "startMs": 3740,
+      "endMs": 3960
+    },
+    {
+      "text": "it",
+      "startMs": 4360,
+      "endMs": 4460
+    },
+    {
+      "text": "carries",
+      "startMs": 4520,
+      "endMs": 4900
+    },
+    {
+      "text": "nobody.",
+      "startMs": 4960,
+      "endMs": 5460
+    },
+    {
+      "text": "KAI",
+      "startMs": 6300,
+      "endMs": 6720
+    },
+    {
+      "text": "said",
+      "startMs": 7040,
+      "endMs": 7240
+    },
+    {
+      "text": "the",
+      "startMs": 7260,
+      "endMs": 7340
+    },
+    {
+      "text": "maintenance",
+      "startMs": 7380,
+      "endMs": 7900
+    },
+    {
+      "text": "moved",
+      "startMs": 8020,
+      "endMs": 8440
+    },
+    {
+      "text": "in",
+      "startMs": 8500,
+      "endMs": 8660
+    },
+    {
+      "text": "stages,",
+      "startMs": 8800,
+      "endMs": 9360
+    },
+    {
+      "text": "with",
+      "startMs": 9800,
+      "endMs": 9940
+    },
+    {
+      "text": "checks",
+      "startMs": 10020,
+      "endMs": 10280
+    },
+    {
+      "text": "on",
+      "startMs": 10340,
+      "endMs": 10500
+    },
+    {
+      "text": "systems",
+      "startMs": 10580,
+      "endMs": 11020
+    },
+    {
+      "text": "and",
+      "startMs": 11040,
+      "endMs": 11140
+    },
+    {
+      "text": "components,",
+      "startMs": 11220,
+      "endMs": 11860
+    },
+    {
+      "text": "then",
+      "startMs": 12340,
+      "endMs": 12520
+    },
+    {
+      "text": "testing",
+      "startMs": 12580,
+      "endMs": 12960
+    },
+    {
+      "text": "before",
+      "startMs": 13020,
+      "endMs": 13280
+    },
+    {
+      "text": "a",
+      "startMs": 13320,
+      "endMs": 13380
+    },
+    {
+      "text": "train",
+      "startMs": 13440,
+      "endMs": 13760
+    },
+    {
+      "text": "could",
+      "startMs": 13820,
+      "endMs": 13940
+    },
+    {
+      "text": "return.",
+      "startMs": 13980,
+      "endMs": 14520
+    }
+  ],
+  "s27": [
+    {
+      "text": "By",
+      "startMs": 100,
+      "endMs": 315
+    },
+    {
+      "text": "October",
+      "startMs": 315,
+      "endMs": 889
+    },
+    {
+      "text": "fifth,",
+      "startMs": 889,
+      "endMs": 1391
+    },
+    {
+      "text": "KAI",
+      "startMs": 1391,
+      "endMs": 1678
+    },
+    {
+      "text": "reported",
+      "startMs": 1678,
+      "endMs": 2323
+    },
+    {
+      "text": "that",
+      "startMs": 2323,
+      "endMs": 2682
+    },
+    {
+      "text": "six",
+      "startMs": 2682,
+      "endMs": 2969
+    },
+    {
+      "text": "of",
+      "startMs": 2969,
+      "endMs": 3184
+    },
+    {
+      "text": "the",
+      "startMs": 3184,
+      "endMs": 3471
+    },
+    {
+      "text": "seven",
+      "startMs": 3471,
+      "endMs": 3901
+    },
+    {
+      "text": "trains",
+      "startMs": 3901,
+      "endMs": 4403
+    },
+    {
+      "text": "in",
+      "startMs": 4403,
+      "endMs": 4618
+    },
+    {
+      "text": "maintenance",
+      "startMs": 4618,
+      "endMs": 5479
+    },
+    {
+      "text": "were",
+      "startMs": 5479,
+      "endMs": 5838
+    },
+    {
+      "text": "back",
+      "startMs": 5838,
+      "endMs": 6197
+    },
+    {
+      "text": "in",
+      "startMs": 6197,
+      "endMs": 6412
+    },
+    {
+      "text": "service,",
+      "startMs": 6412,
+      "endMs": 7057
+    },
+    {
+      "text": "with",
+      "startMs": 7057,
+      "endMs": 7416
+    },
+    {
+      "text": "one",
+      "startMs": 7416,
+      "endMs": 7703
+    },
+    {
+      "text": "still",
+      "startMs": 7703,
+      "endMs": 8133
+    },
+    {
+      "text": "being",
+      "startMs": 8133,
+      "endMs": 8563
+    },
+    {
+      "text": "finished.",
+      "startMs": 8563,
+      "endMs": 9280
+    }
+  ],
+  "s26": [
+    {
+      "text": "In",
+      "startMs": 80,
+      "endMs": 308
+    },
+    {
+      "text": "October,",
+      "startMs": 308,
+      "endMs": 991
+    },
+    {
+      "text": "a",
+      "startMs": 991,
+      "endMs": 1143
+    },
+    {
+      "text": "senior",
+      "startMs": 1143,
+      "endMs": 1674
+    },
+    {
+      "text": "rail",
+      "startMs": 1674,
+      "endMs": 2054
+    },
+    {
+      "text": "regulator",
+      "startMs": 2054,
+      "endMs": 2813
+    },
+    {
+      "text": "voiced",
+      "startMs": 2813,
+      "endMs": 3344
+    },
+    {
+      "text": "concern",
+      "startMs": 3344,
+      "endMs": 3951
+    },
+    {
+      "text": "about",
+      "startMs": 3951,
+      "endMs": 4406
+    },
+    {
+      "text": "the",
+      "startMs": 4406,
+      "endMs": 4710
+    },
+    {
+      "text": "recalls,",
+      "startMs": 4710,
+      "endMs": 5393
+    },
+    {
+      "text": "and",
+      "startMs": 5393,
+      "endMs": 5697
+    },
+    {
+      "text": "the",
+      "startMs": 5697,
+      "endMs": 6001
+    },
+    {
+      "text": "next",
+      "startMs": 6001,
+      "endMs": 6381
+    },
+    {
+      "text": "day",
+      "startMs": 6381,
+      "endMs": 6685
+    },
+    {
+      "text": "INKA",
+      "startMs": 6685,
+      "endMs": 7065
+    },
+    {
+      "text": "apologised",
+      "startMs": 7065,
+      "endMs": 7900
+    },
+    {
+      "text": "to",
+      "startMs": 7900,
+      "endMs": 8128
+    },
+    {
+      "text": "riders",
+      "startMs": 8128,
+      "endMs": 8659
+    },
+    {
+      "text": "and",
+      "startMs": 8659,
+      "endMs": 8963
+    },
+    {
+      "text": "promised",
+      "startMs": 8963,
+      "endMs": 9646
+    },
+    {
+      "text": "fixes.",
+      "startMs": 9646,
+      "endMs": 10177
+    },
+    {
+      "text": "In",
+      "startMs": 10177,
+      "endMs": 10405
+    },
+    {
+      "text": "November,",
+      "startMs": 10405,
+      "endMs": 11164
+    },
+    {
+      "text": "KAI",
+      "startMs": 11164,
+      "endMs": 11468
+    },
+    {
+      "text": "said",
+      "startMs": 11468,
+      "endMs": 11848
+    },
+    {
+      "text": "improvements",
+      "startMs": 11848,
+      "endMs": 12835
+    },
+    {
+      "text": "tied",
+      "startMs": 12835,
+      "endMs": 13215
+    },
+    {
+      "text": "to",
+      "startMs": 13215,
+      "endMs": 13443
+    },
+    {
+      "text": "the",
+      "startMs": 13443,
+      "endMs": 13747
+    },
+    {
+      "text": "eighth",
+      "startMs": 13747,
+      "endMs": 14278
+    },
+    {
+      "text": "train",
+      "startMs": 14278,
+      "endMs": 14733
+    },
+    {
+      "text": "covered",
+      "startMs": 14733,
+      "endMs": 15340
+    },
+    {
+      "text": "doors,",
+      "startMs": 15340,
+      "endMs": 15871
+    },
+    {
+      "text": "springs,",
+      "startMs": 15871,
+      "endMs": 16554
+    },
+    {
+      "text": "air",
+      "startMs": 16554,
+      "endMs": 16858
+    },
+    {
+      "text": "springs,",
+      "startMs": 16858,
+      "endMs": 17541
+    },
+    {
+      "text": "and",
+      "startMs": 17541,
+      "endMs": 17845
+    },
+    {
+      "text": "wheel",
+      "startMs": 17845,
+      "endMs": 18300
+    },
+    {
+      "text": "unit",
+      "startMs": 18300,
+      "endMs": 18680
+    },
+    {
+      "text": "design,",
+      "startMs": 18680,
+      "endMs": 19287
+    },
+    {
+      "text": "with",
+      "startMs": 19287,
+      "endMs": 19667
+    },
+    {
+      "text": "five",
+      "startMs": 19667,
+      "endMs": 20047
+    },
+    {
+      "text": "hundred",
+      "startMs": 20047,
+      "endMs": 20654
+    },
+    {
+      "text": "test",
+      "startMs": 20654,
+      "endMs": 21034
+    },
+    {
+      "text": "cycles",
+      "startMs": 21034,
+      "endMs": 21565
+    },
+    {
+      "text": "on",
+      "startMs": 21565,
+      "endMs": 21793
+    },
+    {
+      "text": "each",
+      "startMs": 21793,
+      "endMs": 22173
+    },
+    {
+      "text": "door",
+      "startMs": 22173,
+      "endMs": 22553
+    },
+    {
+      "text": "and",
+      "startMs": 22553,
+      "endMs": 22857
+    },
+    {
+      "text": "good",
+      "startMs": 22857,
+      "endMs": 23237
+    },
+    {
+      "text": "results.",
+      "startMs": 23237,
+      "endMs": 23920
+    },
+    {
+      "text": "A",
+      "startMs": 23920,
+      "endMs": 24072
+    },
+    {
+      "text": "passed",
+      "startMs": 24072,
+      "endMs": 24603
+    },
+    {
+      "text": "test",
+      "startMs": 24603,
+      "endMs": 24983
+    },
+    {
+      "text": "and",
+      "startMs": 24983,
+      "endMs": 25287
+    },
+    {
+      "text": "a",
+      "startMs": 25287,
+      "endMs": 25439
+    },
+    {
+      "text": "return",
+      "startMs": 25439,
+      "endMs": 25970
+    },
+    {
+      "text": "to",
+      "startMs": 25970,
+      "endMs": 26198
+    },
+    {
+      "text": "service",
+      "startMs": 26198,
+      "endMs": 26805
+    },
+    {
+      "text": "are",
+      "startMs": 26805,
+      "endMs": 27109
+    },
+    {
+      "text": "real",
+      "startMs": 27109,
+      "endMs": 27489
+    },
+    {
+      "text": "steps,",
+      "startMs": 27489,
+      "endMs": 28020
+    },
+    {
+      "text": "but",
+      "startMs": 28020,
+      "endMs": 28324
+    },
+    {
+      "text": "neither",
+      "startMs": 28324,
+      "endMs": 28931
+    },
+    {
+      "text": "is",
+      "startMs": 28931,
+      "endMs": 29159
+    },
+    {
+      "text": "a",
+      "startMs": 29159,
+      "endMs": 29311
+    },
+    {
+      "text": "long",
+      "startMs": 29311,
+      "endMs": 29691
+    },
+    {
+      "text": "reliability",
+      "startMs": 29691,
+      "endMs": 30602
+    },
+    {
+      "text": "record,",
+      "startMs": 30602,
+      "endMs": 31209
+    },
+    {
+      "text": "which",
+      "startMs": 31209,
+      "endMs": 31664
+    },
+    {
+      "text": "this",
+      "startMs": 31664,
+      "endMs": 32044
+    },
+    {
+      "text": "research",
+      "startMs": 32044,
+      "endMs": 32727
+    },
+    {
+      "text": "did",
+      "startMs": 32727,
+      "endMs": 33031
+    },
+    {
+      "text": "not",
+      "startMs": 33031,
+      "endMs": 33335
+    },
+    {
+      "text": "find.",
+      "startMs": 33335,
+      "endMs": 33780
+    }
+  ],
+  "s28": [
+    {
+      "text": "Late",
+      "startMs": 100,
+      "endMs": 459
+    },
+    {
+      "text": "trains",
+      "startMs": 459,
+      "endMs": 962
+    },
+    {
+      "text": "lead",
+      "startMs": 962,
+      "endMs": 1321
+    },
+    {
+      "text": "back",
+      "startMs": 1321,
+      "endMs": 1680
+    },
+    {
+      "text": "to",
+      "startMs": 1680,
+      "endMs": 1896
+    },
+    {
+      "text": "the",
+      "startMs": 1896,
+      "endMs": 2183
+    },
+    {
+      "text": "factory's",
+      "startMs": 2183,
+      "endMs": 2901
+    },
+    {
+      "text": "wallet.",
+      "startMs": 2901,
+      "endMs": 3476
+    },
+    {
+      "text": "PEFINDO,",
+      "startMs": 3476,
+      "endMs": 4123
+    },
+    {
+      "text": "an",
+      "startMs": 4123,
+      "endMs": 4339
+    },
+    {
+      "text": "Indonesian",
+      "startMs": 4339,
+      "endMs": 5129
+    },
+    {
+      "text": "ratings",
+      "startMs": 5129,
+      "endMs": 5704
+    },
+    {
+      "text": "agency,",
+      "startMs": 5704,
+      "endMs": 6279
+    },
+    {
+      "text": "cut",
+      "startMs": 6279,
+      "endMs": 6566
+    },
+    {
+      "text": "INKA's",
+      "startMs": 6566,
+      "endMs": 7069
+    },
+    {
+      "text": "credit",
+      "startMs": 7069,
+      "endMs": 7572
+    },
+    {
+      "text": "rating,",
+      "startMs": 7572,
+      "endMs": 8147
+    },
+    {
+      "text": "its",
+      "startMs": 8147,
+      "endMs": 8434
+    },
+    {
+      "text": "grade",
+      "startMs": 8434,
+      "endMs": 8865
+    },
+    {
+      "text": "for",
+      "startMs": 8865,
+      "endMs": 9152
+    },
+    {
+      "text": "the",
+      "startMs": 9152,
+      "endMs": 9439
+    },
+    {
+      "text": "ability",
+      "startMs": 9439,
+      "endMs": 10014
+    },
+    {
+      "text": "to",
+      "startMs": 10014,
+      "endMs": 10230
+    },
+    {
+      "text": "repay",
+      "startMs": 10230,
+      "endMs": 10661
+    },
+    {
+      "text": "debt,",
+      "startMs": 10661,
+      "endMs": 11092
+    },
+    {
+      "text": "from",
+      "startMs": 11092,
+      "endMs": 11451
+    },
+    {
+      "text": "double",
+      "startMs": 11451,
+      "endMs": 11954
+    },
+    {
+      "text": "B",
+      "startMs": 11954,
+      "endMs": 12098
+    },
+    {
+      "text": "to",
+      "startMs": 12098,
+      "endMs": 12314
+    },
+    {
+      "text": "single",
+      "startMs": 12314,
+      "endMs": 12817
+    },
+    {
+      "text": "B,",
+      "startMs": 12817,
+      "endMs": 13033
+    },
+    {
+      "text": "with",
+      "startMs": 13033,
+      "endMs": 13392
+    },
+    {
+      "text": "a",
+      "startMs": 13392,
+      "endMs": 13536
+    },
+    {
+      "text": "negative",
+      "startMs": 13536,
+      "endMs": 14183
+    },
+    {
+      "text": "outlook,",
+      "startMs": 14183,
+      "endMs": 14830
+    },
+    {
+      "text": "in",
+      "startMs": 14830,
+      "endMs": 15046
+    },
+    {
+      "text": "November.",
+      "startMs": 15046,
+      "endMs": 15760
+    }
+  ],
+  "s29": [
+    {
+      "text": "As",
+      "startMs": 80,
+      "endMs": 220
+    },
+    {
+      "text": "reported,",
+      "startMs": 260,
+      "endMs": 740
+    },
+    {
+      "text": "the",
+      "startMs": 1120,
+      "endMs": 1220
+    },
+    {
+      "text": "reasons",
+      "startMs": 1280,
+      "endMs": 1740
+    },
+    {
+      "text": "were",
+      "startMs": 1760,
+      "endMs": 1900
+    },
+    {
+      "text": "tight",
+      "startMs": 1960,
+      "endMs": 2180
+    },
+    {
+      "text": "cash,",
+      "startMs": 2300,
+      "endMs": 2660
+    },
+    {
+      "text": "thin",
+      "startMs": 3160,
+      "endMs": 3380
+    },
+    {
+      "text": "working",
+      "startMs": 3460,
+      "endMs": 3760
+    },
+    {
+      "text": "capital,",
+      "startMs": 3840,
+      "endMs": 4180
+    },
+    {
+      "text": "trouble",
+      "startMs": 4680,
+      "endMs": 4920
+    },
+    {
+      "text": "paying",
+      "startMs": 5020,
+      "endMs": 5260
+    },
+    {
+      "text": "suppliers,",
+      "startMs": 5340,
+      "endMs": 5980
+    },
+    {
+      "text": "late",
+      "startMs": 6480,
+      "endMs": 6660
+    },
+    {
+      "text": "projects,",
+      "startMs": 6740,
+      "endMs": 7320
+    },
+    {
+      "text": "and",
+      "startMs": 7740,
+      "endMs": 7900
+    },
+    {
+      "text": "heavy",
+      "startMs": 8000,
+      "endMs": 8260
+    },
+    {
+      "text": "reliance",
+      "startMs": 8320,
+      "endMs": 8920
+    },
+    {
+      "text": "on",
+      "startMs": 8980,
+      "endMs": 9120
+    },
+    {
+      "text": "one",
+      "startMs": 9200,
+      "endMs": 9360
+    },
+    {
+      "text": "customer.",
+      "startMs": 9460,
+      "endMs": 9960
+    },
+    {
+      "text": "Working",
+      "startMs": 10860,
+      "endMs": 11180
+    },
+    {
+      "text": "capital",
+      "startMs": 11260,
+      "endMs": 11660
+    },
+    {
+      "text": "is",
+      "startMs": 11900,
+      "endMs": 12000
+    },
+    {
+      "text": "the",
+      "startMs": 12040,
+      "endMs": 12120
+    },
+    {
+      "text": "money",
+      "startMs": 12180,
+      "endMs": 12420
+    },
+    {
+      "text": "that",
+      "startMs": 12480,
+      "endMs": 12620
+    },
+    {
+      "text": "buys",
+      "startMs": 12660,
+      "endMs": 12960
+    },
+    {
+      "text": "parts",
+      "startMs": 13020,
+      "endMs": 13440
+    },
+    {
+      "text": "before",
+      "startMs": 13820,
+      "endMs": 14120
+    },
+    {
+      "text": "a",
+      "startMs": 14160,
+      "endMs": 14240
+    },
+    {
+      "text": "finished",
+      "startMs": 14300,
+      "endMs": 14560
+    },
+    {
+      "text": "train",
+      "startMs": 14620,
+      "endMs": 14980
+    },
+    {
+      "text": "earns",
+      "startMs": 15380,
+      "endMs": 15640
+    },
+    {
+      "text": "the",
+      "startMs": 15680,
+      "endMs": 15760
+    },
+    {
+      "text": "next",
+      "startMs": 15820,
+      "endMs": 16040
+    },
+    {
+      "text": "payment.",
+      "startMs": 16100,
+      "endMs": 16520
+    }
+  ],
+  "s30": [
+    {
+      "text": "That",
+      "startMs": 120,
+      "endMs": 280
+    },
+    {
+      "text": "leaves",
+      "startMs": 360,
+      "endMs": 680
+    },
+    {
+      "text": "two",
+      "startMs": 740,
+      "endMs": 940
+    },
+    {
+      "text": "clocks",
+      "startMs": 1020,
+      "endMs": 1340
+    },
+    {
+      "text": "running.",
+      "startMs": 1420,
+      "endMs": 1760
+    },
+    {
+      "text": "Parts",
+      "startMs": 2380,
+      "endMs": 2920
+    },
+    {
+      "text": "have",
+      "startMs": 2980,
+      "endMs": 3140
+    },
+    {
+      "text": "to",
+      "startMs": 3160,
+      "endMs": 3220
+    },
+    {
+      "text": "be",
+      "startMs": 3260,
+      "endMs": 3360
+    },
+    {
+      "text": "bought",
+      "startMs": 3440,
+      "endMs": 3720
+    },
+    {
+      "text": "now,",
+      "startMs": 3780,
+      "endMs": 4120
+    },
+    {
+      "text": "while",
+      "startMs": 4580,
+      "endMs": 4720
+    },
+    {
+      "text": "the",
+      "startMs": 4760,
+      "endMs": 4840
+    },
+    {
+      "text": "next",
+      "startMs": 4900,
+      "endMs": 5120
+    },
+    {
+      "text": "payment",
+      "startMs": 5180,
+      "endMs": 5520
+    },
+    {
+      "text": "follows",
+      "startMs": 5940,
+      "endMs": 6300
+    },
+    {
+      "text": "progress",
+      "startMs": 6360,
+      "endMs": 6900
+    },
+    {
+      "text": "on",
+      "startMs": 6980,
+      "endMs": 7120
+    },
+    {
+      "text": "work",
+      "startMs": 7220,
+      "endMs": 7640
+    },
+    {
+      "text": "not",
+      "startMs": 7720,
+      "endMs": 7900
+    },
+    {
+      "text": "yet",
+      "startMs": 7940,
+      "endMs": 8119
+    },
+    {
+      "text": "finished.",
+      "startMs": 8180,
+      "endMs": 8600
+    }
+  ],
+  "s31": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 385
+    },
+    {
+      "text": "rating",
+      "startMs": 385,
+      "endMs": 884
+    },
+    {
+      "text": "is",
+      "startMs": 884,
+      "endMs": 1098
+    },
+    {
+      "text": "about",
+      "startMs": 1098,
+      "endMs": 1525
+    },
+    {
+      "text": "debt",
+      "startMs": 1525,
+      "endMs": 1881
+    },
+    {
+      "text": "risk,",
+      "startMs": 1881,
+      "endMs": 2308
+    },
+    {
+      "text": "so",
+      "startMs": 2308,
+      "endMs": 2522
+    },
+    {
+      "text": "it",
+      "startMs": 2522,
+      "endMs": 2736
+    },
+    {
+      "text": "does",
+      "startMs": 2736,
+      "endMs": 3092
+    },
+    {
+      "text": "not",
+      "startMs": 3092,
+      "endMs": 3377
+    },
+    {
+      "text": "grade",
+      "startMs": 3377,
+      "endMs": 3804
+    },
+    {
+      "text": "whether",
+      "startMs": 3804,
+      "endMs": 4374
+    },
+    {
+      "text": "a",
+      "startMs": 4374,
+      "endMs": 4516
+    },
+    {
+      "text": "door",
+      "startMs": 4516,
+      "endMs": 4872
+    },
+    {
+      "text": "closes.",
+      "startMs": 4872,
+      "endMs": 5442
+    },
+    {
+      "text": "In",
+      "startMs": 5442,
+      "endMs": 5656
+    },
+    {
+      "text": "early",
+      "startMs": 5656,
+      "endMs": 6083
+    },
+    {
+      "text": "October,",
+      "startMs": 6083,
+      "endMs": 6724
+    },
+    {
+      "text": "Danantara,",
+      "startMs": 6724,
+      "endMs": 7507
+    },
+    {
+      "text": "the",
+      "startMs": 7507,
+      "endMs": 7792
+    },
+    {
+      "text": "state",
+      "startMs": 7792,
+      "endMs": 8219
+    },
+    {
+      "text": "investment",
+      "startMs": 8219,
+      "endMs": 9002
+    },
+    {
+      "text": "body,",
+      "startMs": 9002,
+      "endMs": 9429
+    },
+    {
+      "text": "said",
+      "startMs": 9429,
+      "endMs": 9785
+    },
+    {
+      "text": "it",
+      "startMs": 9785,
+      "endMs": 9999
+    },
+    {
+      "text": "was",
+      "startMs": 9999,
+      "endMs": 10284
+    },
+    {
+      "text": "studying",
+      "startMs": 10284,
+      "endMs": 10925
+    },
+    {
+      "text": "a",
+      "startMs": 10925,
+      "endMs": 11067
+    },
+    {
+      "text": "capital",
+      "startMs": 11067,
+      "endMs": 11637
+    },
+    {
+      "text": "injection",
+      "startMs": 11637,
+      "endMs": 12349
+    },
+    {
+      "text": "into",
+      "startMs": 12349,
+      "endMs": 12705
+    },
+    {
+      "text": "INKA,",
+      "startMs": 12705,
+      "endMs": 13132
+    },
+    {
+      "text": "with",
+      "startMs": 13132,
+      "endMs": 13488
+    },
+    {
+      "text": "no",
+      "startMs": 13488,
+      "endMs": 13702
+    },
+    {
+      "text": "figure",
+      "startMs": 13702,
+      "endMs": 14201
+    },
+    {
+      "text": "given.",
+      "startMs": 14201,
+      "endMs": 14700
+    }
+  ],
+  "s37": [
+    {
+      "text": "With",
+      "startMs": 100,
+      "endMs": 472
+    },
+    {
+      "text": "the",
+      "startMs": 472,
+      "endMs": 769
+    },
+    {
+      "text": "import",
+      "startMs": 769,
+      "endMs": 1289
+    },
+    {
+      "text": "cancelled",
+      "startMs": 1289,
+      "endMs": 2032
+    },
+    {
+      "text": "and",
+      "startMs": 2032,
+      "endMs": 2329
+    },
+    {
+      "text": "supply",
+      "startMs": 2329,
+      "endMs": 2849
+    },
+    {
+      "text": "set",
+      "startMs": 2849,
+      "endMs": 3146
+    },
+    {
+      "text": "to",
+      "startMs": 3146,
+      "endMs": 3369
+    },
+    {
+      "text": "come",
+      "startMs": 3369,
+      "endMs": 3741
+    },
+    {
+      "text": "from",
+      "startMs": 3741,
+      "endMs": 4113
+    },
+    {
+      "text": "home,",
+      "startMs": 4113,
+      "endMs": 4559
+    },
+    {
+      "text": "this",
+      "startMs": 4559,
+      "endMs": 4931
+    },
+    {
+      "text": "order",
+      "startMs": 4931,
+      "endMs": 5377
+    },
+    {
+      "text": "raises",
+      "startMs": 5377,
+      "endMs": 5897
+    },
+    {
+      "text": "a",
+      "startMs": 5897,
+      "endMs": 6046
+    },
+    {
+      "text": "larger",
+      "startMs": 6046,
+      "endMs": 6566
+    },
+    {
+      "text": "question",
+      "startMs": 6566,
+      "endMs": 7235
+    },
+    {
+      "text": "about",
+      "startMs": 7235,
+      "endMs": 7681
+    },
+    {
+      "text": "Indonesian",
+      "startMs": 7681,
+      "endMs": 8498
+    },
+    {
+      "text": "train",
+      "startMs": 8498,
+      "endMs": 8944
+    },
+    {
+      "text": "building.",
+      "startMs": 8944,
+      "endMs": 9687
+    },
+    {
+      "text": "Can",
+      "startMs": 9687,
+      "endMs": 9984
+    },
+    {
+      "text": "it",
+      "startMs": 9984,
+      "endMs": 10207
+    },
+    {
+      "text": "build",
+      "startMs": 10207,
+      "endMs": 10653
+    },
+    {
+      "text": "enough",
+      "startMs": 10653,
+      "endMs": 11173
+    },
+    {
+      "text": "trains,",
+      "startMs": 11173,
+      "endMs": 11767
+    },
+    {
+      "text": "at",
+      "startMs": 11767,
+      "endMs": 11990
+    },
+    {
+      "text": "the",
+      "startMs": 11990,
+      "endMs": 12287
+    },
+    {
+      "text": "right",
+      "startMs": 12287,
+      "endMs": 12733
+    },
+    {
+      "text": "quality,",
+      "startMs": 12733,
+      "endMs": 13402
+    },
+    {
+      "text": "on",
+      "startMs": 13402,
+      "endMs": 13625
+    },
+    {
+      "text": "the",
+      "startMs": 13625,
+      "endMs": 13922
+    },
+    {
+      "text": "dates",
+      "startMs": 13922,
+      "endMs": 14368
+    },
+    {
+      "text": "its",
+      "startMs": 14368,
+      "endMs": 14665
+    },
+    {
+      "text": "contracts",
+      "startMs": 14665,
+      "endMs": 15408
+    },
+    {
+      "text": "set,",
+      "startMs": 15408,
+      "endMs": 15780
+    },
+    {
+      "text": "for",
+      "startMs": 15780,
+      "endMs": 16077
+    },
+    {
+      "text": "the",
+      "startMs": 16077,
+      "endMs": 16374
+    },
+    {
+      "text": "people",
+      "startMs": 16374,
+      "endMs": 16894
+    },
+    {
+      "text": "waiting?",
+      "startMs": 16894,
+      "endMs": 17563
+    },
+    {
+      "text": "Ambition",
+      "startMs": 17563,
+      "endMs": 18232
+    },
+    {
+      "text": "and",
+      "startMs": 18232,
+      "endMs": 18529
+    },
+    {
+      "text": "capacity",
+      "startMs": 18529,
+      "endMs": 19198
+    },
+    {
+      "text": "are",
+      "startMs": 19198,
+      "endMs": 19495
+    },
+    {
+      "text": "two",
+      "startMs": 19495,
+      "endMs": 19792
+    },
+    {
+      "text": "separate",
+      "startMs": 19792,
+      "endMs": 20461
+    },
+    {
+      "text": "things,",
+      "startMs": 20461,
+      "endMs": 21055
+    },
+    {
+      "text": "and",
+      "startMs": 21055,
+      "endMs": 21352
+    },
+    {
+      "text": "riders",
+      "startMs": 21352,
+      "endMs": 21872
+    },
+    {
+      "text": "depend",
+      "startMs": 21872,
+      "endMs": 22392
+    },
+    {
+      "text": "on",
+      "startMs": 22392,
+      "endMs": 22615
+    },
+    {
+      "text": "both.",
+      "startMs": 22615,
+      "endMs": 23060
+    }
+  ],
+  "s32": [
+    {
+      "text": "More",
+      "startMs": 100,
+      "endMs": 445
+    },
+    {
+      "text": "is",
+      "startMs": 445,
+      "endMs": 652
+    },
+    {
+      "text": "on",
+      "startMs": 652,
+      "endMs": 859
+    },
+    {
+      "text": "the",
+      "startMs": 859,
+      "endMs": 1135
+    },
+    {
+      "text": "way.",
+      "startMs": 1135,
+      "endMs": 1480
+    },
+    {
+      "text": "KAI",
+      "startMs": 1480,
+      "endMs": 1756
+    },
+    {
+      "text": "planned",
+      "startMs": 1756,
+      "endMs": 2308
+    },
+    {
+      "text": "to",
+      "startMs": 2308,
+      "endMs": 2515
+    },
+    {
+      "text": "sign",
+      "startMs": 2515,
+      "endMs": 2860
+    },
+    {
+      "text": "for",
+      "startMs": 2860,
+      "endMs": 3136
+    },
+    {
+      "text": "twenty-three",
+      "startMs": 3136,
+      "endMs": 4033
+    },
+    {
+      "text": "additional",
+      "startMs": 4033,
+      "endMs": 4792
+    },
+    {
+      "text": "trains",
+      "startMs": 4792,
+      "endMs": 5275
+    },
+    {
+      "text": "in",
+      "startMs": 5275,
+      "endMs": 5482
+    },
+    {
+      "text": "December,",
+      "startMs": 5482,
+      "endMs": 6172
+    },
+    {
+      "text": "and",
+      "startMs": 6172,
+      "endMs": 6448
+    },
+    {
+      "text": "INKA",
+      "startMs": 6448,
+      "endMs": 6793
+    },
+    {
+      "text": "has",
+      "startMs": 6793,
+      "endMs": 7069
+    },
+    {
+      "text": "said",
+      "startMs": 7069,
+      "endMs": 7414
+    },
+    {
+      "text": "it",
+      "startMs": 7414,
+      "endMs": 7621
+    },
+    {
+      "text": "is",
+      "startMs": 7621,
+      "endMs": 7828
+    },
+    {
+      "text": "committed",
+      "startMs": 7828,
+      "endMs": 8518
+    },
+    {
+      "text": "to",
+      "startMs": 8518,
+      "endMs": 8725
+    },
+    {
+      "text": "them.",
+      "startMs": 8725,
+      "endMs": 9139
+    }
+  ],
+  "s33": [
+    {
+      "text": "Jakarta's",
+      "startMs": 100,
+      "endMs": 769
+    },
+    {
+      "text": "commuter",
+      "startMs": 769,
+      "endMs": 1371
+    },
+    {
+      "text": "lines",
+      "startMs": 1371,
+      "endMs": 1773
+    },
+    {
+      "text": "carried",
+      "startMs": 1773,
+      "endMs": 2308
+    },
+    {
+      "text": "about",
+      "startMs": 2308,
+      "endMs": 2710
+    },
+    {
+      "text": "three",
+      "startMs": 2710,
+      "endMs": 3112
+    },
+    {
+      "text": "hundred",
+      "startMs": 3112,
+      "endMs": 3647
+    },
+    {
+      "text": "forty-nine",
+      "startMs": 3647,
+      "endMs": 4383
+    },
+    {
+      "text": "million",
+      "startMs": 4383,
+      "endMs": 4918
+    },
+    {
+      "text": "riders",
+      "startMs": 4918,
+      "endMs": 5386
+    },
+    {
+      "text": "in",
+      "startMs": 5386,
+      "endMs": 5587
+    },
+    {
+      "text": "twenty",
+      "startMs": 5587,
+      "endMs": 6055
+    },
+    {
+      "text": "twenty-five.",
+      "startMs": 6055,
+      "endMs": 6925
+    },
+    {
+      "text": "For",
+      "startMs": 6925,
+      "endMs": 7193
+    },
+    {
+      "text": "them,",
+      "startMs": 7193,
+      "endMs": 7595
+    },
+    {
+      "text": "a",
+      "startMs": 7595,
+      "endMs": 7729
+    },
+    {
+      "text": "few",
+      "startMs": 7729,
+      "endMs": 7997
+    },
+    {
+      "text": "accountability",
+      "startMs": 7997,
+      "endMs": 9001
+    },
+    {
+      "text": "questions",
+      "startMs": 9001,
+      "endMs": 9670
+    },
+    {
+      "text": "are",
+      "startMs": 9670,
+      "endMs": 9938
+    },
+    {
+      "text": "still",
+      "startMs": 9938,
+      "endMs": 10340
+    },
+    {
+      "text": "open.",
+      "startMs": 10340,
+      "endMs": 10740
+    }
+  ],
+  "s34": [
+    {
+      "text": "What",
+      "startMs": 100,
+      "endMs": 220
+    },
+    {
+      "text": "exactly",
+      "startMs": 280,
+      "endMs": 800
+    },
+    {
+      "text": "was",
+      "startMs": 840,
+      "endMs": 1000
+    },
+    {
+      "text": "done",
+      "startMs": 1080,
+      "endMs": 1440
+    },
+    {
+      "text": "about",
+      "startMs": 1520,
+      "endMs": 1740
+    },
+    {
+      "text": "the",
+      "startMs": 1780,
+      "endMs": 1880
+    },
+    {
+      "text": "finding,",
+      "startMs": 1940,
+      "endMs": 2420
+    },
+    {
+      "text": "and",
+      "startMs": 2940,
+      "endMs": 3040
+    },
+    {
+      "text": "has",
+      "startMs": 3100,
+      "endMs": 3260
+    },
+    {
+      "text": "the",
+      "startMs": 3320,
+      "endMs": 3420
+    },
+    {
+      "text": "auditor",
+      "startMs": 3500,
+      "endMs": 3900
+    },
+    {
+      "text": "accepted",
+      "startMs": 4080,
+      "endMs": 4540
+    },
+    {
+      "text": "it?",
+      "startMs": 4600,
+      "endMs": 4760
+    },
+    {
+      "text": "Will",
+      "startMs": 5440,
+      "endMs": 5600
+    },
+    {
+      "text": "late",
+      "startMs": 5660,
+      "endMs": 5840
+    },
+    {
+      "text": "deliveries",
+      "startMs": 5900,
+      "endMs": 6480
+    },
+    {
+      "text": "cost",
+      "startMs": 6540,
+      "endMs": 6760
+    },
+    {
+      "text": "the",
+      "startMs": 6800,
+      "endMs": 6880
+    },
+    {
+      "text": "maker",
+      "startMs": 6920,
+      "endMs": 7180
+    },
+    {
+      "text": "a",
+      "startMs": 7240,
+      "endMs": 7300
+    },
+    {
+      "text": "penalty,",
+      "startMs": 7360,
+      "endMs": 7800
+    },
+    {
+      "text": "and",
+      "startMs": 8320,
+      "endMs": 8420
+    },
+    {
+      "text": "how",
+      "startMs": 8500,
+      "endMs": 8660
+    },
+    {
+      "text": "much?",
+      "startMs": 8720,
+      "endMs": 9080
+    },
+    {
+      "text": "Will",
+      "startMs": 9740,
+      "endMs": 9880
+    },
+    {
+      "text": "future",
+      "startMs": 9980,
+      "endMs": 10300
+    },
+    {
+      "text": "train",
+      "startMs": 10360,
+      "endMs": 10600
+    },
+    {
+      "text": "purchases",
+      "startMs": 10680,
+      "endMs": 11220
+    },
+    {
+      "text": "stay",
+      "startMs": 11680,
+      "endMs": 11980
+    },
+    {
+      "text": "within",
+      "startMs": 12040,
+      "endMs": 12280
+    },
+    {
+      "text": "the",
+      "startMs": 12320,
+      "endMs": 12400
+    },
+    {
+      "text": "buyer's",
+      "startMs": 12440,
+      "endMs": 12800
+    },
+    {
+      "text": "price",
+      "startMs": 12860,
+      "endMs": 13200
+    },
+    {
+      "text": "estimate?",
+      "startMs": 13280,
+      "endMs": 13720
+    },
+    {
+      "text": "And",
+      "startMs": 14640,
+      "endMs": 14760
+    },
+    {
+      "text": "can",
+      "startMs": 14820,
+      "endMs": 15020
+    },
+    {
+      "text": "domestic",
+      "startMs": 15080,
+      "endMs": 15520
+    },
+    {
+      "text": "manufacturers",
+      "startMs": 15580,
+      "endMs": 16379
+    },
+    {
+      "text": "consistently",
+      "startMs": 16460,
+      "endMs": 17200
+    },
+    {
+      "text": "meet",
+      "startMs": 17260,
+      "endMs": 17440
+    },
+    {
+      "text": "quality",
+      "startMs": 17520,
+      "endMs": 17940
+    },
+    {
+      "text": "and",
+      "startMs": 18380,
+      "endMs": 18480
+    },
+    {
+      "text": "delivery",
+      "startMs": 18540,
+      "endMs": 18980
+    },
+    {
+      "text": "requirements?",
+      "startMs": 19040,
+      "endMs": 19820
+    }
+  ],
+  "s35": [
+    {
+      "text": "A",
+      "startMs": 80,
+      "endMs": 140
+    },
+    {
+      "text": "train",
+      "startMs": 180,
+      "endMs": 440
+    },
+    {
+      "text": "deal",
+      "startMs": 500,
+      "endMs": 740
+    },
+    {
+      "text": "isn't",
+      "startMs": 920,
+      "endMs": 1180
+    },
+    {
+      "text": "finished",
+      "startMs": 1240,
+      "endMs": 1620
+    },
+    {
+      "text": "just",
+      "startMs": 2080,
+      "endMs": 2260
+    },
+    {
+      "text": "because",
+      "startMs": 2300,
+      "endMs": 2640
+    },
+    {
+      "text": "a",
+      "startMs": 2680,
+      "endMs": 2740
+    },
+    {
+      "text": "contract",
+      "startMs": 2820,
+      "endMs": 3320
+    },
+    {
+      "text": "is",
+      "startMs": 3360,
+      "endMs": 3500
+    },
+    {
+      "text": "signed.",
+      "startMs": 3580,
+      "endMs": 4059
+    },
+    {
+      "text": "Its",
+      "startMs": 4740,
+      "endMs": 4900
+    },
+    {
+      "text": "price",
+      "startMs": 4960,
+      "endMs": 5340
+    },
+    {
+      "text": "has",
+      "startMs": 5660,
+      "endMs": 5840
+    },
+    {
+      "text": "to",
+      "startMs": 5900,
+      "endMs": 5960
+    },
+    {
+      "text": "be",
+      "startMs": 6000,
+      "endMs": 6100
+    },
+    {
+      "text": "explainable,",
+      "startMs": 6140,
+      "endMs": 6840
+    },
+    {
+      "text": "the",
+      "startMs": 7340,
+      "endMs": 7420
+    },
+    {
+      "text": "trains",
+      "startMs": 7480,
+      "endMs": 7820
+    },
+    {
+      "text": "have",
+      "startMs": 7880,
+      "endMs": 8000
+    },
+    {
+      "text": "to",
+      "startMs": 8060,
+      "endMs": 8140
+    },
+    {
+      "text": "arrive,",
+      "startMs": 8200,
+      "endMs": 8700
+    },
+    {
+      "text": "and",
+      "startMs": 9160,
+      "endMs": 9240
+    },
+    {
+      "text": "they",
+      "startMs": 9280,
+      "endMs": 9400
+    },
+    {
+      "text": "have",
+      "startMs": 9460,
+      "endMs": 9620
+    },
+    {
+      "text": "to",
+      "startMs": 9660,
+      "endMs": 9760
+    },
+    {
+      "text": "keep",
+      "startMs": 9820,
+      "endMs": 10040
+    },
+    {
+      "text": "running.",
+      "startMs": 10120,
+      "endMs": 10440
+    }
+  ],
+  "s36": [
+    {
+      "text": "Public",
+      "startMs": 100,
+      "endMs": 400
+    },
+    {
+      "text": "money",
+      "startMs": 500,
+      "endMs": 780
+    },
+    {
+      "text": "helped",
+      "startMs": 980,
+      "endMs": 1220
+    },
+    {
+      "text": "buy",
+      "startMs": 1300,
+      "endMs": 1460
+    },
+    {
+      "text": "the",
+      "startMs": 1500,
+      "endMs": 1580
+    },
+    {
+      "text": "train",
+      "startMs": 1640,
+      "endMs": 1940
+    },
+    {
+      "text": "at",
+      "startMs": 1980,
+      "endMs": 2080
+    },
+    {
+      "text": "your",
+      "startMs": 2120,
+      "endMs": 2260
+    },
+    {
+      "text": "platform,",
+      "startMs": 2320,
+      "endMs": 2960
+    },
+    {
+      "text": "which",
+      "startMs": 3380,
+      "endMs": 3540
+    },
+    {
+      "text": "makes",
+      "startMs": 3600,
+      "endMs": 3820
+    },
+    {
+      "text": "your",
+      "startMs": 3880,
+      "endMs": 4000
+    },
+    {
+      "text": "questions",
+      "startMs": 4059,
+      "endMs": 4580
+    },
+    {
+      "text": "fair",
+      "startMs": 4680,
+      "endMs": 4880
+    },
+    {
+      "text": "ones.",
+      "startMs": 4960,
+      "endMs": 5320
+    },
+    {
+      "text": "To",
+      "startMs": 6240,
+      "endMs": 6320
+    },
+    {
+      "text": "see",
+      "startMs": 6380,
+      "endMs": 6560
+    },
+    {
+      "text": "why",
+      "startMs": 6620,
+      "endMs": 6860
+    },
+    {
+      "text": "Jakarta",
+      "startMs": 6920,
+      "endMs": 7540
+    },
+    {
+      "text": "turned",
+      "startMs": 7700,
+      "endMs": 7960
+    },
+    {
+      "text": "down",
+      "startMs": 8020,
+      "endMs": 8240
+    },
+    {
+      "text": "Japan's",
+      "startMs": 8300,
+      "endMs": 8840
+    },
+    {
+      "text": "old",
+      "startMs": 8900,
+      "endMs": 9080
+    },
+    {
+      "text": "trains",
+      "startMs": 9140,
+      "endMs": 9520
+    },
+    {
+      "text": "in",
+      "startMs": 9560,
+      "endMs": 9620
+    },
+    {
+      "text": "the",
+      "startMs": 9660,
+      "endMs": 9740
+    },
+    {
+      "text": "first",
+      "startMs": 9800,
+      "endMs": 10040
+    },
+    {
+      "text": "place,",
+      "startMs": 10100,
+      "endMs": 10460
+    },
+    {
+      "text": "watch",
+      "startMs": 11120,
+      "endMs": 11340
+    },
+    {
+      "text": "that",
+      "startMs": 11400,
+      "endMs": 11560
+    },
+    {
+      "text": "story",
+      "startMs": 11660,
+      "endMs": 11960
+    },
+    {
+      "text": "next.",
+      "startMs": 12060,
+      "endMs": 12480
     }
   ]
 }

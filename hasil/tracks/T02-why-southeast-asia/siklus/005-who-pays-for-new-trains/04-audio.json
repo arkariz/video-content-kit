@@ -1,0 +1,103 @@
+{
+ "_catatan": "Musik baru untuk 005 (ElevenLabs Music). Efek dari pustaka produksi/sfx/el; pop dan whoosh otomatis.",
+ "target_lufs": -14,
+ "music": {
+  "prompt": "Curious investigative underscore for an explainer about trains and public money in Jakarta: soft marimba and muted gamelan-like bells over a steady brushed train-like rhythm, warm upright bass, 96 bpm, calm, no vocals",
+  "length_ms": 120000,
+  "volume": 0.16
+ },
+ "mood_music": [
+  {
+   "name": "uang",
+   "from": "s10",
+   "to": "s13",
+   "volume": 0.16,
+   "prompt": "Light methodical pizzicato strings and soft wooden mallets, following a trail, gently building, 100 bpm, no vocals",
+   "length_ms": 92000
+  },
+  {
+   "name": "gangguan",
+   "from": "s23",
+   "to": "s25",
+   "volume": 0.15,
+   "prompt": "Quiet tense night ambience with low pulsing synth bass and sparse metallic percussion, restrained, not dramatic, 80 bpm, no vocals",
+   "length_ms": 60000
+  },
+  {
+   "name": "penutup",
+   "from": "s33",
+   "to": "s36",
+   "volume": 0.17,
+   "prompt": "Hopeful reflective closing theme with warm piano, soft marimba and light train rhythm, 90 bpm, no vocals",
+   "length_ms": 60000
+  }
+ ],
+ "cues": [
+  {
+   "scene": "s01",
+   "word": "money",
+   "sfx": "coin",
+   "vol": 0.5
+  },
+  {
+   "scene": "s03",
+   "word": "flag",
+   "sfx": "flip",
+   "vol": 0.5
+  },
+  {
+   "scene": "s05",
+   "word": "sign",
+   "sfx": "paper",
+   "vol": 0.5
+  },
+  {
+   "scene": "s07",
+   "word": "signed",
+   "sfx": "stamp",
+   "vol": 0.55
+  },
+  {
+   "scene": "s10",
+   "word": "money",
+   "sfx": "coins",
+   "vol": 0.45
+  },
+  {
+   "scene": "s12",
+   "word": "paid",
+   "sfx": "paid",
+   "vol": 0.45
+  },
+  {
+   "scene": "s15",
+   "word": "reply",
+   "sfx": "flip",
+   "vol": 0.4
+  },
+  {
+   "scene": "s17",
+   "word": "cancelling",
+   "sfx": "denied",
+   "vol": 0.35
+  },
+  {
+   "scene": "s20",
+   "word": "signed",
+   "sfx": "stamp",
+   "vol": 0.45
+  },
+  {
+   "scene": "s26",
+   "word": "five",
+   "sfx": "counter",
+   "vol": 0.35
+  },
+  {
+   "scene": "s36",
+   "word": "money",
+   "sfx": "coin",
+   "vol": 0.45
+  }
+ ]
+}

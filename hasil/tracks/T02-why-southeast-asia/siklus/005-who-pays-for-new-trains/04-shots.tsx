@@ -1,4 +1,4 @@
-// T02 005. s01 dan uji mekanisme s10-s13 (parts/money-shots.tsx). Spesifikasi: 03-visual.json s01; bentuk KRL dari klaim C45, C46, C49; peron C51.
+// T02 005. s01 di sini; s10-s13 parts/money-shots.tsx; sisanya parts/act1-act3.tsx. Spesifikasi: 03-visual.json s01; bentuk KRL dari klaim C45, C46, C49; peron C51.
 import React from "react";
 import { Easing } from "remotion";
 import { Frame, Glow, Layer, Pill, cast, defineShots, mix, seg, shot, useLabel, useShot } from "@r3";
@@ -10,6 +10,9 @@ import { Train } from "./parts/krl";
 import { Yard, DepotBack, Ledge, Leaves } from "./parts/depot";
 import { AuditFolder } from "./parts/props";
 import { moneyShots } from "./parts/money-shots";
+import { act1 } from "./parts/act1";
+import { act2 } from "./parts/act2";
+import { act3 } from "./parts/act3";
 
 const { Enggang } = cast.T02;
 const tw = (x: number, fb: number) => (Number.isFinite(x) ? x : fb);
@@ -166,7 +169,47 @@ const Question: React.FC = () => {
 };
 
 export default defineShots({
-  ...moneyShots,
+  s02: act1.s02,
+  s03: act1.s03,
+  s04: act1.s04,
+  s05: act1.s05,
+  s06: act1.s06,
+  s07: act1.s07,
+  s38: act1.s38,
+  s08: act1.s08,
+  s09: act1.s09,
+  s10: moneyShots.s10,
+  s11: moneyShots.s11,
+  s12: moneyShots.s12,
+  s13: moneyShots.s13,
+  s14: act2.s14,
+  s15: act2.s15,
+  s16: act2.s16,
+  s17: act2.s17,
+  s18: act2.s18,
+  s19: act2.s19,
+  s20: act2.s20,
+  s21: act2.s21,
+  s22: act2.s22,
+  s23: act2.s23,
+  s24: act3.s24,
+  s25: act3.s25,
+  s27: act3.s27,
+  s26: act3.s26,
+  s28: act3.s28,
+  s29: act3.s29,
+  s30: act3.s30,
+  s31: act3.s31,
+  s37: act3.s37,
+  s32: act3.s32,
+  s33: act3.s33,
+  s34: act3.s34,
+  s35: act3.s35,
+  s36: act3.s36,
+  thumbA: act3.thumbA,
+  thumbB: act3.thumbB,
+  thumbS1: act3.thumbS1,
+  thumbS2: act3.thumbS2,
   s01: [
     shot(Arrive, { labels: { "PUBLIC MONEY": [925, 330] }, labelBg: ["#c9861c"], drift: false, focus: 1060 }),
     shot(Question, { labels: "own", drift: false, focus: 960 }),
