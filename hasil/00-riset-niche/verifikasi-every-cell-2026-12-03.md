@@ -2,7 +2,7 @@
 
 Tanggal: 2026-12-03. Bahan: `rencana-lengkap.md` dan `riset-pasar.md` (disusun kreator di ChatGPT, tersimpan di luar repo). Angka diperiksa lewat YouTube Data API pada tanggal ini, kecuali disebut lain.
 
-Status: **belum ada track dibuat.** Menunggu keputusan kreator (bagian 5).
+Status: **diputuskan 2026-12-03.** Kreator memilih A untuk P2 sampai P7 dan C untuk P1. Lanjutannya di `tracks/T07-every-cell/`. Cek V1 awal di bawah digantikan oleh `tracks/T07-every-cell/validasi/rencana.md` (cek awal hanya mengambil video 4 sampai 20 menit).
 
 ## 1. Verifikasi angka riset pasar
 
