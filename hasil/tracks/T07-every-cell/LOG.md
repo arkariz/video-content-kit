@@ -36,3 +36,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Kreator menyetujui still bab A (s01-s08, putaran 9): "Setuju, lanjut bab B".
 - 2026-12-03: Bab B gaya sinema (s09-s16): s09-s11 dari demo P03, s12-s16 ditulis ulang (kamera berkunci, palet magenta, plum-emas, koral). Still putaran 10 sampai 11 (s14 bingkai leher dan paket, s16 latar depan). Menunggu persetujuan still kreator.
 - 2026-12-03: Kreator menyetujui still bab B (s09-s16, putaran 11): "Setuju, lanjut bab C+D".
+- 2026-12-03: Bab C dan D gaya sinema (s17-s27): palet fajar, paru dingin, jantung merah tua, otot tembaga, peta siang; teks huruf kecil s20 dan s21 dihapus (R8). Still putaran 12 sampai 13 (label s17, kedalaman barisan s21, cahaya paru s22). Menunggu persetujuan still kreator.

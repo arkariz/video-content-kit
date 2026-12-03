@@ -224,8 +224,8 @@ const S21a: React.FC = () => {
           <Dalam S={S} t={t} w={["#46020f", "#a8081f", "#d82430", "#ff8a3c"]}>
             {/* barisan hemoglobin menjauh: kisi berlapis, makin jauh makin kecil dan pudar */}
             <Kerumunan t={t} n={54} area={[-200, 120, 2320, 860]} seed={21} goyang={14} tiba={[0, 0.01, 0.01]}
-              formasi={(i) => { const lapis = 2 - Math.floor(i / 18), j = i % 18, kol = j % 6, bar = Math.floor(j / 6), s = 1 - lapis * 0.28; return [960 + (kol - 2.5) * 300 * s, 520 + (bar - 1) * 230 * s]; }}
-              gambar={({ x, y, i }) => { const lapis = 2 - Math.floor(i / 18); if (dekat > 0.5 && lapis === 0 && i % 6 > 1 && i % 6 < 4 && Math.floor((i % 18) / 6) === 1) return null; return <Hemoglobin key={i} x={x} y={y} s={62 * (1 - lapis * 0.28)} S={S} t={t} seed={i + 5} k={lapis * 0.22} isi={seg(t, bil - 0.8, bil + 1) * 60 - i > 0 ? 4 : 0} />; }} />
+              formasi={(i) => { const lapis = 2 - Math.floor(i / 18), j = i % 18, kol = j % 6, bar = Math.floor(j / 6), s = [1.25, 0.66, 0.38][lapis]; return [960 + (kol - 2.5) * 340 * s, 470 + lapis * -40 + (bar - 1) * 250 * s]; }}
+              gambar={({ x, y, i }) => { const lapis = 2 - Math.floor(i / 18); if (dekat > 0.5 && lapis === 0 && i % 6 > 1 && i % 6 < 4 && Math.floor((i % 18) / 6) === 1) return null; return <g key={i} opacity={[1, 0.6, 0.35][lapis]}><Hemoglobin x={x} y={y} s={62 * [1.25, 0.66, 0.38][lapis]} S={S} t={t} seed={i + 5} k={[0, 0.3, 0.55][lapis]} isi={seg(t, bil - 0.8, bil + 1) * 60 - (2 - lapis) * 18 - (i % 18) > 0 ? 4 : 0} /></g>; }} />
           </Dalam>
           {dekat > 0 && <g transform={`translate(960 520) scale(${dekat}) translate(-960 -520)`}><Cahaya x={960} y={520} r={320} c="#ffd27a" o={0.35} /><Hemoglobin x={960} y={520} s={205} S={S} t={t} seed={1} isi={seg(t, four - 0.5, four + 1.4, Easing.linear) * 4} /></g>}
         </Lapis>
@@ -261,13 +261,13 @@ const S22a: React.FC = () => {
     <Palet p={PARU}>
       <Frame vignette={0.45}>
         <Lapis cam={cam} d={0.3}><Langit S={S} t={t} kuat={0.6} /><SinarBesar x={S[0]} y={S[1]} rx={280} ry={240} t={t} rot={-15} o={0.9} warna={["#ffffff", "#dff6ff", "#7cc8e8"]} /></Lapis>
-        <Lapis cam={cam} d={0.7}><KantongParu x={380} y={180} r={260} S={S} t={t} fase={1.2} /><KantongParu x={1860} y={900} r={230} S={S} t={t} fase={3.1} /></Lapis>
+        <Lapis cam={cam} d={0.7}><Cahaya x={1300} y={300} r={700} c="#dff6ff" o={0.35} /><KantongParu x={380} y={180} r={260} S={S} t={t} fase={1.2} /><KantongParu x={1860} y={900} r={230} S={S} t={t} fase={3.1} /></Lapis>
         <Lapis cam={cam} d={1}>
           <KantongParu x={1450} y={330} r={470} S={S} t={t} /><KantongParu x={180} y={640} r={200} S={S} t={t} fase={2.4} />
           <Pembuluh p={[[-200, 800], [400, 620], [900, 1020], [2100, 760]]} lebar={230} S={S} t={t} seed={9} n={6} />
           <Protagonis x={mix(300, 1180, p)} y={mix(760, 850, p) - Math.sin(p * 3.14) * 40} r={105} S={S} t={t} />
         </Lapis>
-        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kiri", "bawah"]} jenis="gumpal" warna={PARU_GELAP} tebal={180} blur={9} seed={91} /></Lapis>
+        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kiri"]} jenis="gumpal" warna={PARU_GELAP} tebal={170} blur={9} seed={91} /></Lapis>
       </Frame>
     </Palet>
   );
@@ -497,7 +497,7 @@ const S27c: React.FC = () => {
 
 export const babCD = {
   s17: [
-    shot(S17a, k({ labels: { "NOT FINISHED": [960, 160, "none"] }, from: [960, 540] }, [{ at: 0, x: 700, y: 500, z: 1.3 }, { at: "finished", x: 960, y: 580, z: 1.2 }, { at: "akhir", x: 1200, y: 640, z: 1.3, e: "rata" }])),
+    shot(S17a, k({ labels: { "NOT FINISHED": [960, 280, "none"] }, from: [960, 540] }, [{ at: 0, x: 700, y: 500, z: 1.3 }, { at: "finished", x: 960, y: 580, z: 1.2 }, { at: "akhir", x: 1200, y: 640, z: 1.3, e: "rata" }])),
     shot(S17b, k({ labels: { LEFTOVERS: [640, 220, "none"], "POWER STATIONS": [1300, 220, "none"] } }, [{ at: 0, x: 860, y: 530, z: 1.05 }, { at: "leftover", x: 960, y: 530, z: 1.25 }, { at: "akhir", x: 960, y: 530, z: 1.3, e: "rata" }])),
   ],
   s18: [
@@ -520,7 +520,7 @@ export const babCD = {
     shot(S21b, k({ labels: "own" }, [{ at: 0, x: 600, y: 560, z: 1.35 }, { at: "begun", x: 800, y: 560, z: 1.15 }, { at: "akhir", x: 960, y: 560, z: 1.05, e: "rata" }])),
   ],
   s22: [
-    shot(S22a, k({ labels: { "AIR SAC": [1450, 300] }, from: [960, 540] }, [{ at: 0, x: 960, y: 300, z: 1.0 }, { at: 2, x: 700, y: 700, z: 1.25 }, { at: "akhir", x: 1100, y: 760, z: 1.3, e: "rata" }])),
+    shot(S22a, k({ labels: { "AIR SAC": [1450, 300] }, from: [960, 540] }, [{ at: 0, x: 1000, y: 440, z: 1.0 }, { at: 2, x: 800, y: 560, z: 1.1 }, { at: "akhir", x: 1060, y: 600, z: 1.15, e: "rata" }])),
     shot(S22b, k({ labels: { "LOCKS ON": [1360, 560, "none"], "BRIGHT RED": [520, 540, "none"] }, from: [960, 700] }, [{ at: 0, x: 960, y: 480, z: 1.1 }, { at: "locks", x: 960, y: 640, z: 1.3 }, { at: "bright", x: 960, y: 600, z: 1.0 }, { at: "akhir", x: 960, y: 600, z: 1.0, e: "rata" }])),
     null,
   ],
