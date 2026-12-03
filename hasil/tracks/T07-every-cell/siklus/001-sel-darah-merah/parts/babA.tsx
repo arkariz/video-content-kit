@@ -120,7 +120,10 @@ const S03b: React.FC = () => {
     <Palet p={PLUM}>
       <Frame vignette={0.6}>
         <Lapis cam={cam} d={0.3}><rect x={-2000} y={-1500} width={6000} height={4000} fill="#0c0620" /><Cahaya x={960} y={300} r={900} c="#5a3a9a" o={0.6} /><Debu t={t} x={960} y={-200} n={40} arah={90} sebar={50} warna="#d8c8ff" /></Lapis>
+        <Lapis cam={cam} d={0.7}><Cahaya x={960} y={400} r={520} c="#ff9a6a" o={0.32} /></Lapis>
         <Lapis cam={cam} d={1}><TulangUtuh x={960} y={760} s={1.25} S={S} buka={1}><Cahaya x={-10} y={-330} r={190} c="#ff3050" o={0.75} /></TulangUtuh></Lapis>
+        <Lapis cam={cam} d={1.15}><Debu t={t} x={960} y={480} n={30} arah={100} sebar={160} jauh={900} warna="#ffd0e0" /></Lapis>
+        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["kiri", "bawah"]} jenis="gumpal" warna={["#0a0418", "#1c0c36", "#3a1c5a"]} tebal={190} blur={9} seed={33} /></Lapis>
       </Frame>
     </Palet>
   );
@@ -173,14 +176,14 @@ const S04b: React.FC = () => {
 /* ---------------- s05: kurir berbulan-bulan tanpa inti; paru ke otot ---------------- */
 const Pasak: React.FC<{ t: number; p: number }> = ({ t, p }) => <g>{Array.from({ length: 22 }, (_, i) => { const on = i / 22 < p, x = 80 + i * 87, y = 830 + Math.sin(i * 0.5) * 18; return <g key={i}><path d={kotak(x, y - 60, 22, 62, 11)} fill={on ? "#ffd23f" : "#5a1a3a"} />{on && <circle cx={x + 11} cy={y - 60} r={26 + Math.sin(t * 4 + i) * 3} fill="#ffe24a" opacity={0.2} />}</g>; })}</g>;
 const S05a: React.FC = () => {
-  const { t, dur, word, cam } = useShot(); const S: V2 = [1700, 360]; const b = kata(word, "brain", 1), m = kata(word, "months", 4.4);
+  const { t, dur, word, cam } = useShot(); const S: V2 = [1750, 300]; const b = kata(word, "brain", 1), m = kata(word, "months", 4.4);
   const px = mix(560, 1250, seg(t, 0, dur + 0.5));
   return (
     <Palet p={ANGGUR}>
       <Frame vignette={0.4}>
         <Lapis cam={cam} d={1}>
           <Lorong S={S} t={t} arus={0.9} sel={false}>
-            <SinarBesar x={S[0]} y={S[1]} rx={230} ry={300} t={t} rot={0} warna={["#fff6ee", "#ffc8a8", "#f0605a"]} />
+            <SinarBesar x={S[0]} y={S[1]} rx={200} ry={260} t={t} rot={0} o={0.8} warna={["#ffe2cc", "#ffb08a", "#e0504e"]} />
             <Pasak t={t} p={seg(t, m - 2.4, dur)} />
             <Protagonis x={px} y={500} r={235} S={S} t={t} tilt={0.2} />
             {t > b && <SelBukuSekolah x={px} y={500} r={235} p={(1 - seg(t, b + 1.2, b + 2)) * seg(t, b, b + 0.3)} />}
@@ -206,7 +209,7 @@ const S05b: React.FC = () => {
               return <Butiran key={i} x={x} y={y} r={17} o={masuk} />; })}
             <Protagonis x={px} y={py} r={150} S={S} t={t} />
             <Callout p={seg(t, co - 0.2, co + 1)} titik={[px + 60, py - 40]} pusat={[1180, 230]} r={120} warna="#8f96bc" isi="#1a0a24">
-              {Array.from({ length: 6 }, (_, i) => { const p = seg(t, co + 0.3 + i * 0.12, co + 1 + i * 0.12); return <Butiran key={i} x={mix(140, Math.cos(i * 1.05) * 46, p)} y={mix(-30 + i * 14, Math.sin(i * 1.05) * 46, p)} r={16} co2 o={p} />; })}
+              {Array.from({ length: 6 }, (_, i) => { const p = i < 2 ? 1 : seg(t, co + 0.3 + i * 0.12, co + 1 + i * 0.12); return <Butiran key={i} x={mix(140, Math.cos(i * 1.05) * 46, p)} y={mix(-30 + i * 14, Math.sin(i * 1.05) * 46, p)} r={16} co2 o={p} />; })}
             </Callout>
           </Lorong>
         </Lapis>
@@ -256,6 +259,9 @@ const S06b: React.FC = () => {
 };
 
 /* ---------------- s07: peta rute pagi, kamera mengunjungi tiap tempat ---------------- */
+const HangatPagi: React.FC = () => (
+  <g><defs><radialGradient id="pagiHangat" cx="0.12" cy="0" r="1.1"><stop offset="0" stopColor="#ffe6b0" stopOpacity={0.75} /><stop offset="0.45" stopColor="#ffb48a" stopOpacity={0.35} /><stop offset="1" stopColor="#ff9a80" stopOpacity={0} /></radialGradient></defs>
+    <rect x={-1200} y={-900} width={4320} height={2880} fill="url(#pagiHangat)" style={{ mixBlendMode: "screen" }} /></g>);
 const S07a: React.FC = () => {
   const { t, word, cam } = useShot(); const m = kata(word, "marrow", 3), l = kata(word, "lungs", 4.8), ot = kata(word, "muscle", 5.8), sp = kata(word, "spleen", 8.2);
   const nyala = [seg(t, m - 0.2, m + 0.2), seg(t, l - 0.2, l + 0.2), seg(t, ot - 0.2, ot + 0.2), seg(t, sp - 0.2, sp + 0.2)];
@@ -263,7 +269,7 @@ const S07a: React.FC = () => {
   return (
     <Palet p={PAGI}>
       <Frame vignette={0.4}>
-        <Lapis cam={cam} d={1}><Peta t={t} nyala={nyala} pos={pos} hari={0} sorotHari={0} /></Lapis>
+        <Lapis cam={cam} d={1}><Peta t={t} nyala={nyala} pos={pos} hari={0} sorotHari={0} /><HangatPagi /></Lapis>
         <Lapis cam={cam} d={0.5}><SinarBesar x={180} y={-60} rx={300} ry={240} t={t} rot={20} warna={["#fffdf0", "#ffe8a0", "#ffa060"]} o={0.9} /></Lapis>
         <Lapis cam={cam} d={1.25}><Bingkai t={t} sisi={["bawah", "kanan"]} jenis="daun" warna={["#120a2a", "#24164a", "#4a2a6a"]} tebal={170} blur={7} seed={71} /></Lapis>
       </Frame>
@@ -276,7 +282,7 @@ const S07b: React.FC = () => {
   return (
     <Palet p={PAGI}>
       <Frame vignette={0.4}>
-        <Lapis cam={cam} d={1}><Peta t={t} nyala={[1, 1, 1, 1]} pos={(0.75 + t * 0.12) % 1} hari={p} sorotHari={1} /></Lapis>
+        <Lapis cam={cam} d={1}><Peta t={t} nyala={[1, 1, 1, 1]} pos={(0.75 + t * 0.12) % 1} hari={p} sorotHari={1} /><HangatPagi /></Lapis>
         <Lapis cam={cam} d={0.5}><SinarBesar x={180} y={-60} rx={300} ry={240} t={t} rot={20} warna={["#fffdf0", "#ffe8a0", "#ffa060"]} o={0.9} /></Lapis>
         <Lapis cam={cam} d={1.25}><Bingkai t={t} sisi={["bawah", "kanan"]} jenis="daun" warna={["#120a2a", "#24164a", "#4a2a6a"]} tebal={170} blur={7} seed={71} /></Lapis>
         <Lapis cam={cam} d={1}>{t > h - 0.3 && <g><Angka x={960} y={575} teks={`~${Math.round(p * 120)}`} s={150} p={pop(t, h - 0.3, 0.3)} c="#ffe24a" /><Angka x={960} y={650} teks="days" s={56} p={pop(t, h - 0.2, 0.3)} /></g>}</Lapis>
@@ -361,7 +367,7 @@ export const babA = {
   ],
   s05: [
     shot(S05a, k({}, [{ at: 0, x: 700, y: 540, z: 1.2 }, { at: "akhir", x: 1150, y: 540, z: 1.2, e: "rata" }])),
-    shot(S05b, k({ from: [960, 540], labels: { COURIER: [960, 150, "none"], "CARBON DIOXIDE": [1180, 80, "none"] } }, [{ at: 0, x: 700, y: 520, z: 1.3 }, { at: "rest+0.8", x: 1220, y: 520, z: 1.3 }, { at: "carbon+0.6", x: 960, y: 520, z: 1.0 }])),
+    shot(S05b, k({ from: [960, 540], labels: { COURIER: [560, 230, "none"], "CARBON DIOXIDE": [1180, 415, "up"] } }, [{ at: 0, x: 700, y: 520, z: 1.3 }, { at: "rest+0.8", x: 1220, y: 520, z: 1.3 }, { at: "carbon+0.6", x: 960, y: 520, z: 1.0 }])),
   ],
   s06: [
     shot(S06a, k({ labels: { HEMOGLOBIN: [960, 170, "none"] } }, [{ at: 0, x: 960, y: 520, z: 1.7 }, { at: "more", z: 1.5 }, { at: "akhir", z: 1.0 }])),
@@ -369,7 +375,7 @@ export const babA = {
     shot(S06b, k({}, [{ at: 0, x: 960, y: 560, z: 1 }, { at: "akhir", x: 940, y: 560, z: 1.12 }])),
   ],
   s07: [
-    shot(S07a, k({ labels: { MARROW: [mx, my - 200, "none"], SPLEEN: [sx, sy - 200, "none"] } }, [{ at: 0, x: 960, y: 540, z: 1.12 }, { at: "marrow", x: mx + 200, y: my, z: 1.45 }, { at: "lungs", x: lx, y: ly + 120, z: 1.4 }, { at: "muscle", x: ox_ - 200, y: oy, z: 1.4 }, { at: "spleen", x: sx, y: sy - 80, z: 1.4 }, { at: "spleen+2.4", x: 960, y: 540, z: 1.04 }])),
+    shot(S07a, k({ labels: { MARROW: [mx, my - 200, "none"], SPLEEN: [sx + 260, 880, "none"] } }, [{ at: 0, x: 960, y: 540, z: 1.12 }, { at: "marrow", x: mx + 200, y: my, z: 1.45 }, { at: "lungs", x: lx, y: ly + 120, z: 1.4 }, { at: "muscle", x: ox_ - 200, y: oy, z: 1.4 }, { at: "spleen", x: sx, y: sy - 80, z: 1.4 }, { at: "spleen+2.4", x: 960, y: 540, z: 1.04 }])),
     null,
     shot(S07b, k({ labels: "own" }, [{ at: 0, x: 960, y: 560, z: 1.18 }, { at: "akhir", x: 960, y: 560, z: 1.0 }])),
   ],

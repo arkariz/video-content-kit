@@ -18,7 +18,7 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Matahari sore besar, sosok utuh, daun gelap di tepi; callout MISSING terbaca di atas latar depan. Lembar gerak: tarik mundur lalu dorong ke lengan berjalan.",
+      "catatan": "Tidak diubah sejak putaran 7; still sama.",
       "kritik": [],
       "lulus": true,
       "riwayat": [
@@ -182,6 +182,29 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s01-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s01-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 5,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Matahari sore besar, sosok utuh, daun gelap di tepi; callout MISSING terbaca di atas latar depan. Lembar gerak: tarik mundur lalu dorong ke lengan berjalan.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -201,7 +224,7 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Sumsum magenta, iris dari s01 bersih. Tiga pil (THE 'BRAIN', CONTROL CENTER, DNA INSIDE) berdekatan di kiri atas tapi tidak bertumpuk.",
+      "catatan": "Tidak diubah sejak putaran 7; still sama.",
       "kritik": [],
       "lulus": true,
       "riwayat": [
@@ -386,6 +409,28 @@
           "catatan": "DNA INSIDE di kiri inti, terpisah dari caption.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s02-Master16x9-shot1.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Sumsum magenta, iris dari s01 bersih. Tiga pil (THE 'BRAIN', CONTROL CENTER, DNA INSIDE) berdekatan di kiri atas tapi tidak bertumpuk.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -406,12 +451,12 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Shot 1 (WHY?, lampu sorot plum) kuat. Shot 2: tulang berdiri sendiri di bidang nila rata, tanpa latar depan dan tanpa debu, jadi terlihat seperti ikon.",
+      "catatan": "Debu dan pendar hangat sudah ada, tetapi tulang masih di bidang gelap rata; Bingkai tidak terlihat.",
       "kritik": [
         {
-          "masalah": "s03 shot 2 tulang di latar rata tanpa kedalaman",
-          "penyebab": "TulangUtuh digambar tanpa Bingkai dan Debu; palet PLUM hanya gradasi",
-          "perbaikan": "tambah Debu dan Bingkai gelap di dua tepi, pendar hangat di belakang kepala tulang",
+          "masalah": "latar depan s03 shot 2 tidak terlihat",
+          "penyebab": "warna Bingkai (#0a0418) hampir sama dengan latar (#0c0620), jadi tidak ada beda nilai",
+          "perbaikan": "naikkan latar ke ungu tengah dengan pendar plum besar di belakang tulang, sehingga tepi hitam terbaca",
           "hasil": null
         }
       ],
@@ -591,6 +636,36 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s03-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s03-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 3,
+            "komposisi": 4,
+            "kedalaman": 3,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Shot 1 (WHY?, lampu sorot plum) kuat. Shot 2: tulang berdiri sendiri di bidang nila rata, tanpa latar depan dan tanpa debu, jadi terlihat seperti ikon.",
+          "kritik": [
+            {
+              "masalah": "s03 shot 2 tulang di latar rata tanpa kedalaman",
+              "penyebab": "TulangUtuh digambar tanpa Bingkai dan Debu; palet PLUM hanya gradasi",
+              "perbaikan": "tambah Debu dan Bingkai gelap di dua tepi, pendar hangat di belakang kepala tulang",
+              "hasil": null
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -612,7 +687,7 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Ruang kendali inti, buku DNA, protein di meja, salinan meluncur keluar; palet mawar terbaca.",
+      "catatan": "Tidak diubah sejak putaran 7; still sama.",
       "kritik": [],
       "lulus": true,
       "riwayat": [
@@ -783,6 +858,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s04-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s04-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s04-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Ruang kendali inti, buku DNA, protein di meja, salinan meluncur keluar; palet mawar terbaca.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -794,37 +893,18 @@
       "skor": {
         "siluet": 4,
         "kompleksitas": 4,
-        "hierarki": 3,
+        "hierarki": 4,
         "material": 4,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 4,
-        "komposisi": 3,
+        "komposisi": 4,
         "kedalaman": 4,
         "akurasi": 4,
-        "polesan": 3
+        "polesan": 4
       },
-      "catatan": "Lorong dan pasak hari terbaca, tetapi cahaya ujung lorong putih menyilaukan dan lebih besar dari sel; di shot 2 label COURIER dan CARBON DIOXIDE bertumpuk di atas, callout CO2 masih kosong di frame still.",
-      "kritik": [
-        {
-          "masalah": "s05a SinarBesar ujung lorong terlalu putih dan besar",
-          "penyebab": "o=1, rx/ry besar, posisi [1700,360] dekat sel",
-          "perbaikan": "o≈0.8, pusat [1750,300], rx 200, ry 260",
-          "hasil": null
-        },
-        {
-          "masalah": "s05b label COURIER dan CARBON DIOXIDE bertumpuk",
-          "penyebab": "keduanya ditaruh di y 80-150 dekat tengah atas",
-          "perbaikan": "COURIER ke [560,230]; CARBON DIOXIDE ke [1180,415,'up'] di bawah callout",
-          "hasil": null
-        },
-        {
-          "masalah": "callout CO2 kosong di frame still",
-          "penyebab": "manik CO2 baru tiba setelah titik still",
-          "perbaikan": "manik pertama sudah ada di dalam callout sejak callout terbuka",
-          "hasil": null
-        }
-      ],
-      "lulus": false,
+      "catatan": "Cahaya ujung lorong lembut dan tidak lagi menyaingi sel; COURIER dan CARBON DIOXIDE terpisah; callout CO2 berisi manik sejak terbuka.",
+      "kritik": [],
+      "lulus": true,
       "riwayat": [
         {
           "putaran": 1,
@@ -986,6 +1066,48 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s05-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s05-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 3,
+            "material": 4,
+            "cahaya": 3,
+            "lingkungan": 4,
+            "komposisi": 3,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Lorong dan pasak hari terbaca, tetapi cahaya ujung lorong putih menyilaukan dan lebih besar dari sel; di shot 2 label COURIER dan CARBON DIOXIDE bertumpuk di atas, callout CO2 masih kosong di frame still.",
+          "kritik": [
+            {
+              "masalah": "s05a SinarBesar ujung lorong terlalu putih dan besar",
+              "penyebab": "o=1, rx/ry besar, posisi [1700,360] dekat sel",
+              "perbaikan": "o≈0.8, pusat [1750,300], rx 200, ry 260",
+              "hasil": null
+            },
+            {
+              "masalah": "s05b label COURIER dan CARBON DIOXIDE bertumpuk",
+              "penyebab": "keduanya ditaruh di y 80-150 dekat tengah atas",
+              "perbaikan": "COURIER ke [560,230]; CARBON DIOXIDE ke [1180,415,'up'] di bawah callout",
+              "hasil": null
+            },
+            {
+              "masalah": "callout CO2 kosong di frame still",
+              "penyebab": "manik CO2 baru tiba setelah titik still",
+              "perbaikan": "manik pertama sudah ada di dalam callout sejak callout terbuka",
+              "hasil": null
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -1007,7 +1129,7 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Close-up hemoglobin lalu tarik mundur ke ladang memadat; rak buku di shot terakhir.",
+      "catatan": "Tidak diubah sejak putaran 7; still sama.",
       "kritik": [],
       "lulus": true,
       "riwayat": [
@@ -1178,6 +1300,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s06-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s06-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s06-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Close-up hemoglobin lalu tarik mundur ke ladang memadat; rak buku di shot terakhir.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -1190,31 +1336,18 @@
       "skor": {
         "siluet": 4,
         "kompleksitas": 4,
-        "hierarki": 3,
+        "hierarki": 4,
         "material": 4,
-        "cahaya": 3,
-        "lingkungan": 3,
+        "cahaya": 4,
+        "lingkungan": 4,
         "komposisi": 4,
         "kedalaman": 4,
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Peta dan cincin ~120 hari terbaca, tetapi rasa pagi hampir hilang karena tanah peta tetap ungu; label SPLEEN melayang di tengah peta saat kamera di limpa.",
-      "kritik": [
-        {
-          "masalah": "palet PAGI tidak terbaca",
-          "penyebab": "Peta memakai warna tanah tetap, hanya langit yang berubah",
-          "perbaikan": "beri lapisan cahaya pagi hangat di atas peta dan naikkan nilai tanah lewat overlay persik",
-          "hasil": null
-        },
-        {
-          "masalah": "label SPLEEN tidak menempel ke limpa",
-          "penyebab": "posisi label tetap tidak sama dengan titikPeta limpa",
-          "perbaikan": "pakai koordinat titikPeta limpa untuk label",
-          "hasil": null
-        }
-      ],
-      "lulus": false,
+      "catatan": "Matahari pagi dan cahaya hangat di kiri atas membuat peta terasa pagi; label SPLEEN di samping limpa.",
+      "kritik": [],
+      "lulus": true,
       "riwayat": [
         {
           "putaran": 1,
@@ -1409,6 +1542,43 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s07-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s07-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s07-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 3,
+            "material": 4,
+            "cahaya": 3,
+            "lingkungan": 3,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Peta dan cincin ~120 hari terbaca, tetapi rasa pagi hampir hilang karena tanah peta tetap ungu; label SPLEEN melayang di tengah peta saat kamera di limpa.",
+          "kritik": [
+            {
+              "masalah": "palet PAGI tidak terbaca",
+              "penyebab": "Peta memakai warna tanah tetap, hanya langit yang berubah",
+              "perbaikan": "beri lapisan cahaya pagi hangat di atas peta dan naikkan nilai tanah lewat overlay persik",
+              "hasil": null
+            },
+            {
+              "masalah": "label SPLEEN tidak menempel ke limpa",
+              "penyebab": "posisi label tetap tidak sama dengan titikPeta limpa",
+              "perbaikan": "pakai koordinat titikPeta limpa untuk label",
+              "hasil": null
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -1430,7 +1600,7 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Senja, RARE?, token 25T/84%, penggaris 1 MILLIMETER dengan 100+; terbaca.",
+      "catatan": "Tidak diubah sejak putaran 7; still sama.",
       "kritik": [],
       "lulus": true,
       "riwayat": [
@@ -1613,6 +1783,30 @@
             "polesan": 4
           },
           "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s08-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s08-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s08-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Senja, RARE?, token 25T/84%, penggaris 1 MILLIMETER dengan 100+; terbaca.",
           "kritik": [],
           "lulus": true
         }
@@ -1807,6 +2001,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s09-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s09-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s09-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -1975,6 +2193,29 @@
           "still": [
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s10-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s10-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s10-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s10-Master16x9-shot2.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -2183,6 +2424,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s11-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s11-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s11-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -2351,6 +2616,29 @@
           "still": [
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s12-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s12-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s12-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s12-Master16x9-shot2.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -2565,6 +2853,29 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s13-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s13-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -2755,6 +3066,30 @@
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s14-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s14-Master16x9-shot2.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s14-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s14-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s14-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s14-Master16x9-shot3.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -2989,6 +3324,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s15-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s15-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s15-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -3181,6 +3540,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s16-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s16-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s16-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -3349,6 +3732,29 @@
           "still": [
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s17-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s17-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s17-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s17-Master16x9-shot2.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -3563,6 +3969,29 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s18-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s18-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -3753,6 +4182,30 @@
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s19-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s19-Master16x9-shot2.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s19-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "MORE SURFACE dan PER VOLUME bertumpuk rapi di atas cakram.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s19-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s19-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s19-Master16x9-shot3.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -3987,6 +4440,30 @@
           "catatan": "Teks shot ketiga tampak penuh pada detik 11,2.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s20-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s20-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s20-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Teks shot ketiga tampak penuh pada detik 11,2.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -4205,6 +4682,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s21-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s21-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s21-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -4395,6 +4896,30 @@
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s22-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s22-Master16x9-shot2.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s22-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Pita udara di atas masih paling polos.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s22-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s22-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s22-Master16x9-shot3.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -4621,6 +5146,29 @@
           "catatan": "Jantung disederhanakan; bentuknya dekat dengan ikon hati.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s23-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s23-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Jantung disederhanakan; bentuknya dekat dengan ikon hati.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -4789,6 +5337,29 @@
           "still": [
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s24-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s24-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s24-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s24-Master16x9-shot2.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -5003,6 +5574,29 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s25-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s25-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -5185,6 +5779,29 @@
           "still": [
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s26-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s26-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s26-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s26-Master16x9-shot2.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -5393,6 +6010,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s27-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s27-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s27-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -5577,6 +6218,29 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s28-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s28-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -5745,6 +6409,29 @@
           "still": [
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s29-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s29-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s29-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s29-Master16x9-shot2.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -5967,6 +6654,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s30-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s30-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s30-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -6157,6 +6868,30 @@
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s31-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s31-Master16x9-shot2.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s31-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s31-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s31-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s31-Master16x9-shot3.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -6391,6 +7126,30 @@
           "catatan": "Angka burung kini ~6 WEEKS, terbaca.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s32-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s32-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s32-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Angka burung kini ~6 WEEKS, terbaca.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -6597,6 +7356,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s33-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s33-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s33-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -6787,6 +7570,30 @@
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s34-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s34-Master16x9-shot2.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s34-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s34-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s34-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s34-Master16x9-shot3.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -7016,6 +7823,30 @@
           "catatan": "Teks pindah ke atas kedua sel, tidak lagi berdesakan dengan caption.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s35-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s35-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s35-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Teks pindah ke atas kedua sel, tidak lagi berdesakan dengan caption.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -7184,6 +8015,29 @@
           "still": [
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s36-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s36-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s36-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s36-Master16x9-shot2.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -7418,6 +8272,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s37-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s37-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s37-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -7586,6 +8464,29 @@
           "still": [
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s38-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s38-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s38-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s38-Master16x9-shot2.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -7851,6 +8752,29 @@
           "catatan": "Letupan di tampilan tegak diperkecil; hati, limpa, dan kedua label terbaca. 16:9 tidak berubah.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s39-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s39-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Letupan di tampilan tegak diperkecil; hati, limpa, dan kedua label terbaca. 16:9 tidak berubah.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -8057,6 +8981,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s40-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s40-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s40-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -8239,6 +9187,29 @@
           "still": [
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s41-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-7/s41-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s41-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s41-Master16x9-shot2.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -8461,6 +9432,30 @@
           "catatan": "Terbaca di still resmi.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s42-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s42-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s42-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Terbaca di still resmi.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     },
@@ -8652,6 +9647,29 @@
           "catatan": "Caption baru terbaca; susunan tidak berubah.",
           "kritik": [],
           "lulus": true
+        },
+        {
+          "putaran": 8,
+          "tanggal": "2026-12-03",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s43-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/001-sel-darah-merah/04-still/putaran-8/s43-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Caption baru terbaca; susunan tidak berubah.",
+          "kritik": [],
+          "lulus": true
         }
       ]
     }
@@ -8659,6 +9677,6 @@
   "kreator": {
     "disetujui": false
   },
-  "putaran": 7,
-  "dirender": "2026-12-03T12:29:50.849Z"
+  "putaran": 8,
+  "dirender": "2026-12-03T12:34:59.621Z"
 }
