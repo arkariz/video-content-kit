@@ -77,7 +77,7 @@ export const BadanNeutrofil: React.FC<{ d: string; cx: number; cy: number; r: nu
 
 /** tata letak lobus: 2 sampai 5 lobus mengelilingi pusat, seperti acuan (empat kacang besar membentuk cincin) */
 export const tataLobus = (n: number, r: number, seed: number, t: number, sx = 1, sy = 1): Lobus[] =>
-  Array.from({ length: n }, (_, i) => { const a = (-150 + i * (n > 1 ? 330 / n : 0) + (R(seed + i, 5) - 0.5) * 40 + Math.sin(t * 0.6 + i) * 3) * Math.PI / 180, q = r * (n > 2 ? 0.33 + (R(seed + i, 6) - 0.5) * 0.12 : 0.26);
+  Array.from({ length: n }, (_, i) => { const a = (-150 + i * (n > 1 ? 330 / n : 0) + (R(seed + i, 5) - 0.5) * 24 + Math.sin(t * 0.6 + i) * 3) * Math.PI / 180, q = r * (n > 2 ? 0.38 + (R(seed + i, 6) - 0.5) * 0.08 : 0.26);
     return [Math.cos(a) * q * sx + r * 0.08, Math.sin(a) * q * sy + r * 0.02, r * ((i === 1 ? 0.3 : 0.25) + R(seed + i, 7) * 0.03), (a * 180) / Math.PI + 90 + (R(seed + i, 8) - 0.5) * 70]; });
 
 /** neutrofil (C06, C13): protagonis. rim = cincin kuning tipis di luar kontur bawah (penanda protagonis, 03-visual.json) */
@@ -142,18 +142,19 @@ export const DindingVenula: React.FC<{ x0: number; x1: number; y: number; h: num
   const yy = (x: number) => y + b * (1 - ((x - (x0 + x1) / 2) / ((x1 - x0) / 2)) ** 2);
   return (<g>
     {xs.slice(0, -1).map((a, i) => { const z = xs[i + 1], g = (celahX !== undefined && Math.abs(z - celahX) < 1 ? buka : 0) + 5, g0 = (celahX !== undefined && Math.abs(a - celahX) < 1 ? buka : 0) + 5;
-      const A = a + g0, Z = z - g, mid = (A + Z) / 2, ym = yy(mid) + Math.sin(i * 2.1 + seed) * h * 0.05, H = h * (0.5 + 0.06 * Math.sin(i * 1.7 + seed)), rr = Math.min(H * 0.95, (Z - A) * 0.3), gem = H * 0.18;
+      const A = a + g0, Z = z - g, mid = (A + Z) / 2, ym = yy(mid) + Math.sin(i * 2.1 + seed) * h * 0.05, H = h * (0.5 + 0.06 * Math.sin(i * 1.7 + seed)), rr = Math.min(H, (Z - A) * 0.45), gem = H * 0.3;
       const w = ENDO_RAGAM[(i + seed) % ENDO_RAGAM.length], cx = mid + Math.sin(i * 1.3 + seed) * (Z - A) * 0.12;
       const d = `M${f(A + rr)} ${f(ym - H)}Q${f(mid)} ${f(ym - H - gem)} ${f(Z - rr)} ${f(ym - H)}Q${f(Z)} ${f(ym - H)} ${f(Z)} ${f(ym - H + rr)}L${f(Z)} ${f(ym + H - rr)}Q${f(Z)} ${f(ym + H)} ${f(Z - rr)} ${f(ym + H)}Q${f(mid)} ${f(ym + H + gem * 0.6)} ${f(A + rr)} ${f(ym + H)}Q${f(A)} ${f(ym + H)} ${f(A)} ${f(ym + H - rr)}L${f(A)} ${f(ym - H + rr)}Q${f(A)} ${f(ym - H)} ${f(A + rr)} ${f(ym - H)}Z`;
       return <g key={i}>
         <Cahaya x={mid} y={ym} r={(Z - A) * 0.55} c={w[2]} o={0.22 + 0.2 * nyala} />
         <Organ d={d} x={mid} y={ym} r={(Z - A) * 0.6} w={w} S={S} terang>
-          <path d={d} fill="none" stroke={w[3]} strokeWidth={H * 0.22} opacity={0.4} />
+          <Cahaya x={mid} y={ym} r={(Z - A) * 0.5} c={w[3]} o={0.25} />
+          <path d={d} fill="none" stroke={w[3]} strokeWidth={H * 0.3} opacity={0.5} />
           {Array.from({ length: 7 }, (_, k) => <circle key={k} cx={f(A + (Z - A) * R(seed + i * 9 + k, 4))} cy={f(ym + (R(seed + i * 9 + k, 5) - 0.5) * H * 1.2)} r={f(H * (0.04 + R(seed + i * 9 + k, 6) * 0.05))} fill={w[3]} opacity={0.5} />)}
-          <Cahaya x={cx} y={ym} r={H * 0.95} c="#8ff8ff" o={0.55} />
-          <ellipse cx={f(cx)} cy={f(ym)} rx={f(H * 0.5)} ry={f(H * 0.46)} fill="#1aa8d8" />
-          <ellipse cx={f(cx)} cy={f(ym + H * 0.06)} rx={f(H * 0.42)} ry={f(H * 0.36)} fill="#2cd2f4" />
-          <ellipse cx={f(cx - H * 0.14)} cy={f(ym - H * 0.18)} rx={f(H * 0.16)} ry={f(H * 0.09)} fill="#ffffff" opacity={0.7} />
+          <Cahaya x={cx} y={ym} r={H * 1.2} c="#8ff8ff" o={0.6} />
+          <ellipse cx={f(cx)} cy={f(ym)} rx={f(H * 0.64)} ry={f(H * 0.58)} fill="#1aa8d8" />
+          <ellipse cx={f(cx)} cy={f(ym + H * 0.07)} rx={f(H * 0.54)} ry={f(H * 0.46)} fill="#2cd2f4" />
+          <ellipse cx={f(cx - H * 0.18)} cy={f(ym - H * 0.22)} rx={f(H * 0.2)} ry={f(H * 0.11)} fill="#ffffff" opacity={0.75} />
         </Organ>
         <path d={`M${f(A + rr)} ${f(ym - H + H * 0.1)}Q${f(mid)} ${f(ym - H - gem + H * 0.1)} ${f(Z - rr)} ${f(ym - H + H * 0.1)}`} stroke="#ffffff" strokeWidth={H * 0.07} fill="none" strokeLinecap="round" opacity={0.45 + 0.3 * nyala} />
       </g>; })}
@@ -172,8 +173,9 @@ export const JaringanLatar: React.FC<{ box: [number, number, number, number]; n:
   <g>
     {Array.from({ length: n }, (_, i) => { const x = box[0] + R(seed + i, 1) * box[2], y = box[1] + R(seed + i, 2) * box[3], rr = r[0] + R(seed + i, 3) * (r[1] - r[0]), d = gumpal(x, y, rr * (1 + R(seed + i, 4) * 0.4), rr, seed + i, 0.16, 9, t * 0.3);
       return <g key={i}>
-        <path d={d} fill="#1e0c44" />
-        <path d={d} fill="none" stroke={i % 3 ? "#8a2ab0" : "#a03ac8"} strokeWidth={rr * 0.28} opacity={0.85} />
+        <path d={d} fill="#2a1058" />
+        <Cahaya x={x} y={y} r={rr * 1.1} c="#b040d0" o={0.35} />
+        <path d={d} fill="none" stroke={i % 3 ? "#8a2ab0" : "#a03ac8"} strokeWidth={rr * 0.38} opacity={0.85} />
         <path d={d} fill="none" stroke="#d070f0" strokeWidth={rr * 0.06} opacity={0.5} />
         <Cahaya x={x + rr * 0.15} y={y} r={rr * 0.6} c="#3ad8ff" o={0.5} />
         <circle cx={x + rr * 0.15} cy={y} r={rr * 0.24} fill="#22a6d6" />

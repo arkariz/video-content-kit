@@ -36,10 +36,10 @@ export const DalamVenula: React.FC<{ S: V2; t: number; cam: any; vertical: boole
       <Lapis cam={cam} d={1}>
         {/* jaringan di luar dinding: latar nila, sel jaringan bercincin, serat, bintik emas */}
         <path d={`M-400 ${dinding}L2400 ${dinding}L2400 1500L-400 1500Z`} fill="#140a36" />
-        <Buram b={4} o={0.9}><JaringanLatar box={[-300, dinding + 70, 2500, 520]} n={16} seed={13} t={t} r={[60, 95]} bintik={70} /></Buram>
+        <Buram b={4} o={0.9}><JaringanLatar box={[-300, dinding + 70, 2500, 520]} n={22} seed={13} t={t} r={[60, 95]} bintik={80} /></Buram>
         <Serat n={22} seed={5} box={[-300, dinding + 50, 2500, 440]} c="#6a3aa0" t={t} w={8} o={0.55} />
         {serpih && <SerpihKayu x={2200} y={1180} len={900} w={150} a={-165} S={S} />}
-        <DindingVenula x0={-300} x1={2300} y={dinding} h={110} S={S} t={t} n={9} b={-20} celahX={celahX} buka={buka} nyala={nyala} />
+        <DindingVenula x0={-300} x1={2300} y={dinding} h={110} S={S} t={t} n={13} b={-20} celahX={celahX} buka={buka} nyala={nyala} />
         {children}
       </Lapis>
       <Lapis cam={cam} d={1.2}><Debu t={t} x={S[0]} y={S[1]} n={vertical ? 14 : 26} arah={0} sebar={30} warna="#ffd890" /></Lapis>

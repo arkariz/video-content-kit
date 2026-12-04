@@ -54,3 +54,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-04: Kreator menyetujui naskah siklus 002 (versi nada perang, 1.391 kata). Berikutnya produksi: baca EVALUASI.md P01b dan gambar target, tulis 04-shots.tsx, putaran still.
 - 2026-12-04: Still putaran 2 (s01, s08, s21) dinilai, belum lulus: jari dan jam pasir kini terbaca, dinding dan dermis masih kosong. Kreator memutuskan tanpa TTS Indonesia (audio ID dari YouTube).
 - 2026-12-04: Atas catatan kreator, neutrofil digambar ulang mengikuti acuan 07-neutrofil.jpg (membran kaca, isi menyala, empat lobus kacang, benang, butiran warna-warni). Still putaran 3 dinilai, belum lulus.
+- 2026-12-04: Atas catatan kreator, dinding venula (kapsul kaca toska berinti menyala) dan lingkungan (dinding seberang, sel jaringan bercincin, bintik emas) mengikuti acuan 06/07. Still putaran 4 dan 5 dinilai, belum lulus (jari s01 dan susunan lobus tersisa).

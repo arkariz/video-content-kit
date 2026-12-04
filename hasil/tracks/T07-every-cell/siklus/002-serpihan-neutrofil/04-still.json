@@ -18,14 +18,8 @@
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 4. Shot 2 sekarang punya dinding, mosaik dinding seberang, dan jaringan; neutrofil duduk di atas dinding. Shot 1 (jari) belum diubah sejak putaran 2.",
+      "catatan": "Putaran 5. Shot 2 baik; shot 1 jari belum diperbaiki.",
       "kritik": [
-        {
-          "masalah": "sel endotel masih balok panjang bersudut membulat, inti kecil, kesan kaca lemah (acuan 06: kapsul gemuk, inti besar menyala)",
-          "penyebab": "9 sel untuk 2600 px sehingga tiap sel 290 px dengan tinggi 110; inti rx 0.5H; pita membran tipis",
-          "perbaikan": "13 sel, ujung bulat penuh dan perut menggembung, inti rx 0.62H dengan halo, pita membran terang lebih tebal dan isi lebih tembus",
-          "hasil": ""
-        },
         {
           "masalah": "shot 1 jari: tepi gelap seperti sosis, kulit polos",
           "penyebab": "belum dikerjakan",
@@ -184,6 +178,42 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 4,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-4/s01-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-4/s01-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 3,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 4,
+            "komposisi": 3,
+            "kedalaman": 4,
+            "akurasi": 3,
+            "polesan": 3
+          },
+          "catatan": "Putaran 4. Shot 2 sekarang punya dinding, mosaik dinding seberang, dan jaringan; neutrofil duduk di atas dinding. Shot 1 (jari) belum diubah sejak putaran 2.",
+          "kritik": [
+            {
+              "masalah": "sel endotel masih balok panjang bersudut membulat, inti kecil, kesan kaca lemah (acuan 06: kapsul gemuk, inti besar menyala)",
+              "penyebab": "9 sel untuk 2600 px sehingga tiap sel 290 px dengan tinggi 110; inti rx 0.5H; pita membran tipis",
+              "perbaikan": "13 sel, ujung bulat penuh dan perut menggembung, inti rx 0.62H dengan halo, pita membran terang lebih tebal dan isi lebih tembus",
+              "hasil": ""
+            },
+            {
+              "masalah": "shot 1 jari: tepi gelap seperti sosis, kulit polos",
+              "penyebab": "belum dikerjakan",
+              "perbaikan": "lihat kritik putaran 2",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -202,26 +232,14 @@
         "komposisi": 4,
         "kedalaman": 4,
         "akurasi": 4,
-        "polesan": 3
+        "polesan": 4
       },
-      "catatan": "Putaran 4 (atas catatan kreator: dinding dan lingkungan mengikuti acuan 07/06). Dinding kini kapsul kaca toska dengan inti, dinding seberang tampak sebagai mosaik buram, jaringan luar berisi sel bercincin dan bintik emas. Lingkungan tidak lagi hampa.",
+      "catatan": "Putaran 5. Sel endotel kini kapsul gemuk dengan inti besar menyala seperti acuan 06; jaringan luar padat sel bercincin dan bintik emas; dinding seberang mengisi kedalaman lumen.",
       "kritik": [
         {
-          "masalah": "sel endotel masih balok panjang bersudut membulat, inti kecil, kesan kaca lemah (acuan 06: kapsul gemuk, inti besar menyala)",
-          "penyebab": "9 sel untuk 2600 px sehingga tiap sel 290 px dengan tinggi 110; inti rx 0.5H; pita membran tipis",
-          "perbaikan": "13 sel, ujung bulat penuh dan perut menggembung, inti rx 0.62H dengan halo, pita membran terang lebih tebal dan isi lebih tembus",
-          "hasil": ""
-        },
-        {
-          "masalah": "sel jaringan latar hanya garis cincin tipis, kurang padat di bingkai",
-          "penyebab": "stroke 0.28 rr dan isi gelap pekat, 16 sel tersebar di 2500 px",
-          "perbaikan": "isi kabut magenta lembut di dalam cincin, cincin lebih tebal, 22 sel",
-          "hasil": ""
-        },
-        {
-          "masalah": "lobus inti menggumpal seperti angka 3",
-          "penyebab": "jitter sudut ±20° dan jarak acak membuat dua lobus saling tumpuk",
-          "perbaikan": "jarak 0.38r, jitter sudut ±12°, jitter jarak ±0.04",
+          "masalah": "s08 lobus masih tersusun seperti angka 3 (dua lobus menempel)",
+          "penyebab": "sudut acak seed 3 menaruh lobus 2 dan 3 berdekatan",
+          "perbaikan": "atur sudut lobus tetap untuk 4 lobus (sekitar -130, -40, 50, 140) dengan jitter kecil",
           "hasil": ""
         }
       ],
@@ -358,6 +376,48 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 4,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-4/s08-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-4/s08-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 4 (atas catatan kreator: dinding dan lingkungan mengikuti acuan 07/06). Dinding kini kapsul kaca toska dengan inti, dinding seberang tampak sebagai mosaik buram, jaringan luar berisi sel bercincin dan bintik emas. Lingkungan tidak lagi hampa.",
+          "kritik": [
+            {
+              "masalah": "sel endotel masih balok panjang bersudut membulat, inti kecil, kesan kaca lemah (acuan 06: kapsul gemuk, inti besar menyala)",
+              "penyebab": "9 sel untuk 2600 px sehingga tiap sel 290 px dengan tinggi 110; inti rx 0.5H; pita membran tipis",
+              "perbaikan": "13 sel, ujung bulat penuh dan perut menggembung, inti rx 0.62H dengan halo, pita membran terang lebih tebal dan isi lebih tembus",
+              "hasil": ""
+            },
+            {
+              "masalah": "sel jaringan latar hanya garis cincin tipis, kurang padat di bingkai",
+              "penyebab": "stroke 0.28 rr dan isi gelap pekat, 16 sel tersebar di 2500 px",
+              "perbaikan": "isi kabut magenta lembut di dalam cincin, cincin lebih tebal, 22 sel",
+              "hasil": ""
+            },
+            {
+              "masalah": "lobus inti menggumpal seperti angka 3",
+              "penyebab": "jitter sudut ±20° dan jarak acak membuat dua lobus saling tumpuk",
+              "perbaikan": "jarak 0.38r, jitter sudut ±12°, jitter jarak ±0.04",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -375,20 +435,14 @@
         "komposisi": 4,
         "kedalaman": 4,
         "akurasi": 4,
-        "polesan": 3
+        "polesan": 4
       },
-      "catatan": "Putaran 4. Celah di antara dua sel endotel kini terbaca sebagai jalan keluar; dermis berisi sel jaringan dan staph.",
+      "catatan": "Putaran 5. Celah di antara dua sel endotel terbaca, dermis penuh. Leher jam pasir bisa lebih panjang menembus tebal dinding.",
       "kritik": [
         {
-          "masalah": "sel endotel masih balok panjang bersudut membulat, inti kecil, kesan kaca lemah (acuan 06: kapsul gemuk, inti besar menyala)",
-          "penyebab": "9 sel untuk 2600 px sehingga tiap sel 290 px dengan tinggi 110; inti rx 0.5H; pita membran tipis",
-          "perbaikan": "13 sel, ujung bulat penuh dan perut menggembung, inti rx 0.62H dengan halo, pita membran terang lebih tebal dan isi lebih tembus",
-          "hasil": ""
-        },
-        {
-          "masalah": "sel jaringan latar hanya garis cincin tipis, kurang padat di bingkai",
-          "penyebab": "stroke 0.28 rr dan isi gelap pekat, 16 sel tersebar di 2500 px",
-          "perbaikan": "isi kabut magenta lembut di dalam cincin, cincin lebih tebal, 22 sel",
+          "masalah": "leher jam pasir pendek dibanding tebal dinding 110 px",
+          "penyebab": "kurva leher dihitung dari titik y0 saja",
+          "perbaikan": "leher lurus sepanjang tebal dinding (y0 ± 55)",
           "hasil": ""
         }
       ],
@@ -516,6 +570,41 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 4,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-4/s21-Master16x9-shot1.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 4. Celah di antara dua sel endotel kini terbaca sebagai jalan keluar; dermis berisi sel jaringan dan staph.",
+          "kritik": [
+            {
+              "masalah": "sel endotel masih balok panjang bersudut membulat, inti kecil, kesan kaca lemah (acuan 06: kapsul gemuk, inti besar menyala)",
+              "penyebab": "9 sel untuk 2600 px sehingga tiap sel 290 px dengan tinggi 110; inti rx 0.5H; pita membran tipis",
+              "perbaikan": "13 sel, ujung bulat penuh dan perut menggembung, inti rx 0.62H dengan halo, pita membran terang lebih tebal dan isi lebih tembus",
+              "hasil": ""
+            },
+            {
+              "masalah": "sel jaringan latar hanya garis cincin tipis, kurang padat di bingkai",
+              "penyebab": "stroke 0.28 rr dan isi gelap pekat, 16 sel tersebar di 2500 px",
+              "perbaikan": "isi kabut magenta lembut di dalam cincin, cincin lebih tebal, 22 sel",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     }
@@ -523,6 +612,6 @@
   "kreator": {
     "disetujui": false
   },
-  "dirender": "2026-12-04T07:01:25.743Z",
-  "putaran": 3
+  "dirender": "2026-12-04T07:02:33.688Z",
+  "putaran": 4
 }
