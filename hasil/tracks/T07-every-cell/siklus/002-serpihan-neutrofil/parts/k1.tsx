@@ -244,7 +244,7 @@ const S06 = (jaga: boolean): React.FC => () => {
     <Dermis S={S} t={t} cam={cam} vertical={vertical}>
       {jaga && <rect x={-400} y={-400} width={2800} height={1900} fill="#0a0420" opacity={0.35} />}
       <Makrofag x={vertical ? 880 : 680} y={vertical ? 470 : 460} r={vertical ? 120 : 165} S={S} t={t} raih={raih} nyala={(jaga ? 0.7 : 0.35) + 0.4 * pulsa} />
-      <SelMast x={vertical ? 1100 : 1220} y={vertical ? 700 : 700} r={vertical ? 66 : 90} S={S} t={t} nyala={(jaga ? 0.6 : 0.25 * seg(t, al, al + 0.6)) + 0.4 * pulsa} />
+      <SelMast x={vertical ? 980 : 1220} y={vertical ? 650 : 700} r={vertical ? 66 : 90} S={S} t={t} nyala={(jaga ? 0.6 : 0.25 * seg(t, al, al + 0.6)) + 0.4 * pulsa} />
     </Dermis>);
 };
 
@@ -401,8 +401,8 @@ const S11 = (larut: boolean): React.FC => () => {
         <Makrofag x={E[0] - 80 * z} y={E[1] + 130 * z} r={52 * z} S={S} t={t} nyala={0.4 + 0.6 * jaga} redam={0.5 * (1 - jaga)} />
         <SelMast x={E[0] + 140 * z} y={E[1] + 170 * z} r={28 * z} S={S} t={t} nyala={0.6 * jaga} redam={0.5 * (1 - jaga)} />
         {/* bala bantuan: neutrofil terbawa aliran venula ke arah luka */}
-        {Array.from({ length: 8 }, (_, i) => { const u = ((i / 8) + t * 0.05 * laju) % 0.85; const [px, py] = pos(u);
-          return <Neutrofil key={i} x={px} y={py} r={(i === 3 ? 13 : 10) * z} S={S} t={t} seed={i + 3} lobus={3} rim={i === 3} nyala={0.8} />; })}
+        {Array.from({ length: 7 }, (_, i) => { const u = ((i / 11) + t * 0.05 * laju) % 0.85; const [px, py] = pos(u);
+          return <Neutrofil key={i} x={px} y={py} r={(i === 3 ? 21 : 17) * z} S={S} t={t} seed={i + 3} lobus={3} rim={i === 3} nyala={0.8} />; })}
       </Irisan>
     </Panggung>);
 };

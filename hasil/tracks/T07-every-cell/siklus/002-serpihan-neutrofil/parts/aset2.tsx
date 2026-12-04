@@ -53,7 +53,7 @@ export const PotonganKulit: React.FC<{ x: number; y: number; w: number; h: numbe
   const id = React.useId().replace(/:/g, "");
   // venula bercabang di dermis (posisi relatif kotak)
   const V = (u: number, v: number): V2 => [x + u * w, y + v * h];
-  const pembuluh: V2[][] = [[V(-0.05, 0.64), V(0.1, 0.6), V(0.24, 0.6), V(0.42, 0.67), V(0.6, 0.61), V(0.8, 0.68), V(1.05, 0.62)], [V(0.42, 0.665), V(0.47, 0.55), V(0.53, 0.46), V(0.6, 0.4)], [V(0.8, 0.68), V(0.84, 0.8), V(0.93, 0.9)], [V(0.24, 0.6), V(0.2, 0.5), V(0.23, 0.4)]];
+  const pembuluh: V2[][] = [[V(-0.05, 0.64), V(0.05, 0.6), V(0.14, 0.63), V(0.24, 0.58), V(0.33, 0.62), V(0.42, 0.67), V(0.51, 0.62), V(0.6, 0.6), V(0.7, 0.66), V(0.8, 0.68), V(0.92, 0.63), V(1.05, 0.65)], [V(0.42, 0.665), V(0.45, 0.58), V(0.5, 0.53), V(0.52, 0.46), V(0.58, 0.42), V(0.6, 0.38)], [V(0.8, 0.68), V(0.84, 0.8), V(0.93, 0.9)], [V(0.24, 0.6), V(0.2, 0.5), V(0.23, 0.4)]];
   // sel epidermis: baris dari bawah (bulat) ke atas (pipih, pucat)
   const baris = 6;
   return (<g>
@@ -66,6 +66,8 @@ export const PotonganKulit: React.FC<{ x: number; y: number; w: number; h: numbe
       {merah > 0 && <Cahaya x={serpih ? serpih.ux : x + w / 2} y={serpih ? serpih.uy : y + h * 0.5} r={w * 0.35} c="#ff3a4a" o={0.45 * merah} />}
       <Serat n={26} seed={seed + 5} box={[x - w * 0.05, y + eh + h * 0.08, w * 1.05, h * 0.68]} c="#a04a80" t={t} w={h * 0.008} o={0.5 + 0.3 * sorotDermis} />
       <Serat n={14} seed={seed + 9} box={[x - w * 0.05, y + eh + h * 0.12, w * 1.05, h * 0.6]} c="#d8789a" t={t + 1} w={h * 0.005} o={0.35} />
+      {Array.from({ length: 36 }, (_, i) => { const px = x + R(seed + i, 31) * w, py = y + eh + h * (0.08 + R(seed + i, 32) * 0.85), rr = h * (0.028 + R(seed + i, 33) * 0.024); return <g key={`c${i}`}><path d={gumpal(px, py, rr * 1.3, rr, i, 0.15, 8, t * 0.3)} fill="#5a1a52" opacity={0.55} /><circle cx={f(px)} cy={f(py)} r={f(rr * 0.35)} fill="#7a3a8a" opacity={0.5} /></g>; })}
+      <Cahaya x={x + w * 0.6} y={y + eh + h * 0.12} r={w * 0.35} c="#b8587e" o={0.45} />
       {Array.from({ length: 16 }, (_, i) => { const cx = x + R(seed + i, 21) * w, cy = y + eh + h * 0.12 + R(seed + i, 22) * h * 0.62, rr = h * 0.014; return <ellipse key={i} cx={f(cx)} cy={f(cy)} rx={f(rr * 2.2)} ry={f(rr)} fill="#3a1050" opacity={0.7} transform={`rotate(${f(R(seed + i, 23) * 40 - 20)} ${f(cx)} ${f(cy)})`} />; })}
       {/* saraf: benda pucat bercabang (C32 dermis), menyala saat ditekan */}
       <path d={`M${f(x - 10)} ${f(y + h * 0.86)}C${f(x + w * 0.25)} ${f(y + h * 0.8)} ${f(x + w * 0.4)} ${f(y + h * 0.95)} ${f(x + w * 0.7)} ${f(y + h * 0.78)}S${f(x + w * 0.85)} ${f(y + h * 0.5)} ${f(x + w * 0.9)} ${f(y + h * 0.42)}`} stroke="#ffe8a8" strokeWidth={h * (0.008 + 0.008 * saraf)} fill="none" opacity={0.45 + 0.5 * saraf} strokeLinecap="round" />
@@ -116,7 +118,7 @@ const badanMak = (r: number, seed: number, t: number, raih: number, mangkuk: num
   const ad = (a: number, b: number) => { let d = a - b; while (d > Math.PI) d -= Math.PI * 2; while (d < -Math.PI) d += Math.PI * 2; return d; };
   const N = 160;
   return `M${Array.from({ length: N }, (_, k) => { const th = (k / N) * Math.PI * 2; let q = 1 + 0.03 * Math.sin(3 * th + seed) + 0.025 * Math.sin(5 * th + t * 0.8 + seed);
-    for (const s of sp) { const d = ad(th, s.a) / s.w; q += s.L * (1 + 0.15 * Math.sin(t * 1.2 + s.ph)) * Math.exp(-d * d); }
+    for (const s of sp) { const d = ad(th, s.a) / s.w; q += s.L * (1 + 0.15 * Math.sin(t * 1.2 + s.ph)) * Math.exp(-d * d * d * d); }
     if (mangkuk > 0) { const d = ad(th, ma) / 0.32; q -= 0.38 * mangkuk * Math.exp(-d * d); }
     return `${f(Math.cos(th) * r * q)} ${f(Math.sin(th) * r * q * 0.92)}`; }).join("L")}Z`;
 };
@@ -185,7 +187,7 @@ export const irisanGeo = (cx: number, cy: number, s: number) => {
 
 /** Jangkar: penampang ujung jari di atas cakram cahaya dengan cincin waktu (C32, C01). Bukan balok: tepi mengikuti bentuk jari. */
 export const Irisan: React.FC<{ cx: number; cy: number; s: number; S: V2; t: number; serpih?: boolean; sorotEpi?: number; sorotDermis?: number; isiPembuluh?: number; cincin?: number; jam?: number; radang?: number; children?: React.ReactNode; atasIris?: React.ReactNode }> = ({ cx, cy, s, S, t, serpih = true, sorotEpi = 0, sorotDermis = 0, isiPembuluh = 1, cincin = 0, jam = 0, radang = 0, children, atasIris }) => {
-  const g = irisanGeo(cx, cy, s), { w, h, x, y, E } = g, id = React.useId().replace(/:/g, ""), eh = 42 * s;
+  const g = irisanGeo(cx, cy, s), { w, h, x, y, E } = g, id = React.useId().replace(/:/g, ""), eh = 72 * s;
   const dy = y + h + 60 * s; // permukaan cakram
   const sa = 62, sr = (sa * Math.PI) / 180, len = 330 * s, dalam = 170 * s;
   return (<g>

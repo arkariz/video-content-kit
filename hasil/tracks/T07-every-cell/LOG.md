@@ -60,3 +60,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-04: Kreator menyetujui arah still hero putaran 8 (s01, s08, s21) sebagai acuan gaya. Berikutnya komponen 42 scene lain.
 - 2026-12-04: Kelompok 1 (s02-s11) ditulis (parts/k1.tsx, parts/aset2.tsx: penampang kulit, irisan jangkar, makrofag, sel mast, dial hari, metafora). Still putaran 9 dan 10 dinilai, belum lulus; s21 dinding 88 px, leher pendek di 9:16.
 - 2026-12-04: Putaran still 11 (arahan kreator): makrofag ikut acuan 01, jangkar kulit berbentuk ujung jari, s11 tanpa benteng dan pion. 03-visual.json dan shows s11 diperbarui.
+- 2026-12-04: Caption EN s05-s45 dibuat (audio EN sudah ada, tanpa biaya TTS baru). Still putaran 12 (waktu shot benar) dan 13 (tonjolan makrofag membulat, epidermis 14%, dermis bertekstur, neutrofil s11 diperbesar) dinilai, belum lulus.

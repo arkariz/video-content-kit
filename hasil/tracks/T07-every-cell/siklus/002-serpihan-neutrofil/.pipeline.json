@@ -1,0 +1,16 @@
+{
+  "log": [
+    {
+      "tahap": "tts-en",
+      "kode": 0,
+      "detik": 3,
+      "waktu": "2026-12-04T07:46:43.372Z"
+    },
+    {
+      "tahap": "caption-en",
+      "kode": 0,
+      "detik": 21,
+      "waktu": "2026-12-04T07:47:05.032Z"
+    }
+  ]
+}
