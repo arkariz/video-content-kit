@@ -24,7 +24,7 @@ const luka = (vertical: boolean): V2 => (vertical ? [1090, 470] : [1440, 470]);
 /* ---------------- aset kelompok 3 ---------------- */
 
 /** jejak kimia (C11, C35): kabut berlapis dari sumber ke arah sel, makin pekat makin dekat sumber; pita sinyal mengalir keluar */
-const Jejak: React.FC<{ src: V2; ke: V2; t: number; p: number; c: string; c2: string }> = ({ src, ke, t, p, c, c2 }) => {
+export const Jejak: React.FC<{ src: V2; ke: V2; t: number; p: number; c: string; c2: string }> = ({ src, ke, t, p, c, c2 }) => {
   const dx = ke[0] - src[0], dy = ke[1] - src[1], len = Math.hypot(dx, dy) || 1, nx = -dy / len, ny = dx / len;
   const titik = (u: number, j: number): V2 => [src[0] + dx * u + nx * Math.sin(u * 5 + t * 0.9 + j * 2) * 60 * u + nx * (j - 1) * 70 * u, src[1] + dy * u + ny * Math.sin(u * 5 + t * 0.9 + j * 2) * 60 * u + ny * (j - 1) * 70 * u];
   return (<g opacity={p}>
@@ -48,7 +48,7 @@ const badanTelan = (r: number, seed: number, t: number, arah: number, maju: numb
     return `${f(Math.cos(th) * r * q)} ${f(Math.sin(th) * r * q * 0.94)}`; }).join("L")}Z`;
 };
 /** gelembung telan (fagosom): membran bening bertepi terang berisi satu bakteri; hijau 0..1 = enzim hijau (C16) */
-const Gelembung: React.FC<{ x: number; y: number; r: number; t: number; isi?: number; hijau?: number; ledak?: number; S: V2; kb?: number; sobek?: number }> = ({ x, y, r, t, isi = 1, hijau = 0, ledak = 0, S, kb = 0.48, sobek = 0 }) => (<g>
+export const Gelembung: React.FC<{ x: number; y: number; r: number; t: number; isi?: number; hijau?: number; ledak?: number; S: V2; kb?: number; sobek?: number }> = ({ x, y, r, t, isi = 1, hijau = 0, ledak = 0, S, kb = 0.48, sobek = 0 }) => (<g>
   <circle cx={f(x)} cy={f(y)} r={f(r)} fill="#2a1a6a" opacity={0.45 * (1 - hijau)} />
   {hijau > 0 && <><Cahaya x={x} y={y} r={r * 1.7} c="#5aff9a" o={0.6 * hijau} /><circle cx={f(x)} cy={f(y)} r={f(r * 0.98)} fill="#12985a" opacity={0.9 * hijau} /><circle cx={f(x - r * 0.12)} cy={f(y - r * 0.12)} r={f(r * 0.7)} fill="#3ad884" opacity={0.8 * hijau} /><circle cx={f(x - r * 0.25)} cy={f(y - r * 0.25)} r={f(r * 0.32)} fill="#9affc0" opacity={0.6 * hijau} /></>}
   {ledak > 0 && <Cahaya x={x} y={y} r={r * 1.2} c="#fff0a0" o={0.6 * ledak} />}
@@ -60,7 +60,7 @@ const Gelembung: React.FC<{ x: number; y: number; r: number; t: number; isi?: nu
 </g>);
 
 /** neutrofil yang sedang menelan: badan mangkuk, lobus bergeser ke belakang, rim protagonis opsional, gelembung di dalam */
-const Telan: React.FC<{ x: number; y: number; r: number; S: V2; t: number; arah: number; maju: number; tutup: number; seed?: number; rim?: boolean; redam?: number; nyala?: number; dalam?: React.ReactNode }> = ({ x, y, r, S, t, arah, maju, tutup, seed = 3, rim = false, redam = 0, nyala = 1, dalam }) => {
+export const Telan: React.FC<{ x: number; y: number; r: number; S: V2; t: number; arah: number; maju: number; tutup: number; seed?: number; rim?: boolean; redam?: number; nyala?: number; dalam?: React.ReactNode }> = ({ x, y, r, S, t, arah, maju, tutup, seed = 3, rim = false, redam = 0, nyala = 1, dalam }) => {
   const d = badanTelan(r, seed, t, arah, maju, tutup), id = React.useId().replace(/:/g, "");
   const bx = -Math.cos(arah) * r * 0.3, by = -Math.sin(arah) * r * 0.3;
   const lob = tataLobus(4, r, seed, t).map(([px, py, kk, a]) => [px * 0.7 + bx, py * 0.7 + by, kk * 0.78, a] as [number, number, number, number]);
@@ -78,7 +78,7 @@ const untai = (C: V2, i: number, n: number, panjang: number, kipas: [number, num
   const a = mix(kipas[0], kipas[1], (i + 0.5) / n) + (R(i, 41) - 0.5) * 0.2, L0 = panjang * (0.6 + R(i, 42) * 0.5), c = Math.cos(a), s = Math.sin(a);
   return (u: number): V2 => { const w = (Math.sin(u * 4 + i * 1.7 + t * 0.6) * 0.12 + Math.sin(u * 9 + i) * 0.04) * L0 * u; return [C[0] + c * L0 * u - s * w, C[1] + s * L0 * u + c * w]; };
 };
-const Jaring: React.FC<{ C: V2; buka: number; t: number; panjang: number; kipas?: [number, number]; n?: number; o?: number }> = ({ C, buka, t, panjang, kipas = [-1.3, 1.3], n = 15, o = 1 }) => {
+export const Jaring: React.FC<{ C: V2; buka: number; t: number; panjang: number; kipas?: [number, number]; n?: number; o?: number }> = ({ C, buka, t, panjang, kipas = [-1.3, 1.3], n = 15, o = 1 }) => {
   const U = Array.from({ length: n }, (_, i) => untai(C, i, n, panjang, kipas, t)), uu = Easing.out(Easing.cubic)(buka);
   const garis = (P: (u: number) => V2, a: number, b: number) => `M${Array.from({ length: 13 }, (_, j) => { const p = P(mix(a, b, j / 12)); return `${f(p[0])} ${f(p[1])}`; }).join("L")}`;
   return (<g opacity={o}>
@@ -96,7 +96,7 @@ const Jaring: React.FC<{ C: V2; buka: number; t: number; panjang: number; kipas?
   </g>);
 };
 /** bakteri yang terjerat: hanyut sampai untai terbuka di titik u, lalu menempel */
-const Tersangkut: React.FC<{ C: V2; buka: number; t: number; panjang: number; S: V2; kipas?: [number, number]; n?: number; r: number }> = ({ C, buka, t, panjang, S, kipas = [-1.3, 1.3], n = 15, r }) => (<g>
+export const Tersangkut: React.FC<{ C: V2; buka: number; t: number; panjang: number; S: V2; kipas?: [number, number]; n?: number; r: number }> = ({ C, buka, t, panjang, S, kipas = [-1.3, 1.3], n = 15, r }) => (<g>
   {Array.from({ length: 9 }, (_, j) => { const i = (j * 5 + 2) % n, u = 0.4 + R(j, 51) * 0.5, P = untai(C, i, n, panjang, kipas, t), kena = clamp((Easing.out(Easing.cubic)(buka) - u) * 6);
     const [px, py] = P(u), lx = px + (1 - kena) * (60 + Math.sin(t * 1.4 + j) * 40), ly = py + (1 - kena) * Math.cos(t * 1.2 + j) * 50;
     return <Staph key={j} x={lx} y={ly} r={r} n={j % 3 ? 1 : 3} S={S} t={t * (1 - kena)} seed={j + 2} />; })}
@@ -104,7 +104,7 @@ const Tersangkut: React.FC<{ C: V2; buka: number; t: number; panjang: number; S:
 
 /** sel jaringan sehat (lingkungan s32): bulat plum berinti; rusak 0..1 menggelap ke coklat hangus, mengerut, retak */
 const SEHAT: [string, string, string, string] = ["#3a1240", "#7a2a6a", "#b04a8e", "#f2a8d4"];
-const SelSehat: React.FC<{ x: number; y: number; r: number; t: number; seed: number; rusak: number; S: V2 }> = ({ x, y, r, t, seed, rusak, S }) => {
+export const SelSehat: React.FC<{ x: number; y: number; r: number; t: number; seed: number; rusak: number; S: V2 }> = ({ x, y, r, t, seed, rusak, S }) => {
   const k = 1 - 0.18 * rusak, w = pudar(SEHAT, "#2a1608", rusak * 0.85);
   return (<g>
     <Organ d={gumpal(x, y, r * 1.15 * k, r * 0.9 * k, seed, 0.14 + 0.1 * rusak, 9, t * 0.3)} x={x} y={y} r={r} w={w} S={S} terang>
@@ -555,7 +555,7 @@ const S32c: React.FC = () => {
 
 /* ---------------- s33 ---------------- */
 /** neutrofil yang mati rapi (apoptosis, C18): mengerut, cahaya padam, inti memadat, jadi paket bulat */
-const Paket: React.FC<{ x: number; y: number; r: number; S: V2; t: number; p: number }> = ({ x, y, r, S, t, p }) => (<g>
+export const Paket: React.FC<{ x: number; y: number; r: number; S: V2; t: number; p: number }> = ({ x, y, r, S, t, p }) => (<g>
   <Neutrofil x={x} y={y} r={r * (1 - 0.32 * p)} sx={1 + 0.06 * Math.sin(p * Math.PI)} sy={1 - 0.08 * Math.sin(p * Math.PI)} S={S} t={t * (1 - p)} lobus={p > 0.6 ? 3 : 4} rim redam={0.65 * p} nyala={1 - p} />
   {p > 0.5 && [0, 1].map((i) => <path key={i} d={`M${f(x - r * 0.45 * (1 - 0.32 * p))} ${f(y + (i ? 0.2 : -0.15) * r)}Q${f(x)} ${f(y + (i ? 0.35 : 0) * r)} ${f(x + r * 0.45 * (1 - 0.32 * p))} ${f(y + (i ? 0.15 : -0.2) * r)}`} stroke="#c8b8e8" strokeWidth={4} fill="none" opacity={(p - 0.5) * 1.4} />)}
 </g>);
