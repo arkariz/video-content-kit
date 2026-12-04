@@ -14,12 +14,12 @@ import { DalamVenula, atau, k } from "./hero";
 import { Anggur, BolaSepak, CincinWaktu, DialHari, Irisan, Makrofag, PotonganKulit, Rumput, SelMast, Venula, irisanGeo, kotakT } from "./aset2";
 
 const clamp = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
-const W = (w: (k: string) => number, key: string, c: number) => atau(w(key), c);
+export const W = (w: (k: string) => number, key: string, c: number) => atau(w(key), c);
 
 /* ---------------- lingkungan bersama ---------------- */
 
 /** luar jari: latar hangat seperti s01a, papan kayu, jari kabur di belakang, bingkai gelap bawah */
-const LuarJari: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; children: React.ReactNode }> = ({ S, t, cam, vertical, children }) => (
+export const LuarJari: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; children: React.ReactNode }> = ({ S, t, cam, vertical, children }) => (
   <Palet p={LANGIT_LUAR}>
     <Frame vignette={0.5}>
       <Lapis cam={cam} d={0.25}><Langit S={S} t={t} kuat={0.8} /></Lapis>
@@ -33,7 +33,7 @@ const LuarJari: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; childr
   </Palet>);
 
 /** jari dengan serpihan di bawah kulit (garis gelap samar), posisi sama dengan s01a supaya bersambung */
-const JariSerpih: React.FC<{ t: number; vertical: boolean; S: V2; tampak?: number; merah?: number }> = ({ t, vertical, S, tampak = 0.45, merah = 0 }) => {
+export const JariSerpih: React.FC<{ t: number; vertical: boolean; S: V2; tampak?: number; merah?: number }> = ({ t, vertical, S, tampak = 0.45, merah = 0 }) => {
   const jx = vertical ? 900 : 860, jy = vertical ? 470 : 440, jr = vertical ? 230 : 260, ja = -18;
   const P = jariTitik(jx, jy, ja), th = 128, E = P(jr * Math.cos((th * Math.PI) / 180), jr * Math.sin((th * Math.PI) / 180));
   const sr = (-58 * Math.PI) / 180, len = 560, dalam = 170, bx = E[0] - Math.cos(sr) * (len - dalam), by = E[1] - Math.sin(sr) * (len - dalam);
@@ -46,7 +46,7 @@ const JariSerpih: React.FC<{ t: number; vertical: boolean; S: V2; tampak?: numbe
 };
 
 /** dermis dekat serpihan: latar plum, sel jaringan buram, serat menyilang, dinding serpihan seperti tebing di kanan, venula di bawah */
-const Dermis: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; laju?: number; tebing?: boolean; vena?: number; children?: React.ReactNode; depan?: React.ReactNode }> = ({ S, t, cam, vertical, laju = 1, tebing = true, vena = 880, children, depan }) => (
+export const Dermis: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; laju?: number; tebing?: boolean; vena?: number; children?: React.ReactNode; depan?: React.ReactNode }> = ({ S, t, cam, vertical, laju = 1, tebing = true, vena = 880, children, depan }) => (
   <Palet p={LANGIT_JARINGAN}>
     <Frame vignette={0.55}>
       <Lapis cam={cam} d={0.25}><Langit S={S} t={t} kuat={0.6} /></Lapis>
@@ -68,7 +68,7 @@ const Dermis: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; laju?: n
   </Palet>);
 
 /** panggung jangkar: ruang malam biru dengan cahaya emas di belakang alas */
-const Panggung: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; children: React.ReactNode; gelap?: number }> = ({ S, t, cam, vertical, children, gelap = 0.55 }) => (
+export const Panggung: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; children: React.ReactNode; gelap?: number }> = ({ S, t, cam, vertical, children, gelap = 0.55 }) => (
   <Palet p={LANGIT_JARINGAN}>
     <Frame vignette={0.55}>
       <Lapis cam={cam} d={0.2}><Langit S={S} t={t} kuat={0.55} /></Lapis>
@@ -79,7 +79,7 @@ const Panggung: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; childr
   </Palet>);
 
 /** geometri irisan jangkar (sama dengan Irisan) */
-const geo = (vertical: boolean) => irisanGeo(960, vertical ? 520 : 450, vertical ? 0.46 : 0.95);
+export const geo = (vertical: boolean) => irisanGeo(960, vertical ? 520 : 450, vertical ? 0.46 : 0.95);
 
 /* ---------------- s02 ---------------- */
 /** s02a: ibu jari menyapu bantalan, serpihan tetap di tempat (garis gelap di bawah kulit) */
@@ -250,7 +250,7 @@ const S06 = (jaga: boolean): React.FC => () => {
 
 /* ---------------- s07 ---------------- */
 /** sel darah putih lain (bukan protagonis): neutrofil redup tanpa rim */
-const PutihLain: React.FC<{ x: number; y: number; r: number; S: V2; t: number; seed: number; nyala?: number }> = ({ x, y, r, S, t, seed, nyala = 0 }) => (
+export const PutihLain: React.FC<{ x: number; y: number; r: number; S: V2; t: number; seed: number; nyala?: number }> = ({ x, y, r, S, t, seed, nyala = 0 }) => (
   <g><Neutrofil x={x} y={y} r={r} S={S} t={t} seed={seed} lobus={3 + (seed % 2)} redam={0.35 - 0.3 * nyala} nyala={0.2 + nyala} /></g>);
 
 const S07a: React.FC = () => {

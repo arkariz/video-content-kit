@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 002-serpihan-neutrofil
-langkah_berikutnya: "siklus 002: kelompok 1 (s02-s11) still putaran 13 dinilai (skor 3-4, polesan dan material masih 3 di beberapa scene); caption EN s01-s45 sudah ada. Berikutnya: putaran 14 kelompok 1 (perbaikan di 04-still.json), lalu kelompok 2 (s12-s22), 3 (s23-s34), 4 (s35-s45); persetujuan still penuh dan QA anti-slop sebelum render (tanpa TTS ID)"
+langkah_berikutnya: "siklus 002: kelompok 1 (s02-s11) putaran 13 dan kelompok 2 (s12-s20, s22; parts/k2.tsx) putaran 14 dinilai, belum lulus (skor 3-4; kritik per scene di 04-still.json). Berikutnya: putaran 15 perbaikan kelompok 1 dan 2, lalu kelompok 3 (s23-s34) dan 4 (s35-s45); persetujuan still penuh dan QA anti-slop sebelum render (tanpa TTS ID)"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"

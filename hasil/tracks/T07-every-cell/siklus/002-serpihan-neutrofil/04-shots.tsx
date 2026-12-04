@@ -4,9 +4,11 @@
 import { defineShots, shot } from "@r3";
 import { S01a, S01b, S08a, S08b, S21, k } from "./parts/hero";
 import { k1 } from "./parts/k1";
+import { k2 } from "./parts/k2";
 
 export default defineShots({
   ...k1,
+  ...k2,
   s01: [
     shot(S01a, k({ labels: { SPLINTER: [560, 170, "none"] }, focus: 960 }, [{ at: 0, x: 960, y: 520, z: 1.12 }, { at: "splinter+0.6", x: 900, y: 470, z: 1.2 }, { at: "akhir", x: 860, y: 450, z: 1.32 }])),
     shot(S01b, k({ labels: { "THE WALL": [560, 170, "none"] }, focus: 900 }, [{ at: 0, x: 900, y: 520, z: 1.1 }, { at: "wall", x: 860, y: 560, z: 1.22 }, { at: "akhir", x: 840, y: 580, z: 1.3 }])),
