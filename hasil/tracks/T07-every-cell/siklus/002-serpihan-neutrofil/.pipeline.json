@@ -101,6 +101,30 @@
       "kode": 3,
       "detik": 0,
       "waktu": "2026-12-04T15:23:31.974Z"
+    },
+    {
+      "tahap": "kontrak",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-04T16:44:14.892Z"
+    },
+    {
+      "tahap": "qa",
+      "kode": 0,
+      "detik": 1,
+      "waktu": "2026-12-04T16:44:15.783Z"
+    },
+    {
+      "tahap": "paket-review",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-04T16:44:15.994Z"
+    },
+    {
+      "tahap": "rilis-teks",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-04T16:44:16.222Z"
     }
   ]
 }
