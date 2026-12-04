@@ -58,7 +58,7 @@ export const Dermis: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; l
       </Lapis>
       <Lapis cam={cam} d={0.85}><Serat n={12} seed={19} box={[-200, 150, 2300, 700]} c="#c070c8" t={t + 2} w={6} o={0.5} /></Lapis>
       <Lapis cam={cam} d={1}>
-        {tebing && <SerpihKayu x={vertical ? 1240 : 1700} y={-260} len={1500} w={vertical ? 300 : 380} a={96} S={S} />}
+        {tebing && <SerpihKayu x={vertical ? 1205 : 1700} y={-260} len={1500} w={vertical ? 230 : 380} a={96} S={S} />}
         {children}
       </Lapis>
       <Lapis cam={cam} d={1.2}><Debu t={t} x={S[0]} y={S[1]} n={vertical ? 14 : 24} arah={0} sebar={40} warna="#ffd890" /></Lapis>

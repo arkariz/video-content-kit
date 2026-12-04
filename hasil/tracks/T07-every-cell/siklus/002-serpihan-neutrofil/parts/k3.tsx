@@ -610,13 +610,13 @@ const S34 = (tahap: 0 | 1): React.FC => () => {
 export const k3 = {
   s23: [
     shot(S23a, k({ focus: 900 }, [{ at: 0, x: 860, y: 540, z: 1.06 }, { at: "akhir", x: 840, y: 540, z: 1.12 }])),
-    shot(S23b, k({ labels: { "CHEMICAL TRAIL": L(560, 170) }, focus: 1000 }, [{ at: 0, x: 900, y: 540, z: 1.04 }, { at: "trail", x: 960, y: 520, z: 1.06 }, { at: "akhir", x: 1060, y: 500, z: 1.14 }])),
-    shot(S23c, k({ labels: { SMOKE: L(560, 170) }, focus: 960 }, [{ at: 0, x: 900, y: 600, z: 1.0 }, { at: "akhir", x: 1000, y: 560, z: 1.08 }])),
+    shot(S23b, k({ labels: { "CHEMICAL TRAIL": L(560, 170) }, focus: 900 }, [{ at: 0, x: 900, y: 540, z: 1.04 }, { at: "trail", x: 960, y: 520, z: 1.06 }, { at: "akhir", x: 1060, y: 500, z: 1.14 }])),
+    shot(S23c, k({ labels: { SMOKE: L(560, 170) }, focus: 900 }, [{ at: 0, x: 900, y: 600, z: 1.0 }, { at: "akhir", x: 1000, y: 560, z: 1.08 }])),
   ],
   s24: [
-    shot(S24a, k({ labels: { "10-20 µM/MIN": L(560, 140) }, focus: 1000 }, [{ at: 0, x: 760, y: 540, z: 1.04 }, { at: "akhir", x: 1060, y: 540, z: 1.08 }])),
-    shot(S24b, k({ labels: { "2 BODY LENGTHS": L(560, 170) }, focus: 960 }, [{ at: 0, x: 900, y: 560, z: 1.08 }, { at: "akhir", x: 960, y: 560, z: 1.12 }])),
-    shot(S24c, k({ labels: { "1 MM": L(560, 200), "1 HOUR+": L(1300, 200) }, focus: 1000 }, [{ at: 0, x: 960, y: 560, z: 1.04 }, { at: "millimeter", x: 1040, y: 540, z: 1.14 }, { at: "akhir", x: 1060, y: 540, z: 1.18 }])),
+    shot(S24a, k({ labels: { "10-20 µM/MIN": L(560, 140) }, focus: 880 }, [{ at: 0, x: 760, y: 540, z: 1.04 }, { at: "akhir", x: 1060, y: 540, z: 1.08 }])),
+    shot(S24b, k({ labels: { "2 BODY LENGTHS": L(560, 170) }, focus: 900 }, [{ at: 0, x: 900, y: 560, z: 1.08 }, { at: "akhir", x: 960, y: 560, z: 1.12 }])),
+    shot(S24c, k({ labels: { "1 MM": L(560, 200), "1 HOUR+": L(1300, 200) }, focus: 920 }, [{ at: 0, x: 960, y: 560, z: 1.04 }, { at: "millimeter", x: 1040, y: 540, z: 1.14 }, { at: "akhir", x: 1060, y: 540, z: 1.18 }])),
   ],
   s25: [
     shot(S25(0), k({ focus: 1000 }, [{ at: 0, x: 1000, y: 540, z: 1.12 }, { at: "akhir", x: 1000, y: 540, z: 1.0 }])),
@@ -624,9 +624,9 @@ export const k3 = {
     shot(S25(2), k({ labels: { BACKUP: L(560, 140) }, focus: 1040 }, [{ at: 0, x: 1060, y: 520, z: 1.3 }, { at: "akhir", x: 1060, y: 520, z: 1.18 }])),
   ],
   s26: [
-    shot(S26a, k({ focus: 1000 }, [{ at: 0, x: 860, y: 540, z: 1.04 }, { at: "akhir", x: 1000, y: 540, z: 1.12 }])),
-    shot(S26b, k({ labels: { SWALLOWS: L(560, 200), BUBBLE: L(560, 290) }, focus: 1020 }, [{ at: 0, x: 1000, y: 540, z: 1.06 }, { at: "swallows", x: 1000, y: 540, z: 1.14 }, { at: "akhir", x: 980, y: 540, z: 1.2 }])),
-    shot(S26c, k({ labels: { NEXT: L(560, 140) }, focus: 1040 }, [{ at: 0, x: 1000, y: 560, z: 1.12 }, { at: "akhir", x: 1060, y: 580, z: 1.18 }])),
+    shot(S26a, k({ focus: 900 }, [{ at: 0, x: 860, y: 540, z: 1.04 }, { at: "akhir", x: 1000, y: 540, z: 1.12 }])),
+    shot(S26b, k({ labels: { SWALLOWS: L(560, 200), BUBBLE: L(560, 290) }, focus: 900 }, [{ at: 0, x: 1000, y: 540, z: 1.06 }, { at: "swallows", x: 1000, y: 540, z: 1.14 }, { at: "akhir", x: 980, y: 540, z: 1.2 }])),
+    shot(S26c, k({ labels: { NEXT: L(560, 140) }, focus: 940 }, [{ at: 0, x: 1000, y: 560, z: 1.12 }, { at: "akhir", x: 1060, y: 580, z: 1.18 }])),
   ],
   s27: [
     shot(S27a, k({ labels: { ENZYMES: L(1500, 140), OXIDANTS: L(1500, 230) }, focus: 1000 }, [{ at: 0, x: 960, y: 540, z: 1.0 }, { at: "akhir", x: 1000, y: 520, z: 1.1 }])),
@@ -652,7 +652,7 @@ export const k3 = {
     shot(S32c, k({ labels: { "HEALTHY TISSUE": L(560, 110) }, focus: 940 }, [{ at: 0, x: 920, y: 540, z: 1.2 }, { at: "akhir", x: 920, y: 540, z: 1.0 }])),
   ],
   s33: [
-    shot(S33a, k({ labels: { "BUILT-IN ENDING": L(560, 140) }, focus: 860 }, [{ at: 0, x: 840, y: 540, z: 1.08 }, { at: "akhir", x: 840, y: 540, z: 1.2 }])),
+    shot(S33a, k({ labels: { "BUILT-IN ENDING": L(560, 140) }, focus: 930 }, [{ at: 0, x: 840, y: 540, z: 1.08 }, { at: "akhir", x: 840, y: 540, z: 1.2 }])),
     shot(S33b, k({ labels: { MACROPHAGES: L(560, 140) }, focus: 960 }, [{ at: 0, x: 1000, y: 540, z: 1.0 }, { at: "macrophages", x: 900, y: 540, z: 1.08 }, { at: "akhir", x: 880, y: 540, z: 1.14 }])),
   ],
   s34: [
