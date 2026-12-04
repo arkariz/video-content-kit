@@ -8,27 +8,27 @@
       ],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
-        "material": 2,
+        "material": 3,
         "cahaya": 3,
-        "lingkungan": 2,
+        "lingkungan": 4,
         "komposisi": 3,
-        "kedalaman": 3,
+        "kedalaman": 4,
         "akurasi": 3,
-        "polesan": 2
+        "polesan": 3
       },
-      "catatan": "Putaran 3. Shot 2 memakai neutrofil baru dan lebih terbaca; shot 1 (jari) belum diubah.",
+      "catatan": "Putaran 4. Shot 2 sekarang punya dinding, mosaik dinding seberang, dan jaringan; neutrofil duduk di atas dinding. Shot 1 (jari) belum diubah sejak putaran 2.",
       "kritik": [
         {
-          "masalah": "neutrofil di putaran 2 jauh dari acuan 07-neutrofil.jpg (catatan kreator): opak, lobus kecil, isi kusam",
-          "penyebab": "komponen lama memakai Organ bertingkat lilac pekat dan lobus gumpal kecil",
-          "perbaikan": "digambar ulang (BadanNeutrofil): membran kaca biru-lilac dengan pita tepi terang, isi menyala merah muda ke jingga, empat lobus nila berbentuk kacang dengan kilap, benang tiga untai, butiran warna-warni beragam ukuran, kilap putih kanan atas",
-          "hasil": "putaran 3: arah warna dan susunan sudah mengikuti acuan; sisa selisih di kritik berikut"
+          "masalah": "sel endotel masih balok panjang bersudut membulat, inti kecil, kesan kaca lemah (acuan 06: kapsul gemuk, inti besar menyala)",
+          "penyebab": "9 sel untuk 2600 px sehingga tiap sel 290 px dengan tinggi 110; inti rx 0.5H; pita membran tipis",
+          "perbaikan": "13 sel, ujung bulat penuh dan perut menggembung, inti rx 0.62H dengan halo, pita membran terang lebih tebal dan isi lebih tembus",
+          "hasil": ""
         },
         {
-          "masalah": "shot 1 jari dan shot 2 dinding belum diperbaiki",
-          "penyebab": "fokus putaran ini neutrofil",
+          "masalah": "shot 1 jari: tepi gelap seperti sosis, kulit polos",
+          "penyebab": "belum dikerjakan",
           "perbaikan": "lihat kritik putaran 2",
           "hasil": ""
         }
@@ -148,6 +148,42 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 3,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-3/s01-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-3/s01-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 3,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 3,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 3. Shot 2 memakai neutrofil baru dan lebih terbaca; shot 1 (jari) belum diubah.",
+          "kritik": [
+            {
+              "masalah": "neutrofil di putaran 2 jauh dari acuan 07-neutrofil.jpg (catatan kreator): opak, lobus kecil, isi kusam",
+              "penyebab": "komponen lama memakai Organ bertingkat lilac pekat dan lobus gumpal kecil",
+              "perbaikan": "digambar ulang (BadanNeutrofil): membran kaca biru-lilac dengan pita tepi terang, isi menyala merah muda ke jingga, empat lobus nila berbentuk kacang dengan kilap, benang tiga untai, butiran warna-warni beragam ukuran, kilap putih kanan atas",
+              "hasil": "putaran 3: arah warna dan susunan sudah mengikuti acuan; sisa selisih di kritik berikut"
+            },
+            {
+              "masalah": "shot 1 jari dan shot 2 dinding belum diperbaiki",
+              "penyebab": "fokus putaran ini neutrofil",
+              "perbaikan": "lihat kritik putaran 2",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -158,40 +194,34 @@
       ],
       "skor": {
         "siluet": 4,
-        "kompleksitas": 3,
+        "kompleksitas": 4,
         "hierarki": 4,
-        "material": 3,
+        "material": 4,
         "cahaya": 4,
-        "lingkungan": 3,
+        "lingkungan": 4,
         "komposisi": 4,
-        "kedalaman": 3,
+        "kedalaman": 4,
         "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 3 (JPEG 760 px, dibandingkan langsung dengan acuan 07-neutrofil.jpg). Neutrofil kini kaca menyala dengan empat lobus besar; masih terlalu simetris.",
+      "catatan": "Putaran 4 (atas catatan kreator: dinding dan lingkungan mengikuti acuan 07/06). Dinding kini kapsul kaca toska dengan inti, dinding seberang tampak sebagai mosaik buram, jaringan luar berisi sel bercincin dan bintik emas. Lingkungan tidak lagi hampa.",
       "kritik": [
         {
-          "masalah": "neutrofil di putaran 2 jauh dari acuan 07-neutrofil.jpg (catatan kreator): opak, lobus kecil, isi kusam",
-          "penyebab": "komponen lama memakai Organ bertingkat lilac pekat dan lobus gumpal kecil",
-          "perbaikan": "digambar ulang (BadanNeutrofil): membran kaca biru-lilac dengan pita tepi terang, isi menyala merah muda ke jingga, empat lobus nila berbentuk kacang dengan kilap, benang tiga untai, butiran warna-warni beragam ukuran, kilap putih kanan atas",
-          "hasil": "putaran 3: arah warna dan susunan sudah mengikuti acuan; sisa selisih di kritik berikut"
-        },
-        {
-          "masalah": "shot 1: empat lobus tersusun simetris seperti bunga dengan lubang di tengah; acuan lebih organik",
-          "penyebab": "tataLobus menaruh lobus berjarak sudut sama di cincin dan sudut lobus mengikuti tangen",
-          "perbaikan": "acak sudut dan jarak (±20°, ±15%), satu lobus lebih besar, geser pusat ke kanan; benang melengkung lebih panjang terlihat",
+          "masalah": "sel endotel masih balok panjang bersudut membulat, inti kecil, kesan kaca lemah (acuan 06: kapsul gemuk, inti besar menyala)",
+          "penyebab": "9 sel untuk 2600 px sehingga tiap sel 290 px dengan tinggi 110; inti rx 0.5H; pita membran tipis",
+          "perbaikan": "13 sel, ujung bulat penuh dan perut menggembung, inti rx 0.62H dengan halo, pita membran terang lebih tebal dan isi lebih tembus",
           "hasil": ""
         },
         {
-          "masalah": "shot 1: rim kuning melayang terpisah dari kontur bergelombang",
-          "penyebab": "busur elips sempurna sementara badan gumpal",
-          "perbaikan": "gambar rim sebagai stroke path badan yang di-clip ke sektor bawah",
+          "masalah": "sel jaringan latar hanya garis cincin tipis, kurang padat di bingkai",
+          "penyebab": "stroke 0.28 rr dan isi gelap pekat, 16 sel tersebar di 2500 px",
+          "perbaikan": "isi kabut magenta lembut di dalam cincin, cincin lebih tebal, 22 sel",
           "hasil": ""
         },
         {
-          "masalah": "shot 2: kotak krem di tengah sel apus",
-          "penyebab": "Cahaya hangat #ffd0a8 dipakai juga untuk gaya apus",
-          "perbaikan": "warna cahaya tengah dari gaya (isi[0]) dan dimatikan untuk apus",
+          "masalah": "lobus inti menggumpal seperti angka 3",
+          "penyebab": "jitter sudut ±20° dan jarak acak membuat dua lobus saling tumpuk",
+          "perbaikan": "jarak 0.38r, jitter sudut ±12°, jitter jarak ±0.04",
           "hasil": ""
         }
       ],
@@ -280,6 +310,54 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 3,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-3/s08-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-3/s08-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 4,
+            "lingkungan": 3,
+            "komposisi": 4,
+            "kedalaman": 3,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 3 (JPEG 760 px, dibandingkan langsung dengan acuan 07-neutrofil.jpg). Neutrofil kini kaca menyala dengan empat lobus besar; masih terlalu simetris.",
+          "kritik": [
+            {
+              "masalah": "neutrofil di putaran 2 jauh dari acuan 07-neutrofil.jpg (catatan kreator): opak, lobus kecil, isi kusam",
+              "penyebab": "komponen lama memakai Organ bertingkat lilac pekat dan lobus gumpal kecil",
+              "perbaikan": "digambar ulang (BadanNeutrofil): membran kaca biru-lilac dengan pita tepi terang, isi menyala merah muda ke jingga, empat lobus nila berbentuk kacang dengan kilap, benang tiga untai, butiran warna-warni beragam ukuran, kilap putih kanan atas",
+              "hasil": "putaran 3: arah warna dan susunan sudah mengikuti acuan; sisa selisih di kritik berikut"
+            },
+            {
+              "masalah": "shot 1: empat lobus tersusun simetris seperti bunga dengan lubang di tengah; acuan lebih organik",
+              "penyebab": "tataLobus menaruh lobus berjarak sudut sama di cincin dan sudut lobus mengikuti tangen",
+              "perbaikan": "acak sudut dan jarak (±20°, ±15%), satu lobus lebih besar, geser pusat ke kanan; benang melengkung lebih panjang terlihat",
+              "hasil": ""
+            },
+            {
+              "masalah": "shot 1: rim kuning melayang terpisah dari kontur bergelombang",
+              "penyebab": "busur elips sempurna sementara badan gumpal",
+              "perbaikan": "gambar rim sebagai stroke path badan yang di-clip ke sektor bawah",
+              "hasil": ""
+            },
+            {
+              "masalah": "shot 2: kotak krem di tengah sel apus",
+              "penyebab": "Cahaya hangat #ffd0a8 dipakai juga untuk gaya apus",
+              "perbaikan": "warna cahaya tengah dari gaya (isi[0]) dan dimatikan untuk apus",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -289,28 +367,28 @@
       ],
       "skor": {
         "siluet": 4,
-        "kompleksitas": 3,
+        "kompleksitas": 4,
         "hierarki": 4,
-        "material": 3,
+        "material": 4,
         "cahaya": 4,
-        "lingkungan": 2,
-        "komposisi": 3,
-        "kedalaman": 3,
+        "lingkungan": 4,
+        "komposisi": 4,
+        "kedalaman": 4,
         "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 3. Jam pasir memakai badan neutrofil baru; lobus berpindah lewat leher terbaca. Dinding dan dermis belum diperbaiki (kritik putaran 2 masih berlaku).",
+      "catatan": "Putaran 4. Celah di antara dua sel endotel kini terbaca sebagai jalan keluar; dermis berisi sel jaringan dan staph.",
       "kritik": [
         {
-          "masalah": "neutrofil di putaran 2 jauh dari acuan 07-neutrofil.jpg (catatan kreator): opak, lobus kecil, isi kusam",
-          "penyebab": "komponen lama memakai Organ bertingkat lilac pekat dan lobus gumpal kecil",
-          "perbaikan": "digambar ulang (BadanNeutrofil): membran kaca biru-lilac dengan pita tepi terang, isi menyala merah muda ke jingga, empat lobus nila berbentuk kacang dengan kilap, benang tiga untai, butiran warna-warni beragam ukuran, kilap putih kanan atas",
-          "hasil": "putaran 3: arah warna dan susunan sudah mengikuti acuan; sisa selisih di kritik berikut"
+          "masalah": "sel endotel masih balok panjang bersudut membulat, inti kecil, kesan kaca lemah (acuan 06: kapsul gemuk, inti besar menyala)",
+          "penyebab": "9 sel untuk 2600 px sehingga tiap sel 290 px dengan tinggi 110; inti rx 0.5H; pita membran tipis",
+          "perbaikan": "13 sel, ujung bulat penuh dan perut menggembung, inti rx 0.62H dengan halo, pita membran terang lebih tebal dan isi lebih tembus",
+          "hasil": ""
         },
         {
-          "masalah": "dinding tidak membuka di sekitar leher; dermis kosong",
-          "penyebab": "belum dikerjakan di putaran ini (fokus neutrofil)",
-          "perbaikan": "lihat kritik putaran 2: buka celah selebar leher, ujung sel endotel melengkung, serpihan dan kabut toska di dermis",
+          "masalah": "sel jaringan latar hanya garis cincin tipis, kurang padat di bingkai",
+          "penyebab": "stroke 0.28 rr dan isi gelap pekat, 16 sel tersebar di 2500 px",
+          "perbaikan": "isi kabut magenta lembut di dalam cincin, cincin lebih tebal, 22 sel",
           "hasil": ""
         }
       ],
@@ -403,6 +481,41 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 3,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-3/s21-Master16x9-shot1.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 4,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 3,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 3. Jam pasir memakai badan neutrofil baru; lobus berpindah lewat leher terbaca. Dinding dan dermis belum diperbaiki (kritik putaran 2 masih berlaku).",
+          "kritik": [
+            {
+              "masalah": "neutrofil di putaran 2 jauh dari acuan 07-neutrofil.jpg (catatan kreator): opak, lobus kecil, isi kusam",
+              "penyebab": "komponen lama memakai Organ bertingkat lilac pekat dan lobus gumpal kecil",
+              "perbaikan": "digambar ulang (BadanNeutrofil): membran kaca biru-lilac dengan pita tepi terang, isi menyala merah muda ke jingga, empat lobus nila berbentuk kacang dengan kilap, benang tiga untai, butiran warna-warni beragam ukuran, kilap putih kanan atas",
+              "hasil": "putaran 3: arah warna dan susunan sudah mengikuti acuan; sisa selisih di kritik berikut"
+            },
+            {
+              "masalah": "dinding tidak membuka di sekitar leher; dermis kosong",
+              "penyebab": "belum dikerjakan di putaran ini (fokus neutrofil)",
+              "perbaikan": "lihat kritik putaran 2: buka celah selebar leher, ujung sel endotel melengkung, serpihan dan kabut toska di dermis",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     }
@@ -410,6 +523,6 @@
   "kreator": {
     "disetujui": false
   },
-  "dirender": "2026-12-04T06:54:57.031Z",
-  "putaran": 2
+  "dirender": "2026-12-04T07:01:25.743Z",
+  "putaran": 3
 }

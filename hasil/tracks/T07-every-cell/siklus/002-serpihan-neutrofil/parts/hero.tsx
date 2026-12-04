@@ -8,7 +8,7 @@ import type { KunciKamera, ShotOpts } from "@r3";
 import type { V2 } from "@r3/art";
 import { Eritrosit } from "../../001-sel-darah-merah/parts/biologi";
 import { Buram, Butir, Gelap, Langit, Palet } from "../../001-sel-darah-merah/parts/sinema";
-import { Cahaya, DindingVenula, NEUTROFIL_APUS, PapanKayu, jariTitik, sabit, LANGIT_JARINGAN, LANGIT_LUAR, LANGIT_PEMBULUH, Neutrofil, NeutrofilJamPasir, SerpihKayu, Serat, Staph, Trombosit, UjungJari, pudar, type Warna } from "./sel";
+import { Cahaya, DindingVenula, JaringanLatar, MosaikEndotel, NEUTROFIL_APUS, PapanKayu, jariTitik, sabit, LANGIT_JARINGAN, LANGIT_LUAR, LANGIT_PEMBULUH, Neutrofil, NeutrofilJamPasir, SerpihKayu, Serat, Staph, Trombosit, UjungJari, pudar, type Warna } from "./sel";
 
 export const atau = (x: number, c: number) => (Number.isFinite(x) ? x : c);
 export const k = (opts: ShotOpts, kamera: KunciKamera[]) => ({ paralaks: true, ...opts, kamera });
@@ -26,22 +26,25 @@ const Aliran: React.FC<{ S: V2; t: number; y0: number; y1: number; n: number; se
 export const DalamVenula: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; dinding?: number; serpih?: boolean; nyala?: number; celahX?: number; buka?: number; children?: React.ReactNode; depan?: React.ReactNode }> = ({ S, t, cam, vertical, dinding = 790, serpih = true, nyala = 0, celahX, buka = 0, children, depan }) => (
   <Palet p={LANGIT_PEMBULUH}>
     <Frame vignette={0.55}>
-      <Lapis cam={cam} d={0.25}><Langit S={S} t={t} kuat={0.7} /></Lapis>
-      <Lapis cam={cam} d={0.45}><Buram b={5} o={0.75}><Aliran S={S} t={t * 0.6} y0={120} y1={dinding - 160} n={26} seed={3} r={[34, 58]} kabut={0.55} laju={40} /></Buram></Lapis>
-      <Lapis cam={cam} d={0.7}><Aliran S={S} t={t} y0={90} y1={dinding - 120} n={14} seed={11} r={[70, 96]} kabut={0.2} laju={70} />
+      <Lapis cam={cam} d={0.25}><Langit S={S} t={t} kuat={0.55} /></Lapis>
+      {/* dinding seberang dilihat dari depan, di balik aliran */}
+      <Lapis cam={cam} d={0.35}><Buram b={7} o={0.85}><MosaikEndotel y0={-60} y1={dinding - 60} S={S} o={0.55} /></Buram></Lapis>
+      <Lapis cam={cam} d={0.45}><Buram b={5} o={0.75}><Aliran S={S} t={t * 0.6} y0={120} y1={dinding - 160} n={22} seed={3} r={[34, 58]} kabut={0.45} laju={40} /></Buram></Lapis>
+      <Lapis cam={cam} d={0.7}><Aliran S={S} t={t} y0={90} y1={dinding - 140} n={13} seed={11} r={[70, 96]} kabut={0.1} laju={70} />
         {[0, 1, 2, 3].map((i) => <Trombosit key={i} x={(260 + i * 470 + t * 80) % 2200 - 100} y={210 + (i % 2) * 260} r={22} S={S} t={t} seed={i * 7} o={0.9} />)}
       </Lapis>
       <Lapis cam={cam} d={1}>
-        {/* dermis di bawah dinding: plum gelap, serat, serpihan */}
-        <path d={`M-400 ${dinding}L2400 ${dinding}L2400 1500L-400 1500Z`} fill="#2a0c34" />
-        <Serat n={18} seed={5} box={[-300, dinding + 40, 2500, 420]} c="#5a2a5e" t={t} w={9} o={0.7} />
+        {/* jaringan di luar dinding: latar nila, sel jaringan bercincin, serat, bintik emas */}
+        <path d={`M-400 ${dinding}L2400 ${dinding}L2400 1500L-400 1500Z`} fill="#140a36" />
+        <Buram b={4} o={0.9}><JaringanLatar box={[-300, dinding + 70, 2500, 520]} n={16} seed={13} t={t} r={[60, 95]} bintik={70} /></Buram>
+        <Serat n={22} seed={5} box={[-300, dinding + 50, 2500, 440]} c="#6a3aa0" t={t} w={8} o={0.55} />
         {serpih && <SerpihKayu x={2200} y={1180} len={900} w={150} a={-165} S={S} />}
-        <DindingVenula x0={-300} x1={2300} y={dinding} h={64} S={S} t={t} n={9} b={-26} celahX={celahX} buka={buka} nyala={nyala} />
+        <DindingVenula x0={-300} x1={2300} y={dinding} h={110} S={S} t={t} n={9} b={-20} celahX={celahX} buka={buka} nyala={nyala} />
         {children}
       </Lapis>
-      <Lapis cam={cam} d={1.2}><Debu t={t} x={S[0]} y={S[1]} n={vertical ? 14 : 26} arah={0} sebar={30} warna="#ffc890" /></Lapis>
+      <Lapis cam={cam} d={1.2}><Debu t={t} x={S[0]} y={S[1]} n={vertical ? 14 : 26} arah={0} sebar={30} warna="#ffd890" /></Lapis>
       {depan}
-      <Gelap S={S} o={0.6} />
+      <Gelap S={S} o={0.5} />
     </Frame>
   </Palet>);
 
@@ -82,7 +85,7 @@ export const S01a: React.FC = () => {
 export const S01b: React.FC = () => {
   const { t, vertical, cam } = useShot();
   const S: V2 = [1300, 300];
-  const x = mix(vertical ? 1150 : 560, vertical ? 960 : 820, seg(t, 0, 2.6, Easing.inOut(Easing.cubic))), y = mix(560, 640, seg(t, 0, 2.6, Easing.inOut(Easing.cubic)));
+  const x = mix(vertical ? 1150 : 560, vertical ? 960 : 820, seg(t, 0, 2.6, Easing.inOut(Easing.cubic))), y = mix(540, 595, seg(t, 0, 2.6, Easing.inOut(Easing.cubic)));
   return (
     <DalamVenula S={S} t={t} cam={cam} vertical={vertical} nyala={0.3}>
       <Neutrofil x={x} y={y} r={vertical ? 150 : 140} S={S} t={t} rim sy={0.96} />

@@ -10,7 +10,7 @@ const f = (n: number) => n.toFixed(1);
 
 /** palet langit 002: plum dan nila dengan inti emas (jaringan), koral gelap (di dalam pembuluh), hangat (luar jari) */
 export const LANGIT_JARINGAN: PaletLangit = { stops: ["#fff0c4", "#ffc45a", "#ee7448", "#9c2c6c", "#541a76", "#22125a", "#090626"], sinar: "#ffd27a", gelap: ["#140a46", "#1c0e52", "#0a0630"] };
-export const LANGIT_PEMBULUH: PaletLangit = { stops: ["#ffe8b8", "#ffb05e", "#ec5e48", "#a82452", "#5e1250", "#2a0a3a", "#0e0418"], sinar: "#ffcc80", gelap: ["#2a0628", "#200620", "#0c0212"] };
+export const LANGIT_PEMBULUH: PaletLangit = { stops: ["#ffe2b0", "#ff9e6a", "#c8487e", "#6a2490", "#30186a", "#170e40", "#080522"], sinar: "#ffcc80", gelap: ["#180a3a", "#120830", "#06031a"] };
 export const LANGIT_LUAR: PaletLangit = { stops: ["#fff4d0", "#ffd078", "#f49050", "#b8406a", "#62206e", "#28124e", "#0c0622"], sinar: "#ffe0a0", gelap: ["#1a0c3a", "#160a36", "#08041a"] };
 
 /** keluarga warna 002 (03-visual.json palette.families) */
@@ -52,7 +52,7 @@ export const BadanNeutrofil: React.FC<{ d: string; cx: number; cy: number; r: nu
     <g clipPath={`url(#gc${id})`}>
       {/* bayangan lembut di sisi jauh dari cahaya, tanpa garis tepi */}
       <Cahaya x={cx + (cx - S[0] > 0 ? 1 : -1) * r * 0.8} y={cy + r * 0.8} r={r * 0.9} c="#3a1a8a" o={0.16} />
-      <Cahaya x={cx} y={cy + r * 0.05} r={r * 0.6} c="#ffd0a8" o={0.35 * (1 - redam)} />
+      {nyala > 0 && <Cahaya x={cx} y={cy + r * 0.05} r={r * 0.6} c={g.isi[0]} o={0.4 * (1 - redam)} />}
       {Array.from({ length: nButir }, (_, i) => { const z = zona[i % zona.length], a = i * 2.399 + seed, q = Math.sqrt(R(seed + i, 9)) * 0.86, k = r * (0.018 + R(seed + i, 11) * 0.03);
         return <circle key={i} cx={f(z[0] + Math.cos(a) * q * z[2])} cy={f(z[1] + Math.sin(a) * q * z[3])} r={f(k)} fill={tutup(g.butir[i % g.butir.length])} opacity={0.88} />; })}
       {/* benang kromatin: dua sampai tiga untai tipis melengkung antar lobus */}
@@ -77,8 +77,8 @@ export const BadanNeutrofil: React.FC<{ d: string; cx: number; cy: number; r: nu
 
 /** tata letak lobus: 2 sampai 5 lobus mengelilingi pusat, seperti acuan (empat kacang besar membentuk cincin) */
 export const tataLobus = (n: number, r: number, seed: number, t: number, sx = 1, sy = 1): Lobus[] =>
-  Array.from({ length: n }, (_, i) => { const a = (-135 + i * (n > 1 ? 360 / n : 0) + Math.sin(t * 0.6 + i) * 3) * Math.PI / 180, q = r * (n > 2 ? 0.37 : 0.26);
-    return [Math.cos(a) * q * sx + r * 0.05, Math.sin(a) * q * sy, r * (0.27 + R(seed + i, 7) * 0.03), (a * 180) / Math.PI + 90 + (R(seed + i, 8) - 0.5) * 40]; });
+  Array.from({ length: n }, (_, i) => { const a = (-150 + i * (n > 1 ? 330 / n : 0) + (R(seed + i, 5) - 0.5) * 40 + Math.sin(t * 0.6 + i) * 3) * Math.PI / 180, q = r * (n > 2 ? 0.33 + (R(seed + i, 6) - 0.5) * 0.12 : 0.26);
+    return [Math.cos(a) * q * sx + r * 0.08, Math.sin(a) * q * sy + r * 0.02, r * ((i === 1 ? 0.3 : 0.25) + R(seed + i, 7) * 0.03), (a * 180) / Math.PI + 90 + (R(seed + i, 8) - 0.5) * 70]; });
 
 /** neutrofil (C06, C13): protagonis. rim = cincin kuning tipis di luar kontur bawah (penanda protagonis, 03-visual.json) */
 export const Neutrofil: React.FC<{ x: number; y: number; r: number; S: V2; t: number; seed?: number; sx?: number; sy?: number; rot?: number; lobus?: number; rim?: boolean; redam?: number; nyala?: number; gaya?: GayaNeutrofil }> = ({ x, y, r, S, t, seed = 3, sx = 1, sy = 1, rot = 0, lobus = 4, rim = false, redam = 0, nyala = 1, gaya = NEUTROFIL_HIDUP }) => {
@@ -89,7 +89,8 @@ export const Neutrofil: React.FC<{ x: number; y: number; r: number; S: V2; t: nu
       <BadanNeutrofil d={badan} cx={0} cy={0} r={r} S={Sx} t={t} lob={tataLobus(lobus, r, seed, t, sx, sy)} seed={seed} g={gaya} redam={redam} nyala={nyala} />
       <path d={sabit(0, 0, r * sx * 0.86, r * sy * 0.86, -75, -25, 0.06)} fill={gaya.kilau} opacity={0.75} />
       <ellipse cx={f(r * sx * 0.42)} cy={f(-r * sy * 0.6)} rx={f(r * 0.12)} ry={f(r * 0.05)} fill="#fff" opacity={0.6} transform={`rotate(-40 ${f(r * sx * 0.42)} ${f(-r * sy * 0.6)})`} />
-      {rim && <path d={busur(r * sx * 0.99, r * sy * 0.99, 30, 150, 0.04)} fill={RIM} opacity={0.95} />}
+      {rim && <g><defs><clipPath id={`rim${seed}`}><path d={`M0 0L${f(r * 2 * Math.cos(0.5))} ${f(r * 2 * Math.sin(0.5))}L0 ${f(r * 2.2)}L${f(-r * 2 * Math.cos(0.5))} ${f(r * 2 * Math.sin(0.5))}Z`} /></clipPath></defs>
+        <path d={badan} fill="none" stroke={RIM} strokeWidth={r * 0.07} clipPath={`url(#rim${seed})`} opacity={0.95} /></g>}
     </g>);
 };
 
@@ -125,29 +126,60 @@ export const Staph: React.FC<{ x: number; y: number; r: number; n: number; S: V2
   </g>);
 };
 
-/**
- * Dinding venula (C10, C30): satu lapis sel endotel pipih seperti ubin, bersambung rapat; sambungan lebih terang.
- * Pita mendatar dari x0 ke x1 di y, tebal h, lengkung b (piksel di tengah). celahX = posisi sambungan yang dilewati.
- */
+/** keluarga sel endotel (acuan 06): kapsul kaca menyala, tetap keluarga toska (kode warna: toska = pembuluh) */
+const ENDO_RAGAM: Warna[] = [
+  ["#052a3c", "#0d6a80", "#26b4c0", "#b4fff4"],
+  ["#0a2048", "#1a5498", "#3a9ae0", "#c4ecff"],
+  ["#06302e", "#0e7462", "#2cc4a0", "#c0ffe6"],
+  ["#1a1c50", "#3a4aa0", "#6a8ae6", "#dce6ff"],
+];
+
+/** sel endotel dinding venula dilihat dari samping: kapsul gemuk berderet, inti bulat menyala, tepi membran terang.
+ *  celahX: sambungan yang dibuka selebar buka (C10). nyala: sinyal luka membuat dinding berpendar. */
 export const DindingVenula: React.FC<{ x0: number; x1: number; y: number; h: number; S: V2; t: number; n?: number; b?: number; celahX?: number; buka?: number; nyala?: number; seed?: number }> = ({ x0, x1, y, h, S, t, n = 7, b = 0, celahX, buka = 0, nyala = 0, seed = 2 }) => {
   const xs = Array.from({ length: n + 1 }, (_, i) => x0 + ((x1 - x0) * i) / n + (i > 0 && i < n ? (R(seed + i, 3) - 0.5) * (x1 - x0) / n * 0.3 : 0));
   if (celahX !== undefined) { let j = 1, d = 1e9; xs.forEach((v, i) => { if (i > 0 && i < n && Math.abs(v - celahX) < d) { d = Math.abs(v - celahX); j = i; } }); xs[j] = celahX; }
   const yy = (x: number) => y + b * (1 - ((x - (x0 + x1) / 2) / ((x1 - x0) / 2)) ** 2);
-  const w = nyala ? (ENDO.map((c, i) => i === 3 ? "#e8fff8" : c) as Warna) : ENDO;
   return (<g>
-    {xs.slice(0, -1).map((a, i) => { const z = xs[i + 1], g = (celahX !== undefined && Math.abs(z - celahX) < 1 ? buka : 0) + 3, g0 = (celahX !== undefined && Math.abs(a - celahX) < 1 ? buka : 0) + 3;
-      const A = a + g0, Z = z - g, ya = yy(A), yz = yy(Z), tb = h * (0.42 + 0.08 * Math.sin(i * 1.7 + seed)), mid = (A + Z) / 2, ym = yy(mid);
-      const d = `M${f(A)} ${f(ya - h * 0.3)}Q${f(mid)} ${f(ym - tb - h * 0.12)} ${f(Z)} ${f(yz - h * 0.3)}L${f(Z)} ${f(yz + h * 0.3)}Q${f(mid)} ${f(ym + tb + h * 0.06)} ${f(A)} ${f(ya + h * 0.3)}Z`;
+    {xs.slice(0, -1).map((a, i) => { const z = xs[i + 1], g = (celahX !== undefined && Math.abs(z - celahX) < 1 ? buka : 0) + 5, g0 = (celahX !== undefined && Math.abs(a - celahX) < 1 ? buka : 0) + 5;
+      const A = a + g0, Z = z - g, mid = (A + Z) / 2, ym = yy(mid) + Math.sin(i * 2.1 + seed) * h * 0.05, H = h * (0.5 + 0.06 * Math.sin(i * 1.7 + seed)), rr = Math.min(H * 0.95, (Z - A) * 0.3), gem = H * 0.18;
+      const w = ENDO_RAGAM[(i + seed) % ENDO_RAGAM.length], cx = mid + Math.sin(i * 1.3 + seed) * (Z - A) * 0.12;
+      const d = `M${f(A + rr)} ${f(ym - H)}Q${f(mid)} ${f(ym - H - gem)} ${f(Z - rr)} ${f(ym - H)}Q${f(Z)} ${f(ym - H)} ${f(Z)} ${f(ym - H + rr)}L${f(Z)} ${f(ym + H - rr)}Q${f(Z)} ${f(ym + H)} ${f(Z - rr)} ${f(ym + H)}Q${f(mid)} ${f(ym + H + gem * 0.6)} ${f(A + rr)} ${f(ym + H)}Q${f(A)} ${f(ym + H)} ${f(A)} ${f(ym + H - rr)}L${f(A)} ${f(ym - H + rr)}Q${f(A)} ${f(ym - H)} ${f(A + rr)} ${f(ym - H)}Z`;
       return <g key={i}>
-        <Organ d={d} x={mid} y={ym} r={h * 1.4} w={w} S={S}>
-          <path d={`M${f(A)} ${f(ya + h * 0.12)}Q${f(mid)} ${f(ym + tb * 0.5)} ${f(Z)} ${f(yz + h * 0.12)}L${f(Z)} ${f(yz + h * 0.4)}Q${f(mid)} ${f(ym + tb + h * 0.1)} ${f(A)} ${f(ya + h * 0.4)}Z`} fill={ENDO[1]} opacity={0.8} />
-          <Organ d={gumpal(mid + Math.sin(i) * h * 0.4, ym - h * 0.08, h * 0.8, h * 0.3, seed + i, 0.1, 8, t)} x={mid} y={ym} r={h * 0.6} w={["#04303e", "#0a5868", "#1a8a92", "#6ad8d0"]} S={S} />
+        <Cahaya x={mid} y={ym} r={(Z - A) * 0.55} c={w[2]} o={0.22 + 0.2 * nyala} />
+        <Organ d={d} x={mid} y={ym} r={(Z - A) * 0.6} w={w} S={S} terang>
+          <path d={d} fill="none" stroke={w[3]} strokeWidth={H * 0.22} opacity={0.4} />
+          {Array.from({ length: 7 }, (_, k) => <circle key={k} cx={f(A + (Z - A) * R(seed + i * 9 + k, 4))} cy={f(ym + (R(seed + i * 9 + k, 5) - 0.5) * H * 1.2)} r={f(H * (0.04 + R(seed + i * 9 + k, 6) * 0.05))} fill={w[3]} opacity={0.5} />)}
+          <Cahaya x={cx} y={ym} r={H * 0.95} c="#8ff8ff" o={0.55} />
+          <ellipse cx={f(cx)} cy={f(ym)} rx={f(H * 0.5)} ry={f(H * 0.46)} fill="#1aa8d8" />
+          <ellipse cx={f(cx)} cy={f(ym + H * 0.06)} rx={f(H * 0.42)} ry={f(H * 0.36)} fill="#2cd2f4" />
+          <ellipse cx={f(cx - H * 0.14)} cy={f(ym - H * 0.18)} rx={f(H * 0.16)} ry={f(H * 0.09)} fill="#ffffff" opacity={0.7} />
         </Organ>
-        <path d={`M${f(A + 6)} ${f(ya - h * 0.36)}Q${f(mid)} ${f(ym - tb - h * 0.1)} ${f(Z - 6)} ${f(yz - h * 0.36)}`} stroke={ENDO[3]} strokeWidth={h * 0.07} fill="none" strokeLinecap="round" opacity={0.55 + 0.3 * nyala} />
+        <path d={`M${f(A + rr)} ${f(ym - H + H * 0.1)}Q${f(mid)} ${f(ym - H - gem + H * 0.1)} ${f(Z - rr)} ${f(ym - H + H * 0.1)}`} stroke="#ffffff" strokeWidth={H * 0.07} fill="none" strokeLinecap="round" opacity={0.45 + 0.3 * nyala} />
       </g>; })}
-    {nyala > 0 && <Cahaya x={(x0 + x1) / 2} y={y} r={(x1 - x0) * 0.4} c="#6ff0dc" o={0.25 * nyala} layar />}
+    {nyala > 0 && <Cahaya x={(x0 + x1) / 2} y={y} r={(x1 - x0) * 0.4} c="#6ff0dc" o={0.18 * nyala} layar />}
   </g>);
 };
+
+/** dinding seberang venula dilihat dari depan (di balik aliran): mosaik sel endotel dengan inti, digambar buram di lapis jauh */
+export const MosaikEndotel: React.FC<{ y0: number; y1: number; S: V2; seed?: number; o?: number }> = ({ y0, y1, S, seed = 5, o = 0.5 }) => (
+  <g opacity={o}>{Array.from({ length: 5 }, (_, row) => Array.from({ length: 9 }, (_, c) => { const w = ENDO_RAGAM[(row + c + seed) % 4], x = -200 + c * 300 + (row % 2) * 150 + (R(seed + row * 9 + c, 1) - 0.5) * 60, y = y0 + (row + 0.5) * ((y1 - y0) / 5);
+    return <g key={`${row}-${c}`}><Organ d={gumpal(x, y, 135, (y1 - y0) / 10 - 8, seed + row * 9 + c, 0.12, 9, 0)} x={x} y={y} r={150} w={pudar(w, "#1a0e4a", 0.35)} S={S} terang>
+      <circle cx={x + (R(seed + c, 2) - 0.5) * 60} cy={y} r={(y1 - y0) / 30} fill="#2cc8ea" opacity={0.85} /></Organ></g>; }))}</g>);
+
+/** sel jaringan latar (acuan 07): cincin ungu bermembran tebal dengan inti toska, plus bintik emas melayang. Lingkungan, bukan klaim. */
+export const JaringanLatar: React.FC<{ box: [number, number, number, number]; n: number; seed: number; t: number; r: [number, number]; bintik?: number }> = ({ box, n, seed, t, r, bintik = 60 }) => (
+  <g>
+    {Array.from({ length: n }, (_, i) => { const x = box[0] + R(seed + i, 1) * box[2], y = box[1] + R(seed + i, 2) * box[3], rr = r[0] + R(seed + i, 3) * (r[1] - r[0]), d = gumpal(x, y, rr * (1 + R(seed + i, 4) * 0.4), rr, seed + i, 0.16, 9, t * 0.3);
+      return <g key={i}>
+        <path d={d} fill="#1e0c44" />
+        <path d={d} fill="none" stroke={i % 3 ? "#8a2ab0" : "#a03ac8"} strokeWidth={rr * 0.28} opacity={0.85} />
+        <path d={d} fill="none" stroke="#d070f0" strokeWidth={rr * 0.06} opacity={0.5} />
+        <Cahaya x={x + rr * 0.15} y={y} r={rr * 0.6} c="#3ad8ff" o={0.5} />
+        <circle cx={x + rr * 0.15} cy={y} r={rr * 0.24} fill="#22a6d6" />
+      </g>; })}
+    {Array.from({ length: bintik }, (_, i) => <circle key={`b${i}`} cx={box[0] + R(seed + i, 7) * box[2] + Math.sin(t * 0.4 + i) * 8} cy={box[1] + R(seed + i, 8) * box[3] - t * 6 * R(seed + i, 9)} r={2 + R(seed + i, 10) * 3.5} fill="#f0d27a" opacity={0.55 + R(seed + i, 11) * 0.4} />)}
+  </g>);
 
 /** serpihan kayu (C20): baji panjang berserat, ujung runcing, pangkal patah. Arah dari pangkal (x,y) ke ujung sudut a (derajat). */
 export const SerpihKayu: React.FC<{ x: number; y: number; len: number; w: number; a: number; S: V2; seed?: number }> = ({ x, y, len, w, a, S, seed = 4 }) => {
