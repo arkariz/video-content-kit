@@ -138,6 +138,6 @@ export const S21: React.FC = () => {
       {/* sinyal dari luka di bawah: kabut toska tipis menarik ke bawah (C11) */}
       <Cahaya x={x + 360} y={900} r={480} c="#3ed6c4" o={0.3} />
       <Staph x={x + 460} y={880} r={20} n={18} S={S} t={t} redam={0.1} />
-      <NeutrofilJamPasir x={x} y0={y0} r={vertical ? 160 : 170} k={kk} S={S} t={t} celah={46} leher={38} />
+      <NeutrofilJamPasir x={x} y0={y0} r={vertical ? 160 : 170} k={kk} S={S} t={t} celah={46} leher={30} />
     </DalamVenula>);
 };

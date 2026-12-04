@@ -1,10 +1,12 @@
 // T07 siklus 002: serpihan dan neutrofil (nada perang). Komponen adegan di parts/; aset subjek di parts/sel.tsx.
-// Putaran still 1: scene hero s01, s08, s21 (03-visual.json PRIORITAS: hero). Scene lain ditambahkan di putaran berikutnya.
+// Hero s01, s08, s21 di parts/hero.tsx (arah disetujui putaran 8). Kelompok 1 (s02-s11) di parts/k1.tsx, aset di parts/aset2.tsx.
 // Aturan: tiap benda punya nama dan klaim (01-riset-viral.md). Arah gaya sama dengan 001 (cahaya pusat, datar bertingkat, tanpa garis tepi).
 import { defineShots, shot } from "@r3";
 import { S01a, S01b, S08a, S08b, S21, k } from "./parts/hero";
+import { k1 } from "./parts/k1";
 
 export default defineShots({
+  ...k1,
   s01: [
     shot(S01a, k({ labels: { SPLINTER: [560, 170, "none"] }, focus: 960 }, [{ at: 0, x: 960, y: 520, z: 1.12 }, { at: "splinter+0.6", x: 900, y: 470, z: 1.2 }, { at: "akhir", x: 860, y: 450, z: 1.32 }])),
     shot(S01b, k({ labels: { "THE WALL": [560, 170, "none"] }, focus: 900 }, [{ at: 0, x: 900, y: 520, z: 1.1 }, { at: "wall", x: 860, y: 560, z: 1.22 }, { at: "akhir", x: 840, y: 580, z: 1.3 }])),
