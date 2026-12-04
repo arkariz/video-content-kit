@@ -1,0 +1,296 @@
+{
+ "_catatan": "Arahan kreator 2026-12-04: musik latar dramatis tetapi intensitasnya tidak berlebihan, efek suara sesuai musik. Semua musik di D minor (pulih ke D mayor) dengan palet sama: senar rendah, taiko lembut, harmonik kaca, horn hangat. Efek ditulis dengan palet dan nada yang sama (tonal di D, gema ruang yang sama, tanpa ledakan besar). Volume musik lebih rendah dari 001 dan tanpa klimaks impact. Rentang mood mengikuti ritme emosi brief: tegang (keluar pembuluh), cepat (perburuan dan jaring), hening (kenapa singkat), terungkap (nanah), tenang (perbaikan). pop dan whoosh otomatis.",
+ "target_lufs": -14,
+ "sfx": {
+  "tusuk": {
+   "seconds": 1.0,
+   "prompt": "small wooden splinter sliding into skin, short soft crisp wooden prick with a muted low thud, close, subtle cinematic, low D undertone, no music"
+  },
+  "denyut": {
+   "seconds": 2.0,
+   "prompt": "two soft deep cinematic heartbeat pulses like muffled low taiko tuned to D, warm and restrained, gentle room reverb, no music"
+  },
+  "dalam": {
+   "seconds": 6.0,
+   "prompt": "calm microscopic underwater cellular ambience, slow low fluid flow with faint soft drifting particles, quiet and wide, no voices, no music",
+   "loop": true
+  },
+  "suar": {
+   "seconds": 1.6,
+   "prompt": "soft distant signal flare launching, gentle rising airy whistle ending in a faint bloom of glassy harmonic in D, cinematic, not loud, no music"
+  },
+  "letup": {
+   "seconds": 1.0,
+   "prompt": "cluster of small soft muffled organic pops bursting open in quick succession, gentle and wet, low, no music"
+  },
+  "rekat": {
+   "seconds": 1.5,
+   "prompt": "soft sticky organic rolling that slows down and drags, gentle tacky friction, intimate and quiet, no music"
+  },
+  "cengkeram": {
+   "seconds": 0.8,
+   "prompt": "soft firm organic grip and stop, a muted low taiko tap in D with a short sticky catch, restrained, no music"
+  },
+  "peras": {
+   "seconds": 1.6,
+   "prompt": "clear close-up rubbery wet squeeze of a soft blob pushed through a narrow gap, audible strained squelch and stretch, then a soft slip release, organic, no music"
+  },
+  "lolos": {
+   "seconds": 1.4,
+   "prompt": "soft deep organic pop of breaking through a membrane followed by a gentle low swell of strings in D, restrained cinematic release, no music bed"
+  },
+  "telan": {
+   "seconds": 1.0,
+   "prompt": "one soft round wet gulp, organic engulfing swallow, low and gentle, no voice, no music"
+  },
+  "letus": {
+   "seconds": 1.4,
+   "prompt": "muffled sealed chemical burst heard from outside a bubble, low soft thump with fizzing hiss inside, contained, not loud, no music"
+  },
+  "jaring": {
+   "seconds": 1.6,
+   "prompt": "soft airy throw of a sticky net, a gentle whoosh ending in a slow tacky stretch and settle, organic, restrained, no music"
+  },
+  "jam": {
+   "seconds": 2.0,
+   "prompt": "four soft low clock ticks at 76 beats per minute with a faint resonant low string note in D underneath, calm and suspenseful, no music bed"
+  },
+  "kapsul": {
+   "seconds": 1.6,
+   "prompt": "clear thick wet organic wall folding closed around something, audible soft leathery creak and a firm muffled seal thump at the end, close, no music"
+  },
+  "pulih": {
+   "seconds": 2.5,
+   "prompt": "soft warm healing shimmer, gentle glassy harmonics resolving to a D major chord, quiet and tender, no percussion"
+  }
+ },
+ "music": {
+  "prompt": "Restrained dramatic cinematic underscore for a siege inside a fingertip at microscopic scale: low pulsing cellos and violas, soft distant taiko heartbeat, glassy shimmering harmonics, occasional warm french horn phrase, quiet tension and awe that breathes, moderate dynamics with no big hits or crescendo peaks, leaves plenty of room for narration, D minor, 76 bpm, instrumental, no vocals",
+  "length_ms": 120000,
+  "volume": 0.17
+ },
+ "mood_music": [
+  {
+   "name": "terobos",
+   "from": "s18",
+   "to": "s22",
+   "volume": 0.18,
+   "prompt": "Tense restrained cinematic cue: slow tight string ostinato, soft low taiko pulse, held breath of strained high strings that slowly tighten, a gentle release on a warm low horn at the end, dramatic but not loud, no big impacts, D minor, 76 bpm, instrumental, no vocals",
+   "length_ms": 56000
+  },
+  {
+   "name": "buru",
+   "from": "s23",
+   "to": "s30",
+   "volume": 0.17,
+   "prompt": "Driving cinematic pursuit underscore: propulsive light spiccato strings, steady soft taiko and frame drum rhythm, low brass motifs, forward motion and focus without getting loud, moderate intensity kept under narration, no impacts, D minor, 100 bpm, instrumental, no vocals",
+   "length_ms": 125000
+  },
+  {
+   "name": "hening",
+   "from": "s31",
+   "to": "s34",
+   "volume": 0.15,
+   "prompt": "Quiet reflective cinematic cue: deep soft drone, sparse low piano notes, distant bowed glass, slow string chords that ask a question, calm and sober, very gentle dynamics, D minor, 66 bpm, instrumental, no vocals",
+   "length_ms": 50000
+  },
+  {
+   "name": "nanah",
+   "from": "s35",
+   "to": "s39",
+   "volume": 0.17,
+   "prompt": "Dark revealing cinematic cue: slow building low strings and muted brass, soft taiko pulses growing gradually, a sense of something uncovered, dramatic but controlled, swells gently and settles without a climax, D minor, 76 bpm, instrumental, no vocals",
+   "length_ms": 66000
+  },
+  {
+   "name": "pulih",
+   "from": "s42",
+   "to": "s45",
+   "volume": 0.17,
+   "prompt": "Warm calm cinematic resolution: gentle sweeping strings and soft french horns, glassy harmonics, a quiet sense of healing and relief, moves from D minor to D major, modest peak, ends softly with a faint curious low pulse, 72 bpm, instrumental, no vocals",
+   "length_ms": 82000
+  }
+ ],
+ "cues": [
+  {
+   "scene": "s01",
+   "word": "splinter",
+   "offset": -0.1,
+   "sfx": "tusuk",
+   "vol": 0.4
+  },
+  {
+   "scene": "s01",
+   "word": "soldiers",
+   "offset": 0,
+   "sfx": "denyut",
+   "vol": 0.35
+  },
+  {
+   "scene": "s02",
+   "word": "punched",
+   "offset": -0.05,
+   "sfx": "tusuk",
+   "vol": 0.35
+  },
+  {
+   "scene": "s05",
+   "offset": 0,
+   "sfx": "dalam",
+   "vol": 0.16
+  },
+  {
+   "scene": "s07",
+   "offset": 0,
+   "sfx": "dalam",
+   "vol": 0.14
+  },
+  {
+   "scene": "s11",
+   "word": "siege",
+   "offset": 0,
+   "sfx": "denyut",
+   "vol": 0.35
+  },
+  {
+   "scene": "s12",
+   "word": "sandbags",
+   "offset": 0,
+   "sfx": "cengkeram",
+   "vol": 0.3
+  },
+  {
+   "scene": "s13",
+   "word": "flares",
+   "offset": -0.3,
+   "sfx": "suar",
+   "vol": 0.32
+  },
+  {
+   "scene": "s14",
+   "word": "blow",
+   "offset": 0,
+   "sfx": "letup",
+   "vol": 0.32
+  },
+  {
+   "scene": "s17",
+   "word": "break",
+   "offset": -0.2,
+   "sfx": "denyut",
+   "vol": 0.32
+  },
+  {
+   "scene": "s18",
+   "word": "rolls",
+   "offset": 0,
+   "sfx": "rekat",
+   "vol": 0.32
+  },
+  {
+   "scene": "s19",
+   "word": "grips",
+   "offset": 0,
+   "sfx": "cengkeram",
+   "vol": 0.38
+  },
+  {
+   "scene": "s21",
+   "word": "forces",
+   "offset": 0,
+   "sfx": "peras",
+   "vol": 0.36
+  },
+  {
+   "scene": "s21",
+   "word": "breaks",
+   "offset": 0,
+   "sfx": "lolos",
+   "vol": 0.4
+  },
+  {
+   "scene": "s26",
+   "word": "swallows",
+   "offset": 0,
+   "sfx": "telan",
+   "vol": 0.4
+  },
+  {
+   "scene": "s27",
+   "word": "explosion",
+   "offset": -0.1,
+   "sfx": "letus",
+   "vol": 0.36
+  },
+  {
+   "scene": "s28",
+   "word": "green",
+   "offset": 0,
+   "sfx": "suar",
+   "vol": 0.22
+  },
+  {
+   "scene": "s29",
+   "word": "burst",
+   "offset": 0,
+   "sfx": "letup",
+   "vol": 0.3
+  },
+  {
+   "scene": "s29",
+   "word": "net",
+   "offset": -0.2,
+   "sfx": "jaring",
+   "vol": 0.36
+  },
+  {
+   "scene": "s31",
+   "word": "question",
+   "offset": 0,
+   "sfx": "jam",
+   "vol": 0.3
+  },
+  {
+   "scene": "s35",
+   "word": "wave",
+   "offset": -1.2,
+   "sfx": "riser",
+   "vol": 0.2
+  },
+  {
+   "scene": "s36",
+   "word": "pus",
+   "offset": 0,
+   "sfx": "denyut",
+   "vol": 0.3
+  },
+  {
+   "scene": "s38",
+   "word": "capsule",
+   "offset": -0.3,
+   "sfx": "kapsul",
+   "vol": 0.34
+  },
+  {
+   "scene": "s42",
+   "word": "closes",
+   "offset": 0,
+   "sfx": "pulih",
+   "vol": 0.3
+  },
+  {
+   "scene": "s43",
+   "word": "clock",
+   "offset": 0,
+   "sfx": "jam",
+   "vol": 0.26
+  },
+  {
+   "scene": "s44",
+   "word": "white",
+   "offset": 0,
+   "sfx": "denyut",
+   "vol": 0.26
+  }
+ ]
+}

@@ -90,13 +90,6 @@
       "fix": "catat: clone milik kreator atau voice berlisensi komersial, paket berbayar"
     },
     {
-      "layer": "Audio",
-      "level": "sedang",
-      "id": "A4",
-      "msg": "04-audio.json belum ada (musik dan efek suara)",
-      "fix": "tulis sesuai PIPELINE.md bagian Suara"
-    },
-    {
       "layer": "Kemasan",
       "level": "kecil",
       "id": "P1",

@@ -50,5 +50,72 @@
       "s40"
     ],
     "catatan": "Kreator mendengar dengar-neutrophil.mp3 (neutrophil(s) dengan say_as NOO-truh-fil) dan menerima ucapannya (\"Terima ucapannya\")."
+  },
+  "audio_extra": {
+    "sumber": "ElevenLabs (Music API, Sound Generation)",
+    "musik": "Restrained dramatic cinematic underscore for a siege inside a fingertip at microscopic scale: low pulsing cellos and violas, soft distant taiko heartbeat, glassy shimmering harmonics, occasional warm french horn phrase, quiet tension and awe that breathes, moderate dynamics with no big hits or crescendo peaks, leaves plenty of room for narration, D minor, 76 bpm, instrumental, no vocals",
+    "musik_mood": [
+      {
+        "name": "terobos",
+        "from": "s18",
+        "to": "s22",
+        "prompt": "Tense restrained cinematic cue: slow tight string ostinato, soft low taiko pulse, held breath of strained high strings that slowly tighten, a gentle release on a warm low horn at the end, dramatic but not loud, no big impacts, D minor, 76 bpm, instrumental, no vocals"
+      },
+      {
+        "name": "buru",
+        "from": "s23",
+        "to": "s30",
+        "prompt": "Driving cinematic pursuit underscore: propulsive light spiccato strings, steady soft taiko and frame drum rhythm, low brass motifs, forward motion and focus without getting loud, moderate intensity kept under narration, no impacts, D minor, 100 bpm, instrumental, no vocals"
+      },
+      {
+        "name": "hening",
+        "from": "s31",
+        "to": "s34",
+        "prompt": "Quiet reflective cinematic cue: deep soft drone, sparse low piano notes, distant bowed glass, slow string chords that ask a question, calm and sober, very gentle dynamics, D minor, 66 bpm, instrumental, no vocals"
+      },
+      {
+        "name": "nanah",
+        "from": "s35",
+        "to": "s39",
+        "prompt": "Dark revealing cinematic cue: slow building low strings and muted brass, soft taiko pulses growing gradually, a sense of something uncovered, dramatic but controlled, swells gently and settles without a climax, D minor, 76 bpm, instrumental, no vocals"
+      },
+      {
+        "name": "pulih",
+        "from": "s42",
+        "to": "s45",
+        "prompt": "Warm calm cinematic resolution: gentle sweeping strings and soft french horns, glassy harmonics, a quiet sense of healing and relief, moves from D minor to D major, modest peak, ends softly with a faint curious low pulse, 72 bpm, instrumental, no vocals"
+      }
+    ],
+    "tercampur": [
+      {
+        "file": "Master16x9-en.mp4",
+        "sfx": 26,
+        "mood": [
+          "terobos 255-303",
+          "buru 303-414",
+          "hening 414-457",
+          "nanah 457-518",
+          "pulih 544-613"
+        ],
+        "lufs": -14.1
+      },
+      {
+        "file": "Short9x16-S1-squeeze-out-en.mp4",
+        "sfx": 4,
+        "mood": [
+          "terobos 0-37"
+        ],
+        "lufs": -14.2
+      },
+      {
+        "file": "Short9x16-S2-white-dot-en.mp4",
+        "sfx": 2,
+        "mood": [
+          "nanah 0-43"
+        ],
+        "lufs": -14.2
+      }
+    ],
+    "sfx_belum_ada": []
   }
 }

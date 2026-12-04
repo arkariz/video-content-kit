@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 002-serpihan-neutrofil
-langkah_berikutnya: "siklus 002: render dan teks rilis selesai (06-rilis.json lengkap untuk master dan 2 Short; pipeline sampai batas otomatis). Berikutnya: kreator menonton paket review hasil/review/T07-002-serpihan-neutrofil/, lalu menyetujui rilis sendiri lewat dashboard atau rilis.mjs setuju (SETUJU diketik kreator)"
+langkah_berikutnya: "siklus 002: musik latar dan efek suara dicampur (04-audio.json: musik utama D minor + 5 mood, 15 efek sepalet, 26 cue; -14 LUFS, musik 11-16 dB di bawah narasi). QA otomatis LULUS-OTOMATIS, A4 selesai. Berikutnya: kreator menonton paket review hasil/review/T07-002-serpihan-neutrofil/ dan menyetujui rilis sendiri (SETUJU diketik kreator)"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
