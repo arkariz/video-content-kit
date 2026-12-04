@@ -73,8 +73,6 @@ export const S01a: React.FC = () => {
           </UjungJari>
           {/* lekuk kulit di titik masuk: bulan sabit gelap yang memantul */}
           <path d={sabit(jx, jy, jr * (0.97 - lekuk * 0.04), jr * (0.97 - lekuk * 0.04), th + ja - 16, th + ja + 16, 0.06)} fill="#6a2238" opacity={0.6} />
-          {/* kulit terangkat di titik masuk: tenda kulit kecil di sisi luar serpihan */}
-          <path d={`M${E[0] - Math.cos(sr) * 70 - Math.sin(sr) * 46} ${E[1] - Math.sin(sr) * 70 + Math.cos(sr) * 46}Q${E[0] - Math.sin(sr) * 54} ${E[1] + Math.cos(sr) * 54} ${E[0] + Math.cos(sr) * 20} ${E[1] + Math.sin(sr) * 20}Q${E[0] + Math.sin(sr) * 54} ${E[1] - Math.cos(sr) * 54} ${E[0] - Math.cos(sr) * 70 + Math.sin(sr) * 46} ${E[1] - Math.sin(sr) * 70 - Math.cos(sr) * 46}Z`} fill="#e88a7a" opacity={seg(t, w - 0.2, w + 0.4)} />
           <Cahaya x={E[0]} y={E[1]} r={140} c="#ff6a5a" o={0.3 * seg(t, w, w + 1.2)} />
         </Lapis>
         <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["bawah"]} jenis="gumpal" warna={["#14061a", "#2a0e2a", "#4a1c3a"]} tebal={vertical ? 100 : 120} blur={10} seed={21} /></Lapis>
@@ -135,11 +133,11 @@ export const S21: React.FC = () => {
   const f0 = atau(word("forces"), 0.4), kk = mix(0.2, 0.92, seg(t, f0, Math.max(f0 + 1, dur - 0.3), Easing.inOut(Easing.cubic)));
   const x = vertical ? 960 : 900, y0 = 560;
   return (
-    <DalamVenula S={S} t={t} cam={cam} vertical={vertical} dinding={y0} celahX={x} buka={14} nyala={0.5}
+    <DalamVenula S={S} t={t} cam={cam} vertical={vertical} dinding={y0} celahX={x} buka={22} nyala={0.5}
       depan={<Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={vertical ? ["kiri", "kanan"] : ["kiri", "bawah"]} jenis="sel" warna={["#14041a", "#2a0a2e", "#4a1440"]} tebal={vertical ? 110 : 150} blur={10} seed={71} /></Lapis>}>
       {/* sinyal dari luka di bawah: kabut toska tipis menarik ke bawah (C11) */}
       <Cahaya x={x + 360} y={900} r={480} c="#3ed6c4" o={0.3} />
       <Staph x={x + 460} y={880} r={20} n={18} S={S} t={t} redam={0.1} />
-      <NeutrofilJamPasir x={x} y0={y0} r={vertical ? 160 : 170} k={kk} S={S} t={t} celah={24} />
+      <NeutrofilJamPasir x={x} y0={y0} r={vertical ? 160 : 170} k={kk} S={S} t={t} celah={46} leher={38} />
     </DalamVenula>);
 };

@@ -87,7 +87,7 @@ export const Neutrofil: React.FC<{ x: number; y: number; r: number; S: V2; t: nu
   return (
     <g transform={`translate(${f(x)} ${f(y)}) rotate(${rot})`}>
       <BadanNeutrofil d={badan} cx={0} cy={0} r={r} S={Sx} t={t} lob={tataLobus(lobus, r, seed, t, sx, sy)} seed={seed} g={gaya} redam={redam} nyala={nyala} />
-      <path d={sabit(0, 0, r * sx * 0.86, r * sy * 0.86, -75, -25, 0.06)} fill={gaya.kilau} opacity={0.75} />
+      <path d={sabit(0, 0, r * sx * 0.88, r * sy * 0.88, -80, -15, 0.09)} fill={gaya.kilau} opacity={0.8} />
       <ellipse cx={f(r * sx * 0.42)} cy={f(-r * sy * 0.6)} rx={f(r * 0.12)} ry={f(r * 0.05)} fill="#fff" opacity={0.6} transform={`rotate(-40 ${f(r * sx * 0.42)} ${f(-r * sy * 0.6)})`} />
       {rim && <g><defs><clipPath id={`rim${seed}`}><path d={`M0 0L${f(r * 2 * Math.cos(0.5))} ${f(r * 2 * Math.sin(0.5))}L0 ${f(r * 2.2)}L${f(-r * 2 * Math.cos(0.5))} ${f(r * 2 * Math.sin(0.5))}Z`} /></clipPath></defs>
         <path d={badan} fill="none" stroke={RIM} strokeWidth={r * 0.07} clipPath={`url(#rim${seed})`} opacity={0.95} /></g>}
@@ -199,7 +199,7 @@ export const SerpihKayu: React.FC<{ x: number; y: number; len: number; w: number
 export const jariTitik = (x: number, y: number, a: number) => { const an = (a * Math.PI) / 180, c = Math.cos(an), s = Math.sin(an); return (u: number, v: number): V2 => [x + u * c - v * s, y + u * s + v * c]; };
 export const UjungJari: React.FC<{ x: number; y: number; r: number; a?: number; L?: number; S: V2; t: number; merah?: number; kuku?: boolean; children?: React.ReactNode }> = ({ x, y, r, a = 0, L = 2200, S, t, merah = 0, kuku = true, children }) => {
   const P = jariTitik(x, y, a), q = (u: number, v: number) => { const [X, Y] = P(u, v); return `${f(X)} ${f(Y)}`; }, K = 0.5523;
-  const d = `M${q(L, -r * 1.06)}C${q(L * 0.5, -r * 1.04)} ${q(r * 0.6, -r)} ${q(0, -r)}C${q(-r * K, -r)} ${q(-r, -r * K)} ${q(-r, 0)}C${q(-r, r * K)} ${q(-r * K, r)} ${q(0, r)}C${q(r * 0.8, r * 1.02)} ${q(L * 0.5, r * 1.1)} ${q(L, r * 1.14)}Z`;
+  const d = `M${q(L, -r * 1.12)}C${q(L * 0.5, -r * 1.1)} ${q(r * 0.8, -r * 0.98)} ${q(0, -r * 0.9)}C${q(-r * K, -r * 0.9)} ${q(-r * 0.95, -r * K * 0.9)} ${q(-r * 0.95, 0)}C${q(-r * 0.95, r * K * 1.15)} ${q(-r * 0.5, r * 1.14)} ${q(r * 0.35, r * 1.13)}C${q(r * 1.4, r * 1.12)} ${q(L * 0.5, r * 1.0)} ${q(L, r * 1.1)}Z`;
   const w: Warna = merah ? (KULIT.map((c, i) => i === 2 ? "#e8705e" : c) as Warna) : KULIT;
   const lip = (rr: number, a0: number, a1: number) => { const p = (th: number, m = 1) => q(rr * m * Math.cos((th * Math.PI) / 180), rr * m * Math.sin((th * Math.PI) / 180)); return `M${p(a0)}Q${p((a0 + a1) / 2, 1.12)} ${p(a1)}`; };
   const kd = `M${q(r * 0.05, -r * 0.97)}C${q(r * 0.5, -r * 1.06)} ${q(r * 1.3, -r * 1.1)} ${q(r * 1.75, -r * 1.06)}L${q(r * 1.8, -r * 0.8)}C${q(r * 1.2, -r * 0.84)} ${q(r * 0.5, -r * 0.8)} ${q(r * 0.12, -r * 0.7)}Z`;
