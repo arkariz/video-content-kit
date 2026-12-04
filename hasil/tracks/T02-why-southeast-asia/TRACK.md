@@ -8,9 +8,9 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
-langkah_berikutnya: "006 (Short C1, 10 Des): draf di branch T02-006 (belum digabung ke main), menunggu persetujuan naskah; C2 14 Des perlu riset dan naskah. 005 tayang 3 Des"
+langkah_berikutnya: "siklus 007 (long-form 1 dari 3, pilar 1 infrastruktur dan transportasi): cek data 7 hari 005 sekitar 2026-12-10, lalu riset viral dan pilih sudut dari backlog pilar 1; Shorts dari topik yang sama. 006 (Short setir kiri, branch T02-006) ditunda"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
-menunggu_keputusan: "Fokus topik 3 long-form berikutnya (dasar: learnings.md bagian 'Feedback luar formula video 001'). Opsi: (1) [rekomendasi] pilar 1 saja (infrastruktur dan transportasi Indonesia) untuk 3 long-form berikutnya, Shorts juga dari topik yang sama, draf Short C1 setir kiri di branch T02-006 ditunda; data 005 (sekitar 10 Des) dipakai untuk memilih sudut long-form pertama; (2) pilar 1 untuk long-form, Shorts tetap paket V2 (C1 setir kiri 10 Des, C2 bahasa 14 Des); (3) tidak dipersempit, tunggu data 7 hari 005 dulu lalu putuskan; (4) tolak, ikuti jadwal yang ada. Kriteria V2 di validasi/rencana.md tidak berubah di opsi mana pun"
+menunggu_keputusan: null
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---
@@ -56,8 +56,8 @@ Skor niche 79. "why indonesia" punya 11 video di atas 10 ribu view dalam 90 hari
 | 2026-12-02 | 002 Short: "1 jam vs 9 jam" | |
 | 2026-12-03 | 002 Short: "HP lebih cepat dari WiFi rumah"; analitik lengkap 001 | |
 | 2026-12-08 | analitik lengkap long-form 002 | |
-| 2026-12-10 | Short C1: kenapa Indonesia setir kiri | perlu riset dan naskah |
-| 2026-12-14 | Short C2: 700 bahasa, satu bahasa resmi | perlu riset dan naskah |
+| 2026-12-10 | ~~Short C1: kenapa Indonesia setir kiri~~ ditunda (keputusan 2026-12-04); cek data 7 hari 005 | draf di branch T02-006 |
+| 2026-12-14 | ~~Short C2: 700 bahasa, satu bahasa resmi~~ ditunda (keputusan 2026-12-04); diganti Shorts pilar 1 | |
 | 2026-12-27 | batas akhir tayang uji V2 | |
 | 2027-01-03 | penilaian V2 | |
 | 2027-01-05 | 003 Jawa: long-form + 2 Shorts | naskah di siklus/003-why-half-lives-on-one-island, belum disetujui |
@@ -95,6 +95,7 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 | 2026-11-30 | Siklus 005 diperkuat ke akuntabilitas lewat temuan audit BPK; korupsi, kickback, dan motif politik tidak dipakai | Kreator meminta sudut korupsi dan motif politik; tidak ditemukan bukti untuk pengadaan KRL (C22), temuan audit ada (C36-C40) | siklus/005-who-pays-for-new-trains/02-brief.md |
 
 | 2026-11-30 | Brief 005 versi 2 disetujui; judul kerja yang disarankan di brief dipakai sampai naskah dikunci | Persetujuan kreator | siklus/005-who-pays-for-new-trains/02-brief.md |
+| 2026-12-04 | Fokus 3 long-form berikutnya hanya pilar 1 (infrastruktur dan transportasi Indonesia); Shorts mengikuti topik yang sama; Short C1 setir kiri (branch T02-006) dan C2 bahasa ditunda; data 7 hari 005 dipakai memilih sudut long-form pertama; siklus baru memakai nomor 007 karena 006 sudah dipakai draf di branch | 5 long-form dengan 4 topik dalam 8 hari; 002 sampai 004 CTR 1,6 sampai 2,4% vs 001 5,2%; penilaian feedback luar di learnings.md | Kreator memilih opsi 1, sesi 2026-12-04 |
 
 
 ## Log

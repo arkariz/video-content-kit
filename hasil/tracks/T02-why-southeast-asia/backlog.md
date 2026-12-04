@@ -13,8 +13,8 @@ Skor = permintaan (1-5) + kekuatan bukti milik kreator (1-5) + kesegaran (1-5). 
 | 13 | Why North Jakarta Is Sinking Faster Than the Sea Is Rising | 2 | INVOICE INDONESIA 143K (12 hari); Construction Files 24K | Footage tanggul pesisir; data subsiden lokal | (lihat kandidat-niche-nontech.md) | baru |
 | 13 | Why the Dutch Left Indonesia Its Laws but Not Its Language | 3 | TheLanguageMap (5,5K subs) 222K | Sumber hukum Indonesia (KUHPerdata) | [TheLanguageMap](https://www.youtube.com/watch?v=1OqPZhXFpow) | baru |
 | 13 | Why Half of Indonesia Lives on One Island | 2 | OBF 1,22 jt ("worst designed country"); hoser 3,58 jt (pola judul sama, Maldives) | Data BPS SUPAS 2025; data Kementrans | [riset siklus 002](siklus/002-why-half-lives-on-one-island/01-riset-viral.md) | dipakai siklus 002 |
-| 12 | Why Indonesia Drives on the Left When the Dutch Drove on the Right | 3 | `belum terverifikasi` (topik "why X drives left" populer umum) | Arsip lokal | (perlu riset viral) | baru |
-| 12 | Why Indonesia Has 700 Languages but One Official One | 3 | TheLanguageMap 222K (topik bahasa) | Penutur asli, bisa menampilkan contoh bahasa daerah | [TheLanguageMap](https://www.youtube.com/watch?v=1OqPZhXFpow) | baru |
+| 12 | Why Indonesia Drives on the Left When the Dutch Drove on the Right | 3 | `belum terverifikasi` (topik "why X drives left" populer umum) | Arsip lokal | (perlu riset viral) | ditunda 2026-12-04 (fokus pilar 1); draf Short di branch T02-006 |
+| 12 | Why Indonesia Has 700 Languages but One Official One | 3 | TheLanguageMap 222K (topik bahasa) | Penutur asli, bisa menampilkan contoh bahasa daerah | [TheLanguageMap](https://www.youtube.com/watch?v=1OqPZhXFpow) | ditunda 2026-12-04 (fokus pilar 1) |
 | 12 | Why Jakarta's Traffic Got a Subway Only in 2019 | 1 | `belum terverifikasi` | Footage MRT sendiri | (perlu riset viral) | baru |
 | 12 | Why Indonesia Chose a Chinese High-Speed Train | 1 | The Odd Decision 506K (topik sama, sudut dalam) | Naik Whoosh, footage sendiri | [The Odd Decision](https://www.youtube.com/watch?v=1kPrIwngW3E) | baru (hindari mengulang sudut yang sama) |
 | 11 | The Geography of Java, Explained | 2 | Urban Atlas Sumatra 103K (5,7K subs) | Footage dan data lokal | [Urban Atlas](https://www.youtube.com/watch?v=JJsENNS6vYA) | baru |
@@ -49,5 +49,5 @@ Ide memenuhi saringan bila ketiganya ada: pintu masuk berupa nama yang sudah dik
 | --- | --- | --- |
 | Why Singapore Buys Water From Malaysia | Negara kaya bergantung pada tetangga | kandidat teratas di luar V2 |
 | Why Thailand Was Never Colonised | Tetangganya dijajah | permintaan belum dicek; premis dicek di riset siklus |
-| Why Indonesia Drives on the Left When the Dutch Drove on the Right | Beda arah dengan penjajahnya | ada di paket V2 (variasi C), paket tidak diubah |
+| Why Indonesia Drives on the Left When the Dutch Drove on the Right | Beda arah dengan penjajahnya | ada di paket V2 (variasi C), paket tidak diubah; ditunda 2026-12-04 (fokus pilar 1) |
 | Why Malaysia and Indonesia Speak Almost the Same Language | Beda negara, bahasa hampir sama | permintaan belum dicek |
