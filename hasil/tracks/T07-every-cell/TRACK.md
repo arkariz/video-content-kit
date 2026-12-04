@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 002-serpihan-neutrofil
-langkah_berikutnya: "siklus 002: brief + naskah (instruksi/04-naskah.md) dengan sudut A (garis waktu serpihan, neutrofil protagonis, payoff nanah); anggaran konsep 9 harus dipangkas ke 8 di brief; pilih 2 dari 3 calon Short"
+langkah_berikutnya: "siklus 002: brief + naskah (instruksi/04-naskah.md) dengan sudut A (garis waktu serpihan, neutrofil protagonis, payoff nanah); nanah sebagai klimaks bersyarat infeksi, makrofag penjaga sebelum neutrofil; anggaran konsep 6 (+NET opsional); hook draf baru; pilih 2 dari 3 calon Short; lihat bagian Verifikasi feedback di 01-riset-viral.md"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
