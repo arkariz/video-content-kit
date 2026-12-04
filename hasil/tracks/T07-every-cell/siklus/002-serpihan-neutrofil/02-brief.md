@@ -2,7 +2,7 @@
 
 - **Janji video:** setelah menonton, kamu bisa menjelaskan apa yang terjadi di bawah kulit setelah tertusuk serpihan: alarm radang, neutrofil yang keluar dari pembuluh dan memburu bakteri, kenapa ia cepat mati, dan kapan serta dari apa nanah terbentuk.
 - **Penonton:** orang awam berbahasa Inggris yang penasaran soal tubuhnya. Pernah tertusuk serpihan dan pernah melihat nanah; tahu "sel darah putih melawan kuman". Belum tentu tahu neutrofil, makrofag, trombosit sebagai pecahan sel, atau bahwa merah di kulit belum tentu infeksi.
-- **Format:** master 8 sampai 10 menit (naskah 1.310 kata Inggris, 45 scene, 109 shot; durasi diukur setelah TTS), 2 Shorts potongan master, audio Indonesia.
+- **Format:** master 8 sampai 10 menit (naskah 1.391 kata Inggris, 45 scene, 109 shot; durasi diukur setelah TTS), 2 Shorts potongan master, audio Indonesia.
 - **Tayang:** variasi B rencana V2 (satu kejadian pertahanan, hook "You just got a splinter"). Jendela tayang di rencana: 2026-12-28 sampai 2027-01-17; tanggalnya dipasang kreator di alat rilis.
 - **Sudut:** A dari `01-riset-viral.md` (garis waktu serpihan), dipilih otomatis lalu direvisi setelah verifikasi feedback 2026-12-04.
 
@@ -47,7 +47,23 @@ Yang sengaja diganti dari draf riset dan feedback:
 
 ## Cerita
 
-- **Metafora besar:** luka = **dinding yang jebol**. Kulit adalah dinding, penjaga sudah berjaga di jaringan (makrofag, sel alarm), bala bantuan masih di jalan (darah) (`metaphor`, bersandar pada C01 dan C08). Muncul di opening (s02), fondasi (s06, s11), alarm (s17), penutup (s45, "the guard that ate them").
+- **Nada: perang sungguhan** (arahan kreator 2026-12-04). Metafora besar luka = **benteng yang dikepung**: kulit adalah tembok benteng, penjaga sudah berjaga di jaringan (makrofag, sel alarm), bala bantuan masih di jalan (darah) (`metaphor`, bersandar pada C01 dan C08). Alurnya:
+  - tembok jebol (s02);
+  - penjaga dan prajurit garis depan (s06, s07);
+  - suar (s13);
+  - bala bantuan menerobos keluar (s17 sampai s21);
+  - bantuan terus berdatangan (s25);
+  - gudang senjata dan ledakan kimia (s08, s27);
+  - pertahanan terakhir (s30);
+  - tembakan ke kawan sendiri (s32, s40);
+  - gelombang demi gelombang dan yang gugur (s35 sampai s37);
+  - gelombang kedua (s42);
+  - penutup (s44, s45 "the sentry that ate them").
+- **Batas akurasi nada perang:**
+  - Sel tidak memilih atau berniat, jadi kata "sacrifice" dan "choose to die" tidak dipakai. Yang faktual hanya bahwa neutrofil pelepas jaring DNA mati (C15) dan banyak yang mati di lokasi infeksi (C28, C35); kata yang dipakai "fallen", "last stand", "wave after wave".
+  - "Chemical explosion" adalah semburan oksidan di dalam gelembung (C14), bukan sel meledak.
+  - "Second wave" adalah makrofag baru dari darah (C19).
+  - Bakteri disebut "invaders" hanya dengan syarat "if they get in": staph biasanya tidak berbahaya (C02).
 - **Protagonis tetap:** satu neutrofil berim kuning, dari pembuluh di s01 sampai menelan bakteri di s26 sampai s28. Di penutup (s44) kamera kembali ke sambungan kosong tempat ia keluar.
 - **Jangkar visual:** irisan ujung jari sebagai lanskap di atas alas bercahaya, dengan cincin penanda waktu (menit 0, jam pertama, hari 1 sampai 3, hari 4). Muncul di s05, s11, s12, s16, s24, s34, s35, s39, s43.
 - **Tebakan dipatahkan:** "kulit merah berarti infeksi" (s16, C03, C04); "nanah itu kuman atau kotoran" (s37, s44, C17, C28); "nanah mendorong serpihan keluar" (s39, C34 tidak ditemukan di sumber medis yang diperiksa).
@@ -96,7 +112,7 @@ Keluar dari pembuluh: menggelinding, mencengkeram, memipih, merayap ke sambungan
   - s36: penampang nanah.
 - **Subjek L1:** neutrofil, makrofag, gerombolan staph, dinding venula (sel endotel), serpihan di irisan kulit.
 - **Maskot aksolotl:** hanya s40, s41 (ragu jujur), dan s45 (ajakan). Tidak di opening dan tidak di adegan mekanisme.
-- **Metafora visual** (ditandai `metaphor` di `03-visual.json`): kota berdinding (s11), mobil di bahu jalan (s18), bau masakan (s23), bola dan anggur (s10), jaring ikan (s29). Setiap metafora kembali ke gambar biologinya di shot berikut.
+- **Metafora visual** (ditandai `metaphor` di `03-visual.json`): benteng dikepung (s11), truk konvoi di bahu jalan (s18), asap menuju api (s23), bola dan anggur (s10), jaring dilempar ke pasukan (s29). Ledakan kimia s27 tertahan di dalam gelembung. Setiap metafora kembali ke gambar biologinya di shot berikut.
 
 ## Judul dan thumbnail
 
@@ -117,7 +133,7 @@ Judul cadangan (tidak diuji): Why Pus Is Mostly Your Own Cells.
 
 | Nama | Scene | Kalimat pertama (hook_override) | Jawaban mulai | Thumbnail |
 | --- | --- | --- | --- | --- |
-| S1-squeeze-out | s18-s21 | This cell has to escape your blood to save you. | kalimat 2 (dinding berubah, sel mulai tersangkut) | IT ESCAPES YOUR BLOOD |
+| S1-squeeze-out | s18-s21 | This cell has to break out of your blood to fight for you. | kalimat 2 (dinding berubah, sel mulai tersangkut) | IT ESCAPES YOUR BLOOD |
 | S2-white-dot | s35-s37 | That white dot by your splinter is mostly you. | kalimat 3 (tumpukan sel) | MOSTLY YOUR CELLS |
 
 - Usulan Short ketiga (jaring DNA, s29-s30) tidak dipotong: terlalu pendek tanpa konteks, dan paket V2 hanya 2 Shorts per variasi.

@@ -53,8 +53,8 @@
    "role": "hook",
    "chapter": "The splinter",
    "narration": {
-    "en": "You just got a splinter. Somewhere in the blood under your skin, a cell is about to do something strange: squeeze out through the wall of the vessel it's riding in.",
-    "id": "Kamu baru saja kemasukan serpihan kayu. Di dalam darah di bawah kulitmu, sebuah sel akan melakukan hal yang aneh: menyelinap keluar menembus dinding pembuluh yang sedang ia tumpangi."
+    "en": "You just got a splinter. Somewhere in the blood under your skin, one of your body's soldiers is about to force its way out through the wall of the vessel it's riding in.",
+    "id": "Kamu baru saja kemasukan serpihan kayu. Di dalam darah di bawah kulitmu, salah satu prajurit tubuhmu akan menerobos keluar menembus dinding pembuluh yang sedang ia tumpangi."
    },
    "shots": [
     {
@@ -112,8 +112,8 @@
    "role": "context",
    "chapter": "The splinter",
    "narration": {
-    "en": "It's tiny, and it barely hurts, so you might not even bother pulling it out. Your skin is a wall that keeps microbes out. The splinter just punched through its top layer, into the living layer underneath, where the blood vessels are.",
-    "id": "Ukurannya kecil dan nyaris tidak sakit, jadi mungkin kamu tidak repot mencabutnya. Kulitmu adalah dinding yang menahan mikroba di luar. Serpihan tadi baru saja menembus lapisan atasnya, masuk ke lapisan hidup di bawahnya, tempat pembuluh darah berada."
+    "en": "It's tiny, and it barely hurts, so you might not even bother pulling it out. But your skin is a fortress wall that keeps microbes out. The splinter just punched a breach through its top layer, into the living layer underneath, where the blood vessels are.",
+    "id": "Ukurannya kecil dan nyaris tidak sakit, jadi mungkin kamu tidak repot mencabutnya. Tapi kulitmu adalah tembok benteng yang menahan mikroba di luar. Serpihan tadi baru saja menjebol lapisan atasnya, masuk ke lapisan hidup di bawahnya, tempat pembuluh darah berada."
    },
    "shots": [
     {
@@ -178,8 +178,8 @@
    "role": "context",
    "chapter": "The splinter",
    "narration": {
-    "en": "Bacteria that live on your skin can follow it in. What happens over the next few days depends on whether they do, and on cells like that one. For now, all you can see is a thin dark line under the skin.",
-    "id": "Bakteri yang hidup di kulitmu bisa ikut masuk lewat lubang itu. Apa yang terjadi beberapa hari ke depan bergantung pada apakah mereka masuk, dan pada sel seperti sel tadi. Untuk sekarang, yang terlihat hanya garis gelap tipis di bawah kulit."
+    "en": "Bacteria that live on your skin can slip in through the breach. What happens over the next few days depends on whether they do, and on soldiers like that one. For now, all you can see is a thin dark line under the skin.",
+    "id": "Bakteri yang hidup di kulitmu bisa menyusup lewat celah itu. Apa yang terjadi beberapa hari ke depan bergantung pada apakah mereka masuk, dan pada prajurit seperti tadi. Untuk sekarang, yang terlihat hanya garis gelap tipis di bawah kulit."
    },
    "shots": [
     {
@@ -249,8 +249,8 @@
    "role": "rehook",
    "chapter": "The splinter",
    "narration": {
-    "en": "To follow it, you need to know who is already there, and who has to travel.",
-    "id": "Untuk mengikutinya, kenali dulu siapa yang sudah di sana, dan siapa yang harus datang."
+    "en": "To follow the battle, you need to know who is already on guard, and who has to march in.",
+    "id": "Untuk mengikuti pertempurannya, kenali dulu siapa yang sudah berjaga, dan siapa yang harus berbaris datang."
    },
    "shots": [
     {
@@ -265,8 +265,8 @@
        "word": "already"
       },
       {
-       "text": "TRAVEL",
-       "word": "travel"
+       "text": "MARCH IN",
+       "word": "march"
       }
      ]
     }
@@ -284,8 +284,8 @@
    "role": "context",
    "chapter": "Who is there",
    "narration": {
-    "en": "Picture a slice through your fingertip. On top, the outer skin, with no blood vessels at all. Below it, the dermis, threaded with small blood vessels. We'll keep coming back to this slice as the clock runs.",
-    "id": "Bayangkan irisan ujung jarimu. Di atas, kulit luar, sama sekali tanpa pembuluh darah. Di bawahnya, dermis, dianyam pembuluh-pembuluh darah kecil. Kita akan terus kembali ke irisan ini selama waktunya berjalan."
+    "en": "Picture a slice through your fingertip. On top, the outer skin, with no blood vessels at all. Below it, the dermis, threaded with small blood vessels. This slice is our battle map, and we'll keep coming back to it as the clock runs.",
+    "id": "Bayangkan irisan ujung jarimu. Di atas, kulit luar, sama sekali tanpa pembuluh darah. Di bawahnya, dermis, dianyam pembuluh-pembuluh darah kecil. Irisan ini adalah peta pertempuran kita, dan kita akan terus kembali ke sini selama waktunya berjalan."
    },
    "shots": [
     {
@@ -358,8 +358,8 @@
    "role": "body",
    "chapter": "Who is there",
    "narration": {
-    "en": "Already waiting in that tissue are guards: big cells called macrophages, and alarm cells packed with chemical signals. Think of them as the night watch: already on site when something breaks.",
-    "id": "Di jaringan itu sudah ada penjaga yang menunggu: sel-sel besar bernama makrofag, dan sel alarm yang penuh sinyal kimia. Anggap mereka penjaga malam: sudah di tempat ketika sesuatu jebol."
+    "en": "Already posted in that tissue are sentries: big cells called macrophages, and alarm cells packed with chemical signals. Think of them as the night watch: on site before anything breaks.",
+    "id": "Di jaringan itu sudah ada penjaga yang bersiaga: sel-sel besar bernama makrofag, dan sel alarm yang penuh sinyal kimia. Anggap mereka penjaga malam: sudah di pos sebelum ada yang jebol."
    },
    "shots": [
     {
@@ -416,8 +416,8 @@
    "role": "body",
    "chapter": "Who is there",
    "narration": {
-    "en": "Inside the vessels, a crowd is passing: red cells, platelets, and white cells. Platelets help plug leaks, and white cells defend. The most common white cell is the one we're following, the neutrophil.",
-    "id": "Di dalam pembuluh, ada keramaian yang lewat: sel darah merah, trombosit, dan sel darah putih. Trombosit membantu menyumbat kebocoran, dan sel darah putih bertugas membela. Sel darah putih yang paling banyak adalah yang sedang kita ikuti, neutrofil."
+    "en": "Inside the vessels, a crowd is passing: red blood cells, platelets, and white blood cells. Platelets plug leaks, and white blood cells fight. The most common white blood cell is the one we're following, the neutrophil, your body's front-line soldier.",
+    "id": "Di dalam pembuluh, ada keramaian yang lewat: sel darah merah, trombosit, dan sel darah putih. Trombosit menyumbat kebocoran, dan sel darah putih bertempur. Sel darah putih yang paling banyak adalah yang sedang kita ikuti, neutrofil, prajurit garis depan tubuhmu."
    },
    "shots": [
     {
@@ -449,8 +449,8 @@
        "word": "leaks"
       },
       {
-       "text": "DEFEND",
-       "word": "defend"
+       "text": "FIGHT",
+       "word": "fight"
       }
      ]
     },
@@ -491,8 +491,8 @@
    "role": "body",
    "chapter": "Who is there",
    "narration": {
-    "en": "It's a little bigger than a red cell, with a nucleus split into two to five lobes and a body full of tiny granules. Those lobes are how you'd spot one under a microscope.",
-    "id": "Ukurannya sedikit lebih besar dari sel darah merah, dengan inti yang terbagi menjadi dua sampai lima lobus dan badan yang penuh butiran kecil. Lobus-lobus itulah ciri untuk mengenalinya di bawah mikroskop."
+    "en": "It's a little bigger than a red blood cell, with a nucleus split into two to five lobes and a body packed with tiny granules. Those granules are its weapons, and the lobes are how you'd spot one under a microscope.",
+    "id": "Ukurannya sedikit lebih besar dari sel darah merah, dengan inti yang terbagi menjadi dua sampai lima lobus dan badan yang penuh butiran kecil. Butiran itulah senjatanya, dan lobus-lobus itulah ciri untuk mengenalinya di bawah mikroskop."
    },
    "shots": [
     {
@@ -520,6 +520,10 @@
      "transition": "hold",
      "labels": [
       {
+       "text": "WEAPONS",
+       "word": "weapons"
+      },
+      {
        "text": "MICROSCOPE",
        "word": "microscope"
       }
@@ -531,6 +535,11 @@
      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
      "claim": "Ciri neutrofil: diameter 10 sampai 12 µm (lebih besar dari sel darah merah), inti berlobus 2 sampai 5, butiran halus (lilac dengan pewarnaan)",
      "id": "C06"
+    },
+    {
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
+     "claim": "Neutrofil membunuh dengan oksidan seperti hidrogen peroksida dan defensin yang melubangi membran bakteri; enzim NADPH oksidase membuat superoksida (ledakan respirasi)",
+     "id": "C14"
     }
    ]
   },
@@ -539,8 +548,8 @@
    "role": "body",
    "chapter": "Who is there",
    "narration": {
-    "en": "Your bone marrow makes about a hundred billion cells of its family every day, and each one rides the blood for less than a day. So the neutrophils in your blood right now are not the ones that were there yesterday.",
-    "id": "Sumsum tulangmu membuat sekitar seratus miliar sel dari keluarganya setiap hari, dan masing-masing hanya beredar di darah kurang dari sehari. Jadi neutrofil di darahmu sekarang bukan yang ada di sana kemarin."
+    "en": "Your bone marrow makes about a hundred billion cells of its family every day, and each one patrols the blood for less than a day. So the soldiers in your blood right now are not the ones that were on patrol yesterday.",
+    "id": "Sumsum tulangmu membuat sekitar seratus miliar sel dari keluarganya setiap hari, dan masing-masing hanya berpatroli di darah kurang dari sehari. Jadi prajurit di darahmu sekarang bukan yang berpatroli di sana kemarin."
    },
    "shots": [
     {
@@ -591,8 +600,8 @@
    "role": "body",
    "chapter": "Who is there",
    "narration": {
-    "en": "The bacteria are much smaller. One common skin bacterium, staph, is a round grain about a tenth of the neutrophil's width, growing in clusters like grapes. If the neutrophil were a football, a staph cell would be about the size of a grape.",
-    "id": "Bakterinya jauh lebih kecil. Salah satu bakteri kulit yang umum, stafilokokus, berupa butir bulat kira-kira sepersepuluh lebar neutrofil, tumbuh bergerombol seperti anggur. Kalau neutrofil sebesar bola sepak, satu sel stafilokokus kira-kira sebesar sebutir anggur."
+    "en": "The invaders, if they get in, are much smaller. One common skin bacterium, staph, is a round grain about a tenth of the neutrophil's width, growing in clusters like grapes. If the neutrophil were a football, a staph cell would be about the size of a grape.",
+    "id": "Penyusupnya, kalau berhasil masuk, jauh lebih kecil. Salah satu bakteri kulit yang umum, stafilokokus, berupa butir bulat kira-kira sepersepuluh lebar neutrofil, tumbuh bergerombol seperti anggur. Kalau neutrofil sebesar bola sepak, satu sel stafilokokus kira-kira sebesar sebutir anggur."
    },
    "shots": [
     {
@@ -660,13 +669,13 @@
    "role": "body",
    "chapter": "Who is there",
    "narration": {
-    "en": "So think of it as a breach in a wall: guards on duty at the hole, and reinforcements still on the road. The wall is your skin, the guards live in the tissue, and the road is your blood.",
-    "id": "Jadi bayangkan ini sebagai jebolnya sebuah dinding: penjaga yang berjaga di lubang, dan bala bantuan yang masih di jalan. Dindingnya adalah kulitmu, para penjaga tinggal di jaringan, dan jalannya adalah darahmu."
+    "en": "So think of it as a siege: a breach in the wall, sentries on duty at the hole, and reinforcements still on the road. The wall is your skin, the sentries live in the tissue, and the road is your blood.",
+    "id": "Jadi bayangkan ini sebagai pengepungan: tembok yang jebol, penjaga yang bersiaga di lubang, dan bala bantuan yang masih di jalan. Temboknya adalah kulitmu, para penjaga tinggal di jaringan, dan jalannya adalah darahmu."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "anchor map returns: the skin slice as a walled town with a breach where the splinter is; guard cells at the breach and a vessel drawn as a road with cells travelling on it",
+     "show": "anchor map returns: the skin slice as a fortress wall with a breach where the splinter is; sentry figures hold the breach while columns of troops travel toward it on a road drawn as the vessel",
      "scale": "map",
      "motion": "the breach glows, the road traffic moves toward it",
      "transition": "iris",
@@ -683,7 +692,7 @@
     },
     {
      "sentence": 2,
-     "show": "the metaphor dissolves back into the real slice: the town wall becomes skin layers, the guard figures become the macrophage and mast cell, the road becomes the vessel",
+     "show": "the metaphor dissolves back into the real slice: the fortress wall becomes skin layers, the sentries become the macrophage and mast cell, the road becomes the vessel",
      "scale": "map",
      "motion": "each metaphor piece morphs into its real counterpart on its word",
      "transition": "hold",
@@ -712,8 +721,8 @@
    "role": "body",
    "chapter": "The alarm",
    "narration": {
-    "en": "Minute zero. Blood fills the hole, and platelets, which aren't whole cells but fragments of one, pile up to plug it.",
-    "id": "Menit nol. Darah mengisi lubang itu, dan trombosit, yang bukan sel utuh melainkan pecahan sebuah sel, menumpuk untuk menyumbatnya."
+    "en": "Minute zero. Blood floods the breach, and platelets, which aren't whole cells but fragments of one, pile up like sandbags to plug it.",
+    "id": "Menit nol. Darah membanjiri celah itu, dan trombosit, yang bukan sel utuh melainkan pecahan sebuah sel, menumpuk seperti karung pasir untuk menyumbatnya."
    },
    "shots": [
     {
@@ -769,13 +778,13 @@
    "role": "body",
    "chapter": "The alarm",
    "narration": {
-    "en": "As they plug it, platelets and torn cells release danger signals into the tissue. Some of those signals are a call meant for neutrophils.",
-    "id": "Sambil menyumbat, trombosit dan sel-sel yang robek melepaskan sinyal bahaya ke jaringan. Sebagian sinyal itu adalah panggilan yang ditujukan kepada neutrofil."
+    "en": "As they plug it, platelets and torn cells fire danger signals into the tissue, like flares. Some of those flares are a call for neutrophils.",
+    "id": "Sambil menyumbat, trombosit dan sel-sel yang robek menembakkan sinyal bahaya ke jaringan, seperti suar. Sebagian suar itu adalah panggilan untuk neutrofil."
    },
    "shots": [
     {
      "sentence": 1,
-     "show": "from the plug and from broken tissue cells, soft coloured haze spreads outward into the dermis",
+     "show": "from the plug and from broken tissue cells, bright coloured signal pulses shoot outward into the dermis like flares and hang as glowing haze",
      "scale": "object",
      "motion": "haze rings expand in pulses from the wound",
      "transition": "hold",
@@ -813,8 +822,8 @@
    "role": "body",
    "chapter": "The alarm",
    "narration": {
-    "en": "Nearby alarm cells empty their granules, releasing a chemical that widens the vessels and makes their walls leaky.",
-    "id": "Sel alarm di dekatnya mengosongkan butirannya, melepaskan zat kimia yang melebarkan pembuluh dan membuat dindingnya bocor."
+    "en": "Nearby alarm cells blow open their granules, releasing a chemical that widens the vessels and makes their walls leaky.",
+    "id": "Sel alarm di dekatnya meledakkan butirannya, melepaskan zat kimia yang melebarkan pembuluh dan membuat dindingnya bocor."
    },
    "shots": [
     {
@@ -909,8 +918,8 @@
    "role": "body",
    "chapter": "The alarm",
    "narration": {
-    "en": "This response has a name: inflammation. It starts from the damage itself, before any germ has to do anything. Redness means your body is responding, not that you're infected. That's why even a clean scratch can turn red.",
-    "id": "Respons ini punya nama: peradangan. Ia dimulai dari kerusakannya sendiri, sebelum ada kuman yang berbuat apa-apa. Kulit yang merah berarti tubuhmu sedang merespons, bukan berarti kamu terinfeksi. Itulah sebabnya goresan yang bersih pun bisa memerah."
+    "en": "This response has a name: inflammation. It starts from the damage itself, before any germ has fired a shot. Redness means your body is mobilizing, not that you're infected. That's why even a clean scratch can turn red.",
+    "id": "Respons ini punya nama: peradangan. Ia dimulai dari kerusakannya sendiri, sebelum ada kuman yang melepaskan satu tembakan pun. Kulit yang merah berarti tubuhmu sedang bersiap tempur, bukan berarti kamu terinfeksi. Itulah sebabnya goresan yang bersih pun bisa memerah."
    },
    "shots": [
     {
@@ -947,8 +956,8 @@
      "transition": "hold",
      "labels": [
       {
-       "text": "RESPONDING",
-       "word": "responding"
+       "text": "MOBILIZING",
+       "word": "mobilizing"
       }
      ]
     },
@@ -984,8 +993,8 @@
    "role": "rehook",
    "chapter": "The alarm",
    "narration": {
-    "en": "But most of the reinforcements aren't at the wound yet. They're inside the vessels, swept along with the blood. To reach the splinter, they'll have to get through the vessel wall.",
-    "id": "Tapi sebagian besar bala bantuan belum sampai di luka. Mereka masih di dalam pembuluh, terbawa arus darah. Untuk mencapai serpihan, mereka harus menembus dinding pembuluh."
+    "en": "But most of the reinforcements aren't at the breach yet. They're inside the vessels, swept along with the blood. To reach the fight, they'll have to break through the vessel wall.",
+    "id": "Tapi sebagian besar bala bantuan belum sampai di celah. Mereka masih di dalam pembuluh, terbawa arus darah. Untuk mencapai medan tempur, mereka harus menerobos dinding pembuluh."
    },
    "shots": [
     {
@@ -1040,8 +1049,8 @@
    "role": "body",
    "chapter": "The escape",
    "narration": {
-    "en": "Within the first hours, the vessel walls near the splinter change. Our neutrophil starts to catch on them, slows down, and rolls along the wall. Picture a car on a highway that brakes and crawls along the hard shoulder.",
-    "id": "Dalam beberapa jam pertama, dinding pembuluh di dekat serpihan berubah. Neutrofil kita mulai tersangkut di sana, melambat, lalu menggelinding di sepanjang dinding. Bayangkan mobil di jalan tol yang mengerem lalu merayap di bahu jalan."
+    "en": "Within the first hours, the vessel walls near the splinter turn sticky. Our neutrophil starts to catch on them, slows down, and rolls along the wall. Picture a truck in a convoy that brakes and crawls along the shoulder of the road.",
+    "id": "Dalam beberapa jam pertama, dinding pembuluh di dekat serpihan menjadi lengket. Neutrofil kita mulai tersangkut di sana, melambat, lalu menggelinding di sepanjang dinding. Bayangkan sebuah truk dalam konvoi yang mengerem lalu merayap di bahu jalan."
    },
    "shots": [
     {
@@ -1054,6 +1063,10 @@
       {
        "text": "FIRST HOURS",
        "word": "hours"
+      },
+      {
+       "text": "STICKY",
+       "word": "sticky"
       }
      ],
      "count": {
@@ -1076,13 +1089,13 @@
     },
     {
      "sentence": 3,
-     "show": "metaphor: a night highway seen from above, traffic streaking; one car brakes and drifts onto the shoulder, crawling",
+     "show": "metaphor: a night road seen from above, a convoy of trucks streaking past; one truck brakes and drifts onto the shoulder, crawling",
      "scale": "place",
      "motion": "traffic streaks by, the one car slows to a crawl",
      "transition": "cut",
      "labels": [
       {
-       "text": "HARD SHOULDER",
+       "text": "ROAD SHOULDER",
        "word": "shoulder"
       }
      ]
@@ -1177,8 +1190,8 @@
    "role": "body",
    "chapter": "The escape",
    "narration": {
-    "en": "And it squeezes through, its soft body stretching thin, until it is out in the tissue.",
-    "id": "Lalu ia menyelinap lewat celah itu, badannya yang lunak memanjang tipis, sampai ia keluar ke jaringan."
+    "en": "And it forces its way through, its soft body stretching thin, until it breaks out into the tissue.",
+    "id": "Lalu ia memaksa masuk ke celah itu, badannya yang lunak memanjang tipis, sampai ia menerobos keluar ke jaringan."
    },
    "shots": [
     {
@@ -1189,8 +1202,8 @@
      "transition": "hold",
      "labels": [
       {
-       "text": "SQUEEZES",
-       "word": "squeezes"
+       "text": "FORCES THROUGH",
+       "word": "forces"
       },
       {
        "text": "OUT",
@@ -1274,8 +1287,8 @@
    "role": "body",
    "chapter": "The hunt",
    "narration": {
-    "en": "Out here, there's no current to ride. So it follows a chemical trail: signals from the wound and from the bacteria, stronger the closer it gets. It's a little like following a smell to the kitchen.",
-    "id": "Di luar sini, tidak ada arus untuk ditumpangi. Jadi ia mengikuti jejak kimia: sinyal dari luka dan dari bakteri, yang makin kuat makin dekat. Mirip seperti mengikuti bau masakan sampai ke dapur."
+    "en": "Out here, there's no current to ride. So it tracks a chemical trail: signals from the wound and from the bacteria, stronger the closer it gets. It's a little like following smoke to find the fire.",
+    "id": "Di luar sini, tidak ada arus untuk ditumpangi. Jadi ia melacak jejak kimia: sinyal dari luka dan dari bakteri, yang makin kuat makin dekat. Mirip seperti mengikuti asap untuk menemukan apinya."
    },
    "shots": [
     {
@@ -1300,14 +1313,14 @@
     },
     {
      "sentence": 3,
-     "show": "metaphor: a dark hallway with a warm-lit kitchen door at the end, a visible ribbon of scent curling out of it",
+     "show": "metaphor: a dark forest at night, a ribbon of smoke thickening toward a glowing fire, a lone figure following it uphill",
      "scale": "place",
      "motion": "the scent ribbon thickens toward the door",
      "transition": "cut",
      "labels": [
       {
-       "text": "SMELL",
-       "word": "smell"
+       "text": "SMOKE",
+       "word": "smoke"
       }
      ]
     }
@@ -1400,8 +1413,8 @@
    "role": "body",
    "chapter": "The hunt",
    "narration": {
-    "en": "And they don't come alone. In those experiments, arriving neutrophils passed the signal on and drew a swarm from farther away. The first ones to arrive call for backup.",
-    "id": "Dan mereka tidak datang sendirian. Dalam percobaan itu, neutrofil yang tiba meneruskan sinyalnya dan menarik kerumunan dari tempat yang lebih jauh. Yang tiba duluan memanggil bantuan."
+    "en": "And they don't come alone. In those experiments, arriving neutrophils passed the signal on and drew a swarm from farther away. The first ones on the scene call for backup, and backup keeps coming.",
+    "id": "Dan mereka tidak datang sendirian. Dalam percobaan itu, neutrofil yang tiba meneruskan sinyalnya dan menarik kerumunan dari tempat yang lebih jauh. Yang tiba duluan memanggil bantuan, dan bantuan terus berdatangan."
    },
    "shots": [
     {
@@ -1451,8 +1464,8 @@
    "role": "body",
    "chapter": "The hunt",
    "narration": {
-    "en": "Our neutrophil reaches a cluster of bacteria. It wraps around one and swallows it into a bubble inside itself. Then it moves on to the next one, and the next.",
-    "id": "Neutrofil kita sampai di gerombolan bakteri. Ia membungkus satu bakteri dan menelannya ke dalam sebuah gelembung di dalam tubuhnya. Lalu ia beralih ke bakteri berikutnya, dan berikutnya lagi."
+    "en": "Our neutrophil reaches a cluster of bacteria. It wraps around one and swallows it whole, into a bubble inside itself. Then it moves on to the next one, and the next.",
+    "id": "Neutrofil kita sampai di gerombolan bakteri. Ia membungkus satu bakteri dan menelannya bulat-bulat ke dalam sebuah gelembung di dalam tubuhnya. Lalu ia beralih ke bakteri berikutnya, dan berikutnya lagi."
    },
    "shots": [
     {
@@ -1511,8 +1524,8 @@
    "role": "body",
    "chapter": "The hunt",
    "narration": {
-    "en": "Then its granules pour into the bubble: digestive enzymes, proteins that punch holes in bacteria, and oxidants like hydrogen peroxide. The bacterium is destroyed inside that bubble, sealed away from the rest of the cell.",
-    "id": "Lalu butirannya tumpah ke dalam gelembung itu: enzim pencerna, protein yang melubangi bakteri, dan oksidan seperti hidrogen peroksida. Bakteri itu dihancurkan di dalam gelembung tersebut, terpisah dari bagian sel lainnya."
+    "en": "Inside that bubble, it sets off its arsenal: digestive enzymes, proteins that punch holes in bacteria, and a burst of oxidants like hydrogen peroxide. It's a chemical explosion, sealed inside the bubble so the rest of the cell is spared.",
+    "id": "Di dalam gelembung itu, ia meledakkan gudang senjatanya: enzim pencerna, protein yang melubangi bakteri, dan semburan oksidan seperti hidrogen peroksida. Ini ledakan kimia yang tersegel di dalam gelembung, sehingga bagian sel lainnya aman."
    },
    "shots": [
     {
@@ -1534,13 +1547,17 @@
     },
     {
      "sentence": 2,
-     "show": "cutaway of the neutrophil: the bubble's membrane holds all the flashes inside while the rest of the cell stays calm",
+     "show": "cutaway of the neutrophil: the bubble lights up with a contained blast of white-gold flashes against its membrane while the rest of the cell stays calm",
      "scale": "inside",
      "motion": "flashes stay contained, bubble shrinks",
      "transition": "hold",
      "labels": [
       {
-       "text": "SEALED AWAY",
+       "text": "EXPLOSION",
+       "word": "explosion"
+      },
+      {
+       "text": "SEALED",
        "word": "sealed"
       }
      ]
@@ -1602,8 +1619,8 @@
    "role": "body",
    "chapter": "The net",
    "narration": {
-    "en": "Some neutrophils have one more move. They throw out their own DNA, spun with antibacterial proteins, as a sticky net that traps bacteria and stops them spreading. Think of a fishing net thrown over a school of fish.",
-    "id": "Sebagian neutrofil punya satu jurus lagi. Mereka melemparkan DNA mereka sendiri, terjalin dengan protein antibakteri, menjadi jaring lengket yang menjerat bakteri dan menghentikan penyebarannya. Bayangkan jaring ikan yang dilempar ke segerombolan ikan."
+    "en": "Some neutrophils have one last move. They burst open and throw out their own DNA, spun with antibacterial proteins, as a sticky net that traps bacteria and stops them spreading. Think of a net flung over an advancing army.",
+    "id": "Sebagian neutrofil punya satu jurus terakhir. Mereka pecah dan melemparkan DNA mereka sendiri, terjalin dengan protein antibakteri, menjadi jaring lengket yang menjerat bakteri dan menghentikan penyebarannya. Bayangkan jaring yang dilempar ke pasukan yang sedang maju."
    },
    "shots": [
     {
@@ -1632,13 +1649,13 @@
     },
     {
      "sentence": 3,
-     "show": "metaphor: a fishing net spreads in dark water over a small school of fish, which slow and tangle",
+     "show": "metaphor: a heavy net unfurls in the dark over a column of small advancing figures, who slow and tangle",
      "scale": "object",
      "motion": "net opens and sinks over them",
      "transition": "cut",
      "labels": [
       {
-       "text": "FISHING NET",
+       "text": "NET",
        "word": "net"
       }
      ]
@@ -1657,8 +1674,8 @@
    "role": "body",
    "chapter": "The net",
    "narration": {
-    "en": "Not every neutrophil does this, and the ones that do don't survive it.",
-    "id": "Tidak semua neutrofil melakukannya, dan yang melakukannya tidak selamat."
+    "en": "Not every neutrophil does this, and for the ones that do, it's a last stand they don't survive.",
+    "id": "Tidak semua neutrofil melakukannya, dan bagi yang melakukannya, ini pertahanan terakhir sampai mati."
    },
    "shots": [
     {
@@ -1671,6 +1688,10 @@
       {
        "text": "NOT EVERY",
        "word": "every"
+      },
+      {
+       "text": "LAST STAND",
+       "word": "stand"
       }
      ]
     }
@@ -1688,8 +1709,8 @@
    "role": "rehook",
    "chapter": "The timer",
    "narration": {
-    "en": "Which raises a question. Why would your body build its defenders to last so briefly?",
-    "id": "Ini memunculkan pertanyaan. Kenapa tubuhmu membuat pembelanya hanya bertahan sesingkat itu?"
+    "en": "Which raises a question. Why would your body build its soldiers to last so briefly?",
+    "id": "Ini memunculkan pertanyaan. Kenapa tubuhmu membuat prajuritnya hanya bertahan sesingkat itu?"
    },
    "shots": [
     {
@@ -1731,8 +1752,8 @@
    "role": "body",
    "chapter": "The timer",
    "narration": {
-    "en": "Look at what they carry. The same chemicals that kill bacteria damage your own tissue too. A defender that lingered would keep leaking those chemicals into healthy tissue.",
-    "id": "Lihat apa yang mereka bawa. Zat kimia yang sama yang membunuh bakteri juga merusak jaringanmu sendiri. Pembela yang berlama-lama akan terus membocorkan zat itu ke jaringan yang sehat."
+    "en": "Look at what they carry. The same weapons that kill bacteria damage your own tissue too. A soldier that lingered would keep firing into healthy tissue.",
+    "id": "Lihat apa yang mereka bawa. Senjata yang sama yang membunuh bakteri juga merusak jaringanmu sendiri. Prajurit yang berlama-lama akan terus menembaki jaringan yang sehat."
    },
    "shots": [
     {
@@ -1787,8 +1808,8 @@
    "role": "body",
    "chapter": "The timer",
    "narration": {
-    "en": "So neutrophils come with a built-in ending. Their default fate is a quiet, tidy death, and the guards from the start, the macrophages, eat them.",
-    "id": "Jadi neutrofil dibuat dengan akhir yang sudah tertanam. Nasib bawaannya adalah mati dengan tenang dan rapi, lalu penjaga dari awal tadi, makrofag, memakan mereka."
+    "en": "So neutrophils come with a built-in ending. Even without a battle, their default fate is a quiet, tidy death, and the sentries from the start, the macrophages, eat them.",
+    "id": "Jadi neutrofil dibuat dengan akhir yang sudah tertanam. Bahkan tanpa pertempuran, nasib bawaannya adalah mati dengan tenang dan rapi, lalu para penjaga dari awal tadi, makrofag, memakan mereka."
    },
    "shots": [
     {
@@ -1836,8 +1857,8 @@
    "role": "body",
    "chapter": "The timer",
    "narration": {
-    "en": "When macrophages eat dying neutrophils, that helps switch the whole response from fighting to repair. The cleanup is also the signal to stand down.",
-    "id": "Saat makrofag memakan neutrofil yang sekarat, itu membantu memindahkan seluruh respons dari bertarung ke memperbaiki. Pembersihan itu sekaligus menjadi sinyal untuk mundur."
+    "en": "When macrophages clear away the fallen neutrophils, that helps switch the whole response from fighting to repair. The cleanup is also the signal to stand down.",
+    "id": "Saat makrofag membersihkan neutrofil yang gugur, itu membantu memindahkan seluruh respons dari bertempur ke memperbaiki. Pembersihan itu sekaligus menjadi sinyal untuk mundur."
    },
    "shots": [
     {
@@ -1880,8 +1901,8 @@
    "role": "rehook",
    "chapter": "The white stuff",
    "narration": {
-    "en": "That's if it goes well. If the bacteria keep multiplying, more neutrophils pour in, and many die where they fight.",
-    "id": "Itu kalau lancar. Kalau bakterinya terus membelah, makin banyak neutrofil datang, dan banyak yang mati di tempat bertarung."
+    "en": "That's if the battle goes well. If the bacteria keep multiplying, more neutrophils pour in, wave after wave, and many die where they fight.",
+    "id": "Itu kalau pertempurannya lancar. Kalau bakterinya terus membelah, neutrofil terus datang gelombang demi gelombang, dan banyak yang gugur di tempat bertarung."
    },
    "shots": [
     {
@@ -1899,11 +1920,11 @@
      "transition": "hold",
      "labels": [
       {
-       "text": "MULTIPLYING",
-       "word": "multiplying"
+       "text": "WAVE AFTER WAVE",
+       "word": "wave"
       },
       {
-       "text": "PILE UP",
+       "text": "THEY DIE",
        "word": "die"
       }
      ]
@@ -1927,8 +1948,8 @@
    "role": "payoff",
    "chapter": "The white stuff",
    "narration": {
-    "en": "The pile builds: living and dead neutrophils, broken tissue, strands of clotting protein, and bacteria. That's pus. Pus only forms when bacteria get in and the fight drags on.",
-    "id": "Tumpukan itu membesar: neutrofil yang hidup dan yang mati, sisa jaringan, serat protein pembeku, dan bakteri. Itulah nanah. Nanah hanya terbentuk ketika bakteri masuk dan pertarungannya berlarut."
+    "en": "The battlefield fills up: living and dead neutrophils, broken tissue, strands of clotting protein, and bacteria. That's pus. Pus only forms when bacteria get in and the fight drags on.",
+    "id": "Medan tempur itu makin penuh: neutrofil yang hidup dan yang gugur, sisa jaringan, serat protein pembeku, dan bakteri. Itulah nanah. Nanah hanya terbentuk ketika bakteri masuk dan pertarungannya berlarut."
    },
    "shots": [
     {
@@ -2002,8 +2023,8 @@
    "role": "payoff",
    "chapter": "The white stuff",
    "narration": {
-    "en": "It looks white or yellow because it's mostly your own cells. And the green tint some pus has? That's the green enzyme from the neutrophils' granules.",
-    "id": "Warnanya putih atau kuning karena isinya sebagian besar sel-selmu sendiri. Lalu rona hijau yang ada pada sebagian nanah? Itu enzim hijau dari butiran neutrofil tadi."
+    "en": "It looks white or yellow because it's mostly your own cells, the soldiers that fell. And the green tint some pus has? That's the green enzyme from the neutrophils' granules.",
+    "id": "Warnanya putih atau kuning karena isinya sebagian besar sel-selmu sendiri, para prajurit yang gugur. Lalu rona hijau yang ada pada sebagian nanah? Itu enzim hijau dari butiran neutrofil tadi."
    },
    "shots": [
     {
@@ -2063,8 +2084,8 @@
    "role": "body",
    "chapter": "The white stuff",
    "narration": {
-    "en": "If it can't be cleared, the body can wall the pile off inside a capsule of tissue.",
-    "id": "Kalau tidak bisa dibersihkan, tubuh bisa memagari tumpukan itu di dalam kapsul jaringan."
+    "en": "If it can't be cleared, the body can wall the battlefield off inside a capsule of tissue.",
+    "id": "Kalau tidak bisa dibersihkan, tubuh bisa memagari medan tempur itu di dalam kapsul jaringan."
    },
    "shots": [
     {
@@ -2160,8 +2181,8 @@
    "role": "body",
    "chapter": "The honest part",
    "narration": {
-    "en": "Is all this worth the throb? Not always. The fight damages your own tissue, and studies of clean wounds suggest they can heal fine even without neutrophils. A wound with no germs still gets the full alarm.",
-    "id": "Apakah semua ini sepadan dengan nyerinya? Tidak selalu. Pertarungan itu merusak jaringanmu sendiri, dan penelitian pada luka bersih menunjukkan luka bisa sembuh dengan baik bahkan tanpa neutrofil. Luka tanpa kuman tetap mendapat alarm penuh."
+    "en": "Is all this worth the throb? Not always. War has collateral damage, and studies of clean wounds suggest they can heal fine even without neutrophils. A wound with no germs still gets the full alarm.",
+    "id": "Apakah semua ini sepadan dengan nyerinya? Tidak selalu. Perang selalu menimbulkan kerusakan sampingan, dan penelitian pada luka bersih menunjukkan luka bisa sembuh dengan baik bahkan tanpa neutrofil. Luka tanpa kuman tetap mendapat alarm penuh."
    },
    "shots": [
     {
@@ -2291,8 +2312,8 @@
    "role": "body",
    "chapter": "Repair",
    "narration": {
-    "en": "Days later, macrophages are still at work, clearing what's left and signaling the cells that rebuild the skin. The redness fades, the swelling goes down, and new skin closes over the gap.",
-    "id": "Beberapa hari kemudian, makrofag masih bekerja, membersihkan sisa-sisanya dan memberi sinyal kepada sel-sel yang membangun kembali kulit. Merahnya memudar, bengkaknya surut, dan kulit baru menutup celah itu."
+    "en": "Days later, a second wave from the blood has joined the sentries: more macrophages, clearing the battlefield and signaling the cells that rebuild the skin. The redness fades, the swelling goes down, and new skin closes over the gap.",
+    "id": "Beberapa hari kemudian, gelombang kedua dari darah sudah bergabung dengan para penjaga: makin banyak makrofag, membersihkan medan tempur dan memberi sinyal kepada sel-sel yang membangun kembali kulit. Merahnya memudar, bengkaknya surut, dan kulit baru menutup celah itu."
    },
    "shots": [
     {
@@ -2305,6 +2326,10 @@
       {
        "text": "DAYS LATER",
        "word": "Days"
+      },
+      {
+       "text": "SECOND WAVE",
+       "word": "wave"
       }
      ],
      "count": {
@@ -2349,8 +2374,8 @@
    "role": "body",
    "chapter": "Repair",
    "narration": {
-    "en": "Let's run the clock once more. Minute zero: platelets plug the hole and sound the alarm. First hours: neutrophils roll, grip, and squeeze out of the vessel. Then they follow the trail, swallow bacteria, and some throw nets. If the bacteria hold on, the spent cells pile up into pus. And days later, macrophages clean up while the skin rebuilds.",
-    "id": "Mari putar ulang jamnya sekali lagi. Menit nol: trombosit menyumbat lubang dan membunyikan alarm. Jam-jam pertama: neutrofil menggelinding, mencengkeram, dan menyelinap keluar dari pembuluh. Lalu mereka mengikuti jejak, menelan bakteri, dan sebagian melempar jaring. Kalau bakterinya bertahan, sel-sel yang habis menumpuk menjadi nanah. Dan beberapa hari kemudian, makrofag membersihkan sementara kulit dibangun kembali."
+    "en": "Let's run the clock once more. Minute zero: platelets plug the breach and fire the alarm. First hours: neutrophils roll, grip, and break out of the vessel. Then they track the trail, swallow bacteria, and some throw nets. If the bacteria hold on, the fallen pile up into pus. And days later, macrophages clear the field while the skin rebuilds.",
+    "id": "Mari putar ulang jamnya sekali lagi. Menit nol: trombosit menyumbat celah dan menembakkan alarm. Jam-jam pertama: neutrofil menggelinding, mencengkeram, dan menerobos keluar dari pembuluh. Lalu mereka melacak jejak, menelan bakteri, dan sebagian melempar jaring. Kalau bakterinya bertahan, yang gugur menumpuk menjadi nanah. Dan beberapa hari kemudian, makrofag membersihkan medan sementara kulit dibangun kembali."
    },
    "shots": [
     {
@@ -2486,8 +2511,8 @@
    "role": "payoff",
    "chapter": "Repair",
    "narration": {
-    "en": "So the next time you see a white dot around a splinter, remember what it's made of. Most of it is what's left of the cells that squeezed out of your blood to meet the germs.",
-    "id": "Jadi lain kali kamu melihat titik putih di sekitar serpihan, ingat dari apa titik itu dibuat. Sebagian besar isinya adalah sisa sel-sel yang menyelinap keluar dari darahmu untuk menghadapi kuman."
+    "en": "So the next time you see a white dot around a splinter, remember what it's made of. Most of it is what's left of the soldiers that squeezed out of your blood to meet the invaders.",
+    "id": "Jadi lain kali kamu melihat titik putih di sekitar serpihan, ingat dari apa titik itu dibuat. Sebagian besar isinya adalah sisa para prajurit yang menyelinap keluar dari darahmu untuk menghadang penyusup."
    },
    "shots": [
     {
@@ -2540,7 +2565,7 @@
    "role": "cta",
    "chapter": "Repair",
    "narration": {
-    "en": "Next: the guard that ate them, the macrophage, and the other jobs it does all over your body.",
+    "en": "Next: the sentry that ate them, the macrophage, and the other jobs it does all over your body.",
     "id": "Berikutnya: penjaga yang memakan mereka, makrofag, dan tugas-tugas lain yang dikerjakannya di seluruh tubuhmu."
    },
    "shots": [
@@ -2584,7 +2609,7 @@
     "s20",
     "s21"
    ],
-   "hook_override": "This cell has to escape your blood to save you.",
+   "hook_override": "This cell has to break out of your blood to fight for you.",
    "thumbnail": {
     "lines": [
      {
@@ -2840,6 +2865,12 @@
    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
    "claim": "Ciri neutrofil: diameter 10 sampai 12 µm (lebih besar dari sel darah merah), inti berlobus 2 sampai 5, butiran halus (lilac dengan pewarnaan)",
    "id": "C06"
+  },
+  {
+   "scene": "s08",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
+   "claim": "Neutrofil membunuh dengan oksidan seperti hidrogen peroksida dan defensin yang melubangi membran bakteri; enzim NADPH oksidase membuat superoksida (ledakan respirasi)",
+   "id": "C14"
   },
   {
    "scene": "s09",

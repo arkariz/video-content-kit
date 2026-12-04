@@ -2,7 +2,7 @@
  "version": 2,
  "cycle": "002",
  "claims_file": "01-riset-viral.md",
- "_catatan": "Arah sama dengan 001 (dramatis, sinematik, cahaya pusat, 2D datar bertingkat tanpa garis tepi; STYLE.md 8 T07, acuan T21-T28 kecuali T27). Rupa subjek dari 04-kunci-visual/acuan-subjek/ dengan koreksi di catatan.md: staph bola bergerombol, jaring DNA dari inti terurai, trombosit kecil, pembuluh keluar = venula. Satu subjek dominan per frame. Warna sel adalah gaya kecuali rona hijau nanah (C16). Hijau terang hanya untuk enzim hijau (callback s28 ke s37). Metafora (kota, mobil, dapur, bola dan anggur, jaring ikan, jam) ditandai metaphor dan selalu kembali ke gambar biologi di shot berikutnya.",
+ "_catatan": "Arah sama dengan 001 (dramatis, sinematik, cahaya pusat, 2D datar bertingkat tanpa garis tepi; STYLE.md 8 T07, acuan T21-T28 kecuali T27). Rupa subjek dari 04-kunci-visual/acuan-subjek/ dengan koreksi di catatan.md: staph bola bergerombol, jaring DNA dari inti terurai, trombosit kecil, pembuluh keluar = venula. Satu subjek dominan per frame. Warna sel adalah gaya kecuali rona hijau nanah (C16). Hijau terang hanya untuk enzim hijau (callback s28 ke s37). Nada perang (arahan kreator 2026-12-04): metafora besar pengepungan benteng; metafora (benteng, truk konvoi, asap dan api, bola dan anggur, jaring ke pasukan, jam) ditandai metaphor dan selalu kembali ke gambar biologi di shot berikutnya.",
  "palette": {
   "bg": [
    "#0a0620",
@@ -690,7 +690,7 @@
    "purpose": "Re-hook ke fondasi: siapa yang sudah ada, siapa yang harus datang.",
    "emphasis": [
     "already",
-    "travel"
+    "march"
    ],
    "pattern": [
     "P13"
@@ -864,7 +864,7 @@
    "animation": {
     "initial": "the wound tissue with two dim silhouettes waiting beside the splinter, and far below a vessel where shapes rush past",
     "sequence": [
-     "silhouettes brighten one by one; vessel flow speeds up (kata: already, travel)"
+     "silhouettes brighten one by one; vessel flow speeds up (kata: already, march)"
     ],
     "camera_move": "close-up yang menyelam atau mundur pelan",
     "secondary": "sel latar bernapas, butir cahaya melayang",
@@ -1274,7 +1274,7 @@
     "red",
     "platelets",
     "leaks",
-    "defend",
+    "fight",
     "neutrophil"
    ],
    "pattern": [
@@ -1474,7 +1474,7 @@
     "initial": "tracking shot inside a small vessel: biconcave red discs, tiny platelet fragments and a few larger white cells drift past in three depths",
     "sequence": [
      "flow left to right, red discs spin slowly, platelets flicker past (kata: red, platelets)",
-     "platelet sticks and flattens, white cell passes (kata: leaks, defend)",
+     "platelet sticks and flattens, white cell passes (kata: leaks, fight)",
      "crowd blurs back, neutrophil stays sharp, several neighbours of the same type glow briefly (kata: neutrophil)"
     ],
     "camera_move": "ikut subjek di dalam aliran atau jaringan",
@@ -1495,6 +1495,7 @@
    "emphasis": [
     "lobes",
     "granules",
+    "weapons",
     "microscope"
    ],
    "pattern": [
@@ -1664,7 +1665,7 @@
     "initial": "hero portrait: the neutrophil beside a red disc for scale, translucent body showing a purple nucleus in four linked lobes and many fine granules",
     "sequence": [
      "slow orbit around the cell, lobes and granules gently shifting (kata: lobes, granules)",
-     "circular eyepiece vignette closes in, focus racks to sharp (kata: microscope)"
+     "circular eyepiece vignette closes in, focus racks to sharp (kata: weapons, microscope)"
     ],
     "camera_move": "ikut subjek di dalam aliran atau jaringan",
     "secondary": "sel latar bernapas, butir cahaya melayang",
@@ -2126,9 +2127,9 @@
    "subjects": [
     {
      "id": "town",
-     "name": "kota berdinding (perumpamaan kulit, penjaga, dan jalan)",
+     "name": "benteng yang dikepung (perumpamaan kulit, penjaga, dan jalan)",
      "treatment": "metaphor",
-     "anatomy": "kota kecil berdinding batu di atas irisan kulit dengan satu bagian dinding jebol tempat serpihan, figur penjaga di celah, dan jalan berkelok tempat rombongan bergerak menuju celah",
+     "anatomy": "tembok benteng batu di atas irisan kulit dengan satu bagian jebol tempat serpihan, figur penjaga bertahan di celah, dan jalan berkelok tempat barisan pasukan bergerak menuju celah",
      "scale_ref": "selebar irisan jangkar",
      "claims": [
       "C01",
@@ -2238,7 +2239,7 @@
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "anchor map returns: the skin slice as a walled town with a breach where the splinter is; guard cells at the breach and a vessel drawn as a road with cells travelling on it",
+    "initial": "anchor map returns: the skin slice as a fortress wall with a breach where the splinter is; sentry figures hold the breach while columns of troops travel toward it on a road drawn as the vessel",
     "sequence": [
      "the breach glows, the road traffic moves toward it (kata: breach, reinforcements)",
      "each metaphor piece morphs into its real counterpart on its word (kata: skin, blood)"
@@ -2246,7 +2247,7 @@
     "camera_move": "kamera melengkung pelan mengelilingi alas",
     "secondary": "sel latar bernapas, butir cahaya melayang",
     "transition": "cut | jembatan gagasan: jam peta mulai di menit nol",
-    "final": "irisan kulit nyata dengan celah serpihan"
+    "final": "irisan kulit nyata dengan celah serpihan; benteng sudah kembali menjadi kulit"
    },
    "simplifications": [],
    "assets": [
@@ -2609,7 +2610,7 @@
     "negative_space": "ruang tenang di sepertiga atas untuk label; pita bawah di bawah y 860 (16:9) kosong untuk caption"
    },
    "animation": {
-    "initial": "from the plug and from broken tissue cells, soft coloured haze spreads outward into the dermis",
+    "initial": "from the plug and from broken tissue cells, bright coloured signal pulses shoot outward into the dermis like flares and hang as glowing haze",
     "sequence": [
      "haze rings expand in pulses from the wound (kata: danger)",
      "the strand of haze reaches the vessel and the wall glows faintly (kata: call)"
@@ -3035,7 +3036,7 @@
    "emphasis": [
     "inflammation",
     "damage",
-    "responding",
+    "mobilizing",
     "scratch"
    ],
    "pattern": [
@@ -3208,7 +3209,7 @@
     "sequence": [
      "glow spreads over the area (kata: inflammation)",
      "sequence replays quickly, bacteria shown greyed out and still (kata: damage)",
-     "guess panel dims and slides away (kata: responding)",
+     "guess panel dims and slides away (kata: mobilizing)",
      "redness spreads along the scratch (kata: scratch)"
     ],
     "camera_move": "kamera melengkung pelan mengelilingi alas",
@@ -3415,6 +3416,7 @@
    "purpose": "Pendalaman: dinding berubah, neutrofil tersangkut dan menggelinding (awal Short 1).",
    "emphasis": [
     "hours",
+    "sticky",
     "rolls",
     "shoulder"
    ],
@@ -3542,9 +3544,9 @@
     },
     {
      "id": "car",
-     "name": "mobil di bahu jalan tol (perumpamaan menggelinding)",
+     "name": "truk konvoi di bahu jalan (perumpamaan menggelinding)",
      "treatment": "metaphor",
-     "anatomy": "jalan tol malam dilihat dari atas dengan lampu kendaraan memanjang, satu mobil mengerem dan merayap di bahu jalan",
+     "anatomy": "jalan malam dilihat dari atas dengan konvoi truk yang lampunya memanjang, satu truk mengerem dan merayap di bahu jalan",
      "scale_ref": "sebanding dengan sel di dinding pembuluh",
      "claims": [
       "C10"
@@ -3612,14 +3614,14 @@
    "animation": {
     "initial": "time ring on the map jumps to the first hours; inside a small vessel (venule) the wall cells near the splinter brighten",
     "sequence": [
-     "ring ticks, wall cells light up one after another (kata: hours)",
+     "ring ticks, wall cells light up one after another (kata: hours, sticky)",
      "neutrophil rolls with visible rotation, red cells overtake it (kata: rolls)",
      "traffic streaks by, the one car slows to a crawl (kata: shoulder)"
     ],
     "camera_move": "ikut subjek di dalam aliran atau jaringan",
     "secondary": "sel latar bernapas, butir cahaya melayang",
     "transition": "hold | jembatan gagasan: menggelinding berubah menjadi berhenti",
-    "final": "neutrofil menggelinding di dinding; mobil merayap di bahu jalan"
+    "final": "neutrofil menggelinding di dinding; truk konvoi merayap di bahu jalan"
    },
    "simplifications": [
     "Molekul perekat tidak digambar; dinding menyala sebagai tanda."
@@ -3985,7 +3987,7 @@
   "s21": {
    "purpose": "Hero pendalaman: menyelinap keluar menembus dinding (akhir Short 1).",
    "emphasis": [
-    "squeezes",
+    "forces",
     "out"
    ],
    "pattern": [
@@ -4153,7 +4155,7 @@
    "animation": {
     "initial": "hero: cutaway through the vessel wall; the neutrophil pushes part of itself into the seam, stretches into an hourglass, and pops out below into the dermis",
     "sequence": [
-     "hourglass squeeze, then the body rounds out again outside (kata: squeezes, out)"
+     "hourglass squeeze, then the body rounds out again outside (kata: forces, out)"
     ],
     "camera_move": "ikut subjek di dalam aliran atau jaringan",
     "secondary": "sel latar bernapas, butir cahaya melayang",
@@ -4357,7 +4359,7 @@
    "purpose": "Jejak kimia dan metafora bau dapur.",
    "emphasis": [
     "trail",
-    "smell"
+    "smoke"
    ],
    "pattern": [
     "P09",
@@ -4479,9 +4481,9 @@
     },
     {
      "id": "kitchen",
-     "name": "bau masakan dari dapur (perumpamaan jejak kimia)",
+     "name": "asap menuju api (perumpamaan jejak kimia)",
      "treatment": "metaphor",
-     "anatomy": "lorong gelap dengan pintu dapur bercahaya hangat di ujung dan pita aroma yang terlihat melengkung makin tebal ke arah pintu",
+     "anatomy": "hutan gelap malam dengan pita asap yang makin tebal ke arah api bercahaya di atas bukit, satu sosok kecil mengikutinya",
      "scale_ref": "ruang rumah",
      "claims": [
       "C11"
@@ -4541,12 +4543,12 @@
     "sequence": [
      "fibres sway slightly, neutrophil pauses",
      "haze brightens toward the source, neutrophil changes direction and speeds toward it (kata: trail)",
-     "the scent ribbon thickens toward the door (kata: smell)"
+     "the scent ribbon thickens toward the door (kata: smoke)"
     ],
     "camera_move": "dorong pelan ke subjek",
     "secondary": "sel latar bernapas, butir cahaya melayang",
     "transition": "cut | jembatan gagasan: seberapa cepat ia bergerak",
-    "final": "pita aroma menebal ke pintu dapur"
+    "final": "pita asap menebal ke arah api"
    },
    "simplifications": [],
    "assets": [
@@ -5098,6 +5100,7 @@
    "emphasis": [
     "enzymes",
     "oxidants",
+    "explosion",
     "sealed"
    ],
    "pattern": [
@@ -5248,12 +5251,12 @@
     "initial": "inside the neutrophil: granules drift to the bubble, fuse and empty into it; the trapped bacterium is pitted and fades",
     "sequence": [
      "granules merge one by one, flashes inside the bubble (kata: enzymes, oxidants)",
-     "flashes stay contained, bubble shrinks (kata: sealed)"
+     "flashes stay contained, bubble shrinks (kata: explosion, sealed)"
     ],
     "camera_move": "ikut subjek di dalam aliran atau jaringan",
     "secondary": "sel latar bernapas, butir cahaya melayang",
     "transition": "hold | jembatan gagasan: satu butiran berwarna lain",
-    "final": "kilatan tertahan di dalam gelembung yang menyusut"
+    "final": "ledakan kimia tertahan di dalam gelembung yang menyusut, sel lain tenang"
    },
    "simplifications": [
     "Banyak jenis butiran digambar sebagai satu jenis."
@@ -5555,9 +5558,9 @@
     },
     {
      "id": "fishnet",
-     "name": "jaring ikan (perumpamaan jaring DNA)",
+     "name": "jaring yang dilempar ke pasukan (perumpamaan jaring DNA)",
      "treatment": "metaphor",
-     "anatomy": "jaring ikan halus terbuka di air gelap menutupi segerombolan ikan kecil yang melambat dan tersangkut",
+     "anatomy": "jaring berat terbuka dalam gelap menutupi barisan sosok kecil yang sedang maju, yang melambat dan tersangkut",
      "scale_ref": "selebar frame",
      "claims": [
       "C15"
@@ -5631,7 +5634,7 @@
     "camera_move": "ikut subjek di dalam aliran atau jaringan",
     "secondary": "sel latar bernapas, butir cahaya melayang",
     "transition": "hold | jembatan gagasan: tidak semua sel melakukannya",
-    "final": "jaring ikan menutup gerombolan ikan"
+    "final": "jaring menutup barisan pasukan yang tersangkut"
    },
    "simplifications": [
     "Urutan pelepasan disederhanakan; inti terurai sebelum sel pecah (koreksi acuan)."
@@ -5644,7 +5647,8 @@
   "s30": {
    "purpose": "Batas: tidak semua, dan yang melakukannya mati.",
    "emphasis": [
-    "every"
+    "every",
+    "stand"
    ],
    "pattern": [
     "P07"
@@ -5797,7 +5801,7 @@
    "animation": {
     "initial": "wide: several neutrophils keep swallowing normally; one empty membrane remnant hangs where the net came from",
     "sequence": [
-     "net sways, other cells keep working (kata: every)"
+     "net sways, other cells keep working (kata: every, stand)"
     ],
     "camera_move": "dorong pelan ke subjek",
     "secondary": "sel latar bernapas, butir cahaya melayang",
@@ -6522,7 +6526,7 @@
   "s35": {
    "purpose": "Re-hook klimaks: kalau bakteri bertahan (awal Short 2).",
    "emphasis": [
-    "multiplying",
+    "wave",
     "die"
    ],
    "pattern": [
@@ -6686,7 +6690,7 @@
     "initial": "the anchor map glow turns warm again at the wound",
     "sequence": [
      "colour flips back",
-     "cluster grows, cells arrive, a pile builds (kata: multiplying, die)"
+     "cluster grows, cells arrive, a pile builds (kata: wave, die)"
     ],
     "camera_move": "kamera melengkung pelan mengelilingi alas",
     "secondary": "sel latar bernapas, butir cahaya melayang",
@@ -7811,6 +7815,7 @@
    "purpose": "Perbaikan: makrofag membersihkan dan memberi sinyal pembangun kulit.",
    "emphasis": [
     "Days",
+    "wave",
     "fades"
    ],
    "pattern": [
@@ -7996,7 +8001,7 @@
    "animation": {
     "initial": "time ring on the map moves past day 3 toward day 4; macrophages clear debris while spindle-shaped repair cells lay down new fibres under the closing skin",
     "sequence": [
-     "ring ticks, fibres spin out, surface knits (kata: Days)",
+     "ring ticks, fibres spin out, surface knits (kata: Days, wave)",
      "colour cools, surface flattens and knits (kata: fades)"
     ],
     "camera_move": "close-up yang menyelam atau mundur pelan",
