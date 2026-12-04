@@ -1,0 +1,202 @@
+{
+  "s01": {
+    "audio": "646b245f61cac8e0",
+    "narasi": "You just got a splinter. Somewhere in the blood under your skin, one of your body's soldiers is about to force its way out through the wall of the vessel it's riding in."
+  },
+  "s02": {
+    "audio": "4e49e232ccb52e0c",
+    "narasi": "It's tiny, and it barely hurts, so you might not even bother pulling it out. But your skin is a fortress wall that keeps microbes out. The splinter just punched a breach through its top layer, into the living layer underneath, where the blood vessels are."
+  },
+  "s03": {
+    "audio": "3e1ba279dcbe1976",
+    "narasi": "Bacteria that live on your skin can slip in through the breach. What happens over the next few days depends on whether they do, and on soldiers like that one. For now, all you can see is a thin dark line under the skin."
+  },
+  "s04": {
+    "audio": "16c1116bd95954f7",
+    "narasi": "To follow the battle, you need to know who is already on guard, and who has to march in."
+  },
+  "s05": {
+    "audio": "70cd0ccd168d16a1",
+    "narasi": "Picture a slice through your fingertip. On top, the outer skin, with no blood vessels at all. Below it, the dermis, threaded with small blood vessels. This slice is our battle map, and we'll keep coming back to it as the clock runs.",
+    "stt": "70cd0ccd168d16a1"
+  },
+  "s06": {
+    "audio": "484fddb5589b62b5",
+    "narasi": "Already posted in that tissue are sentries: big cells called macrophages, and alarm cells packed with chemical signals. Think of them as the night watch: on site before anything breaks.",
+    "stt": "484fddb5589b62b5"
+  },
+  "s07": {
+    "audio": "ac3d86844461bad1",
+    "narasi": "Inside the vessels, a crowd is passing: red blood cells, platelets, and white blood cells. Platelets plug leaks, and white blood cells fight. The most common white blood cell is the one we're following, the neutrophil, your body's front-line soldier.",
+    "stt": "ac3d86844461bad1"
+  },
+  "s08": {
+    "audio": "6c036336b5bb0b4a",
+    "narasi": "It's a little bigger than a red blood cell, with a nucleus split into two to five lobes and a body packed with tiny granules. Those granules are its weapons, and the lobes are how you'd spot one under a microscope."
+  },
+  "s09": {
+    "audio": "93b1bf6af1d7fc56",
+    "narasi": "Your bone marrow makes about a hundred billion cells of its family every day, and each one patrols the blood for less than a day. So the soldiers in your blood right now are not the ones that were on patrol yesterday."
+  },
+  "s10": {
+    "audio": "df33fcc1030125e2",
+    "narasi": "The invaders, if they get in, are much smaller. One common skin bacterium, staph, is a round grain about a tenth of the neutrophil's width, growing in clusters like grapes. If the neutrophil were a football, a staph cell would be about the size of a grape.",
+    "stt": "df33fcc1030125e2"
+  },
+  "s11": {
+    "audio": "0ccc1cb1481e967f",
+    "narasi": "So think of it as a siege: a breach in the wall, sentries on duty at the hole, and reinforcements still on the road. The wall is your skin, the sentries live in the tissue, and the road is your blood."
+  },
+  "s12": {
+    "audio": "25d996090c0af69b",
+    "narasi": "Minute zero. Blood floods the breach, and platelets, which aren't whole cells but fragments of one, pile up like sandbags to plug it."
+  },
+  "s13": {
+    "audio": "812d20b683ac02e1",
+    "narasi": "As they plug it, platelets and torn cells fire danger signals into the tissue, like flares. Some of those flares are a call for neutrophils.",
+    "stt": "812d20b683ac02e1"
+  },
+  "s14": {
+    "audio": "b6cbeebc5fa51bda",
+    "narasi": "Nearby alarm cells blow open their granules, releasing a chemical that widens the vessels and makes their walls leaky."
+  },
+  "s15": {
+    "audio": "59df4323134d64cd",
+    "narasi": "Wider vessels bring more blood: that's the redness and the heat. Leaky walls let fluid seep out: that's the swelling. Swollen tissue presses on nerves: that's the pain."
+  },
+  "s16": {
+    "audio": "fe3bc338a609da66",
+    "narasi": "This response has a name: inflammation. It starts from the damage itself, before any germ has fired a shot. Redness means your body is mobilizing, not that you're infected. That's why even a clean scratch can turn red."
+  },
+  "s17": {
+    "audio": "928d5c05a2894156",
+    "narasi": "But most of the reinforcements aren't at the breach yet. They're inside the vessels, swept along with the blood. To reach the fight, they'll have to break through the vessel wall."
+  },
+  "s18": {
+    "audio": "76046a473a2008a8",
+    "narasi": "Within the first hours, the vessel walls near the splinter turn sticky. Our neutrophil starts to catch on them, slows down, and rolls along the wall. Picture a truck in a convoy that brakes and crawls along the shoulder of the road.",
+    "stt": "76046a473a2008a8"
+  },
+  "s19": {
+    "audio": "938b1ffb601be18d",
+    "narasi": "Then it grips, stops, and flattens against the wall while the rest of the blood keeps rushing past."
+  },
+  "s20": {
+    "audio": "d9d189efcca7916f",
+    "narasi": "It crawls along the wall to a seam between two wall cells."
+  },
+  "s21": {
+    "audio": "c5f06b7ccf5804da",
+    "narasi": "And it forces its way through, its soft body stretching thin, until it breaks out into the tissue."
+  },
+  "s22": {
+    "audio": "df0d5d60a2c41e45",
+    "narasi": "Most of the time it goes between cells. Sometimes it goes straight through one. Either way, it ends up in the tissue around the wound."
+  },
+  "s23": {
+    "audio": "ea5c69aba076d329",
+    "narasi": "Out here, there's no current to ride. So it tracks a chemical trail: signals from the wound and from the bacteria, stronger the closer it gets. It's a little like following smoke to find the fire."
+  },
+  "s24": {
+    "audio": "075f0313ded80587",
+    "narasi": "In experiments in mice, neutrophils headed straight for a wound at ten to twenty micrometers a minute. That's about two of their own body lengths every minute. At that pace, crossing a single millimeter of tissue takes an hour or more.",
+    "stt": "075f0313ded80587"
+  },
+  "s25": {
+    "audio": "23038041428aa2d6",
+    "narasi": "And they don't come alone. In those experiments, arriving neutrophils passed the signal on and drew a swarm from farther away. The first ones on the scene call for backup, and backup keeps coming.",
+    "stt": "23038041428aa2d6"
+  },
+  "s26": {
+    "audio": "f2ded4ee20c8a1af",
+    "narasi": "Our neutrophil reaches a cluster of bacteria. It wraps around one and swallows it whole, into a bubble inside itself. Then it moves on to the next one, and the next.",
+    "stt": "f2ded4ee20c8a1af"
+  },
+  "s27": {
+    "audio": "a1bb666c84914279",
+    "narasi": "Inside that bubble, it sets off its arsenal: digestive enzymes, proteins that punch holes in bacteria, and a burst of oxidants like hydrogen peroxide. It's a chemical explosion, sealed inside the bubble so the rest of the cell is spared."
+  },
+  "s28": {
+    "audio": "5f0988f3c1a4c69f",
+    "narasi": "One of those enzymes is green. Remember that."
+  },
+  "s29": {
+    "audio": "2d1be7836f3ddb2a",
+    "narasi": "Some neutrophils have one last move. They burst open and throw out their own DNA, spun with antibacterial proteins, as a sticky net that traps bacteria and stops them spreading. Think of a net flung over an advancing army.",
+    "stt": "2d1be7836f3ddb2a"
+  },
+  "s30": {
+    "audio": "72b3e1176183e7b3",
+    "narasi": "Not every neutrophil does this, and for the ones that do, it's a last stand they don't survive.",
+    "stt": "72b3e1176183e7b3"
+  },
+  "s31": {
+    "audio": "99d195ac9e39bfce",
+    "narasi": "Which raises a question. Why would your body build its soldiers to last so briefly?"
+  },
+  "s32": {
+    "audio": "1de31a2609bae775",
+    "narasi": "Look at what they carry. The same weapons that kill bacteria damage your own tissue too. A soldier that lingered would keep firing into healthy tissue."
+  },
+  "s33": {
+    "audio": "b4c6ca4eced13cb9",
+    "narasi": "So neutrophils come with a built-in ending. Even without a battle, their default fate is a quiet, tidy death, and the sentries from the start, the macrophages, eat them.",
+    "stt": "b4c6ca4eced13cb9"
+  },
+  "s34": {
+    "audio": "3e9e49595dc096b7",
+    "narasi": "When macrophages clear away the fallen neutrophils, that helps switch the whole response from fighting to repair. The cleanup is also the signal to stand down.",
+    "stt": "3e9e49595dc096b7"
+  },
+  "s35": {
+    "audio": "08ddcb37281b0337",
+    "narasi": "That's if the battle goes well. If the bacteria keep multiplying, more neutrophils pour in, wave after wave, and many die where they fight.",
+    "stt": "08ddcb37281b0337"
+  },
+  "s36": {
+    "audio": "1db93317b3082a84",
+    "narasi": "The battlefield fills up: living and dead neutrophils, broken tissue, strands of clotting protein, and bacteria. That's pus. Pus only forms when bacteria get in and the fight drags on.",
+    "stt": "1db93317b3082a84"
+  },
+  "s37": {
+    "audio": "d319c980e691a18d",
+    "narasi": "It looks white or yellow because it's mostly your own cells, the soldiers that fell. And the green tint some pus has? That's the green enzyme from the neutrophils' granules.",
+    "stt": "d319c980e691a18d"
+  },
+  "s38": {
+    "audio": "76c71c8ed74686bd",
+    "narasi": "If it can't be cleared, the body can wall the battlefield off inside a capsule of tissue."
+  },
+  "s39": {
+    "audio": "79c2a5ce5a7bc463",
+    "narasi": "And the splinter? Tiny, shallow ones can leave with the skin you shed. The idea that pus pushes a splinter out is one we couldn't find in any medical source we checked."
+  },
+  "s40": {
+    "audio": "121d1f063c9c80ee",
+    "narasi": "Is all this worth the throb? Not always. War has collateral damage, and studies of clean wounds suggest they can heal fine even without neutrophils. A wound with no germs still gets the full alarm.",
+    "stt": "121d1f063c9c80ee"
+  },
+  "s41": {
+    "audio": "f837d628cbf7635a",
+    "narasi": "They matter most when bacteria get in. Then a little damaged tissue is a fair price for stopping an infection from spreading."
+  },
+  "s42": {
+    "audio": "0b3ed6cd1359fa2f",
+    "narasi": "Days later, a second wave from the blood has joined the sentries: more macrophages, clearing the battlefield and signaling the cells that rebuild the skin. The redness fades, the swelling goes down, and new skin closes over the gap.",
+    "stt": "0b3ed6cd1359fa2f"
+  },
+  "s43": {
+    "audio": "c0d05849cd01a129",
+    "narasi": "Let's run the clock once more. Minute zero: platelets plug the breach and fire the alarm. First hours: neutrophils roll, grip, and break out of the vessel. Then they track the trail, swallow bacteria, and some throw nets. If the bacteria hold on, the fallen pile up into pus. And days later, macrophages clear the field while the skin rebuilds.",
+    "stt": "c0d05849cd01a129"
+  },
+  "s44": {
+    "audio": "24d7813dcf02a35b",
+    "narasi": "So the next time you see a white dot around a splinter, remember what it's made of. Most of it is what's left of the soldiers that squeezed out of your blood to meet the invaders."
+  },
+  "s45": {
+    "audio": "37e6e886ebc102d6",
+    "narasi": "Next: the sentry that ate them, the macrophage, and the other jobs it does all over your body.",
+    "stt": "37e6e886ebc102d6"
+  }
+}
