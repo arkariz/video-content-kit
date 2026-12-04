@@ -1,0 +1,161 @@
+{
+ "_catatan": "Gate still (PIPELINE.md Mesin R3 10). Agent mengisi skor 1-5 per dimensi dan lulus; kreator mengisi kreator.disetujui setelah melihat still.",
+ "scenes": {
+  "s01": {
+   "still": [
+    "produksi/render/T07/002/stills/s01-Master16x9-shot1.png",
+    "produksi/render/T07/002/stills/s01-Master16x9-shot2.png"
+   ],
+   "skor": {
+    "siluet": 2,
+    "kompleksitas": 2,
+    "hierarki": 2,
+    "material": 2,
+    "cahaya": 3,
+    "lingkungan": 1,
+    "komposisi": 2,
+    "kedalaman": 2,
+    "akurasi": 3,
+    "polesan": 2
+   },
+   "catatan": "Putaran 1 (dilihat sebagai JPEG 760 px, dibandingkan dengan target P01b putaran 7 dan still 001 putaran 20). Shot 1 tidak terbaca sebagai jari; shot 2 dunia pembuluh jalan tapi dinding datar dan neutrofil kecil.",
+   "kritik": [
+    {
+     "masalah": "shot 1: ujung jari terbaca sebagai kubah/kepala botak raksasa, bukan jari",
+     "penyebab": "kubah simetris memenuhi 80% bingkai tanpa kuku, tanpa ruas, alur sidik jari jadi kerucut garis di bawah",
+     "perbaikan": "gambar jari utuh miring dari kiri bawah (ruas, kuku pucat di sisi atas, bantalan jari menghadap kamera), alur sidik jari melengkung mengikuti bantalan, skala jari ~55% bingkai",
+     "hasil": ""
+    },
+    {
+     "masalah": "shot 1: serpihan melayang di luar kulit, tidak terlihat menancap; lekuk berupa elips abu",
+     "penyebab": "titik masuk dihitung di puncak kubah, bagian dalam serpihan tembus tidak tampak; elips lekuk tanpa nada kulit",
+     "perbaikan": "ujung serpihan tertanam dengan garis gelap tembus di bawah kulit, lekuk berupa sabit gelap + highlight di tepi kulit yang tertekan",
+     "hasil": ""
+    },
+    {
+     "masalah": "shot 1: lingkungan kosong (hanya langit dan dua kubah buram)",
+     "penyebab": "belum ada tengara dan tipe benda",
+     "perbaikan": "tambah tangan lain/permukaan kayu asal serpihan (papan pagar kayu) sebagai tengara, debu serbuk kayu berpendar",
+     "hasil": ""
+    },
+    {
+     "masalah": "shot 2: label THE WALL terpotong di atas",
+     "penyebab": "label y 120 di luar bingkai setelah zoom kamera",
+     "perbaikan": "label y 170, cek frame akhir",
+     "hasil": ""
+    },
+    {
+     "masalah": "shot 2: dinding venula terbaca seperti trotoar ubin datar, bukan dinding tabung",
+     "penyebab": "pita lurus satu baris tanpa lengkung dan tanpa sisi dalam",
+     "perbaikan": "lengkung dinding (tabung), lapis dinding atas juga, sel endotel dengan inti menonjol dan ketebalan bertingkat",
+     "hasil": ""
+    },
+    {
+     "masalah": "shot 2: ujung serpihan nyaris tak terlihat di kanan bawah",
+     "penyebab": "terlalu jauh dan tertutup Gelap",
+     "perbaikan": "pindah ke x 1500 y 960 lebih besar, cahaya hangat di ujungnya",
+     "hasil": ""
+    },
+    {
+     "masalah": "neutrofil: badan terbaca bola ungu opak, inti lobus kecil, butiran samar; rim kuning tipis tampak sebagai garis",
+     "penyebab": "nada badan terlalu gelap dan seragam; Cahaya tidak tembus; lobus 19% r",
+     "perbaikan": "badan lebih pucat tembus (nada lilac terang, inti cahaya putih di tepi), lobus 25% r dan lebih jenuh, butiran lebih rapat dan kontras, rim jadi bidang sabit tebal di sisi cahaya",
+     "hasil": ""
+    }
+   ],
+   "lulus": false,
+   "riwayat": []
+  },
+  "s08": {
+   "still": [
+    "produksi/render/T07/002/stills/s08-Master16x9-shot1.png",
+    "produksi/render/T07/002/stills/s08-Master16x9-shot2.png"
+   ],
+   "skor": {
+    "siluet": 3,
+    "kompleksitas": 2,
+    "hierarki": 3,
+    "material": 2,
+    "cahaya": 3,
+    "lingkungan": 3,
+    "komposisi": 3,
+    "kedalaman": 3,
+    "akurasi": 3,
+    "polesan": 2
+   },
+   "catatan": "Shot 1 terbaca: neutrofil di samping sel darah merah untuk skala. Shot 2 (mikroskop) tidak tampil.",
+   "kritik": [
+    {
+     "masalah": "shot 2 menampilkan gambar shot 1 dengan label WEAPONS dan MICROSCOPE",
+     "penyebab": "transition shot 2 di 03-script.json = hold; engine menggabungkan shot hold ke shot sebelumnya dan mengabaikan komponen S08b (engine.tsx baris 31). Masalah yang sama ada di 55 shot lanjutan",
+     "perbaikan": "ubah semua transition hold menjadi cut di 03-script.json (gambar berbeda per kalimat) dan di generator naskah",
+     "hasil": ""
+    },
+    {
+     "masalah": "rasio ukuran neutrofil dan sel darah merah tampak ~1,3 tapi sel darah merah lebih jenuh dan menonjol",
+     "penyebab": "sel darah merah merah penuh dan dekat kamera",
+     "perbaikan": "redam sel darah merah sedikit, neutrofil subjek paling terang",
+     "hasil": ""
+    },
+    {
+     "masalah": "butiran (GRANULES) tidak terbaca di 760 px",
+     "penyebab": "butiran 2-4% r, opasitas 0,75 di atas lilac",
+     "perbaikan": "butiran lebih besar dan kontras, 60 butir, sebagian merah muda terang",
+     "hasil": ""
+    }
+   ],
+   "lulus": false,
+   "riwayat": []
+  },
+  "s21": {
+   "still": [
+    "produksi/render/T07/002/stills/s21-Master16x9-shot1.png"
+   ],
+   "skor": {
+    "siluet": 2,
+    "kompleksitas": 2,
+    "hierarki": 3,
+    "material": 2,
+    "cahaya": 3,
+    "lingkungan": 3,
+    "komposisi": 3,
+    "kedalaman": 3,
+    "akurasi": 3,
+    "polesan": 1
+   },
+   "catatan": "Gagasan terbaca (sel separuh di atas, separuh di bawah dinding) tapi bentuk jam pasir rusak.",
+   "kritik": [
+    {
+     "masalah": "leher jam pasir berupa batang kotak bersudut dan potongan bawah seperti sendok",
+     "penyebab": "leher dari tirus konstan lebar 1,6 celah ditumpuk di atas dua gumpal, tanpa penghalus; inti di bagian atas terpotong garis",
+     "perbaikan": "satu path jam pasir kontinu (dua lingkaran dihubungkan kurva cekung lewat celah), Organ tunggal; lobus inti berpindah dari atas ke bawah sesuai k",
+     "hasil": ""
+    },
+    {
+     "masalah": "label FORCES THROUGH terpotong di atas",
+     "penyebab": "label y 110 keluar bingkai saat kamera turun",
+     "perbaikan": "label y 170",
+     "hasil": ""
+    },
+    {
+     "masalah": "dermis bawah kosong, staph kecil hampir tak terlihat, serat garis lurus panjang",
+     "penyebab": "Serat a kecil dan terlalu panjang; staph r 13",
+     "perbaikan": "serat bergelombang pendek berlapis, staph dan kabut sinyal lebih dekat (x+420), ujung serpihan masuk bingkai kanan bawah",
+     "hasil": ""
+    },
+    {
+     "masalah": "sambungan sel dinding tidak tampak terbuka di sekitar neutrofil",
+     "penyebab": "buka 14 px tertutup badan sel",
+     "perbaikan": "tepi sel dinding melengkung menjauh di sekitar leher (sel dinding didorong)",
+     "hasil": ""
+    }
+   ],
+   "lulus": false,
+   "riwayat": []
+  }
+ },
+ "kreator": {
+  "disetujui": false
+ },
+ "dirender": "2026-12-04T06:46:14.442Z"
+}
