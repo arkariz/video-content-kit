@@ -2761,7 +2761,7 @@
         "gaya": "polos",
         "stage": {
           "engine": "r3",
-          "module": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-shots.tsx",
+          "module": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/thumbnail/04-shots.tsx",
           "scene": "thumbS1"
         }
       }
@@ -2790,7 +2790,7 @@
         "gaya": "polos",
         "stage": {
           "engine": "r3",
-          "module": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-shots.tsx",
+          "module": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/thumbnail/04-shots.tsx",
           "scene": "thumbS2"
         }
       }
@@ -2813,7 +2813,7 @@
       "gaya": "polos",
       "stage": {
         "engine": "r3",
-        "module": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-shots.tsx",
+        "module": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/thumbnail/04-shots.tsx",
         "scene": "thumbA"
       }
     },
@@ -2833,7 +2833,7 @@
       "gaya": "polos",
       "stage": {
         "engine": "r3",
-        "module": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-shots.tsx",
+        "module": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/thumbnail/04-shots.tsx",
         "scene": "thumbB"
       }
     }
