@@ -1,0 +1,120 @@
+{
+  "track": "T07",
+  "siklus": "002",
+  "tanggal": "2026-12-04",
+  "durasi": "10:11",
+  "verdict": "GAGAL",
+  "temuan": [
+    {
+      "layer": "Struktur",
+      "level": "sedang",
+      "id": "S2",
+      "msg": "jarak re-hook terpanjang 194 dtk mulai 0:48 (target 60-90)",
+      "fix": "ubah satu scene di rentang itu jadi re-hook"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s10: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s18: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s26: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s30: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s13: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s25: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s29: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s33: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s36: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "kritis",
+      "id": "A2",
+      "msg": "s40: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
+      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+    },
+    {
+      "layer": "Audio",
+      "level": "sedang",
+      "id": "A3",
+      "msg": "jenis/lisensi suara belum dicatat (assets.voice.type)",
+      "fix": "catat: clone milik kreator atau voice berlisensi komersial, paket berbayar"
+    },
+    {
+      "layer": "Audio",
+      "level": "sedang",
+      "id": "A4",
+      "msg": "04-audio.json belum ada (musik dan efek suara)",
+      "fix": "tulis sesuai PIPELINE.md bagian Suara"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P1",
+      "msg": "pasangan terbaik 94/100: \"The Cell That Squeezes Out of Your Blood\" + \"WHAT HAPPENS NEXT\" (no-number)",
+      "fix": "pakai pasangan ini atau perbaiki temuannya; skor adalah saran, bukan gate"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P2",
+      "msg": "judul \"You Just Got a Splinter. Here's What Happens Next\": mobile (a mobile feed shows about \"You Just Got a Splinter. Here's What...\" - check the subject survives)",
+      "fix": "subjek harus terbaca di 40 karakter pertama (feed mobile)"
+    }
+  ],
+  "manual": [
+    "Dengarkan audio: nada, artefak TTS, pengucapan istilah (kemunculan pertama)",
+    "Tonton master dan Shorts: irama, kecepatan animasi, bubble tidak menutup isi",
+    "Periksa fakta tiap klaim terhadap sumber",
+    "Setujui thumbnail dan judul"
+  ]
+}

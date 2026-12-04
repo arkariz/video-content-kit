@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 002-serpihan-neutrofil
-langkah_berikutnya: "siklus 002: still disetujui kreator dan gate still lulus (25 adegan polesan 3 sebagai pengecualian kreator, tetap tampil sebagai temuan). Berikutnya: QA anti-slop sebelum render (tanpa TTS ID) lewat run.mjs, lalu render"
-menunggu_keputusan: null
+langkah_berikutnya: "siklus 002: still disetujui ulang setelah render penuh (22 still diperbarui). Kontrak valid. QA pra-render GAGAL di salah ucap neutrophil; menunggu keputusan kreator, lalu laporan QA anti-slop 05-qa.md sebelum render"
+menunggu_keputusan: "QA pra-render GAGAL: 10 temuan kritis A2, transkrip balik membaca neutrophil(s) sebagai nootrufil/no true fills di s10, s13, s18, s25, s26, s29, s30, s33, s36, s40 (say_as NOO-truh-fil). Opsi: (a) kreator mendengar dan menerima ucapan (ucapan_diterima), (b) hapus say_as neutrophil(s) dan buat ulang audio 10 adegan (waktu kata dan still bisa bergeser)"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---

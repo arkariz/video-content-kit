@@ -11,6 +11,30 @@
       "kode": 0,
       "detik": 21,
       "waktu": "2026-12-04T07:47:05.032Z"
+    },
+    {
+      "tahap": "visual",
+      "kode": 1,
+      "detik": 0,
+      "waktu": "2026-12-04T13:32:36.553Z"
+    },
+    {
+      "tahap": "visual",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-04T13:56:37.046Z"
+    },
+    {
+      "tahap": "kontrak",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-04T13:56:37.236Z"
+    },
+    {
+      "tahap": "qa-pra",
+      "kode": 2,
+      "detik": 1,
+      "waktu": "2026-12-04T13:56:38.241Z"
     }
   ]
 }

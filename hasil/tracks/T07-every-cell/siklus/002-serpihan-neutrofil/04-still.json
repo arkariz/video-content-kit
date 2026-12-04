@@ -12270,7 +12270,7 @@
   "kreator": {
     "disetujui": true,
     "tanggal": "2026-12-04",
-    "catatan": "Kreator menyetujui semua still s01-s45 (\"Setuju semua still\") setelah meninjau halaman tinjauan putaran 22 (16:9 dan 9:16)."
+    "catatan": "Kreator menyetujui semua still s01-s45 (\"Setuju semua still\") setelah meninjau halaman tinjauan putaran 22. Setelah kunci adegan di 04-shots.tsx dibuat eksplisit (commit 5a4b2cc), semua still dirender ulang: 196 dari 218 identik byte demi byte, 22 berbeda (render lama atau fase animasi). Kreator meninjau perbandingan 22 still itu dan menyetujui versi sekarang (\"Setuju versi sekarang\")."
   },
   "dirender": "2026-12-04T13:14:29.488Z",
   "putaran": 21
