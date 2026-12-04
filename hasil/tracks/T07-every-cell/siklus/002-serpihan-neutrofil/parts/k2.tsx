@@ -428,7 +428,7 @@ const S22 = (tahap: 0 | 1 | 2): React.FC => () => {
     </Dermis>);
   }
   const pa = seg(t, be - 0.4, be + 1.6), pb = tahap === 1 ? seg(t, th - 0.4, th + 1.6) : 0;
-  const A = vertical ? [690, 140, 540, 380] : [100, 190, 820, 620], B = vertical ? [690, 560, 540, 380] : [1000, 190, 820, 620];
+  const A = tahap === 0 ? (vertical ? [680, 200, 560, 420] : [380, 110, 1160, 880]) : vertical ? [690, 140, 540, 380] : [100, 190, 820, 620], B = vertical ? [690, 560, 540, 380] : [1000, 190, 820, 620];
   return (<Palet p={LANGIT_PEMBULUH}><Frame vignette={0.45}>
     <Lapis cam={cam} d={0.3}><Langit S={[960, 100]} t={t} kuat={0.45} /></Lapis>
     <Lapis cam={cam} d={1}>

@@ -74,6 +74,10 @@ export const PotonganKulit: React.FC<{ x: number; y: number; w: number; h: numbe
       {saraf > 0 && <Cahaya x={x + w * 0.7} y={y + h * 0.78} r={h * 0.18} c="#fff0a0" o={0.7 * saraf} />}
       {pembuluh.map((p, i) => <Venula key={i} p={p} w={h * (i === 0 ? 0.055 : 0.03)} t={t} nyala={isiPembuluh} laju={i ? 0.6 : 1} />)}
       {isiPembuluh > 0.5 && <Cahaya x={x + w * 0.42} y={y + h * 0.62} r={w * 0.4} c="#ff4a5a" o={0.18 * isiPembuluh} />}
+      {/* kedalaman: dermis makin gelap ke bawah, bayangan kontak di bawah epidermis */}
+      <defs><linearGradient id={`pg${id}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#12021e" stopOpacity={0} /><stop offset="0.45" stopColor="#12021e" stopOpacity={0.12} /><stop offset="1" stopColor="#12021e" stopOpacity={0.55} /></linearGradient></defs>
+      <rect x={f(x - 20)} y={f(y + eh)} width={f(w + 40)} height={f(h * 1.1)} fill={`url(#pg${id})`} />
+      <path d={`M${batasP}`} stroke="#1a0420" strokeWidth={h * 0.07} fill="none" opacity={0.28} transform={`translate(0 ${f(h * 0.022)})`} />
       {/* epidermis: sel bertumpuk tanpa pembuluh */}
       <path d={epiD} fill={EPI[0][1]} />
       {Array.from({ length: baris }, (_, b) => { const u = b / (baris - 1), cw = h * (0.05 + u * 0.06), chh = eh * (0.2 - u * 0.11), n = Math.ceil(w / cw) + 2, tone = EPI[b % 3];
