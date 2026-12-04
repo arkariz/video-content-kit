@@ -11,19 +11,25 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 4,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 5. Shot 2 baik; shot 1 jari belum diperbaiki.",
+      "catatan": "Putaran 6. Jari lebih terang di ujung, lipatan bantalan, ruas sendi, kuku berkutikula terlihat; serpihan lebih lebar.",
       "kritik": [
         {
-          "masalah": "shot 1 jari: tepi gelap seperti sosis, kulit polos",
-          "penyebab": "belum dikerjakan",
-          "perbaikan": "lihat kritik putaran 2",
+          "masalah": "tenda kulit di titik masuk terbaca sebagai tudung jamur di ujung serpihan",
+          "penyebab": "path tenda dihitung dari E dengan arah yang salah sehingga duduk di atas serpihan di luar kulit",
+          "perbaikan": "hapus tenda; ganti dengan lekuk gelap kecil dan kemerahan di titik masuk",
+          "hasil": ""
+        },
+        {
+          "masalah": "jari masih berbentuk kapsul seragam (sosis)",
+          "penyebab": "lebar badan konstan dari ujung ke pangkal",
+          "perbaikan": "ujung sedikit meruncing dan bantalan menggembung di sisi bawah",
           "hasil": ""
         }
       ],
@@ -214,6 +220,36 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 5,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-5/s01-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-5/s01-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 3,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 4,
+            "komposisi": 3,
+            "kedalaman": 4,
+            "akurasi": 3,
+            "polesan": 3
+          },
+          "catatan": "Putaran 5. Shot 2 baik; shot 1 jari belum diperbaiki.",
+          "kritik": [
+            {
+              "masalah": "shot 1 jari: tepi gelap seperti sosis, kulit polos",
+              "penyebab": "belum dikerjakan",
+              "perbaikan": "lihat kritik putaran 2",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -234,12 +270,12 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 5. Sel endotel kini kapsul gemuk dengan inti besar menyala seperti acuan 06; jaringan luar padat sel bercincin dan bintik emas; dinding seberang mengisi kedalaman lumen.",
+      "catatan": "Putaran 6. Empat lobus kini berjarak dengan benang terlihat, mendekati acuan 07. Endotel toska (keputusan kreator 2026-12-04).",
       "kritik": [
         {
-          "masalah": "s08 lobus masih tersusun seperti angka 3 (dua lobus menempel)",
-          "penyebab": "sudut acak seed 3 menaruh lobus 2 dan 3 berdekatan",
-          "perbaikan": "atur sudut lobus tetap untuk 4 lobus (sekitar -130, -40, 50, 140) dengan jitter kecil",
+          "masalah": "butiran di luar inti cukup, tetapi kilap membran kanan atas lemah dibanding acuan",
+          "penyebab": "sabit kilau opacity 0.75 tipis",
+          "perbaikan": "pertebal sabit kilau (k 0.09) dan tambah garis kilap panjang di tepi kanan atas",
           "hasil": ""
         }
       ],
@@ -418,6 +454,36 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 5,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-5/s08-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-5/s08-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Putaran 5. Sel endotel kini kapsul gemuk dengan inti besar menyala seperti acuan 06; jaringan luar padat sel bercincin dan bintik emas; dinding seberang mengisi kedalaman lumen.",
+          "kritik": [
+            {
+              "masalah": "s08 lobus masih tersusun seperti angka 3 (dua lobus menempel)",
+              "penyebab": "sudut acak seed 3 menaruh lobus 2 dan 3 berdekatan",
+              "perbaikan": "atur sudut lobus tetap untuk 4 lobus (sekitar -130, -40, 50, 140) dengan jitter kecil",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -426,7 +492,7 @@
         "produksi/render/T07/002/stills/s21-Master16x9-shot1.png"
       ],
       "skor": {
-        "siluet": 4,
+        "siluet": 3,
         "kompleksitas": 4,
         "hierarki": 4,
         "material": 4,
@@ -434,15 +500,15 @@
         "lingkungan": 4,
         "komposisi": 4,
         "kedalaman": 4,
-        "akurasi": 4,
-        "polesan": 4
+        "akurasi": 3,
+        "polesan": 3
       },
-      "catatan": "Putaran 5. Celah di antara dua sel endotel terbaca, dermis penuh. Leher jam pasir bisa lebih panjang menembus tebal dinding.",
+      "catatan": "Putaran 6. Leher kini sepanjang tebal dinding, tetapi menjadi tangkai tipis seperti lolipop.",
       "kritik": [
         {
-          "masalah": "leher jam pasir pendek dibanding tebal dinding 110 px",
-          "penyebab": "kurva leher dihitung dari titik y0 saja",
-          "perbaikan": "leher lurus sepanjang tebal dinding (y0 ± 55)",
+          "masalah": "leher jam pasir terlalu tipis dan panjang, terbaca tangkai",
+          "penyebab": "celah 24 (lebar leher 26 px) dengan panjang 100 px",
+          "perbaikan": "celah 46, leher 38, buka dinding 22 supaya sel endotel melengkung di sekitar leher",
           "hasil": ""
         }
       ],
@@ -605,6 +671,35 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 5,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-5/s21-Master16x9-shot1.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Putaran 5. Celah di antara dua sel endotel terbaca, dermis penuh. Leher jam pasir bisa lebih panjang menembus tebal dinding.",
+          "kritik": [
+            {
+              "masalah": "leher jam pasir pendek dibanding tebal dinding 110 px",
+              "penyebab": "kurva leher dihitung dari titik y0 saja",
+              "perbaikan": "leher lurus sepanjang tebal dinding (y0 ± 55)",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     }
@@ -612,6 +707,6 @@
   "kreator": {
     "disetujui": false
   },
-  "dirender": "2026-12-04T07:02:33.688Z",
-  "putaran": 4
+  "dirender": "2026-12-04T07:04:42.963Z",
+  "putaran": 5
 }

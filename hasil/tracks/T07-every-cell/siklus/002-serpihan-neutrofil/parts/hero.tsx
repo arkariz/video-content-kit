@@ -53,10 +53,10 @@ export const DalamVenula: React.FC<{ S: V2; t: number; cam: any; vertical: boole
 export const S01a: React.FC = () => {
   const { t, word, vertical, cam } = useShot();
   const w = atau(word("splinter"), 0.8), masuk = seg(t, 0, w + 0.6, Easing.out(Easing.cubic)), lekuk = Math.sin(seg(t, w, w + 0.8) * Math.PI);
-  const S: V2 = [1300, 260];
+  const S: V2 = [1050, 160];
   const jx = vertical ? 900 : 860, jy = vertical ? 470 : 440, jr = vertical ? 230 : 260, ja = -18;
   const P = jariTitik(jx, jy, ja), th = 128, E = P(jr * Math.cos((th * Math.PI) / 180), jr * Math.sin((th * Math.PI) / 180));
-  const sa = -58, sr = (sa * Math.PI) / 180, len = 520, dalam = mix(-160, 170, masuk); // dalam: panjang yang sudah masuk kulit
+  const sa = -58, sr = (sa * Math.PI) / 180, len = 560, dalam = mix(-160, 170, masuk); // dalam: panjang yang sudah masuk kulit
   const bx = E[0] - Math.cos(sr) * (len - dalam), by = E[1] - Math.sin(sr) * (len - dalam);
   return (
     <Palet p={LANGIT_LUAR}>
@@ -66,14 +66,16 @@ export const S01a: React.FC = () => {
         <Lapis cam={cam} d={0.7}><Butir S={S} n={vertical ? 16 : 30} seed={4} t={t} r={[2, 6]} /></Lapis>
         <Lapis cam={cam} d={0.85}><PapanKayu x={520} y={1020} w={1300} h={300} a={-6} S={S} /></Lapis>
         <Lapis cam={cam} d={1}>
-          <SerpihKayu x={bx} y={by} len={len} w={58} a={sa} S={S} />
+          <SerpihKayu x={bx} y={by} len={len} w={82} a={sa} S={S} />
           <UjungJari x={jx} y={jy} r={jr} a={ja} S={S} t={t} merah={seg(t, w + 0.4, w + 2) * 0.6}>
             {/* bagian serpihan di bawah kulit: tembus samar */}
-            <g opacity={0.35}><SerpihKayu x={bx} y={by} len={len} w={58} a={sa} S={S} /></g>
+            <g opacity={0.35}><SerpihKayu x={bx} y={by} len={len} w={82} a={sa} S={S} /></g>
           </UjungJari>
           {/* lekuk kulit di titik masuk: bulan sabit gelap yang memantul */}
           <path d={sabit(jx, jy, jr * (0.97 - lekuk * 0.04), jr * (0.97 - lekuk * 0.04), th + ja - 16, th + ja + 16, 0.06)} fill="#6a2238" opacity={0.6} />
-          <Cahaya x={E[0]} y={E[1]} r={140} c="#ffd0a0" o={0.3} />
+          {/* kulit terangkat di titik masuk: tenda kulit kecil di sisi luar serpihan */}
+          <path d={`M${E[0] - Math.cos(sr) * 70 - Math.sin(sr) * 46} ${E[1] - Math.sin(sr) * 70 + Math.cos(sr) * 46}Q${E[0] - Math.sin(sr) * 54} ${E[1] + Math.cos(sr) * 54} ${E[0] + Math.cos(sr) * 20} ${E[1] + Math.sin(sr) * 20}Q${E[0] + Math.sin(sr) * 54} ${E[1] - Math.cos(sr) * 54} ${E[0] - Math.cos(sr) * 70 + Math.sin(sr) * 46} ${E[1] - Math.sin(sr) * 70 - Math.cos(sr) * 46}Z`} fill="#e88a7a" opacity={seg(t, w - 0.2, w + 0.4)} />
+          <Cahaya x={E[0]} y={E[1]} r={140} c="#ff6a5a" o={0.3 * seg(t, w, w + 1.2)} />
         </Lapis>
         <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["bawah"]} jenis="gumpal" warna={["#14061a", "#2a0e2a", "#4a1c3a"]} tebal={vertical ? 100 : 120} blur={10} seed={21} /></Lapis>
         <Gelap S={S} o={0.55} />

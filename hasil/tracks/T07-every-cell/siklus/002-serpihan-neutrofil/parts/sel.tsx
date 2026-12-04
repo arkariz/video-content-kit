@@ -77,7 +77,7 @@ export const BadanNeutrofil: React.FC<{ d: string; cx: number; cy: number; r: nu
 
 /** tata letak lobus: 2 sampai 5 lobus mengelilingi pusat, seperti acuan (empat kacang besar membentuk cincin) */
 export const tataLobus = (n: number, r: number, seed: number, t: number, sx = 1, sy = 1): Lobus[] =>
-  Array.from({ length: n }, (_, i) => { const a = (-150 + i * (n > 1 ? 330 / n : 0) + (R(seed + i, 5) - 0.5) * 24 + Math.sin(t * 0.6 + i) * 3) * Math.PI / 180, q = r * (n > 2 ? 0.38 + (R(seed + i, 6) - 0.5) * 0.08 : 0.26);
+  Array.from({ length: n }, (_, i) => { const a = ((n === 4 ? [-130, -40, 50, 140][i] : -150 + i * (n > 1 ? 330 / n : 0)) + (R(seed + i, 5) - 0.5) * 14 + Math.sin(t * 0.6 + i) * 3) * Math.PI / 180, q = r * (n > 2 ? 0.38 + (R(seed + i, 6) - 0.5) * 0.08 : 0.26);
     return [Math.cos(a) * q * sx + r * 0.08, Math.sin(a) * q * sy + r * 0.02, r * ((i === 1 ? 0.3 : 0.25) + R(seed + i, 7) * 0.03), (a * 180) / Math.PI + 90 + (R(seed + i, 8) - 0.5) * 70]; });
 
 /** neutrofil (C06, C13): protagonis. rim = cincin kuning tipis di luar kontur bawah (penanda protagonis, 03-visual.json) */
@@ -95,10 +95,10 @@ export const Neutrofil: React.FC<{ x: number; y: number; r: number; S: V2; t: nu
 };
 
 /** Neutrofil menyelinap lewat sambungan dinding (C10): satu badan jam pasir, bagian atas di pembuluh, leher di celah (y0), bagian bawah di jaringan. k 0..1 = seberapa jauh keluar. */
-export const NeutrofilJamPasir: React.FC<{ x: number; y0: number; r: number; k: number; S: V2; t: number; celah: number }> = ({ x, y0, r, k, S, t, celah }) => {
-  const A = r * Math.sqrt(1 - 0.75 * k), B = r * Math.sqrt(0.2 + 0.75 * k), ya = y0 - A * 0.92, yb = y0 + B * 0.92, c = celah * 0.55;
+export const NeutrofilJamPasir: React.FC<{ x: number; y0: number; r: number; k: number; S: V2; t: number; celah: number; leher?: number }> = ({ x, y0, r, k, S, t, celah, leher = 50 }) => {
+  const A = r * Math.sqrt(1 - 0.75 * k), B = r * Math.sqrt(0.2 + 0.75 * k), nk = leher, ya = y0 - nk - A * 0.92, yb = y0 + nk + B * 0.92, c = celah * 0.55;
   const w = Math.sin(t * 2) * 2;
-  const d = `M${f(-c)} ${f(y0)}C${f(-c)} ${f(y0 - A * 0.35)} ${f(-A * 0.96)} ${f(ya + A * 0.55)} ${f(-A)} ${f(ya)}A${f(A)} ${f(A * 0.96 + w)} 0 1 1 ${f(A)} ${f(ya)}C${f(A * 0.96)} ${f(ya + A * 0.55)} ${f(c)} ${f(y0 - A * 0.35)} ${f(c)} ${f(y0)}C${f(c)} ${f(y0 + B * 0.35)} ${f(B * 0.96)} ${f(yb - B * 0.55)} ${f(B)} ${f(yb)}A${f(B)} ${f(B * 0.94 - w)} 0 1 1 ${f(-B)} ${f(yb)}C${f(-B * 0.96)} ${f(yb - B * 0.55)} ${f(-c)} ${f(y0 + B * 0.35)} ${f(-c)} ${f(y0)}Z`;
+  const d = `M${f(-c)} ${f(y0 - nk)}C${f(-c)} ${f(y0 - nk - A * 0.35)} ${f(-A * 0.96)} ${f(ya + A * 0.55)} ${f(-A)} ${f(ya)}A${f(A)} ${f(A * 0.96 + w)} 0 1 1 ${f(A)} ${f(ya)}C${f(A * 0.96)} ${f(ya + A * 0.55)} ${f(c)} ${f(y0 - nk - A * 0.35)} ${f(c)} ${f(y0 - nk)}L${f(c)} ${f(y0 + nk)}C${f(c)} ${f(y0 + nk + B * 0.35)} ${f(B * 0.96)} ${f(yb - B * 0.55)} ${f(B)} ${f(yb)}A${f(B)} ${f(B * 0.94 - w)} 0 1 1 ${f(-B)} ${f(yb)}C${f(-B * 0.96)} ${f(yb - B * 0.55)} ${f(-c)} ${f(y0 + nk + B * 0.35)} ${f(-c)} ${f(y0 + nk)}Z`;
   const Sx: V2 = [S[0] - x, S[1]];
   // lobus pindah satu per satu: posisi tiap lobus bergerak dari bulatan atas lewat leher ke bulatan bawah
   const lob: Lobus[] = Array.from({ length: 4 }, (_, i) => { const u = Math.min(1, Math.max(0, k * 4 - (3 - i) * 0.75)), atas: V2 = [(i % 2 ? 1 : -1) * A * 0.38, ya + (i < 2 ? -A * 0.3 : A * 0.25)], bawah: V2 = [(i % 2 ? 1 : -1) * B * 0.38, yb + (i < 2 ? B * 0.3 : -B * 0.25)];
@@ -204,15 +204,20 @@ export const UjungJari: React.FC<{ x: number; y: number; r: number; a?: number; 
   const lip = (rr: number, a0: number, a1: number) => { const p = (th: number, m = 1) => q(rr * m * Math.cos((th * Math.PI) / 180), rr * m * Math.sin((th * Math.PI) / 180)); return `M${p(a0)}Q${p((a0 + a1) / 2, 1.12)} ${p(a1)}`; };
   const kd = `M${q(r * 0.05, -r * 0.97)}C${q(r * 0.5, -r * 1.06)} ${q(r * 1.3, -r * 1.1)} ${q(r * 1.75, -r * 1.06)}L${q(r * 1.8, -r * 0.8)}C${q(r * 1.2, -r * 0.84)} ${q(r * 0.5, -r * 0.8)} ${q(r * 0.12, -r * 0.7)}Z`;
   return (<g>
-    <Organ d={d} x={x} y={y} r={r * 1.3} w={w} S={S}>
-      {Array.from({ length: 7 }, (_, i) => <path key={i} d={lip(r * (0.92 - i * 0.07), 105 + i * 3, 205 - i * 4)} stroke={KULIT[1]} strokeWidth={r * 0.018} fill="none" opacity={0.3} strokeLinecap="round" />)}
+    <Organ d={d} x={x} y={y} r={r * 1.3} w={w} S={S} terang>
+      {Array.from({ length: 10 }, (_, i) => <path key={i} d={lip(r * (0.93 - i * 0.065), 100 + i * 3, 215 - i * 5)} stroke={KULIT[1]} strokeWidth={r * 0.02} fill="none" opacity={0.45} strokeLinecap="round" />)}
+      {[0, 1].map((i) => <path key={`s${i}`} d={`M${q(r * (2.5 + i * 0.12), -r * 1.02)}C${q(r * (2.35 + i * 0.12), -r * 0.3)} ${q(r * (2.35 + i * 0.12), r * 0.4)} ${q(r * (2.5 + i * 0.12), r * 1.1)}`} stroke={KULIT[1]} strokeWidth={r * 0.025} fill="none" opacity={0.5} strokeLinecap="round" />)}
+      <Cahaya x={P(-r * 0.2, r * 0.7)[0]} y={P(-r * 0.2, r * 0.7)[1]} r={r * 0.9} c="#ffb070" o={0.35} />
       {merah > 0 && <Cahaya x={P(-r * 0.4, r * 0.5)[0]} y={P(-r * 0.4, r * 0.5)[1]} r={r * 0.7} c="#ff4a4a" o={0.45 * merah} />}
       {children}
     </Organ>
     {kuku && <Organ d={kd} x={P(r, -r * 0.9)[0]} y={P(r, -r * 0.9)[1]} r={r * 0.7} w={["#8a4a5a", "#d8909a", "#f6c4c0", "#fff4ee"]} S={S} terang>
       <path d={`M${q(r * 0.12, -r * 0.74)}C${q(r * 0.5, -r * 0.82)} ${q(r * 1.2, -r * 0.86)} ${q(r * 1.8, -r * 0.82)}`} stroke="#fff4ee" strokeWidth={r * 0.05} fill="none" opacity={0.6} strokeLinecap="round" />
+      <path d={`M${q(r * 1.78, -r * 1.05)}C${q(r * 1.45, -r * 1.02)} ${q(r * 1.4, -r * 0.84)} ${q(r * 1.78, -r * 0.82)}Z`} fill="#fff0ea" opacity={0.75} />
+      <path d={`M${q(r * 0.12, -r * 0.98)}L${q(r * 0.3, -r * 0.94)}`} stroke="#fff8f4" strokeWidth={r * 0.04} strokeLinecap="round" opacity={0.8} />
     </Organ>}
-    <path d={sabit(x, y, r * 1.0, r * 1.0, a + 200, a + 250, 0.04)} fill="#ffe8d4" opacity={0.7} />
+    <path d={sabit(x, y, r * 0.98, r * 0.98, a + 205, a + 255, 0.05)} fill="#ffe8d4" opacity={0.8} />
+    <path d={`M${q(r * 1.8, -r * 0.82)}C${q(r * 1.9, -r * 0.92)} ${q(r * 1.9, -r * 1.0)} ${q(r * 1.8, -r * 1.06)}`} stroke={KULIT[1]} strokeWidth={r * 0.03} fill="none" opacity={0.6} strokeLinecap="round" />
   </g>);
 };
 
