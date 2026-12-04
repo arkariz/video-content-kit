@@ -6,14 +6,14 @@ import { S01a, S01b, S08a, S08b, S21, k } from "./parts/hero";
 
 export default defineShots({
   s01: [
-    shot(S01a, k({ labels: { SPLINTER: [560, 120, "none"] }, focus: 960 }, [{ at: 0, x: 960, y: 520, z: 1.12 }, { at: "splinter+0.6", x: 900, y: 470, z: 1.2 }, { at: "akhir", x: 860, y: 450, z: 1.32 }])),
-    shot(S01b, k({ labels: { "THE WALL": [560, 120, "none"] }, focus: 900 }, [{ at: 0, x: 900, y: 520, z: 1.1 }, { at: "wall", x: 860, y: 560, z: 1.22 }, { at: "akhir", x: 840, y: 580, z: 1.3 }])),
+    shot(S01a, k({ labels: { SPLINTER: [560, 170, "none"] }, focus: 960 }, [{ at: 0, x: 960, y: 520, z: 1.12 }, { at: "splinter+0.6", x: 900, y: 470, z: 1.2 }, { at: "akhir", x: 860, y: 450, z: 1.32 }])),
+    shot(S01b, k({ labels: { "THE WALL": [560, 170, "none"] }, focus: 900 }, [{ at: 0, x: 900, y: 520, z: 1.1 }, { at: "wall", x: 860, y: 560, z: 1.22 }, { at: "akhir", x: 840, y: 580, z: 1.3 }])),
   ],
   s08: [
-    shot(S08a, k({ labels: { "2-5 LOBES": [560, 110, "none"], GRANULES: [560, 200, "none"] }, focus: 900 }, [{ at: 0, x: 960, y: 520, z: 1.04 }, { at: "lobes", x: 900, y: 500, z: 1.12 }, { at: "akhir", x: 880, y: 500, z: 1.16 }])),
+    shot(S08a, k({ labels: { "2-5 LOBES": [560, 170, "none"], GRANULES: [560, 250, "none"] }, focus: 900 }, [{ at: 0, x: 960, y: 520, z: 1.04 }, { at: "lobes", x: 900, y: 500, z: 1.12 }, { at: "akhir", x: 880, y: 500, z: 1.16 }])),
     shot(S08b, { labels: { WEAPONS: [960, 70, "none"], MICROSCOPE: [960, 990, "none"] }, focus: 960 }),
   ],
   s21: [
-    shot(S21, k({ labels: { "FORCES THROUGH": [560, 110, "none"], OUT: [560, 200, "none"] }, focus: 920 }, [{ at: 0, x: 920, y: 520, z: 1.08 }, { at: "forces", x: 910, y: 560, z: 1.16 }, { at: "akhir", x: 900, y: 620, z: 1.24 }])),
+    shot(S21, k({ labels: { "FORCES THROUGH": [560, 170, "none"], OUT: [560, 250, "none"] }, focus: 920 }, [{ at: 0, x: 920, y: 520, z: 1.08 }, { at: "forces", x: 910, y: 560, z: 1.16 }, { at: "akhir", x: 900, y: 620, z: 1.24 }])),
   ],
 });

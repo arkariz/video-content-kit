@@ -8,7 +8,7 @@ import type { KunciKamera, ShotOpts } from "@r3";
 import type { V2 } from "@r3/art";
 import { Eritrosit } from "../../001-sel-darah-merah/parts/biologi";
 import { Buram, Butir, Gelap, Langit, Palet } from "../../001-sel-darah-merah/parts/sinema";
-import { Cahaya, DindingVenula, LANGIT_JARINGAN, LANGIT_LUAR, LANGIT_PEMBULUH, Neutrofil, NeutrofilJamPasir, SerpihKayu, Serat, Staph, Trombosit, UjungJari, pudar, type Warna } from "./sel";
+import { Cahaya, DindingVenula, PapanKayu, jariTitik, sabit, LANGIT_JARINGAN, LANGIT_LUAR, LANGIT_PEMBULUH, Neutrofil, NeutrofilJamPasir, SerpihKayu, Serat, Staph, Trombosit, UjungJari, pudar, type Warna } from "./sel";
 
 export const atau = (x: number, c: number) => (Number.isFinite(x) ? x : c);
 export const k = (opts: ShotOpts, kamera: KunciKamera[]) => ({ paralaks: true, ...opts, kamera });
@@ -35,7 +35,7 @@ export const DalamVenula: React.FC<{ S: V2; t: number; cam: any; vertical: boole
         {/* dermis di bawah dinding: plum gelap, serat, serpihan */}
         <path d={`M-400 ${dinding}L2400 ${dinding}L2400 1500L-400 1500Z`} fill="#2a0c34" />
         <Serat n={18} seed={5} box={[-300, dinding + 40, 2500, 420]} c="#5a2a5e" t={t} w={9} o={0.7} />
-        {serpih && <SerpihKayu x={2150} y={1240} len={720} w={120} a={-158} S={S} />}
+        {serpih && <SerpihKayu x={2200} y={1180} len={900} w={150} a={-165} S={S} />}
         <DindingVenula x0={-300} x1={2300} y={dinding} h={64} S={S} t={t} n={9} b={-26} celahX={celahX} buka={buka} nyala={nyala} />
         {children}
       </Lapis>
@@ -46,35 +46,33 @@ export const DalamVenula: React.FC<{ S: V2; t: number; cam: any; vertical: boole
   </Palet>);
 
 /* ---------------- s01 ---------------- */
-/** s01a: serpihan masuk ke kulit ujung jari, close-up, cahaya hangat di belakang buku jari */
+/** s01a: serpihan dari papan kayu masuk ke bantalan ujung jari (close-up, jari condong dari kanan atas), cahaya hangat di belakang */
 export const S01a: React.FC = () => {
   const { t, word, vertical, cam } = useShot();
-  const w = atau(word("splinter"), 0.8), masuk = seg(t, 0, w + 0.6, Easing.out(Easing.cubic)), lekuk = Math.sin(seg(t, w, w + 0.8) * Math.PI) * 0.6 + seg(t, w, w + 0.8) * 0.4;
-  const S: V2 = [1240, 330];
-  const jx = vertical ? 960 : 1010, jy = 760, jr = vertical ? 470 : 520;
-  const ex = jx - jr * 0.22, ey = jy - jr * 0.97; // titik masuk di permukaan bantalan
-  const d = mix(-260, 60, masuk); // seberapa dalam ujung masuk
+  const w = atau(word("splinter"), 0.8), masuk = seg(t, 0, w + 0.6, Easing.out(Easing.cubic)), lekuk = Math.sin(seg(t, w, w + 0.8) * Math.PI);
+  const S: V2 = [1300, 260];
+  const jx = vertical ? 900 : 860, jy = vertical ? 470 : 440, jr = vertical ? 230 : 260, ja = -18;
+  const P = jariTitik(jx, jy, ja), th = 128, E = P(jr * Math.cos((th * Math.PI) / 180), jr * Math.sin((th * Math.PI) / 180));
+  const sa = -58, sr = (sa * Math.PI) / 180, len = 520, dalam = mix(-160, 170, masuk); // dalam: panjang yang sudah masuk kulit
+  const bx = E[0] - Math.cos(sr) * (len - dalam), by = E[1] - Math.sin(sr) * (len - dalam);
   return (
     <Palet p={LANGIT_LUAR}>
       <Frame vignette={0.5}>
         <Lapis cam={cam} d={0.25}><Langit S={S} t={t} kuat={0.8} /></Lapis>
-        <Lapis cam={cam} d={0.5}><Buram b={10} o={0.6}><UjungJari x={330} y={900} r={300} S={S} t={t} /><UjungJari x={1720} y={980} r={330} S={S} t={t} /></Buram></Lapis>
+        <Lapis cam={cam} d={0.5}><Buram b={10} o={0.55}><UjungJari x={1780} y={180} r={200} a={-30} S={S} t={t} kuku={false} /></Buram></Lapis>
         <Lapis cam={cam} d={0.7}><Butir S={S} n={vertical ? 16 : 30} seed={4} t={t} r={[2, 6]} /></Lapis>
+        <Lapis cam={cam} d={0.85}><PapanKayu x={520} y={1020} w={1300} h={300} a={-6} S={S} /></Lapis>
         <Lapis cam={cam} d={1}>
-          <UjungJari x={jx} y={jy} r={jr} S={S} t={t}>
-            {/* lekuk kulit di sekitar titik masuk: nada lebih gelap, menipis setelah memantul */}
-            <ellipse cx={ex + 20} cy={ey + 26} rx={120 * (0.6 + lekuk * 0.4)} ry={34 * (0.6 + lekuk * 0.4)} fill="#8a3848" opacity={0.5} />
-            {/* bagian serpihan di bawah kulit: garis gelap tipis tembus */}
-            <g opacity={0.45}><SerpihKayu x={ex - 540 + d * 0.9} y={ey - 160 + d * 0.28} len={560} w={58} a={17} S={S} /></g>
+          <SerpihKayu x={bx} y={by} len={len} w={58} a={sa} S={S} />
+          <UjungJari x={jx} y={jy} r={jr} a={ja} S={S} t={t} merah={seg(t, w + 0.4, w + 2) * 0.6}>
+            {/* bagian serpihan di bawah kulit: tembus samar */}
+            <g opacity={0.35}><SerpihKayu x={bx} y={by} len={len} w={58} a={sa} S={S} /></g>
           </UjungJari>
-          {/* bagian yang masih di luar */}
-          <g clipPath="url(#luarJari)">
-            <SerpihKayu x={ex - 560 + d * 0.9} y={ey - 166 + d * 0.28} len={560} w={60} a={17} S={S} />
-          </g>
-          <defs><clipPath id="luarJari"><path d={`M-400 -400L2400 -400L2400 ${ey + 6}L${ex + 40} ${ey + 6}L${ex - 30} ${ey - 4}L-400 ${ey - 4}Z`} /></clipPath></defs>
-          <Cahaya x={ex} y={ey} r={160} c="#ffd0a0" o={0.35} />
+          {/* lekuk kulit di titik masuk: bulan sabit gelap yang memantul */}
+          <path d={sabit(jx, jy, jr * (0.97 - lekuk * 0.04), jr * (0.97 - lekuk * 0.04), th + ja - 16, th + ja + 16, 0.06)} fill="#6a2238" opacity={0.6} />
+          <Cahaya x={E[0]} y={E[1]} r={140} c="#ffd0a0" o={0.3} />
         </Lapis>
-        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["bawah"]} jenis="gumpal" warna={["#14061a", "#2a0e2a", "#4a1c3a"]} tebal={vertical ? 120 : 150} blur={10} seed={21} /></Lapis>
+        <Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={["bawah"]} jenis="gumpal" warna={["#14061a", "#2a0e2a", "#4a1c3a"]} tebal={vertical ? 100 : 120} blur={10} seed={21} /></Lapis>
         <Gelap S={S} o={0.55} />
       </Frame>
     </Palet>);
@@ -99,7 +97,7 @@ export const S08a: React.FC = () => {
   return (
     <DalamVenula S={S} t={t * 0.4} cam={cam} vertical={vertical} serpih={false}>
       <Cahaya x={vertical ? 960 : 820} y={470} r={420} c="#c8b0ff" o={0.22} />
-      <Eritrosit x={vertical ? 1120 : 1270} y={vertical ? 700 : 560} r={vertical ? 120 : 168} S={S} tilt={0.22} rot={-12} t={t} seed={5} />
+      <Eritrosit x={vertical ? 1120 : 1270} y={vertical ? 700 : 560} r={vertical ? 120 : 168} S={S} tilt={0.22} rot={-12} t={t} seed={5} w={DARAH_JAUH("#7a2050", 0.25)} />
       <Neutrofil x={vertical ? 930 : 800} y={vertical ? 470 : 480} r={vertical ? 170 : 240} S={S} t={t} rim lobus={4} />
     </DalamVenula>);
 };
@@ -135,8 +133,8 @@ export const S21: React.FC = () => {
     <DalamVenula S={S} t={t} cam={cam} vertical={vertical} dinding={y0} celahX={x} buka={14} nyala={0.5}
       depan={<Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={vertical ? ["kiri", "kanan"] : ["kiri", "bawah"]} jenis="sel" warna={["#14041a", "#2a0a2e", "#4a1440"]} tebal={vertical ? 110 : 150} blur={10} seed={71} /></Lapis>}>
       {/* sinyal dari luka di bawah: kabut toska tipis menarik ke bawah (C11) */}
-      <Cahaya x={x + 420} y={960} r={520} c="#3ed6c4" o={0.22} />
-      <Staph x={x + 620} y={930} r={13} n={14} S={S} t={t} redam={0.25} />
+      <Cahaya x={x + 360} y={900} r={480} c="#3ed6c4" o={0.3} />
+      <Staph x={x + 460} y={880} r={20} n={18} S={S} t={t} redam={0.1} />
       <NeutrofilJamPasir x={x} y0={y0} r={vertical ? 160 : 170} k={kk} S={S} t={t} celah={24} />
     </DalamVenula>);
 };
