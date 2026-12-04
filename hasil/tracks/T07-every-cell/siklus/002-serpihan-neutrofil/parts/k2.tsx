@@ -10,7 +10,7 @@ import { Eritrosit } from "../../001-sel-darah-merah/parts/biologi";
 import { Gelap, Langit, Palet } from "../../001-sel-darah-merah/parts/sinema";
 import { Cahaya, DindingVenula, LANGIT_LUAR, LANGIT_PEMBULUH, MosaikEndotel, Neutrofil, NeutrofilJamPasir, Staph, Trombosit, UjungJari, gumpal, jariTitik } from "./sel";
 import { DalamVenula, k } from "./hero";
-import { CincinWaktu, Irisan, Makrofag, PotonganKulit, SelMast, Venula, kotakT } from "./aset2";
+import { CincinWaktu, Irisan, Makrofag, PotonganKulit, SelMast, Venula, halus, kotakT } from "./aset2";
 import { Dermis, JariSerpih, LuarJari, Panggung, PutihLain, W, geo } from "./k1";
 
 const clamp = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
@@ -34,6 +34,18 @@ const Sinyal: React.FC<{ x: number; y: number; t: number; t0: number; c: string;
   {t >= t0 && <Cahaya x={x} y={y} r={r * 0.6} c={c} o={0.45 * o} />}
 </g>);
 
+/** sel jaringan yang robek: badan plum bertingkat dengan sobekan menghadap serpihan, isi sel bocor sebagai butir */
+const SelRobek: React.FC<{ x: number; y: number; r: number; t: number; seed: number }> = ({ x, y, r, t, seed }) => (<g>
+  <path d={gumpal(x, y, r * 1.2, r * 0.9, seed, 0.18, 9, t * 0.3)} fill="#7a2a6a" />
+  <path d={gumpal(x - r * 0.08, y - r * 0.08, r * 1.0, r * 0.72, seed, 0.18, 9, t * 0.3)} fill="#a8488e" />
+  <path d={gumpal(x - r * 0.2, y - r * 0.22, r * 0.6, r * 0.38, seed + 1, 0.2, 7, t * 0.3)} fill="#d27ab4" opacity={0.8} />
+  <ellipse cx={x + r * 0.1} cy={y + r * 0.05} rx={r * 0.3} ry={r * 0.24} fill="#3a1a6a" />
+  <ellipse cx={x + r * 0.02} cy={y - r * 0.02} rx={r * 0.12} ry={r * 0.08} fill="#8a6ad8" opacity={0.7} />
+  {/* sobekan: celah gelap di sisi kiri, isi sel tercecer */}
+  <path d={`M${x - r * 1.15} ${y - r * 0.25}L${x - r * 0.7} ${y}L${x - r * 1.15} ${y + r * 0.25}Z`} fill="#2a0a30" />
+  {Array.from({ length: 7 }, (_, i) => { const u = ((t * 0.3 + i / 7) % 1); return <circle key={i} cx={x - r * (1.1 + u * 1.3)} cy={y + Math.sin(i * 2.1) * r * 0.5 * (0.4 + u)} r={r * 0.07} fill="#e8a0d0" opacity={0.8 * (1 - u)} />; })}
+</g>);
+
 /** pembuluh robek di dermis: dua ruas dengan celah, sel merah tumpah, trombosit menumpuk jadi sumbat (C29) */
 const Robek: React.FC<{ S: V2; t: number; sumbat: number; vertical: boolean; cx: number; cy: number }> = ({ S, t, sumbat, vertical, cx, cy }) => {
   const s = vertical ? 0.8 : 1, gap = 90 * s;
@@ -45,21 +57,22 @@ const Robek: React.FC<{ S: V2; t: number; sumbat: number; vertical: boolean; cx:
     {/* darah yang mengalir ke celah: sel merah tumpah, makin sedikit saat sumbat tumbuh */}
     {Array.from({ length: 9 }, (_, i) => { const u = ((t * 0.35 + i / 9) % 1) * (1 - sumbat * 0.7), a = -1.2 + i * 0.32;
       return <Eritrosit key={i} x={cx + Math.cos(a) * u * 380 * s} y={cy + Math.sin(a) * u * 300 * s + 40 * s} r={34 * s} S={S} tilt={0.4} rot={i * 40} t={t} seed={i} />; })}
+    <Cahaya x={cx} y={cy} r={150 * s} c="#f0b8ff" o={0.5 * sumbat} />
     {/* trombosit: datang berguling lalu menumpuk di tepi robek */}
     {Array.from({ length: 14 }, (_, i) => { const on = i < n, a = (i * 2.4) % 6.28, q = (18 + (i % 5) * 14) * s, px = cx + Math.cos(a) * q * 1.4, py = cy + Math.sin(a) * q * 0.9;
       const dtg = clamp(sumbat * 14 - i), fx = mix(px - 400 * s, px, Easing.out(Easing.cubic)(dtg)), fy = mix(py - 260 * s, py, Easing.out(Easing.cubic)(dtg));
-      return dtg > 0 || on ? <g key={i} transform={`translate(${fx} ${fy}) scale(${mix(1, 1.25, dtg)} ${mix(1, 0.7, dtg)}) translate(${-fx} ${-fy})`}><Trombosit x={fx} y={fy} r={26 * s} S={S} t={t} seed={i + 4} /></g> : null; })}
+      return dtg > 0 || on ? <g key={i} transform={`translate(${fx} ${fy}) scale(${mix(1, 1.25, dtg)} ${mix(1, 0.7, dtg)}) translate(${-fx} ${-fy})`}><Trombosit x={fx} y={fy} r={32 * s} S={S} t={t} seed={i + 4} /></g> : null; })}
   </g>);
 };
 
 /* ---------------- s12 ---------------- */
 const S12a: React.FC = () => {
   const { t, word, vertical, cam } = useShot();
-  const z = W(word, "zero", 0.5), g = geo(vertical), S: V2 = [g.cx, g.y - 40], kilat = Math.sin(seg(t, z - 0.1, z + 0.7) * Math.PI);
+  const z = W(word, "zero", 0.5), g = geo(vertical), S: V2 = [g.cx, g.y - 40], kilat = seg(t, z - 0.2, z + 0.2) * (1 - 0.5 * seg(t, z + 0.4, z + 2));
   return (
     <Panggung S={S} t={t} cam={cam} vertical={vertical}>
       <Irisan cx={g.cx} cy={g.cy} s={g.s} S={S} t={t} cincin={1} jam={0} radang={0.2}
-        atasIris={<Cahaya x={g.cx} y={g.y + g.h + 60 * g.s - 86 * g.s} r={160 * g.s} c="#ffe24a" o={0.7 * kilat} />} />
+        atasIris={<g><Cahaya x={g.cx} y={g.y + g.h + 60 * g.s - 86 * g.s} r={300 * g.s} c="#ffe24a" o={0.8 * kilat} /><circle cx={g.cx} cy={g.y + g.h + 60 * g.s - 86 * g.s} r={14 * g.s * (0.6 + kilat)} fill="#fff8d0" opacity={kilat} /></g>} />
     </Panggung>);
 };
 const S12b: React.FC = () => {
@@ -76,7 +89,7 @@ const S13a: React.FC = () => {
   return (<Dermis S={S} t={t} cam={cam} vertical={vertical} vena={1300}>
     <Robek S={S} t={t} sumbat={1} vertical={vertical} cx={cx} cy={560} />
     {/* sel jaringan robek di dekat serpihan */}
-    {[[cx + 260, 380], [cx + 330, 700]].map(([x, y], i) => <g key={i}><path d={gumpal(x, y, 70, 52, i + 9, 0.3, 9, t * 0.3)} fill="#5a1a52" opacity={0.85} /><circle cx={x - 10} cy={y} r={18} fill="#7a3a8a" /></g>)}
+    {[[cx + 250, 360], [cx + 320, 720]].map(([x, y], i) => <SelRobek key={i} x={x} y={y} r={66} t={t} seed={i + 9} />)}
     <Sinyal x={cx} y={560} t={t} t0={d - 0.3} c="#3ed6c4" r={vertical ? 420 : 560} />
     <Sinyal x={cx + 290} y={520} t={t} t0={d} c="#ff8ab8" r={vertical ? 340 : 440} n={2} />
   </Dermis>);
@@ -86,7 +99,8 @@ const S13b: React.FC = () => {
   const c = W(word, "call", 0.8), sampai = seg(t, 0, c + 0.3, Easing.inOut(Easing.cubic)), S: V2 = [1300, 300];
   return (<DalamVenula S={S} t={t} cam={cam} vertical={vertical} serpih={false} nyala={0.2 + 0.8 * seg(t, c - 0.2, c + 0.8)}>
     {/* kabut toska naik dari jaringan ke dinding tempat neutrofil lewat */}
-    {Array.from({ length: 6 }, (_, i) => <Cahaya key={i} x={(vertical ? 760 : 500) + i * (vertical ? 80 : 180)} y={mix(1150, DIND + 30, sampai) + Math.sin(t + i) * 20} r={220} c="#3ed6c4" o={0.35} />)}
+    {Array.from({ length: 7 }, (_, i) => <Cahaya key={i} x={(vertical ? 700 : 300) + i * (vertical ? 90 : 230)} y={mix(DIND + 80, 520, sampai) + Math.sin(t + i) * 30} r={200} c="#3ed6c4" o={0.5} />)}
+    {[0, 1, 2].map((i) => <path key={`p${i}`} d={halus(Array.from({ length: 8 }, (_, j) => [(vertical ? 640 : 100) + j * (vertical ? 100 : 260), mix(DIND + 40, 470, sampai) + i * 60 + Math.sin(j * 1.3 + t * 1.5 + i) * 34] as V2))} stroke="#7af0e0" strokeWidth={10 - i * 2} fill="none" opacity={0.4 * sampai} strokeLinecap="round" />)}
     <PutihLain x={((t * 140) % 2200) - 100} y={600} r={vertical ? 80 : 95} S={S} t={t} seed={13} nyala={0.5 * seg(t, c, c + 0.8)} />
   </DalamVenula>);
 };
@@ -94,7 +108,7 @@ const S13b: React.FC = () => {
 /* ---------------- s14 ---------------- */
 const S14: React.FC = () => {
   const { t, word, vertical, cam } = useShot();
-  const wi = W(word, "widens", 1.6), le = W(word, "leaky", 2.6), lepas = seg(t, wi - 1.2, wi + 0.2, Easing.out(Easing.cubic)), lebar = mix(1, 1.6, seg(t, wi - 0.3, wi + 0.8, Easing.out(Easing.back(1.3)))), bocor = seg(t, le - 0.4, le + 1);
+  const wi = W(word, "widens", 1.6), le = W(word, "leaky", 2.6), lepas = seg(t, 0.1, Math.max(0.8, wi), Easing.out(Easing.cubic)), lebar = mix(1, 1.6, seg(t, wi - 0.3, wi + 0.8, Easing.out(Easing.back(1.3)))), bocor = seg(t, le - 0.4, le + 1);
   const S: V2 = [vertical ? 1100 : 1180, 260], vy = vertical ? 640 : 640, mx = vertical ? 860 : 640;
   const vp: V2[] = [[-300, vy + 60], [500, vy - 10], [1200, vy + 30], [2300, vy - 30]];
   return (<Dermis S={S} t={t} cam={cam} vertical={vertical} vena={1300}>
@@ -107,6 +121,20 @@ const S14: React.FC = () => {
 };
 
 /* ---------------- s15 ---------------- */
+/** saraf yang tertekan cairan (shot PAIN): berkas pucat tebal, gumpal cairan menjepit dari atas dan bawah, denyut cahaya berjalan */
+const SARAF: V2[] = [[-120, 960], [300, 920], [700, 980], [1100, 880], [1500, 940], [1950, 900]];
+const diSaraf = (u: number): V2 => { const n = SARAF.length - 1, k = Math.min(n - 1, Math.floor(u * n)), q = u * n - k; return [mix(SARAF[k][0], SARAF[k + 1][0], q), mix(SARAF[k][1], SARAF[k + 1][1], q)]; };
+const Saraf: React.FC<{ t: number; p: number }> = ({ t, p }) => {
+  const d = halus(SARAF), jepit = 0.6 + 0.4 * p;
+  return (<g>
+    {[[720, 880], [1100, 790], [880, 1070], [1300, 990]].map(([x, y], i) => <path key={i} d={gumpal(x, y, 150 * jepit, 70, i + 30, 0.25, 9, t * 0.5)} fill="#8ad8ff" opacity={0.42} />)}
+    <path d={d} stroke="#6a3a2a" strokeWidth={40} fill="none" strokeLinecap="round" opacity={0.5} />
+    <path d={d} stroke="#e8c88a" strokeWidth={30} fill="none" strokeLinecap="round" />
+    <path d={d} stroke="#fff0c0" strokeWidth={12} fill="none" strokeLinecap="round" transform="translate(0 -6)" />
+    {Array.from({ length: 4 }, (_, i) => { const u = (t * 0.35 + i / 4) % 1, [x, y] = diSaraf(u); return <g key={i}><Cahaya x={x} y={y} r={90} c="#fff6a0" o={0.5 + 0.4 * p} /><circle cx={x} cy={y} r={14} fill="#fffbe0" /></g>; })}
+    <Cahaya x={900} y={930} r={260} c="#fff0a0" o={0.35 * p} />
+  </g>);
+};
 /** layar terbelah luar (jari) dan dalam (penampang) */
 const Belah: React.FC<{ luar: React.ReactNode; dalam: React.ReactNode; vertical: boolean }> = ({ luar, dalam, vertical }) => {
   const a = vertical ? [660, 20, 600, 520] : [20, 20, 930, 1040], b = vertical ? [660, 560, 600, 500] : [970, 20, 930, 1040];
@@ -121,8 +149,10 @@ const Luar: React.FC<{ t: number; merah: number; bengkak: number }> = ({ t, mera
   const S: V2 = [700, 80];
   return (<Palet p={LANGIT_LUAR}>
     <Langit S={S} t={t} kuat={0.8} />
-    <g transform={`translate(-140 40) scale(${1 + bengkak * 0.05})`}><JariSerpih t={t} vertical={false} S={S} merah={merah} /></g>
-    {merah > 0 && <Cahaya x={420} y={660} r={260} c="#ff3a3a" o={0.4 * merah} />}
+    <g transform={`translate(140 300) scale(${0.62 * (1 + bengkak * 0.06)})`}>
+      <JariSerpih t={t} vertical={false} S={S} merah={merah} />
+      {merah > 0 && <g><Cahaya x={771} y={684} r={260} c="#ff2a2a" o={0.7 * merah} /><ellipse cx={771} cy={684} rx={110} ry={70} fill="#ff5a4a" opacity={0.35 * merah} /></g>}
+    </g>
   </Palet>);
 };
 /** isi panel dalam: penampang dengan pembuluh lebar, cairan, saraf */
@@ -140,7 +170,7 @@ const S15 = (tahap: 0 | 1 | 2): React.FC => () => {
   const { t, word, vertical } = useShot();
   const r = W(word, "redness", 0.6), sw = W(word, "swelling", 0.8), pa = W(word, "pain", 0.8);
   const merah = tahap === 0 ? seg(t, r - 0.3, r + 1) : 1, cairan = tahap === 0 ? 0 : tahap === 1 ? seg(t, sw - 0.6, sw + 0.8) : 1;
-  const saraf = tahap === 2 ? (0.5 + 0.5 * Math.sin(t * 7)) * seg(t, pa - 0.4, pa + 0.2) : 0;
+  const saraf = tahap === 2 ? 0.4 + 0.6 * seg(t, pa - 0.6, pa + 0.2) * (0.7 + 0.3 * Math.sin(t * 7)) : 0;
   if (tahap === 2) {
     const S: V2 = [vertical ? 1100 : 1300, 100];
     return (<Palet p={LANGIT_LUAR}><Frame vignette={0.5}>
@@ -149,6 +179,7 @@ const S15 = (tahap: 0 | 1 | 2): React.FC => () => {
         <PotonganKulit x={-100} y={180} w={2000} h={900} S={[1300, 100]} t={t} merah={0.5} saraf={saraf}>
           {Array.from({ length: 14 }, (_, i) => <path key={i} d={gumpal(200 + (i % 7) * 260, 560 + Math.floor(i / 7) * 260, 80, 46, i, 0.3, 8, t * 0.4)} fill="#8ad8ff" opacity={0.28} />)}
         </PotonganKulit>
+        <Saraf t={t} p={saraf} />
       </g>
       <Gelap S={S} o={0.45} />
     </Frame></Palet>);
@@ -185,8 +216,8 @@ const S16c: React.FC = () => {
       <g transform={vertical ? "translate(660 20) scale(0.62)" : "translate(20 20) scale(0.97)"}>
         <Luar t={t} merah={1} bengkak={0.5} />
         <rect x={-100} y={-100} width={1200} height={1300} fill="#1a1030" opacity={0.45} />
-        <Staph x={560} y={300} r={26} n={9} S={[700, 80]} t={0} redam={0.6} />
-        <text x={720} y={330} fontFamily="'Avenir Next',sans-serif" fontWeight={800} fontSize={150} fill="#ffe24a" opacity={0.85}>?</text>
+        <Staph x={600} y={600} r={26} n={9} S={[700, 80]} t={0} redam={0.6} />
+        <text x={700} y={560} fontFamily="'Avenir Next',sans-serif" fontWeight={800} fontSize={150} fill="#ffe24a" opacity={0.85}>?</text>
       </g>
     </Panel></g>
     <Panel x={b[0]} y={b[1]} w={b[2]} h={b[3]}><g transform={vertical ? "translate(660 560) scale(0.62)" : "translate(970 20) scale(0.97)"}><Dalam t={t} panas={1} cairan={0.5} saraf={0} /></g></Panel>
@@ -195,16 +226,16 @@ const S16c: React.FC = () => {
 /** goresan bersih tanpa bakteri memerah pelan di tepinya */
 const S16d: React.FC = () => {
   const { t, word, dur, vertical, cam } = useShot();
-  const sc = W(word, "scratch", 0.6), merah = seg(t, sc - 0.2, Math.max(sc + 1.5, dur - 0.2)), S: V2 = [1050, 160];
+  const sc = W(word, "scratch", 0.6), merah = 0.25 + 0.75 * seg(t, sc - 0.6, Math.max(sc + 1, dur - 0.2)), S: V2 = [1050, 160];
   const jx = vertical ? 900 : 860, jy = vertical ? 470 : 440, jr = vertical ? 230 : 260, P = jariTitik(jx, jy, -18);
-  const g = (u: number) => P(jr * (0.1 + u * 1.3), jr * (0.95 - u * 0.12));
-  const d = `M${g(0).join(" ")}Q${P(jr * 0.8, jr * 0.75).join(" ")} ${g(1).join(" ")}`;
+  const g = (u: number) => P(jr * (0.2 + u * 1.5), jr * (0.75 - u * 0.4));
+  const d = `M${g(0).join(" ")}Q${P(jr * 0.9, jr * 0.62).join(" ")} ${g(1).join(" ")}`;
   return (<LuarJari S={S} t={t} cam={cam} vertical={vertical}>
     <UjungJari x={jx} y={jy} r={jr} a={-18} S={S} t={t}>
-      <path d={d} stroke="#ff4a4a" strokeWidth={60} fill="none" strokeLinecap="round" opacity={0.35 * merah} />
-      <path d={d} stroke="#ff7a6a" strokeWidth={26} fill="none" strokeLinecap="round" opacity={0.5 * merah} />
-      <path d={d} stroke="#8a2838" strokeWidth={7} fill="none" strokeLinecap="round" />
-      <path d={d} stroke="#ffd2c0" strokeWidth={2.5} fill="none" strokeLinecap="round" transform="translate(-3 -6)" />
+      <path d={d} stroke="#ff3a3a" strokeWidth={120} fill="none" strokeLinecap="round" opacity={0.4 * merah} />
+      <path d={d} stroke="#ff6a5a" strokeWidth={48} fill="none" strokeLinecap="round" opacity={0.6 * (0.3 + 0.7 * merah)} />
+      <path d={d} stroke="#8a2838" strokeWidth={13} fill="none" strokeLinecap="round" />
+      <path d={d} stroke="#ffd2c0" strokeWidth={4} fill="none" strokeLinecap="round" transform="translate(-3 -8)" />
     </UjungJari>
   </LuarJari>);
 };
@@ -246,10 +277,11 @@ const S17c: React.FC = () => {
 /** dinding lengket: sel dinding menyala satu per satu; penanda waktu jam awal */
 const S18a: React.FC = () => {
   const { t, word, vertical, cam } = useShot();
-  const h = W(word, "hours", 0.8), st = W(word, "sticky", 2.2), S: V2 = [1300, 300], sapu = seg(t, st - 0.6, st + 1.2);
+  const h = W(word, "hours", 0.8), st = W(word, "sticky", 2.2), S: V2 = [1300, 300], sapu = seg(t, 0, st + 1.2);
   return (<DalamVenula S={S} t={t} cam={cam} vertical={vertical} serpih nyala={sapu}
-    depan={<CincinWaktu cx={vertical ? 1150 : 1660} cy={200} rx={90} ry={90} p={mix(0, 1, seg(t, h - 0.3, h + 0.6))} t={t} s={0.8} />}>
+    depan={<g><circle cx={vertical ? 1150 : 300} cy={vertical ? 300 : 420} r={120} fill="#0a0420" opacity={0.7} /><CincinWaktu cx={vertical ? 1150 : 300} cy={vertical ? 300 : 420} rx={90} ry={90} p={mix(0.05, 1, seg(t, h - 0.3, h + 0.6))} t={t} s={0.8} /></g>}>
     <Cahaya x={mix(-200, 2200, sapu)} y={DIND} r={300} c="#ffe24a" o={0.35 * Math.sin(sapu * Math.PI)} />
+    {Array.from({ length: 40 }, (_, i) => { const x = -200 + i * 62, on = clamp((mix(-200, 2300, sapu) - x) / 200); return on > 0 ? <g key={i}><circle cx={x} cy={ATAS + 2} r={9 * on} fill="#ffd23a" /><circle cx={x - 2} cy={ATAS - 1} r={3.5 * on} fill="#fff6c0" /></g> : null; })}
   </DalamVenula>);
 };
 /** neutrofil menggelinding di dinding (berputar terlihat), sel merah menyalip */
@@ -261,37 +293,63 @@ const S18b: React.FC = () => {
     <Neutrofil x={x} y={ATAS - r * 0.97} r={r} S={S} t={t} rim rot={rot} sy={0.97} />
   </DalamVenula>);
 };
-/** metafora: jalan malam dari atas, konvoi truk melesat, satu truk berim kuning mengerem ke bahu jalan */
-const Truk: React.FC<{ x: number; y: number; s: number; rim?: boolean; lampu: number }> = ({ x, y, s, rim, lampu }) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`}>
-    <path d={`M80 -14L${80 + 520 * lampu} -60L${80 + 520 * lampu} 60L80 14Z`} fill="#fff0b0" opacity={0.18} />
-    <ellipse cx={-10} cy={8} rx={120} ry={46} fill="#04020e" opacity={0.5} />
-    <path d={kotakT(-130, -36, 170, 72, 12)} fill={rim ? "#8a74d8" : "#4a4a6a"} />
-    <path d={kotakT(-126, -32, 162, 20, 8)} fill="#ffffff" opacity={0.18} />
-    <path d={kotakT(48, -30, 50, 60, 12)} fill={rim ? "#c9b8f0" : "#6a6a8a"} />
-    <circle cx={96} cy={-18} r={6} fill="#fff6c8" /><circle cx={96} cy={18} r={6} fill="#fff6c8" />
-    <circle cx={-128} cy={-26} r={5} fill="#ff3a3a" opacity={0.9} /><circle cx={-128} cy={26} r={5} fill="#ff3a3a" opacity={0.9} />
-    {rim && <path d={kotakT(-136, -42, 240, 84, 18)} fill="none" stroke="#ffe24a" strokeWidth={6} />}
+/** metafora: jalan malam dari atas. Konvoi = aliran darah (truk merah, seperti sel merah), truk ungu berim emas = neutrofil yang mengerem ke bahu jalan */
+const Truk: React.FC<{ x: number; y: number; s: number; rim?: boolean; lampu: number; S: V2 }> = ({ x, y, s, rim, lampu, S }) => {
+  const badan = rim ? ["#3a2a7a", "#6a54c0", "#9a86e8", "#d8ccff"] : ["#6a1020", "#b02232", "#e0443e", "#ff9a7a"];
+  const kab = rim ? ["#2a1a5a", "#5a46a8", "#8a78d8", "#c8bcf8"] : ["#5a0e1c", "#90202e", "#c83a3a", "#ff8a6a"];
+  const ki = S[0] < x ? -1 : 1;
+  return (<g transform={`translate(${x} ${y}) scale(${s})`}>
+    {/* sorot lampu hangat ke depan */}
+    <path d={`M96 -22L${96 + 560 * lampu} -110L${96 + 560 * lampu} 110L96 22Z`} fill="#ffe6a0" opacity={0.16 * lampu} />
+    <path d={`M96 -14L${96 + 300 * lampu} -50L${96 + 300 * lampu} 50L96 14Z`} fill="#fff4c8" opacity={0.2 * lampu} />
+    <ellipse cx={-6} cy={14} rx={136} ry={52} fill="#04020e" opacity={0.55} />
+    {/* bak muatan: tiga nada, sisi menghadap cahaya lebih terang */}
+    <path d={kotakT(-134, -40, 176, 80, 14)} fill={badan[0]} />
+    <path d={kotakT(-130, -38, 168, 72, 12)} fill={badan[1]} />
+    <path d={kotakT(-124, ki < 0 ? -34 : -10, 156, 40, 10)} fill={badan[2]} />
+    <path d={kotakT(-118, ki < 0 ? -32 : 4, 140, 10, 5)} fill={badan[3]} opacity={0.7} />
+    {[-90, -50, -10].map((u) => <path key={u} d={`M${u} -36V36`} stroke={badan[0]} strokeWidth={3} opacity={0.5} />)}
+    {/* kabin */}
+    <path d={kotakT(46, -34, 56, 68, 16)} fill={kab[0]} />
+    <path d={kotakT(48, -32, 52, 62, 14)} fill={kab[1]} />
+    <path d={kotakT(70, -26, 24, 52, 8)} fill="#1a2a4a" />
+    <path d={kotakT(74, -22, 8, 20, 4)} fill="#8ab8e8" opacity={0.6} />
+    <circle cx={100} cy={-22} r={7} fill="#fff6c8" /><circle cx={100} cy={22} r={7} fill="#fff6c8" />
+    <circle cx={-132} cy={-30} r={6} fill="#ff3a3a" /><circle cx={-132} cy={30} r={6} fill="#ff3a3a" />
+    {lampu < 0.8 && <><circle cx={-138} cy={-30} r={18} fill="#ff4a4a" opacity={0.35} /><circle cx={-138} cy={30} r={18} fill="#ff4a4a" opacity={0.35} /></>}
+    {rim && <path d={kotakT(-142, -46, 252, 92, 22)} fill="none" stroke="#ffe24a" strokeWidth={7} />}
   </g>);
+};
+/** pohon dilihat dari atas: tajuk bulat bertingkat */
+const Tajuk: React.FC<{ x: number; y: number; r: number; S: V2 }> = ({ x, y, r, S }) => {
+  const dx = (S[0] - x) / 2000 * r * 0.3, dy = (S[1] - y) / 2000 * r * 0.3;
+  return (<g><circle cx={x + 10} cy={y + 14} r={r} fill="#04060e" opacity={0.6} /><circle cx={x} cy={y} r={r} fill="#14304a" /><circle cx={x + dx} cy={y + dy} r={r * 0.75} fill="#1e4a5e" /><circle cx={x + dx * 2} cy={y + dy * 2} r={r * 0.45} fill="#2e6a72" /><circle cx={x + dx * 2.6} cy={y + dy * 2.6} r={r * 0.18} fill="#5aa08a" opacity={0.7} /></g>);
+};
 const S18c: React.FC = () => {
   const { t, word, vertical } = useShot();
   const sh = W(word, "shoulder", 1.2), pelan = seg(t, sh - 1.2, sh + 0.6, Easing.out(Easing.cubic)), S: V2 = [960, -100];
-  const jalan = 540, lebar = vertical ? 300 : 360, s = vertical ? 0.7 : 0.9;
+  const jalan = 520, lebar = vertical ? 260 : 300, s = vertical ? 0.75 : 0.95;
   const xk = mix(vertical ? 700 : 300, vertical ? 1000 : 1150, Easing.out(Easing.cubic)(clamp(t / Math.max(1, sh + 1.2)))) + (t > sh + 1.2 ? (t - sh - 1.2) * 30 : 0);
+  const bahu = jalan + lebar * 0.78;
   return (<Frame vignette={0.5}>
-    <rect x={-400} y={-400} width={2800} height={1900} fill="#0c1020" />
-    <Cahaya x={S[0]} y={200} r={900} c="#ffc23a" o={0.12} />
-    {/* tepi jalan: rumput gelap dan pohon dari atas */}
-    {Array.from({ length: 18 }, (_, i) => <circle key={i} cx={(i * 197) % 2100 - 60} cy={i % 2 ? 150 : 930} r={70 + (i % 3) * 20} fill="#142030" />)}
-    <rect x={-400} y={jalan - lebar} width={2800} height={lebar * 2} fill="#1e2232" />
-    <rect x={-400} y={jalan + lebar * 0.55} width={2800} height={lebar * 0.45} fill="#262a3c" />
-    {[-0.2, 0.2].map((v, i) => <path key={i} d={`M-400 ${jalan + v * lebar}H2400`} stroke="#c8c8d8" strokeWidth={8} strokeDasharray="70 60" strokeDashoffset={-t * 900} opacity={0.6} />)}
-    <path d={`M-400 ${jalan + lebar * 0.55}H2400`} stroke="#ffd23a" strokeWidth={6} opacity={0.7} />
-    {/* konvoi melesat: garis cahaya panjang */}
-    {Array.from({ length: 7 }, (_, i) => { const x = ((t * 1100 + i * 420) % 2800) - 400, y = jalan + (i % 3 - 1) * lebar * 0.36;
-      return <g key={i}><path d={`M${x - 600} ${y}H${x}`} stroke="#ff4a4a" strokeWidth={10} opacity={0.4} strokeLinecap="round" /><Truk x={x} y={y} s={s} lampu={1} /></g>; })}
-    <Truk x={xk} y={jalan + lebar * 0.76 - 0 * pelan} s={s} rim lampu={1 - pelan * 0.7} />
-    <Cahaya x={xk} y={jalan + lebar * 0.76} r={160} c="#ffe24a" o={0.25} />
+    <rect x={-400} y={-400} width={2800} height={1900} fill="#0e1430" />
+    <Cahaya x={S[0]} y={260} r={1100} c="#ffb84a" o={0.18} />
+    {/* tepi rumput berlapis dengan pohon */}
+    <rect x={-400} y={jalan - lebar - 60} width={2800} height={60} fill="#1a2c40" />
+    <rect x={-400} y={jalan + lebar} width={2800} height={60} fill="#1a2c40" />
+    {Array.from({ length: 14 }, (_, i) => <Tajuk key={i} x={(i * 173) % 2200 - 60} y={jalan - lebar - 150 - (i % 3) * 40} r={70 + (i % 3) * 22} S={S} />)}
+    {Array.from({ length: 14 }, (_, i) => <Tajuk key={`b${i}`} x={(i * 211 + 80) % 2200 - 60} y={jalan + lebar + 150 + (i % 3) * 40} r={70 + (i % 3) * 22} S={S} />)}
+    {/* aspal: lebih terang ke arah cahaya */}
+    <rect x={-400} y={jalan - lebar} width={2800} height={lebar * 2} fill="#272a4a" />
+    <rect x={-400} y={jalan - lebar} width={2800} height={lebar * 0.5} fill="#30345a" />
+    <rect x={-400} y={jalan + lebar * 0.56} width={2800} height={lebar * 0.44} fill="#3a3256" />
+    {[-0.2, 0.2].map((v, i) => <path key={i} d={`M-400 ${jalan + v * lebar}H2400`} stroke="#d8d0f0" strokeWidth={8} strokeDasharray="70 60" strokeDashoffset={-t * 900} opacity={0.55} />)}
+    <path d={`M-400 ${jalan + lebar * 0.56}H2400`} stroke="#ffd23a" strokeWidth={7} opacity={0.75} />
+    {/* konvoi melesat: jejak lampu merah */}
+    {Array.from({ length: 7 }, (_, i) => { const x = ((t * 1100 + i * 420) % 2800) - 400, y = jalan + (i % 3 - 1) * lebar * 0.38;
+      return <g key={i}><path d={`M${x - 700} ${y}H${x - 120}`} stroke="#ff4a4a" strokeWidth={12} opacity={0.35} strokeLinecap="round" /><Truk x={x} y={y} s={s} lampu={1} S={S} /></g>; })}
+    <Cahaya x={xk} y={bahu} r={220} c="#ffe24a" o={0.3} />
+    <Truk x={xk} y={bahu} s={s} rim lampu={1 - pelan * 0.7} S={S} />
   </Frame>);
 };
 
@@ -316,7 +374,9 @@ const S20: React.FC = () => {
   const se = W(word, "seam", 2), maju = seg(t, 0, Math.max(se + 0.4, dur - 0.5), Easing.inOut(Easing.sin)), r = vertical ? 120 : 140;
   const celah = vertical ? 1080 : 1180, x = mix(celah - (vertical ? 300 : 520), celah - r * 0.6, maju), denyut = Math.sin(t * 3) * 0.05, S: V2 = [1300, 300];
   return (<DalamVenula S={S} t={t} cam={cam} vertical={vertical} serpih nyala={0.5} celahX={celah} buka={4}>
-    <Cahaya x={celah} y={DIND} r={120} c="#ffe24a" o={0.55 * seg(t, se - 0.3, se + 0.5)} />
+    <Cahaya x={celah} y={DIND} r={150} c="#ffe24a" o={0.4 + 0.4 * seg(t, se - 0.3, se + 0.5)} />
+    <path d={`M${celah} ${ATAS - 4}L${celah} ${DIND + 55}`} stroke="#ffe24a" strokeWidth={8} strokeLinecap="round" opacity={0.9} />
+    <path d={`M${celah} ${ATAS - 4}L${celah} ${DIND + 55}`} stroke="#fff8d0" strokeWidth={3} strokeLinecap="round" />
     <ellipse cx={x} cy={ATAS + 4} rx={r * 1.3} ry={14} fill="#06021a" opacity={0.5} />
     {/* tepi depan menjulur (ke kanan), belakang tertarik */}
     <g transform={`translate(${x} ${ATAS}) skewX(${-8 - denyut * 40}) translate(${-x} ${-ATAS})`}>
@@ -337,7 +397,15 @@ const Sisip: React.FC<{ x: number; y: number; w: number; h: number; t: number; p
       <DindingVenula x0={x - 40} x1={x + w + 40} y={y0} h={70} S={S} t={t} n={3} />
       {/* lubang sementara di tengah satu sel, menutup lagi setelah sel lewat */}
       <ellipse cx={cx} cy={y0} rx={30 * Math.sin(Math.min(1, p * 1.25) * Math.PI)} ry={36} fill="#1a0a3a" />
-    </g> : <DindingVenula x0={x - 40} x1={x + w + 40} y={y0} h={70} S={S} t={t} n={4} celahX={cx} buka={16} />}
+      {/* satu sel utuh: garis tepi menerus, pori bercincin di tengahnya */}
+      <path d={kotakT(cx - (w + 80) / 6 + 4, y0 - 37, (w + 80) / 3 - 8, 74, 30)} fill="none" stroke="#ffe24a" strokeWidth={5} opacity={0.9} />
+      <ellipse cx={cx} cy={y0} rx={30} ry={40} fill="none" stroke="#bff4ff" strokeWidth={5} opacity={0.9} />
+    </g> : <g>
+      <DindingVenula x0={x - 40} x1={x + w + 40} y={y0} h={70} S={S} t={t} n={4} celahX={cx} buka={16} />
+      {/* dua sel terpisah: garis tepi masing-masing bertemu di sambungan */}
+      <path d={kotakT(cx - (w + 80) / 4, y0 - 37, (w + 80) / 4 - 12, 74, 30)} fill="none" stroke="#ffe24a" strokeWidth={5} opacity={0.9} />
+      <path d={kotakT(cx + 12, y0 - 37, (w + 80) / 4 - 12, 74, 30)} fill="none" stroke="#ffe24a" strokeWidth={5} opacity={0.9} />
+    </g>}
     {p < 0.98 && <g transform={`translate(${cx} ${y0}) scale(0.55) translate(${-cx} ${-y0})`}><NeutrofilJamPasir x={cx} y0={y0} r={150} k={p} S={S} t={t} celah={40} leher={24} /></g>}
     {p >= 0.98 && <Neutrofil x={cx} y={y0 + 120} r={80} S={S} t={t} rim />}
   </Panel>);
@@ -353,10 +421,9 @@ const S22 = (tahap: 0 | 1 | 2): React.FC => () => {
     </Dermis>);
   }
   const pa = seg(t, be - 0.4, be + 1.6), pb = tahap === 1 ? seg(t, th - 0.4, th + 1.6) : 0;
-  const A = vertical ? [690, 140, 540, 380] : [150, 220, 780, 560], B = vertical ? [690, 560, 540, 380] : [990, 220, 780, 560];
+  const A = vertical ? [690, 140, 540, 380] : [100, 190, 820, 620], B = vertical ? [690, 560, 540, 380] : [1000, 190, 820, 620];
   return (<Palet p={LANGIT_PEMBULUH}><Frame vignette={0.45}>
     <Lapis cam={cam} d={0.3}><Langit S={[960, 100]} t={t} kuat={0.45} /></Lapis>
-    <Lapis cam={cam} d={0.6}><DindingVenula x0={-300} x1={2300} y={900} h={110} S={[960, 100]} t={t} n={11} /></Lapis>
     <Lapis cam={cam} d={1}>
       <Sisip x={A[0]} y={A[1]} w={A[2]} h={A[3]} t={t} p={tahap === 0 ? pa : 1} tembus={false} />
       {tahap === 1 && <Sisip x={B[0]} y={B[1]} w={B[2]} h={B[3]} t={t} p={pb} tembus />}
@@ -397,11 +464,11 @@ export const k2 = {
     shot(S18b, k({ labels: { ROLLS: L(560, 170) }, focus: 900 }, [{ at: 0, x: 760, y: 560, z: 1.14 }, { at: "akhir", x: 1060, y: 580, z: 1.18 }])),
     shot(S18c, { labels: { "ROAD SHOULDER": L(960, 140) }, drift: false, focus: 960 }),
   ],
-  s19: [shot(S19, k({ labels: { GRIPS: L(560, 170), FLATTENS: L(560, 260) }, focus: 860 }, [{ at: 0, x: 820, y: 560, z: 1.14 }, { at: "flattens", x: 800, y: 600, z: 1.26 }, { at: "akhir", x: 800, y: 610, z: 1.3 }]))],
-  s20: [shot(S20, k({ labels: { SEAM: L(1180, 380) }, focus: 1000 }, [{ at: 0, x: 860, y: 580, z: 1.12 }, { at: "akhir", x: 1060, y: 620, z: 1.24 }]))],
+  s19: [shot(S19, k({ labels: { GRIPS: L(560, 300), FLATTENS: L(560, 390) }, focus: 860 }, [{ at: 0, x: 820, y: 560, z: 1.14 }, { at: "flattens", x: 800, y: 600, z: 1.26 }, { at: "akhir", x: 800, y: 610, z: 1.3 }]))],
+  s20: [shot(S20, k({ labels: { SEAM: L(1280, 640) }, focus: 1000 }, [{ at: 0, x: 860, y: 580, z: 1.12 }, { at: "akhir", x: 1060, y: 620, z: 1.24 }]))],
   s22: [
-    shot(S22(0), k({ labels: { BETWEEN: L(540, 140) }, focus: 960 }, [{ at: 0, x: 960, y: 540, z: 1.0 }, { at: "akhir", x: 960, y: 540, z: 1.04 }])),
-    shot(S22(1), k({ labels: { THROUGH: L(1380, 140) }, focus: 960 }, [{ at: 0, x: 960, y: 540, z: 1.0 }, { at: "akhir", x: 960, y: 540, z: 1.04 }])),
+    shot(S22(0), k({ labels: { BETWEEN: L(510, 130) }, focus: 960 }, [{ at: 0, x: 960, y: 540, z: 1.0 }, { at: "akhir", x: 960, y: 540, z: 1.04 }])),
+    shot(S22(1), k({ labels: { THROUGH: L(1410, 130) }, focus: 960 }, [{ at: 0, x: 960, y: 540, z: 1.0 }, { at: "akhir", x: 960, y: 540, z: 1.04 }])),
     shot(S22(2), k({ labels: { "THE TISSUE": L(560, 170) }, focus: 900 }, [{ at: 0, x: 860, y: 540, z: 1.08 }, { at: "akhir", x: 860, y: 560, z: 1.14 }])),
   ],
 };

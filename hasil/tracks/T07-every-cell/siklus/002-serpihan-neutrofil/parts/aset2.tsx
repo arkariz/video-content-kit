@@ -78,7 +78,9 @@ export const PotonganKulit: React.FC<{ x: number; y: number; w: number; h: numbe
       <path d={epiD} fill={EPI[0][1]} />
       {Array.from({ length: baris }, (_, b) => { const u = b / (baris - 1), cw = h * (0.05 + u * 0.06), chh = eh * (0.2 - u * 0.11), n = Math.ceil(w / cw) + 2, tone = EPI[b % 3];
         return <g key={b}>{Array.from({ length: n }, (_, i) => { const X = x - cw + i * cw + (b % 2) * cw * 0.5, yb = batas(X) + (top(X) - batas(X)) * (u * 0.9 + 0.06), c = u > 0.75 ? "#ffd8c0" : tone[2];
-          return <path key={i} d={kotakT(X + 2, yb - chh / 2, cw - 4, chh, Math.min(chh, cw) * 0.45)} fill={c} opacity={0.7 + 0.25 * u} />; })}</g>; })}
+          return <g key={i}><path d={kotakT(X + 2, yb - chh / 2, cw - 4, chh, Math.min(chh, cw) * 0.45)} fill={c} opacity={0.7 + 0.25 * u} />
+            <path d={kotakT(X + 2 + cw * 0.14, yb - chh * 0.38, (cw - 4) * 0.55, chh * 0.32, chh * 0.16)} fill="#fff4ea" opacity={0.22 + 0.25 * u} />
+            {u < 0.6 && <circle cx={f(X + cw * 0.5)} cy={f(yb + chh * 0.05)} r={f(Math.min(chh, cw) * 0.16)} fill="#9a4a5a" opacity={0.45} />}</g>; })}</g>; })}
       {Array.from({ length: Math.ceil(w / (h * 0.06)) }, (_, i) => { const X = x + i * h * 0.06 + h * 0.03, Y = batas(X) - eh * 0.12; return <circle key={i} cx={f(X)} cy={f(Y)} r={f(h * 0.009)} fill="#6a2440" opacity={0.6} />; })}
       {sorotEpi > 0 && <path d={epiD} fill="#ffe7a8" opacity={0.28 * sorotEpi} />}
       {sorotDermis > 0 && <path d={derD} fill="#ff9a6a" opacity={0.08 * sorotDermis} />}
