@@ -6,7 +6,7 @@ Untuk track ini kolom "bukti milik kreator" diganti **kekuatan sudut visual** (k
 | --- | --- | --- | --- | --- | --- | --- |
 | 13 | The cells in your eye that gave up their nucleus to let light through | 1 | 3/5 | 5/5, segar 5/5 | Sudut terbuka: hasil sudut itu di bawah 100 | V2 C |
 | 12 | The cell that throws away its own nucleus (and what it costs) | 1 | 5/5 | 4/5, segar 3/5 | Sudut terbuka: 10 teratas Shorts kecil | siklus 001 (sudut A) |
-| 12 | What happens in your skin after a splinter: why pus exists | 2 | 4/5 | 4/5, segar 4/5 | Sudut terbuka: teratas 32 rb | pilot B |
+| 12 | What happens in your skin after a splinter: why pus exists | 2 | 4/5 | 4/5, segar 3/5 | Cek ulang 2026-12-04: belasan Short serpihan 5-30 rb, Bay Denek 415 rb (Turki); long-form belum ada | siklus 002 (sudut A) |
 | 12 | The oxygen carrier that never uses its own cargo | 1 | 4/5 | 4/5, segar 4/5 | Sudut terbuka menurut judul | baru |
 | 11 | Platelets are not cells: the pieces that stop your bleeding | 1 | 3/5 | 4/5, segar 4/5 | Sudut terbuka: teratas 40 rb | V2 C |
 | 11 | Which of your cells are as old as you? | 1 | 4/5 | 3/5, segar 4/5 | Sudut terbuka menurut judul | baru |
@@ -29,3 +29,6 @@ Untuk track ini kolom "bukti milik kreator" diganti **kekuatan sudut visual** (k
 | 11 | The gap in your spleen that old red cells fail to pass | 2 | 3/5 | 5/5, segar 3/5 | Dari riset 001; dipakai sebagai klimaks dan calon Short | baru |
 | 9 | The hair cells you never get back | 1 | 4/5 | 3/5, segar 2/5 | Topik pendengaran ramai | baru |
 | 8 | The living filter in your kidney | 3 | 3/5 | 3/5, segar 2/5 | Sudah banyak | baru |
+| 11 | Neutrophil swarms: how one dying cell calls the crowd | 2 | 3/5 | 5/5, segar 4/5 | Dari riset 002 (C12, data tikus); tidak ada outlier dengan sudut ini | baru |
+| 10 | Why snot and pus turn green (a green enzyme inside your white cells) | 3 | 4/5 | 4/5, segar 3/5 | Dari riset 002 (C16); sumber pigmen bakteri belum dicek | baru |
+| 10 | Macrophage types: one cell, many jobs | 2 | 3/5 | 3/5, segar 3/5 | Permintaan dari komentar Phy The Neutrophil (2026-12-04) | baru |

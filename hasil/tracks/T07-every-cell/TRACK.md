@@ -7,9 +7,9 @@ tahap: validasi
 channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
-siklus_aktif: 001-sel-darah-merah
-langkah_berikutnya: "siklus 001 gaya sinema siap rilis: rencana 06-rilis.json lengkap (master, S1, S2; rilis.mjs cek tanpa masalah, QA manual LULUS); kreator mengatur jadwal bila perlu lalu mengetik SETUJU di alat rilis, kemudian Kirim; belum publish"
-menunggu_keputusan: "Kreator: atur jadwal (sekarang tayang segera) dan ketik SETUJU di dashboard rilis atau rilis.mjs setuju, lalu Kirim"
+siklus_aktif: 002-serpihan-neutrofil
+langkah_berikutnya: "siklus 002: brief + naskah (instruksi/04-naskah.md) dengan sudut A (garis waktu serpihan, neutrofil protagonis, payoff nanah); anggaran konsep 9 harus dipangkas ke 8 di brief; pilih 2 dari 3 calon Short"
+menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
@@ -55,7 +55,8 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 
 | Siklus | Topik | Status | Tanggal tayang | Catatan |
 | --- | --- | --- | --- | --- |
-| 001 | Sel darah merah tanpa inti (V2 variasi A) | produksi | - | Uji A/B judul: The Cell That Throws Away Its Brain vs Why Would a Cell Delete Its Own DNA?; alur sudut A |
+| 001 | Sel darah merah tanpa inti (V2 variasi A) | tayang | 2026-12-03 (master), 2026-12-04 (S1, S2) | Uji A/B judul: The Cell That Throws Away Its Brain vs Why Would a Cell Delete Its Own DNA?; alur sudut A |
+| 002 | Serpihan dan neutrofil (V2 variasi B) | brief | - | Sudut A dipilih otomatis: garis waktu menit sampai hari 3, payoff nanah, satu pendalaman keluar pembuluh |
 
 ## Keputusan
 
@@ -70,6 +71,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-03 | Opening siklus 001 direvisi (darah dan oksigen dulu); judul diuji A/B bahasa awam vs biologi | Review dan keputusan kreator | siklus/001-sel-darah-merah/02-brief.md |
 | 2026-12-03 | Arah visual video dan thumbnail T07: dramatis dan sinematik (tiga referensi kreator) | Keputusan kreator | siklus/001-sel-darah-merah/04-kunci-visual/ |
 | 2026-12-03 | Putaran 4 ditolak; gaya diperjelas dengan deskripsi (cahaya pusat emas, 2D lukisan tangan, tanpa kartun sederhana); teks thumbnail putih, berat sedang, tanpa garis luar | Keputusan kreator | siklus/001-sel-darah-merah/04-kunci-visual/catatan.md |
+| 2026-12-04 | Siklus 002 sudut A (garis waktu serpihan, neutrofil protagonis, payoff nanah) | Mode gate otomatis, sesuai rekomendasi: pola kejadian sehari-hari + nanah, celah garis waktu utuh | siklus/002-serpihan-neutrofil/01-riset-viral.md |
 
 ## Log
 
