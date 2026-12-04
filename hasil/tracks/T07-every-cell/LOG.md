@@ -59,3 +59,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-04: Still putaran 8: jari s01 digambar ulang tiga perempat (kuku terlihat), s08 dan s21 dicek di 9:16. Menunggu kreator menyetujui arah still hero.
 - 2026-12-04: Kreator menyetujui arah still hero putaran 8 (s01, s08, s21) sebagai acuan gaya. Berikutnya komponen 42 scene lain.
 - 2026-12-04: Kelompok 1 (s02-s11) ditulis (parts/k1.tsx, parts/aset2.tsx: penampang kulit, irisan jangkar, makrofag, sel mast, dial hari, metafora). Still putaran 9 dan 10 dinilai, belum lulus; s21 dinding 88 px, leher pendek di 9:16.
+- 2026-12-04: Putaran still 11 (arahan kreator): makrofag ikut acuan 01, jangkar kulit berbentuk ujung jari, s11 tanpa benteng dan pion. 03-visual.json dan shows s11 diperbarui.

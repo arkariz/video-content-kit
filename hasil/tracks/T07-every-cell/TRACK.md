@@ -73,6 +73,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-03 | Putaran 4 ditolak; gaya diperjelas dengan deskripsi (cahaya pusat emas, 2D lukisan tangan, tanpa kartun sederhana); teks thumbnail putih, berat sedang, tanpa garis luar | Keputusan kreator | siklus/001-sel-darah-merah/04-kunci-visual/catatan.md |
 | 2026-12-04 | Siklus 002 sudut A (garis waktu serpihan, neutrofil protagonis, payoff nanah) | Mode gate otomatis, sesuai rekomendasi: pola kejadian sehari-hari + nanah, celah garis waktu utuh | siklus/002-serpihan-neutrofil/01-riset-viral.md |
 | 2026-12-04 | Naskah siklus 002 disetujui (versi nada perang) | Kreator menyetujui di sesi; lanjut produksi | siklus/002-serpihan-neutrofil/03-naskah.md |
+| 2026-12-04 | Makrofag digambar mengikuti acuan 01-makrofag.jpg; jangkar kulit jadi penampang berbentuk ujung jari tanpa latar sel; s11 tanpa tembok batu dan pion (pengepungan lewat sel nyata) | Keputusan kreator setelah still putaran 10 | siklus/002-serpihan-neutrofil/04-still.json |
 
 ## Log
 

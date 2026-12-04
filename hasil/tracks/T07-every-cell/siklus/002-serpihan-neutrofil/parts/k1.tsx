@@ -11,7 +11,7 @@ import { Buram, Butir, Gelap, Langit, Palet } from "../../001-sel-darah-merah/pa
 import { Hamparan } from "../../001-sel-darah-merah/parts/penghuni";
 import { Cahaya, JaringanLatar, LANGIT_JARINGAN, LANGIT_LUAR, LANGIT_PEMBULUH, N_BADAN, Neutrofil, PapanKayu, Serat, SerpihKayu, Staph, Trombosit, UjungJari, jariTitik, pudar, sabit, type Warna } from "./sel";
 import { DalamVenula, atau, k } from "./hero";
-import { Anggur, BolaSepak, Benteng, CincinWaktu, DialHari, Irisan, Makrofag, Penjaga, PotonganKulit, Rumput, SelMast, Venula, kotakT } from "./aset2";
+import { Anggur, BolaSepak, CincinWaktu, DialHari, Irisan, Makrofag, PotonganKulit, Rumput, SelMast, Venula, irisanGeo, kotakT } from "./aset2";
 
 const clamp = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const W = (w: (k: string) => number, key: string, c: number) => atau(w(key), c);
@@ -72,7 +72,6 @@ const Panggung: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; childr
   <Palet p={LANGIT_JARINGAN}>
     <Frame vignette={0.55}>
       <Lapis cam={cam} d={0.2}><Langit S={S} t={t} kuat={0.55} /></Lapis>
-      <Lapis cam={cam} d={0.4}><Buram b={9} o={0.55}><JaringanLatar box={[-300, -100, 2500, 600]} n={14} seed={51} t={t} r={[40, 80]} bintik={40} /></Buram></Lapis>
       <Lapis cam={cam} d={1}>{children}</Lapis>
       <Lapis cam={cam} d={1.15}><Debu t={t} x={S[0]} y={S[1] + 200} n={vertical ? 14 : 26} arah={-90} sebar={60} warna="#ffd890" /></Lapis>
       <Gelap S={S} o={gelap} />
@@ -80,7 +79,7 @@ const Panggung: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; childr
   </Palet>);
 
 /** geometri irisan jangkar (sama dengan Irisan) */
-const geo = (vertical: boolean) => { const s = vertical ? 0.5 : 1, cx = vertical ? 960 : 960, cy = vertical ? 560 : 500, w = 1100 * s, h = 380 * s, x = cx - w / 2, y = cy - h / 2; return { s, cx, cy, w, h, x, y, sx: x + w * 0.56 }; };
+const geo = (vertical: boolean) => irisanGeo(960, vertical ? 520 : 450, vertical ? 0.46 : 0.95);
 
 /* ---------------- s02 ---------------- */
 /** s02a: ibu jari menyapu bantalan, serpihan tetap di tempat (garis gelap di bawah kulit) */
@@ -386,32 +385,25 @@ const S10c: React.FC = () => {
 /** s11a: jangkar sebagai benteng yang dikepung (metaphor); s11b: metafora larut kembali ke irisan nyata */
 const S11 = (larut: boolean): React.FC => () => {
   const { t, word, vertical, cam } = useShot();
-  const g = geo(vertical), S: V2 = [g.cx, g.y - 40];
-  const re = W(word, "reinforcements", 2.4), sk = W(word, "skin", 0.6), bl = W(word, "blood", 2.2);
-  const mWall = larut ? seg(t, sk - 0.3, sk + 0.7) : 0, mRoad = larut ? seg(t, bl - 0.3, bl + 0.7) : 0, mJaga = larut ? seg(t, (sk + bl) / 2 - 0.3, (sk + bl) / 2 + 0.6) : 0;
-  const maju = larut ? 1 : seg(t, re - 1.2, re + 1.4);
-  // jalan = metafora pembuluh: mengikuti venula utama di muka irisan
-  const V = (u: number, v: number): V2 => [g.x + u * g.w, g.y + v * g.h];
-  const jalan: V2[] = [V(-0.02, 0.62), V(0.2, 0.58), V(0.42, 0.66), V(0.56, 0.62)];
-  const pos = (u: number): V2 => { const n = jalan.length - 1, q = Math.min(n - 1e-6, u * n), i = Math.floor(q), r = q - i; return [jalan[i][0] + (jalan[i + 1][0] - jalan[i][0]) * r, jalan[i][1] + (jalan[i + 1][1] - jalan[i][1]) * r]; };
-  const lilac: Warna = ["#2a1450", "#6a4fb0", "#a890f0", "#f4efff"];
+  const g = geo(vertical), S: V2 = [g.cx, g.y - 40], E = g.E, z = g.s;
+  const br = W(word, "breach", 0.9), re = W(word, "reinforcements", 2.4), sk = W(word, "skin", 0.6), bl = W(word, "blood", 2.2);
+  const celah = larut ? 1 : seg(t, br - 0.3, br + 0.5), jaga = larut ? 1 : seg(t, br + 0.3, br + 1.1), laju = larut ? 1 : mix(0.4, 1.4, seg(t, re - 0.5, re + 0.6));
+  const kulit = larut ? Math.sin(seg(t, sk - 0.2, sk + 1.0) * Math.PI) : 0, darah = larut ? seg(t, bl - 0.3, bl + 0.6) : 0;
+  // barisan neutrofil di venula utama menuju bawah luka
+  const jalan = g.vena[0], pos = (u: number): V2 => { const n = jalan.length - 1, q = Math.min(n - 1e-6, Math.max(0, u) * n), i = Math.floor(q), r = q - i; return [jalan[i][0] + (jalan[i + 1][0] - jalan[i][0]) * r, jalan[i][1] + (jalan[i + 1][1] - jalan[i][1]) * r]; };
   return (
     <Panggung S={S} t={t} cam={cam} vertical={vertical}>
-      <Irisan cx={g.cx} cy={g.cy} s={g.s} S={S} t={t} isiPembuluh={larut ? mRoad : 0.2} radang={0.4} sorotEpi={larut ? 0.6 * mWall : 0}
-        atasIris={<g>
-          <Benteng x0={g.x} x1={g.x + g.w} y={g.y + 4} h={70 * g.s} celah={g.sx} S={S} t={t} o={1 - mWall} />
-          {/* barisan pasukan lilac bergerak di jalan menuju celah */}
-          <g opacity={1 - mRoad}>
-            <path d={`M${jalan.map((p) => `${p[0]} ${p[1]}`).join("L")}`} stroke="#2a1a3a" strokeWidth={46 * g.s} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-            <path d={`M${jalan.map((p) => `${p[0]} ${p[1]}`).join("L")}`} stroke="#6a5a70" strokeWidth={30 * g.s} fill="none" strokeLinecap="round" strokeLinejoin="round" strokeDasharray={`${18 * g.s} ${14 * g.s}`} />
-            {Array.from({ length: 9 }, (_, i) => { const u = clamp((i / 9) * 0.8 + maju * 0.18 + ((t * 0.04) % 0.05)); const [px, py] = pos(u); return <Penjaga key={i} x={px} y={py + 6 * g.s} s={1.05 * g.s} S={S} t={t + i} warna={lilac} />; })}
-          </g>
-          {/* yang nyata: makrofag dan sel mast di posisi penjaga */}
-          <g opacity={mJaga}>
-            <Makrofag x={g.sx - 70 * g.s} y={g.y + g.h * 0.34} r={34 * g.s} S={S} t={t} nyala={0.6} lengan={[[-160, 0.6], [-20, 0.6], [80, 0.7]]} />
-            <SelMast x={g.sx + 150 * g.s} y={g.y + g.h * 0.55} r={22 * g.s} S={S} t={t} nyala={0.5} />
-          </g>
-        </g>} />
+      <Irisan cx={g.cx} cy={g.cy} s={z} S={S} t={t} isiPembuluh={0.6 + 0.4 * darah} radang={0.35 + 0.35 * celah} sorotEpi={0.25 + 0.6 * kulit}>
+        {/* celah: lapisan atas terkoyak di titik serpihan, menyala */}
+        <Cahaya x={E[0] + 30 * z} y={E[1] + 30 * z} r={150 * z} c="#ff7a3a" o={0.7 * celah} />
+        {darah > 0 && <Cahaya x={g.x + g.w * 0.45} y={g.y + g.h * 0.3} r={g.w * 0.4} c="#ff4a5a" o={0.3 * darah} />}
+        {/* penjaga di celah: makrofag dan sel mast yang sudah ada di jaringan */}
+        <Makrofag x={E[0] - 80 * z} y={E[1] + 130 * z} r={52 * z} S={S} t={t} nyala={0.4 + 0.6 * jaga} redam={0.5 * (1 - jaga)} />
+        <SelMast x={E[0] + 140 * z} y={E[1] + 170 * z} r={28 * z} S={S} t={t} nyala={0.6 * jaga} redam={0.5 * (1 - jaga)} />
+        {/* bala bantuan: neutrofil terbawa aliran venula ke arah luka */}
+        {Array.from({ length: 8 }, (_, i) => { const u = ((i / 8) + t * 0.05 * laju) % 0.85; const [px, py] = pos(u);
+          return <Neutrofil key={i} x={px} y={py} r={(i === 3 ? 13 : 10) * z} S={S} t={t} seed={i + 3} lobus={3} rim={i === 3} nyala={0.8} />; })}
+      </Irisan>
     </Panggung>);
 };
 

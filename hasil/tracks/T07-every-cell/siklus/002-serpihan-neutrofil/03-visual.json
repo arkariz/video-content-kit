@@ -950,7 +950,7 @@
      "must_not": [
       "label istilah di atas tiga kata"
      ],
-     "silhouette": "lempeng berlapis seperti lanskap dengan alur sidik jari di permukaan",
+     "silhouette": "penampang membujur ujung jari berbentuk jari (bantalan melengkung di atas, ujung membulat, kuku di sisi bawah), ujung kiri bidang potong memudar ke gelap; bukan balok",
      "proportions": "epidermis sekitar 15% tebal irisan",
      "material": {
       "type": "organic",
@@ -2127,9 +2127,9 @@
    "subjects": [
     {
      "id": "town",
-     "name": "benteng yang dikepung (perumpamaan kulit, penjaga, dan jalan)",
+     "name": "pengepungan lewat sel nyata (tanpa benteng dan figur)",
      "treatment": "metaphor",
-     "anatomy": "tembok benteng batu di atas irisan kulit dengan satu bagian jebol tempat serpihan, figur penjaga bertahan di celah, dan jalan berkelok tempat barisan pasukan bergerak menuju celah",
+     "anatomy": "pengepungan ditunjukkan dengan biologi: lapisan atas kulit terkoyak dan menyala di titik serpihan (celah), makrofag dan sel mast menyala di dekat celah (penjaga), barisan neutrofil terbawa aliran venula menuju luka (bala bantuan). Metafora hanya di narasi.",
      "scale_ref": "selebar irisan jangkar",
      "claims": [
       "C01",
@@ -2137,6 +2137,8 @@
      ],
      "must_show": [],
      "must_not": [
+      "tembok batu",
+      "figur pion atau prajurit",
       "dibaca sebagai biologi literal"
      ],
      "silhouette": "siluet sederhana yang terbaca dalam satu detik",
@@ -2172,7 +2174,8 @@
      "must_not": [
       "label istilah di atas tiga kata"
      ],
-     "detail_level": "L2"
+     "detail_level": "L2",
+     "silhouette": "penampang membujur ujung jari berbentuk jari (bantalan melengkung di atas, ujung membulat, kuku di sisi bawah), ujung kiri bidang potong memudar ke gelap; bukan balok"
     },
     {
      "id": "macro",
@@ -2241,8 +2244,8 @@
    "animation": {
     "initial": "anchor map returns: the skin slice as a fortress wall with a breach where the splinter is; sentry figures hold the breach while columns of troops travel toward it on a road drawn as the vessel",
     "sequence": [
-     "the breach glows, the road traffic moves toward it (kata: breach, reinforcements)",
-     "each metaphor piece morphs into its real counterpart on its word (kata: skin, blood)"
+     "celah di lapisan atas menyala, penjaga menyala, barisan neutrofil di venula melaju (kata: breach, reinforcements)",
+     "lapisan kulit lalu venula disorot bergantian (kata: skin, blood)"
     ],
     "camera_move": "kamera melengkung pelan mengelilingi alas",
     "secondary": "sel latar bernapas, butir cahaya melayang",
@@ -2253,7 +2256,8 @@
    "assets": [
     "PRIORITAS: jangkar",
     "RIG: kota yang bermorf"
-   ]
+   ],
+   "_keputusan_kreator": "2026-12-04: tembok batu dan figur pion ditolak (bertabrakan dengan latar jaringan); pengepungan digambar dengan sel nyata"
   },
   "s12": {
    "purpose": "Menit nol: trombosit (pecahan sel) menyumbat lubang.",

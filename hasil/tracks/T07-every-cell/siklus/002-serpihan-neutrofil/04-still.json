@@ -370,6 +370,36 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s01-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s01-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 8. Jari dilihat tiga perempat: kuku dengan ujung bebas, bulan sabit, kutikula, kerut buku jari; langsung terbaca jari. Serpihan dari papan masuk ke bantalan. Shot 2 tetap.",
+          "kritik": [
+            {
+              "masalah": "kuku agak panjang dan sempit untuk ujung jari",
+              "penyebab": "pangkal kuku di u 1.7r",
+              "perbaikan": "pangkal di u 1.45r, lebar v -0.9r sampai -0.2r",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -680,6 +710,29 @@
           "still": [
             "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-9/s08-Master16x9-shot1.jpg",
             "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-9/s08-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Putaran 8. Tidak berubah dari putaran 7; dicek di 9:16 (Short9x16): neutrofil di tengah, dinding dan sel darah merah terbaca. Calon untuk persetujuan kreator.",
+          "kritik": [],
+          "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s08-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s08-Master16x9-shot2.jpg"
           ],
           "skor": {
             "siluet": 4,
@@ -1030,6 +1083,36 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s21-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s21-Short9x16-shot1.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Putaran 10. Dinding 88 px, leher kini pendek di 16:9 dan 9:16; jam pasir terbaca. Siap dinilai lulus setelah kreator melihat.",
+          "kritik": [
+            {
+              "masalah": "leher tabung di 9:16",
+              "penyebab": "dinding 110 px",
+              "perbaikan": "tebal dinding 88 di s21",
+              "hasil": "leher pendek, terbaca jam pasir di 9:16"
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -1051,12 +1134,12 @@
         "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 10. Ibu jari tanpa kuku dari kiri bawah, garis serpihan terlihat. Penampang full-bleed dan pembuluh melengkung.",
+      "catatan": "Putaran 11. Dermis kini berlanjut keluar bingkai bawah (tanpa tepi kotak).",
       "kritik": [
         {
-          "masalah": "penampang masih terlalu rata dan diagram di bagian dermis bawah",
-          "penyebab": "dermis satu nada dengan serat tipis",
-          "perbaikan": "tambahkan sel jaringan bercincin redup dan cahaya hangat dari luka",
+          "masalah": "tepi bawah kotak penampang terlihat",
+          "penyebab": "PotonganKulit berhenti di y+h",
+          "perbaikan": "dermis dan klip sampai y+1,8h",
           "hasil": ""
         }
       ],
@@ -1104,6 +1187,37 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s02-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s02-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s02-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 4,
+            "lingkungan": 3,
+            "komposisi": 4,
+            "kedalaman": 3,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 10. Ibu jari tanpa kuku dari kiri bawah, garis serpihan terlihat. Penampang full-bleed dan pembuluh melengkung.",
+          "kritik": [
+            {
+              "masalah": "penampang masih terlalu rata dan diagram di bagian dermis bawah",
+              "penyebab": "dermis satu nada dengan serat tipis",
+              "perbaikan": "tambahkan sel jaringan bercincin redup dan cahaya hangat dari luka",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -1125,15 +1239,8 @@
         "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 10. Full-bleed; staph di batang terbaca.",
-      "kritik": [
-        {
-          "masalah": "dermis bawah kosong",
-          "penyebab": "sama dengan s02",
-          "perbaikan": "sama dengan s02",
-          "hasil": ""
-        }
-      ],
+      "catatan": "Putaran 11. Sama dengan s02.",
+      "kritik": [],
       "lulus": false,
       "riwayat": [
         {
@@ -1172,6 +1279,37 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s03-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s03-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s03-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 4,
+            "lingkungan": 3,
+            "komposisi": 4,
+            "kedalaman": 3,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 10. Full-bleed; staph di batang terbaca.",
+          "kritik": [
+            {
+              "masalah": "dermis bawah kosong",
+              "penyebab": "sama dengan s02",
+              "perbaikan": "sama dengan s02",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -1181,7 +1319,7 @@
       ],
       "skor": {
         "siluet": 4,
-        "kompleksitas": 3,
+        "kompleksitas": 4,
         "hierarki": 4,
         "material": 4,
         "cahaya": 4,
@@ -1191,13 +1329,13 @@
         "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 10. Lengan makrofag kini pendek dan lunak; dua penjaga terbaca.",
+      "catatan": "Putaran 11. Makrofag mengikuti acuan.",
       "kritik": [
         {
-          "masalah": "lengan makrofag tipis seperti kaki serangga",
-          "penyebab": "lebar tirus r*0,55 ke 0,12 dengan bengkok kecil",
-          "perbaikan": "pangkal lebih lebar, ujung bulat lebih besar",
-          "hasil": ""
+          "masalah": "makrofag kotak-tumpul dengan lengan tipis, tidak mirip acuan 01-makrofag.jpg (keputusan kreator)",
+          "penyebab": "badan gumpal + lengan tirus, palet redup, inti ungu kecil",
+          "perbaikan": "badan satu path dengan 12 tonjolan pendek runcing, cahaya dalam kuning, inti ginjal biru mengilap 1,35x, fagosom bening berisi staph dan sisa sel",
+          "hasil": "mendekati acuan: jingga menyala, inti biru, fagosom terlihat; ujung tonjolan masih lancip, acuan membulat"
         }
       ],
       "lulus": false,
@@ -1236,6 +1374,35 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s04-Master16x9-shot1.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 10. Lengan makrofag kini pendek dan lunak; dua penjaga terbaca.",
+          "kritik": [
+            {
+              "masalah": "lengan makrofag tipis seperti kaki serangga",
+              "penyebab": "lebar tirus r*0,55 ke 0,12 dengan bengkok kecil",
+              "perbaikan": "pangkal lebih lebar, ujung bulat lebih besar",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -1249,38 +1416,36 @@
         "produksi/render/T07/002/stills/s05-Master16x9-t10.png",
         "produksi/render/T07/002/stills/s05-Master16x9-t13.png",
         "produksi/render/T07/002/stills/s05-Master16x9-t4.png",
-        "produksi/render/T07/002/stills/s05-Master16x9-t7.png"
+        "produksi/render/T07/002/stills/s05-Master16x9-t7.png",
+        "produksi/render/T07/002/stills/s05-Short9x16-shot1.png",
+        "produksi/render/T07/002/stills/s05-Short9x16-shot2.png",
+        "produksi/render/T07/002/stills/s05-Short9x16-shot3.png",
+        "produksi/render/T07/002/stills/s05-Short9x16-shot4.png"
       ],
       "skor": {
-        "siluet": 3,
+        "siluet": 4,
         "kompleksitas": 3,
         "hierarki": 4,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 3,
-        "komposisi": 3,
+        "komposisi": 4,
         "kedalaman": 3,
         "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 10. Irisan terlihat di shot 1, cincin waktu kini elips di alas. 9:16 irisan terpotong kiri dan kanan.",
+      "catatan": "Putaran 11. Irisan berbentuk ujung jari, bukan balok.",
       "kritik": [
         {
-          "masalah": "9:16: irisan terpotong di dua sisi",
-          "penyebab": "s 0,5 terlalu lebar untuk lebar terlihat sekitar 560 px setelah zoom 1,1",
-          "perbaikan": "s 0,42 untuk vertical",
-          "hasil": ""
+          "masalah": "irisan kulit berupa balok kotak di depan latar sel (kreator: jelek)",
+          "penyebab": "Irisan = kotak PotonganKulit + muka atas/kanan miring, Panggung memakai JaringanLatar",
+          "perbaikan": "penampang membujur ujung jari berbentuk jari (bantalan melengkung, ujung bulat, kuku di bawah), epidermis pita berderet sel mengikuti tepi, latar tanpa sel",
+          "hasil": "terbaca sebagai ujung jari di atas cakram cahaya; epidermis masih tipis di skala ini"
         },
         {
-          "masalah": "muka atas irisan gelap",
-          "penyebab": "sumber S di belakang irisan, muka atas menghadap menjauh",
-          "perbaikan": "sorot muka atas dengan Cahaya hangat",
-          "hasil": ""
-        },
-        {
-          "masalah": "still shot 2 dan seterusnya bisa jatuh di shot lain",
-          "penyebab": "captions/T07/002/en.json baru berisi s01-s04; waktu shot s05 ke atas diperkirakan dan menyempit",
-          "perbaikan": "jalankan TTS EN untuk semua scene sebelum putaran berikutnya, lalu nilai ulang per shot",
+          "masalah": "waktu shot sempit",
+          "penyebab": "caption s05+ belum ada",
+          "perbaikan": "TTS EN",
           "hasil": ""
         }
       ],
@@ -1335,6 +1500,55 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s05-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s05-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s05-Master16x9-shot3.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s05-Master16x9-shot4.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s05-Master16x9-t1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s05-Master16x9-t10.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s05-Master16x9-t13.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s05-Master16x9-t4.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s05-Master16x9-t7.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 3,
+            "komposisi": 3,
+            "kedalaman": 3,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 10. Irisan terlihat di shot 1, cincin waktu kini elips di alas. 9:16 irisan terpotong kiri dan kanan.",
+          "kritik": [
+            {
+              "masalah": "9:16: irisan terpotong di dua sisi",
+              "penyebab": "s 0,5 terlalu lebar untuk lebar terlihat sekitar 560 px setelah zoom 1,1",
+              "perbaikan": "s 0,42 untuk vertical",
+              "hasil": ""
+            },
+            {
+              "masalah": "muka atas irisan gelap",
+              "penyebab": "sumber S di belakang irisan, muka atas menghadap menjauh",
+              "perbaikan": "sorot muka atas dengan Cahaya hangat",
+              "hasil": ""
+            },
+            {
+              "masalah": "still shot 2 dan seterusnya bisa jatuh di shot lain",
+              "penyebab": "captions/T07/002/en.json baru berisi s01-s04; waktu shot s05 ke atas diperkirakan dan menyempit",
+              "perbaikan": "jalankan TTS EN untuk semua scene sebelum putaran berikutnya, lalu nilai ulang per shot",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -1345,7 +1559,7 @@
       ],
       "skor": {
         "siluet": 4,
-        "kompleksitas": 3,
+        "kompleksitas": 4,
         "hierarki": 4,
         "material": 4,
         "cahaya": 4,
@@ -1355,13 +1569,13 @@
         "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 10. Lengan makrofag diperbaiki.",
+      "catatan": "Putaran 11. Makrofag mengikuti acuan.",
       "kritik": [
         {
-          "masalah": "lengan tipis",
-          "penyebab": "sama dengan s04",
-          "perbaikan": "sama dengan s04",
-          "hasil": ""
+          "masalah": "makrofag kotak-tumpul dengan lengan tipis, tidak mirip acuan 01-makrofag.jpg (keputusan kreator)",
+          "penyebab": "badan gumpal + lengan tirus, palet redup, inti ungu kecil",
+          "perbaikan": "badan satu path dengan 12 tonjolan pendek runcing, cahaya dalam kuning, inti ginjal biru mengilap 1,35x, fagosom bening berisi staph dan sisa sel",
+          "hasil": "mendekati acuan: jingga menyala, inti biru, fagosom terlihat; ujung tonjolan masih lancip, acuan membulat"
         }
       ],
       "lulus": false,
@@ -1391,6 +1605,36 @@
               "masalah": "lengan makrofag bilah panjang ke pojok",
               "penyebab": "tirus titik absolut",
               "perbaikan": "lengan relatif dalam translate",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s06-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s06-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 10. Lengan makrofag diperbaiki.",
+          "kritik": [
+            {
+              "masalah": "lengan tipis",
+              "penyebab": "sama dengan s04",
+              "perbaikan": "sama dengan s04",
               "hasil": ""
             }
           ],
@@ -1453,6 +1697,37 @@
               "masalah": "trombosit yang menambal sobekan tidak terlihat di still s07b",
               "penyebab": "keping r 36 di dekat dinding tertutup aliran dan kecil",
               "perbaikan": "gumpalan 3 keping r 44 menempel di sobekan dengan cahaya merah, sobekan lebih lebar",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s07-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s07-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s07-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 3,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 10. Still shot 2 masih menampilkan isi shot 1 (tanpa sobekan dan trombosit).",
+          "kritik": [
+            {
+              "masalah": "still shot 2 dan seterusnya bisa jatuh di shot lain",
+              "penyebab": "captions/T07/002/en.json baru berisi s01-s04; waktu shot s05 ke atas diperkirakan dan menyempit",
+              "perbaikan": "jalankan TTS EN untuk semua scene sebelum putaran berikutnya, lalu nilai ulang per shot",
               "hasil": ""
             }
           ],
@@ -1529,6 +1804,42 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s09-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s09-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 3,
+            "akurasi": 3,
+            "polesan": 3
+          },
+          "catatan": "Putaran 10. s09b kini pembuluh melengkung di jaringan; sel kemarin vs baru belum dibedakan di still.",
+          "kritik": [
+            {
+              "masalah": "sel kemarin dan baru tampak sama",
+              "penyebab": "still jatuh sebelum kata yesterday",
+              "perbaikan": "beri sel kemarin warna lebih pucat sejak awal",
+              "hasil": ""
+            },
+            {
+              "masalah": "still shot 2 dan seterusnya bisa jatuh di shot lain",
+              "penyebab": "captions/T07/002/en.json baru berisi s01-s04; waktu shot s05 ke atas diperkirakan dan menyempit",
+              "perbaikan": "jalankan TTS EN untuk semua scene sebelum putaran berikutnya, lalu nilai ulang per shot",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -1597,6 +1908,37 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s10-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s10-Master16x9-shot2.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s10-Master16x9-shot3.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 3,
+            "komposisi": 3,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 10.",
+          "kritik": [
+            {
+              "masalah": "still shot 2 dan seterusnya bisa jatuh di shot lain",
+              "penyebab": "captions/T07/002/en.json baru berisi s01-s04; waktu shot s05 ke atas diperkirakan dan menyempit",
+              "perbaikan": "jalankan TTS EN untuk semua scene sebelum putaran berikutnya, lalu nilai ulang per shot",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -1606,23 +1948,35 @@
         "produksi/render/T07/002/stills/s11-Master16x9-shot2.png"
       ],
       "skor": {
-        "siluet": 3,
-        "kompleksitas": 4,
-        "hierarki": 3,
+        "siluet": 4,
+        "kompleksitas": 3,
+        "hierarki": 4,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 3,
         "komposisi": 4,
         "kedalaman": 3,
-        "akurasi": 3,
+        "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 10. Figur lebih besar; masih seperti bidak, tapi metafora terbaca.",
+      "catatan": "Putaran 11. Tembok batu dan pion dihapus (keputusan kreator); pengepungan digambar dengan celah menyala, makrofag dan sel mast, barisan neutrofil di venula.",
       "kritik": [
         {
-          "masalah": "figur pasukan kaku seperti bidak",
-          "penyebab": "badan simetris tanpa pose",
-          "perbaikan": "condongkan badan ke arah celah, langkah bergantian",
+          "masalah": "pion dan tembok batu bertabrakan dengan jaringan kulit (kreator)",
+          "penyebab": "metafora literal benteng di atas irisan",
+          "perbaikan": "celah menyala, penjaga = makrofag + sel mast, bala bantuan = neutrofil di venula; 03-visual.json dan shows diperbarui",
+          "hasil": "metafora kini hanya di narasi"
+        },
+        {
+          "masalah": "irisan kulit berupa balok kotak di depan latar sel (kreator: jelek)",
+          "penyebab": "Irisan = kotak PotonganKulit + muka atas/kanan miring, Panggung memakai JaringanLatar",
+          "perbaikan": "penampang membujur ujung jari berbentuk jari (bantalan melengkung, ujung bulat, kuku di bawah), epidermis pita berderet sel mengikuti tepi, latar tanpa sel",
+          "hasil": "terbaca sebagai ujung jari di atas cakram cahaya; epidermis masih tipis di skala ini"
+        },
+        {
+          "masalah": "barisan neutrofil kecil sekali di 16:9",
+          "penyebab": "skala irisan",
+          "perbaikan": "pertimbangkan sisipan dekat di shot 2",
           "hasil": ""
         }
       ],
@@ -1663,6 +2017,36 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 10,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s11-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-10/s11-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 4,
+            "hierarki": 3,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 3,
+            "komposisi": 4,
+            "kedalaman": 3,
+            "akurasi": 3,
+            "polesan": 3
+          },
+          "catatan": "Putaran 10. Figur lebih besar; masih seperti bidak, tapi metafora terbaca.",
+          "kritik": [
+            {
+              "masalah": "figur pasukan kaku seperti bidak",
+              "penyebab": "badan simetris tanpa pose",
+              "perbaikan": "condongkan badan ke arah celah, langkah bergantian",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     }
@@ -1670,6 +2054,6 @@
   "kreator": {
     "disetujui": false
   },
-  "dirender": "2026-12-04T07:32:02.543Z",
-  "putaran": 9
+  "dirender": "2026-12-04T07:42:01.538Z",
+  "putaran": 10
 }

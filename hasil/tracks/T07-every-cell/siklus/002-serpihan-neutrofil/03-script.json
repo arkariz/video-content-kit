@@ -705,7 +705,7 @@
    "shots": [
     {
      "sentence": 1,
-     "show": "anchor map returns: the skin slice as a fortress wall with a breach where the splinter is; sentry figures hold the breach while columns of troops travel toward it on a road drawn as the vessel",
+     "show": "anchor map: the fingertip slice with a glowing torn gap in its top layer where the splinter is; the macrophage and mast cell glow beside the gap while a column of neutrophils rides the vessel toward it",
      "scale": "map",
      "motion": "the breach glows, the road traffic moves toward it",
      "transition": "iris",
@@ -722,7 +722,7 @@
     },
     {
      "sentence": 2,
-     "show": "the metaphor dissolves back into the real slice: the fortress wall becomes skin layers, the sentries become the macrophage and mast cell, the road becomes the vessel",
+     "show": "the same slice: the skin layers light up on skin, then the vessel and its neutrophils light up on blood",
      "scale": "map",
      "motion": "each metaphor piece morphs into its real counterpart on its word",
      "transition": "cut",
