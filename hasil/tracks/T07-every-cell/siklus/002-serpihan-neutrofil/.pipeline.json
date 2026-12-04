@@ -53,6 +53,54 @@
       "kode": 3,
       "detik": 0,
       "waktu": "2026-12-04T14:03:19.357Z"
+    },
+    {
+      "tahap": "kontrak",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-04T14:06:06.115Z"
+    },
+    {
+      "tahap": "qa-pra",
+      "kode": 0,
+      "detik": 1,
+      "waktu": "2026-12-04T14:06:06.975Z"
+    },
+    {
+      "tahap": "render",
+      "kode": 0,
+      "detik": 4623,
+      "waktu": "2026-12-04T15:23:09.681Z"
+    },
+    {
+      "tahap": "thumbnail",
+      "kode": 0,
+      "detik": 21,
+      "waktu": "2026-12-04T15:23:30.698Z"
+    },
+    {
+      "tahap": "qa",
+      "kode": 0,
+      "detik": 1,
+      "waktu": "2026-12-04T15:23:31.538Z"
+    },
+    {
+      "tahap": "paket-review",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-04T15:23:31.736Z"
+    },
+    {
+      "tahap": "rilis",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-04T15:23:31.967Z"
+    },
+    {
+      "tahap": "teks-rilis",
+      "kode": 3,
+      "detik": 0,
+      "waktu": "2026-12-04T15:23:31.974Z"
     }
   ]
 }

@@ -1,0 +1,114 @@
+{
+  "versi": 1,
+  "track": "T07",
+  "siklus": "002-serpihan-neutrofil",
+  "dibuat": "2026-12-04T15:23:31.952Z",
+  "kunci_manual": null,
+  "youtube": {
+    "kategori": "27",
+    "bahasa": "en",
+    "untuk_anak": false,
+    "promosi_berbayar": false
+  },
+  "items": [
+    {
+      "nama": "master",
+      "jadwal": "",
+      "subtitle": [
+        {
+          "bahasa": "en",
+          "file": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/publish/master.en.srt"
+        },
+        {
+          "bahasa": "id",
+          "file": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/publish/master.id.srt"
+        }
+      ],
+      "playlist": "",
+      "terjemahan": {
+        "judul": "",
+        "deskripsi": ""
+      },
+      "file": "produksi/render/T07/002/Master16x9-en.mp4",
+      "thumbnail": "produksi/render/T07/002/Thumbnail-A.png",
+      "judul": "You Just Got a Splinter. Here's What Happens Next",
+      "deskripsi": "Setelah menonton, penonton bisa menjelaskan apa yang terjadi di bawah kulit setelah tertusuk serpihan: alarm radang, neutrofil keluar dari pembuluh dan memburu bakteri, kenapa ia cepat mati, dan kapan serta dari apa nanah terbentuk.\n\n0:00 The splinter\n0:55 Who is there\n2:56 The alarm\n4:14 The escape\n5:02 The hunt\n6:27 The net\n6:53 The timer\n7:36 The white stuff\n8:36 The honest part\n9:02 Repair\n\nNarration uses a synthetic voice.\n\nSources:\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response\nhttps://pubmed.ncbi.nlm.nih.gov/17717539/\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin\nhttps://www.cdc.gov/staphylococcus-aureus/about/index.html\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6244748/\nhttps://cwoer.ccbcmd.edu/science/microbiology/lab%20manual/lab1/gpstaph.html\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/4-6-tissue-injury-and-aging\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10050134/\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3879961/\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3545676/\nhttps://pubmed.ncbi.nlm.nih.gov/15001782/\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4450319/\nhttps://www.msdmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/abscesses\nhttps://www.aafp.org/pubs/afp/issues/2003/0615/p2557.html\nhttps://www.cincinnatichildrens.org/health/s/splinters\n\n#splinter #neutrophil #whitebloodcells",
+      "tag": [
+        "splinter",
+        "neutrophil",
+        "white blood cells",
+        "pus",
+        "inflammation",
+        "immune system",
+        "macrophage",
+        "human body",
+        "cell biology",
+        "science animation"
+      ],
+      "komentar": ""
+    },
+    {
+      "nama": "S1-squeeze-out",
+      "jadwal": "",
+      "subtitle": [
+        {
+          "bahasa": "en",
+          "file": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/publish/S1-squeeze-out.en.srt"
+        },
+        {
+          "bahasa": "id",
+          "file": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/publish/S1-squeeze-out.id.srt"
+        }
+      ],
+      "playlist": "",
+      "terjemahan": {
+        "judul": "",
+        "deskripsi": ""
+      },
+      "file": "produksi/render/T07/002/Short9x16-S1-squeeze-out-en.mp4",
+      "thumbnail": "produksi/render/T07/002/Thumbnail-Short-S1-squeeze-out.png",
+      "judul": "This cell has to break out of your blood to fight for you.",
+      "deskripsi": "This cell has to break out of your blood to fight for you.\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#splinter #neutrophil #whitebloodcells #Shorts",
+      "tag": [
+        "splinter",
+        "neutrophil",
+        "white blood cells",
+        "shorts"
+      ],
+      "komentar": ""
+    },
+    {
+      "nama": "S2-white-dot",
+      "jadwal": "",
+      "subtitle": [
+        {
+          "bahasa": "en",
+          "file": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/publish/S2-white-dot.en.srt"
+        },
+        {
+          "bahasa": "id",
+          "file": "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/publish/S2-white-dot.id.srt"
+        }
+      ],
+      "playlist": "",
+      "terjemahan": {
+        "judul": "",
+        "deskripsi": ""
+      },
+      "file": "produksi/render/T07/002/Short9x16-S2-white-dot-en.mp4",
+      "thumbnail": "produksi/render/T07/002/Thumbnail-Short-S2-white-dot.png",
+      "judul": "That white dot by your splinter is mostly you.",
+      "deskripsi": "That white dot by your splinter is mostly you.\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#splinter #neutrophil #whitebloodcells #Shorts",
+      "tag": [
+        "splinter",
+        "neutrophil",
+        "white blood cells",
+        "shorts"
+      ],
+      "komentar": ""
+    }
+  ],
+  "persetujuan": null,
+  "hasil": {},
+  "checklist": {}
+}

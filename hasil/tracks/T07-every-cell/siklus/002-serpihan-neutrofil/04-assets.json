@@ -1,5 +1,40 @@
 {
-  "renders": [],
+  "renders": [
+    {
+      "file": "render/T07/002/Master16x9-en.mp4",
+      "comp": "Master16x9",
+      "lang": "en",
+      "cut": null
+    },
+    {
+      "file": "render/T07/002/Short9x16-S1-squeeze-out-en.mp4",
+      "comp": "Short9x16",
+      "lang": "en",
+      "cut": "S1-squeeze-out"
+    },
+    {
+      "file": "render/T07/002/Short9x16-S2-white-dot-en.mp4",
+      "comp": "Short9x16",
+      "lang": "en",
+      "cut": "S2-white-dot"
+    },
+    {
+      "file": "render/T07/002/Thumbnail-A.png",
+      "comp": "Thumbnail"
+    },
+    {
+      "file": "render/T07/002/Thumbnail-B.png",
+      "comp": "Thumbnail"
+    },
+    {
+      "file": "render/T07/002/Thumbnail-Short-S1-squeeze-out.png",
+      "comp": "ThumbnailShort"
+    },
+    {
+      "file": "render/T07/002/Thumbnail-Short-S2-white-dot.png",
+      "comp": "ThumbnailShort"
+    }
+  ],
   "ucapan_diterima": {
     "tanggal": "2026-12-04",
     "scenes": [
