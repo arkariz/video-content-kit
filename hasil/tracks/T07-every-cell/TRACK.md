@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 002-serpihan-neutrofil
-langkah_berikutnya: "siklus 002: still putaran 22 (polesan kelompok 1-2: kedalaman dermis di penampang kulit, panel s22 diperbesar) dinilai; 20 dari 45 adegan lulus versi agen. Sisa: polesan 3 di 25 adegan (antara lain s01, s04, s05, s07-s11, s13, s16, s18-s22, s24, s30-s32, s35, s36, s38, s39, s41, s45), s22 isi panel tipis, s39 serpihan kecil di still. Berikutnya: kreator meninjau set still penuh (setuju atau minta putaran lagi), lalu QA anti-slop sebelum render (tanpa TTS ID)"
-menunggu_keputusan: null
+langkah_berikutnya: "siklus 002: kreator menyetujui semua still (2026-12-04). Gate still di still.mjs masih menahan render karena 25 adegan dinilai agent polesan 3 (pengecualian_kreator dicatat per adegan). Setelah keputusan gate: QA anti-slop sebelum render (tanpa TTS ID), lalu render"
+menunggu_keputusan: "Gate still menolak 25 adegan berpolesan 3 meski kreator sudah setuju. Opsi: (a) putaran polesan sampai skor 4 (rekomendasi agent bila waktu cukup), (b) sesi terpisah menambah dukungan pengecualian_kreator di scripts/pipeline/still.mjs, (c) terima skor dan tunda render"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
