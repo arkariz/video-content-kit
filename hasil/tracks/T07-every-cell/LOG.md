@@ -71,3 +71,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-04: Still putaran 21: jaring ikan belah ketupat di s29, pangkal serpihan di panel luar s15, granul mengalir ke venula s14, sel merah s17 berbayang, tumpukan gugur s35 digeser, label 9:16 s07 dan s21 diturunkan. 9:16 kelompok 1-2 dirender ulang dan dicek. 17 adegan lulus versi agen.
 - 2026-12-04: Still putaran 22: penampang kulit diberi gradasi kedalaman dermis dan bayangan kontak di bawah epidermis (s02, s03, s05, s15, s36, s39, s40, s41), panel BETWEEN s22 diperbesar. 20 adegan lulus versi agen.
 - 2026-12-04: Kreator menyetujui semua still s01-s45 lewat halaman tinjauan. 25 adegan tetap dinilai agent polesan 3 dan dicatat sebagai pengecualian_kreator; gate still.mjs masih menahan render.
+- 2026-12-04: Kreator memilih menambah dukungan pengecualian_kreator di gate still (commit bbdc964). Gate still T07 002 lulus dengan 25 temuan pengecualian kreator.
