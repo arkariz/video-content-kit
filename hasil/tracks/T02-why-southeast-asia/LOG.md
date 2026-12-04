@@ -99,3 +99,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-03: Status 004 disamakan dengan hasil di dashboard rilis: tayang (2026-11-30).
 - 2026-12-03: Status 005 disamakan dengan hasil di dashboard rilis: siap-publish (2026-12-03).
 - 2026-12-03: Status 005 disamakan dengan hasil di dashboard rilis: tayang (2026-12-03).
+- 2026-12-04: Feedback luar 'formula video 001' dinilai terhadap data dan dicatat di learnings.md (2 poin dibantah, 1 mekanisme tidak terbukti, 1 belum terbukti); gate fokus topik 3 long-form berikutnya diajukan di menunggu_keputusan (pengganti catatan 005 yang sudah tayang).

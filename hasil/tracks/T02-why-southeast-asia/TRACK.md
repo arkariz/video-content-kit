@@ -10,7 +10,7 @@ jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
 langkah_berikutnya: "006 (Short C1, 10 Des): draf di branch T02-006 (belum digabung ke main), menunggu persetujuan naskah; C2 14 Des perlu riset dan naskah. 005 tayang 3 Des"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
-menunggu_keputusan: "005: jadwal tayang dan SETUJU di dashboard rilis"
+menunggu_keputusan: "Fokus topik 3 long-form berikutnya (dasar: learnings.md bagian 'Feedback luar formula video 001'). Opsi: (1) [rekomendasi] pilar 1 saja (infrastruktur dan transportasi Indonesia) untuk 3 long-form berikutnya, Shorts juga dari topik yang sama, draf Short C1 setir kiri di branch T02-006 ditunda; data 005 (sekitar 10 Des) dipakai untuk memilih sudut long-form pertama; (2) pilar 1 untuk long-form, Shorts tetap paket V2 (C1 setir kiri 10 Des, C2 bahasa 14 Des); (3) tidak dipersempit, tunggu data 7 hari 005 dulu lalu putuskan; (4) tolak, ikuti jadwal yang ada. Kriteria V2 di validasi/rencana.md tidak berubah di opsi mana pun"
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---

@@ -47,3 +47,15 @@ Uji pada long-form T02 berikutnya yang naskahnya belum dikunci. Aturan ini melen
 **Cara mengukur:** CTR long-form dan tetap menonton (Shorts), median per kelompok, pada umur tayang yang sama (7 hari). Paket V2 dan ambang di `validasi/rencana.md` tidak berubah.
   - Data 7 hari 001 (2026-12-03, `analitik/retensi-001-2026-12-03.md`): 64,9% di 0:30, 42,1% di 1:34; penurunan tajam di detik 6, 12, 18, 24, 29, termasuk saat "Four players run this story". Mendukung dugaan, masih 1 video; ini angka dasar pembanding.
   - Data 2026-12-03 (Studio): 003 B1 27,3% dan B2 27,8% tetap menonton. Keduanya Short pembanding yang jawabannya baru mulai detik 16,9 dan 24,7; Short 001 dan 002 36,5 sampai 58,0%. Searah dengan aturan uji, tetapi topik dan tanggal tayang ikut berbeda, dan belum ada Short yang memakai aturan ini.
+
+### Feedback luar "formula video 001" (dinilai 2026-12-04, data `analitik/youtube-2026-12-03.md` dan `studio-2026-12-03-tabel.csv`)
+
+Kreator menempelkan saran dari luar (4 langkah). Dinilai terhadap data channel; belum ada yang jadi aturan tetap.
+
+1. **Kait global-lokal menarik dua kelompok penonton: dibantah.** Penonton 001 long-form 96,9% Indonesia (SG 53, MY 40 view). Short 001 A1 93%, A2 100% Indonesia. Hipotesis track (penonton global) belum terlihat; dibawa ke penilaian V2 2027-01-03.
+2. **Formula topik 001 (konflik nyata, dampak harian): belum terbukti, n=1.** 002 GTA punya paradoks dan perbandingan negara tetapi CTR 2,4%. Pembanding bersih: 005 (topik KRL yang sama, tayang 2026-12-03). Cek data 7 hari sekitar 2026-12-10: bila 005 CTR >=4% dan rata-rata ditonton >=30%, topik ikut menjelaskan; bila jauh di bawah, penyebab utamanya packaging, efek video pertama, atau momen berita 001.
+3. **"YouTube berhenti memberi impresi bila penonton keluar sebelum 90 detik": mekanisme tidak terbukti.** 003 hanya 373 impresi dengan CTR 1,6% dan 8 engaged view; macet di klik sebelum retensi berpengaruh. Aturan "90 detik pertama" di atas tetap berlaku; yang perlu ditambah adalah uji judul dan thumbnail.
+4. **Shorts sebagai uji topik sebelum long-form (ambang 1.500 sampai 2.000 view): dibantah.** Short di atas 1.000 view sementara long-form topik sama gagal: 002 B1 1.342 vs 106; 003 B2 1.229 vs 60; 004 B2 1.120 vs 12. Long-form 001 tidak menerima view dari Shorts. View Short tidak dipakai untuk memprediksi long-form.
+5. **Fokus satu tema beberapa video berturut-turut: diterima sebagai uji, lewat gate kreator** (lihat `menunggu_keputusan` di TRACK.md). Dalam 8 hari tayang 5 long-form dengan 4 topik berbeda (kereta, GTA, Jawa, karhutla, kereta). Klaim "Up Next berantai setelah 3 sampai 4 video" masih dugaan.
+
+**Cara mengukur (bila fokus disetujui):** CTR long-form, rata-rata ditonton, porsi trafik browse dan suggested (RELATED_VIDEO), dan view antar-video dalam tema, dibandingkan dengan 002 sampai 004 pada umur tayang 7 hari.
