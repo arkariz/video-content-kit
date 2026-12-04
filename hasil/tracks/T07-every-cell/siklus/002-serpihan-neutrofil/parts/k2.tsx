@@ -4,7 +4,7 @@
 // Metafora: konvoi truk di bahu jalan (s18c). Panel "infected?" di s16c adalah tebakan yang ditolak.
 import React from "react";
 import { Easing } from "remotion";
-import { Frame, Lapis, mix, seg, shot, useShot } from "@r3";
+import { Frame, Lapis, R, mix, seg, shot, useShot } from "@r3";
 import type { V2 } from "@r3/art";
 import { Eritrosit } from "../../001-sel-darah-merah/parts/biologi";
 import { Gelap, Langit, Palet } from "../../001-sel-darah-merah/parts/sinema";
@@ -13,6 +13,7 @@ import { DalamVenula, k } from "./hero";
 import { CincinWaktu, Irisan, Makrofag, PotonganKulit, SelMast, Venula, halus, kotakT } from "./aset2";
 import { Dermis, JariSerpih, LuarJari, Panggung, PutihLain, W, geo } from "./k1";
 
+const f = (n: number) => n.toFixed(1);
 const clamp = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const L = (x: number, y: number): [number, number, "none"] => [x, y, "none"];
 const DIND = 790, ATAS = DIND - 55; // dinding bawah DalamVenula dan permukaan atas sel endotel
@@ -72,7 +73,7 @@ const S12a: React.FC = () => {
   return (
     <Panggung S={S} t={t} cam={cam} vertical={vertical}>
       <Irisan cx={g.cx} cy={g.cy} s={g.s} S={S} t={t} cincin={1} jam={0} radang={0.2}
-        atasIris={<g><Cahaya x={g.cx} y={g.y + g.h + 60 * g.s - 86 * g.s} r={300 * g.s} c="#ffe24a" o={0.8 * kilat} /><circle cx={g.cx} cy={g.y + g.h + 60 * g.s - 86 * g.s} r={14 * g.s * (0.6 + kilat)} fill="#fff8d0" opacity={kilat} /></g>} />
+        atasIris={<g><Cahaya x={g.cx} y={g.y + g.h + 60 * g.s + 86 * g.s} r={260 * g.s} c="#ffe24a" o={0.85 * kilat} /><circle cx={g.cx} cy={g.y + g.h + 60 * g.s + 86 * g.s} r={18 * g.s * (0.6 + kilat)} fill="#fff8d0" opacity={kilat} /><ellipse cx={g.cx} cy={g.y + g.h + 60 * g.s + 86 * g.s} rx={70 * g.s * kilat} ry={22 * g.s * kilat} fill="none" stroke="#fff3a0" strokeWidth={4 * g.s} opacity={kilat * 0.8} /></g>} />
     </Panggung>);
 };
 const S12b: React.FC = () => {
@@ -117,6 +118,9 @@ const S14: React.FC = () => {
     {Array.from({ length: 12 }, (_, i) => { const x = 200 + i * 150, u = ((t * 0.5 + i * 0.37) % 1) * bocor, y = vy + (i % 2 ? -1 : 1) * (60 * lebar + u * 120);
       return <g key={i} opacity={bocor * (1 - u * 0.6)}><circle cx={x} cy={y} r={11} fill="#9ae8ff" opacity={0.7} /><circle cx={x - 3} cy={y - 3} r={4} fill="#fff" opacity={0.8} /></g>; })}
     <SelMast x={mx} y={vertical ? 420 : 380} r={vertical ? 80 : 100} S={S} t={t} lepas={lepas} nyala={0.5} />
+    {/* awan granul ungu dari sel mast melayang ke pembuluh  */}
+    {Array.from({ length: 22 }, (_, i) => { const my = vertical ? 420 : 380, u = ((t * 0.28 + R(i, 141)) % 1), a = (R(i, 142) - 0.5) * 2.2, x = mx + Math.cos(a) * (40 + u * (vertical ? 260 : 420)) * (i % 2 ? 1 : -0.6), y = mix(my + 40, vy - 70, u) + Math.sin(u * 6 + i) * 18, rr = 7 + R(i, 143) * 7;
+      return <g key={`g${i}`} opacity={lepas * Math.sin(u * Math.PI)}><circle cx={f(x)} cy={f(y)} r={rr * 1.8} fill="#c87aff" opacity={0.25} /><circle cx={f(x)} cy={f(y)} r={rr} fill="#a04ae0" /><circle cx={f(x - rr * 0.3)} cy={f(y - rr * 0.3)} r={rr * 0.35} fill="#f0d8ff" /></g>; })}
   </Dermis>);
 };
 
@@ -150,7 +154,7 @@ const Luar: React.FC<{ t: number; merah: number; bengkak: number }> = ({ t, mera
   return (<Palet p={LANGIT_LUAR}>
     <Langit S={S} t={t} kuat={0.8} />
     <g transform={`translate(140 300) scale(${0.62 * (1 + bengkak * 0.06)})`}>
-      <JariSerpih t={t} vertical={false} S={S} merah={merah} />
+      <JariSerpih t={t} vertical={false} S={S} merah={merah} tampak={0.85} />
       {merah > 0 && <g><Cahaya x={771} y={684} r={260} c="#ff2a2a" o={0.7 * merah} /><ellipse cx={771} cy={684} rx={110} ry={70} fill="#ff5a4a" opacity={0.35 * merah} /></g>}
     </g>
   </Palet>);
@@ -267,7 +271,7 @@ const S17c: React.FC = () => {
     <Lapis cam={cam} d={1}>
       <g transform="translate(960 540) scale(1.25 1.05) translate(-960 -540)"><MosaikEndotel y0={-120} y1={1250} S={S} o={0.92} /></g>
       <Cahaya x={vertical ? 1000 : 1250} y={560} r={380} c="#ffb070" o={0.3} />
-      {[0, 1, 2].map((i) => <Eritrosit key={i} x={((t * 200 + i * 800) % 2400) - 200} y={260 + i * 280} r={60} S={S} tilt={0.3} rot={i * 30} t={t} seed={i} w={undefined} />)}
+      {[0, 1, 2].map((i) => { const x = ((t * 200 + i * 800) % 2400) - 200, y = 260 + i * 280; return <g key={i}><Cahaya x={x + 26} y={y + 46} r={110} c="#2a0618" o={0.55} /><Eritrosit x={x} y={y} r={60 * (0.9 + i * 0.1)} S={S} tilt={0.25 + i * 0.22} rot={i * 40 - 20} t={t} seed={i} w={undefined} /></g>; })}
     </Lapis>
     <Gelap S={S} o={0.45} />
   </Frame></Palet>);

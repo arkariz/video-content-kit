@@ -117,7 +117,8 @@ const S35b: React.FC = () => {
     {ganda > 0.4 && <Staph x={S[0] - (vertical ? 150 : 200)} y={S[1] + 60} r={vertical ? 13 : 16} n={Math.round(mix(3, 14, ganda))} S={S} t={t} seed={9} />}
     {Array.from({ length: 7 }, (_, i) => { const { u, x, y } = keluar(i); return <g key={i} opacity={clamp(u * 6) * clamp((1 - u) * 5)}><PutihLain x={x} y={y} r={vertical ? 46 : 58} S={S} t={t} seed={i + 90} nyala={0.5} /></g>; })}
     {/* tumpukan sel yang gugur di samping serpihan */}
-    {Array.from({ length: Math.round(12 * tumpuk) }, (_, i) => { const px = S[0] - (vertical ? 40 : 60) - (i % 5) * (vertical ? 36 : 48), py = S[1] + 220 - Math.floor(i / 5) * (vertical ? 34 : 44); return <g key={`m${i}`} transform={`translate(${f(px)} ${f(py)}) scale(1 0.7) translate(${f(-px)} ${f(-py)})`}><Paket x={px} y={py} r={vertical ? 32 : 42} S={S} t={t} p={1} /></g>; })}
+    {tumpuk > 0 && <Cahaya x={S[0] - (vertical ? 200 : 380)} y={S[1] + 300} r={vertical ? 220 : 320} c="#c8b8ff" o={0.45 * tumpuk} />}
+    {Array.from({ length: Math.round(11 * tumpuk) }, (_, i) => { const px = S[0] - (vertical ? 110 : 220) - (i % 4) * (vertical ? 52 : 78) - Math.floor(i / 4) * (vertical ? 22 : 36), py = S[1] + 340 - Math.floor(i / 4) * (vertical ? 44 : 58) + (R(i, 131) - 0.5) * 16, rr = (vertical ? 40 : 54) * (0.85 + R(i, 132) * 0.3); return <g key={`m${i}`} transform={`translate(${f(px)} ${f(py)}) rotate(${f((R(i, 133) - 0.5) * 50)}) scale(1 0.66) translate(${f(-px)} ${f(-py)})`}><Paket x={px} y={py} r={rr} S={S} t={t} p={1} /></g>; })}
     <Neutrofil x={S[0] - (vertical ? 260 : 420)} y={S[1] + 20} r={vertical ? 80 : 100} S={S} t={t} rim />
   </Dermis>);
 };
@@ -164,7 +165,7 @@ const SelPucat: React.FC<{ t: number; hijau?: number }> = ({ t, hijau = 0 }) => 
     <rect x={-100} y={-100} width={1200} height={1300} fill="#3a2a1a" />
     <Cahaya x={480} y={500} r={700} c="#ffe8a0" o={0.5} />
     {Array.from({ length: 34 }, (_, i) => { const x = 40 + (i % 6) * 175 + (Math.floor(i / 6) % 2) * 85 + (R(i, 121) - 0.5) * 90, y = 140 + Math.floor(i / 6) * 160 + (R(i, 122) - 0.5) * 80, r = 62 + R(i, 123) * 48, sy = 0.62 + R(i, 124) * 0.35, rot = (R(i, 125) - 0.5) * 70;
-      return <g key={i} transform={`translate(${f(x)} ${f(y)}) rotate(${f(rot)}) scale(1 ${f(sy)}) translate(${f(-x)} ${f(-y)})`}><Paket x={x} y={y} r={r} S={S} t={t} p={1} /></g>; })}
+      return <g key={i} transform={`translate(${f(x)} ${f(y)}) rotate(${f(rot)}) scale(1 ${f(sy)}) translate(${f(-x)} ${f(-y)})`}><Paket x={x} y={y} r={r} S={S} t={t} p={1} /><circle cx={f(x)} cy={f(y)} r={f(r * 0.95)} fill={["#fff0b0", "#ffe8c8", "#f8f0d8"][i % 3]} opacity={0.18 + R(i, 126) * 0.3} /></g>; })}
     <rect x={-100} y={-100} width={1200} height={1300} fill="#fff0c0" opacity={0.25} />
     {hijau > 0 && <rect x={-100} y={-100} width={1200} height={1300} fill="#7aff9a" opacity={0.2 * hijau} />}
   </g>);
@@ -240,10 +241,12 @@ const S39b: React.FC = () => {
     <Lapis cam={cam} d={0.25}><Langit S={S} t={t} kuat={0.7} /></Lapis>
     <PotonganKulit x={x0} y={y0} w={w} h={h} S={S} t={t} isiPembuluh={0.7} sorotEpi={0.3} />
     {/* lapisan terluar terangkat dan mengelupas, membawa serpihan kecil */}
-    {Array.from({ length: 5 }, (_, i) => { const px = cx - 300 + i * 150, lepas = clamp(naik * 1.4 - Math.abs(i - 2) * 0.15), dy = -lepas * 260, rot = (i - 2) * 8 * lepas;
-      return <g key={i} transform={`translate(${f(px)} ${f(y0 + 8 + dy)}) rotate(${f(rot)})`} opacity={1 - 0.5 * lepas}>
-        <path d={kotakT(-78, -14, 156, 28, 12)} fill="#f6d2bc" /><path d={kotakT(-74, -12, 148, 10, 5)} fill="#fff0e4" />
-        {i === 2 && <g transform="translate(-60 -2)"><SerpihKayu x={0} y={0} len={120} w={14} a={4} S={S} /></g>}
+    {Array.from({ length: 5 }, (_, i) => { const px = cx - 400 + i * 200, lepas = clamp(naik * 1.4 - Math.abs(i - 2) * 0.15), dy = -lepas * 220, rot = (i - 2) * 9 * lepas, ku = 18 * lepas;
+      return <g key={i} transform={`translate(${f(px)} ${f(y0 + 8 + dy)}) rotate(${f(rot)})`} opacity={1 - 0.35 * lepas}>
+        <path d={`M-104 ${f(-ku)}Q0 ${f(ku * 0.6 - 22)} 104 ${f(-ku)}L104 ${f(18 - ku)}Q0 ${f(ku * 0.6 + 14)} -104 ${f(18 - ku)}Z`} fill="#2a0a2a" opacity={0.3} transform="translate(6 14)" />
+        <path d={`M-104 ${f(-ku)}Q0 ${f(ku * 0.6 - 22)} 104 ${f(-ku)}L104 ${f(18 - ku)}Q0 ${f(ku * 0.6 + 14)} -104 ${f(18 - ku)}Z`} fill="#f2c8b0" />
+        <path d={`M-100 ${f(-ku - 2)}Q0 ${f(ku * 0.6 - 24)} 100 ${f(-ku - 2)}L100 ${f(6 - ku)}Q0 ${f(ku * 0.6 - 14)} -100 ${f(6 - ku)}Z`} fill="#fff2e8" />
+        {i === 2 && <g transform="translate(-110 -10)"><SerpihKayu x={0} y={0} len={220} w={26} a={4} S={S} /></g>}
       </g>; })}
     <Gelap S={S} o={0.45} />
   </Frame></Palet>);
@@ -332,7 +335,7 @@ const S41b: React.FC = () => {
 /* ---------------- s42 ---------------- */
 /** tepi kulit yang tumbuh menutup luka: lapisan dermis, sel epidermis berderet, lapisan tanduk; ujung membulat ke arah celah */
 const TepiKulit: React.FC<{ dari: number; ke: number; kiri: boolean; t: number }> = ({ dari, ke, kiri, t }) => {
-  const a = Math.min(dari, ke), b = Math.max(dari, ke), y0 = 40, ujung = kiri ? b : a, arah = kiri ? 1 : -1;
+  const a = Math.min(dari, ke), b = Math.max(dari, ke), y0 = 130, ujung = kiri ? b : a, arah = kiri ? 1 : -1;
   const bentuk = (atas: number, bawah: number, m: number) => kiri
     ? `M${a} ${atas}L${f(b - m)} ${atas}Q${b} ${atas} ${b} ${f((atas + bawah) / 2)}Q${b} ${bawah} ${f(b - m * 1.6)} ${bawah}L${a} ${bawah}Z`
     : `M${b} ${atas}L${f(a + m)} ${atas}Q${a} ${atas} ${a} ${f((atas + bawah) / 2)}Q${a} ${bawah} ${f(a + m * 1.6)} ${bawah}L${b} ${bawah}Z`;
@@ -387,16 +390,17 @@ const S43 = (tahap: Tahap43): React.FC => () => {
     <Irisan cx={g.cx} cy={g.cy} s={z} S={S} t={t} radang={radang} cincin={1} jam={jam}>
       {tahap === "menit" && <g>
         {Array.from({ length: Math.round(6 * u) }, (_, i) => <Trombosit key={i} x={E[0] + 10 * z + (i % 3) * 12 * z} y={E[1] + 40 * z + Math.floor(i / 3) * 10 * z} r={9 * z} S={S} t={t} seed={i} />)}
-        {[0, 1].map((i) => { const v = ((t * 0.6 + i * 0.5) % 1); return <circle key={i} cx={E[0]} cy={E[1] + 50 * z} r={(30 + v * 160) * z} fill="none" stroke="#3ed6c4" strokeWidth={6 * z} opacity={0.8 * (1 - v)} />; })}
+        {[0, 1].map((i) => { const v = ((t * 0.6 + i * 0.5) % 1); return <circle key={i} cx={E[0]} cy={E[1] + 50 * z} r={(30 + v * 160) * z} fill="none" stroke="#7af0e0" strokeWidth={11 * z} opacity={1 - v} />; })}
+        <Cahaya x={E[0]} y={E[1] + 50 * z} r={150 * z} c="#3ed6c4" o={0.7} />
       </g>}
       {tahap === "jam" && Array.from({ length: 6 }, (_, i) => { const q = 0.5 + i * 0.06, [px, py] = pos(q), keluar = seg(u, i * 0.12, i * 0.12 + 0.4); return <Neutrofil key={i} x={px} y={py - keluar * 50 * z} r={14 * z} S={S} t={t} seed={i + 3} lobus={3} nyala={0.7} rim={i === 2} />; })}
       {tahap === "jejak" && <g>
         {Array.from({ length: 7 }, (_, i) => { const [px, py] = pos(0.55 + i * 0.04), v = seg(u, i * 0.08, 0.6 + i * 0.05); return <Neutrofil key={i} x={mix(px, E[0] - (20 - i * 8) * z, v)} y={mix(py - 40 * z, E[1] + (90 + (i % 3) * 20) * z, v)} r={13 * z} S={S} t={t} seed={i + 3} lobus={3} nyala={0.8} />; })}
         <g opacity={Math.sin(seg(u, 0.6, 1) * Math.PI)}><Jaring C={[E[0] + 40 * z, E[1] + 110 * z]} buka={1} t={t} panjang={70 * z} n={8} /></g>
       </g>}
-      {tahap === "nanah" && <ellipse cx={E[0] - 10 * z} cy={E[1] + 100 * z} rx={70 * z * (0.3 + 0.7 * u)} ry={45 * z * (0.3 + 0.7 * u)} fill={NANAH} opacity={0.9} />}
+      {tahap === "nanah" && <g><ellipse cx={E[0] - 10 * z} cy={E[1] + 100 * z} rx={86 * z * (0.3 + 0.7 * u)} ry={58 * z * (0.3 + 0.7 * u)} fill="#e0443a" opacity={0.35} /><Nanah x={E[0] - 10 * z} y={E[1] + 100 * z} rx={70 * z} ry={45 * z} t={t} p={0.3 + 0.7 * u} S={S} sc={0.22 * z} /></g>}
       {tahap === "hari" && <g>
-        <ellipse cx={E[0] - 10 * z} cy={E[1] + 100 * z} rx={70 * z * (1 - u)} ry={45 * z * (1 - u)} fill={NANAH} opacity={0.9} />
+        {u < 0.95 && <Nanah x={E[0] - 10 * z} y={E[1] + 100 * z} rx={70 * z} ry={45 * z} t={t} p={1 - u} S={S} sc={0.22 * z} />}
         <Cahaya x={E[0]} y={E[1] + 100 * z} r={g.w * 0.3} c="#3ed6c4" o={0.8 * u} />
         {[[-60, 110], [70, 140]].map(([dx, dy], i) => <Makrofag key={i} x={E[0] + dx * z} y={E[1] + dy * z} r={28 * z} S={S} t={t} seed={i + 5} nyala={0.5} />)}
       </g>}
@@ -415,12 +419,12 @@ const S44a: React.FC = () => {
 };
 const S44b: React.FC = () => {
   const { t, word, vertical, cam } = useShot();
-  const sq = W(word, "squeezed", 1), celah = vertical ? 1000 : 1080, nyala = 0.5 + 0.5 * seg(t, sq - 0.4, sq + 0.4), S: V2 = [1300, 300];
-  return (<DalamVenula S={S} t={t} cam={cam} vertical={vertical} serpih nyala={0.3} celahX={celah} buka={2}>
-    <Cahaya x={celah} y={790} r={180} c="#ffe24a" o={0.5 * nyala} />
-    <path d={`M${celah} 731L${celah} 845`} stroke="#ffe24a" strokeWidth={8} strokeLinecap="round" opacity={0.9 * nyala} />
-    <path d={`M${celah} 731L${celah} 845`} stroke="#fff8d0" strokeWidth={3} strokeLinecap="round" />
-    {(() => { const u = seg(t, sq - 1, sq + 1.2, Easing.inOut(Easing.cubic)), cy = mix(700, 900, u), pinch = Math.sin(u * Math.PI); return <g transform={`translate(${celah} ${f(cy)}) scale(${f(1 - 0.45 * pinch)} ${f(1 + 0.35 * pinch)}) translate(${-celah} ${f(-cy)})`}><Neutrofil x={celah} y={cy} r={vertical ? 62 : 70} S={S} t={t} rim nyala={0.8} /></g>; })()}
+  const sq = W(word, "squeezed", 1), celah = vertical ? 1000 : 1080, nyala = 0.5 + 0.5 * seg(t, sq - 0.4, sq + 0.4), S: V2 = [1300, 300], dd = vertical ? 600 : 790;
+  return (<DalamVenula S={S} t={t} cam={cam} vertical={vertical} serpih nyala={0.3} celahX={celah} buka={2} dinding={dd}>
+    <Cahaya x={celah} y={dd} r={180} c="#ffe24a" o={0.5 * nyala} />
+    <path d={`M${celah} ${dd - 59}L${celah} ${dd + 55}`} stroke="#ffe24a" strokeWidth={8} strokeLinecap="round" opacity={0.9 * nyala} />
+    <path d={`M${celah} ${dd - 59}L${celah} ${dd + 55}`} stroke="#fff8d0" strokeWidth={3} strokeLinecap="round" />
+    {(() => { const u = seg(t, sq - 1, sq + 1.2, Easing.inOut(Easing.cubic)), cy = mix(dd - 90, dd + 110, u), pinch = Math.sin(u * Math.PI); return <g transform={`translate(${celah} ${f(cy)}) scale(${f(1 - 0.45 * pinch)} ${f(1 + 0.35 * pinch)}) translate(${-celah} ${f(-cy)})`}><Neutrofil x={celah} y={cy} r={vertical ? 62 : 70} S={S} t={t} rim nyala={0.8} /></g>; })()}
   </DalamVenula>);
 };
 
