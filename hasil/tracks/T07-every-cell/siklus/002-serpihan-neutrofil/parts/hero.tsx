@@ -8,7 +8,7 @@ import type { KunciKamera, ShotOpts } from "@r3";
 import type { V2 } from "@r3/art";
 import { Eritrosit } from "../../001-sel-darah-merah/parts/biologi";
 import { Buram, Butir, Gelap, Langit, Palet } from "../../001-sel-darah-merah/parts/sinema";
-import { Cahaya, DindingVenula, PapanKayu, jariTitik, sabit, LANGIT_JARINGAN, LANGIT_LUAR, LANGIT_PEMBULUH, Neutrofil, NeutrofilJamPasir, SerpihKayu, Serat, Staph, Trombosit, UjungJari, pudar, type Warna } from "./sel";
+import { Cahaya, DindingVenula, NEUTROFIL_APUS, PapanKayu, jariTitik, sabit, LANGIT_JARINGAN, LANGIT_LUAR, LANGIT_PEMBULUH, Neutrofil, NeutrofilJamPasir, SerpihKayu, Serat, Staph, Trombosit, UjungJari, pudar, type Warna } from "./sel";
 
 export const atau = (x: number, c: number) => (Number.isFinite(x) ? x : c);
 export const k = (opts: ShotOpts, kamera: KunciKamera[]) => ({ paralaks: true, ...opts, kamera });
@@ -115,7 +115,7 @@ export const S08b: React.FC = () => {
         <rect x={cx - R0} y={cy - R0} width={R0 * 2} height={R0 * 2} fill="#f8e4ec" />
         {Array.from({ length: 22 }, (_, i) => { const a = i * 2.399, q = R0 * Math.sqrt((i + 0.5) / 22) * 1.05; const x = cx + Math.cos(a) * q, y = cy + Math.sin(a) * q;
           return Math.hypot(x - cx, y - cy) < R0 * 0.3 ? null : <Eritrosit key={i} x={x} y={y} r={R0 * 0.12} S={S} tilt={0.05} rot={i * 30} t={0} seed={i} w={PUCAT} />; })}
-        <Neutrofil x={cx} y={cy} r={R0 * 0.2} S={S} t={t} lobus={4} nyala={0} wb={["#b8a0d0", "#d4c0e6", "#ece0f6", "#ffffff"]} wi={["#2a0a52", "#40147a", "#5a24a0", "#8a5ad0"]} butir="#c89ad8" />
+        <Neutrofil x={cx} y={cy} r={R0 * 0.28} S={S} t={t} lobus={4} nyala={0} gaya={NEUTROFIL_APUS} />
         <circle cx={cx} cy={cy} r={R0} fill="none" stroke="#000" strokeOpacity={0.35} strokeWidth={R0 * 0.18} />
       </g>
       <circle cx={cx} cy={cy} r={R0 + 18} fill="none" stroke="#1c1426" strokeWidth={36} />

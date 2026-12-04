@@ -22,34 +22,74 @@ export const KAYU: Warna = ["#2e1608", "#6a3a18", "#b8783a", "#ffd494"];
 export const KULIT: Warna = ["#3a1024", "#8a3848", "#dc8474", "#ffd2b4"];
 export const RIM = "#ffe24a";
 
-/**
- * Neutrofil (C06): sel bulat lunak, inti 2-5 lobus tersambung benang, sitoplasma penuh butiran halus.
- * sx/sy meregang badan (memipih saat menempel), lobus = jumlah lobus, rim = protagonis berim kuning.
- */
-export const Neutrofil: React.FC<{ x: number; y: number; r: number; S: V2; t: number; seed?: number; sx?: number; sy?: number; rot?: number; lobus?: number; rim?: boolean; redam?: number; nyala?: number; wb?: Warna; wi?: Warna; butir?: string }> = ({ x, y, r, S, t, seed = 3, sx = 1, sy = 1, rot = 0, lobus = 4, rim = false, redam = 0, nyala = 1, wb = N_BADAN, wi = N_INTI, butir = "#f3a6dc" }) => {
-  const b = redam ? pudar(wb, "#3a1a5a", redam) : wb, n = redam ? pudar(wi, "#3a1a5a", redam) : wi;
-  const badan = gumpal(0, 0, r * sx, r * sy, seed, 0.06, 12, t);
-  // lobus inti melengkung seperti huruf C, tersambung benang
-  const L = Array.from({ length: lobus }, (_, i) => { const a = (-160 + (i / Math.max(1, lobus - 1)) * 220 + Math.sin(t * 0.7 + i) * 4) * Math.PI / 180, q = r * 0.4;
-    return [Math.cos(a) * q * sx, Math.sin(a) * q * sy + r * 0.04, r * (0.23 + R(seed + i, 7) * 0.05)] as [number, number, number]; });
+/** potongan cincin (busur tebal) mengikuti kontur elips: dipakai untuk rim protagonis */
+const busur = (rx: number, ry: number, a: number, b: number, tebal: number) => {
+  const p = (q: number, s: number) => { const an = (q * Math.PI) / 180; return `${f(Math.cos(an) * rx * s)} ${f(Math.sin(an) * ry * s)}`; }, big = b - a > 180 ? 1 : 0, s1 = 1 + tebal;
+  return `M${p(a, 1)}A${f(rx)} ${f(ry)} 0 ${big} 1 ${p(b, 1)}L${p(b, s1)}A${f(rx * s1)} ${f(ry * s1)} 0 ${big} 0 ${p(a, s1)}Z`;
+};
+
+/** palet neutrofil hidup (acuan 07-neutrofil.jpg): membran kaca biru-lilac, isi menyala merah muda ke jingga, inti nila mengilap */
+export type GayaNeutrofil = { membran: string; tepi: string; isi: [string, string, string, string]; inti: Warna; benang: string; butir: string[]; kilau: string; halo: string };
+export const NEUTROFIL_HIDUP: GayaNeutrofil = { membran: "#b4d0ff", tepi: "#eef6ff", isi: ["#ffbe8c", "#ff8cb0", "#e690e6", "#b4a8ff"], inti: ["#120c3c", "#221c62", "#3a3492", "#8a84e0"], benang: "#2a2470", butir: ["#ff7a4a", "#ff5c9a", "#b46ae0", "#ffd8ec", "#ff9a5e", "#8c5ce0"], kilau: "#ffffff", halo: "#b4c4ff" };
+/** apusan darah yang diwarnai (s08b): sitoplasma pucat, inti ungu tua, butiran merah muda keunguan */
+export const NEUTROFIL_APUS: GayaNeutrofil = { membran: "#d8c8ea", tepi: "#f4ecfa", isi: ["#f6e4f0", "#eedaee", "#e2d0ec", "#d4c4e6"], inti: ["#240850", "#3a1478", "#5a2aa6", "#9a72d8"], benang: "#3a1478", butir: ["#c48ad8", "#b070c8", "#d8a4e4"], kilau: "#ffffff", halo: "#000000" };
+
+type Lobus = [number, number, number, number]; // x, y, jari-jari, sudut (derajat)
+/** isi neutrofil untuk sembarang bentuk badan d (koordinat lokal): membran, sitoplasma menyala, butiran, lobus inti + benang */
+export const BadanNeutrofil: React.FC<{ d: string; cx: number; cy: number; r: number; S: V2; t: number; lob: Lobus[]; seed: number; g: GayaNeutrofil; redam?: number; nyala?: number; nButir?: number; area?: [number, number, number, number][] }> = ({ d, cx, cy, r, S, t, lob, seed, g, redam = 0, nyala = 1, nButir = 80, area }) => {
+  const id = React.useId().replace(/:/g, "");
+  const tutup = (c: string) => (redam ? pudar([c, c, c, c], "#3a1a5a", redam)[0] : c);
+  const zona = area ?? [[cx, cy, r, r]];
+  return (<g>
+    {nyala > 0 && <Cahaya x={cx} y={cy} r={r * 1.6} c={g.halo} o={0.38 * nyala} />}
+    <defs>
+      <radialGradient id={`gi${id}`} gradientUnits="userSpaceOnUse" cx={cx + r * 0.05} cy={cy + r * 0.05} r={r * 1.05}>
+        <stop offset="0" stopColor={tutup(g.isi[0])} /><stop offset="0.42" stopColor={tutup(g.isi[1])} /><stop offset="0.78" stopColor={tutup(g.isi[2])} /><stop offset="1" stopColor={tutup(g.isi[3])} />
+      </radialGradient>
+      <clipPath id={`gc${id}`}><path d={d} /></clipPath>
+    </defs>
+    <path d={d} fill={`url(#gi${id})`} opacity={0.96} />
+    <g clipPath={`url(#gc${id})`}>
+      {/* bayangan lembut di sisi jauh dari cahaya, tanpa garis tepi */}
+      <Cahaya x={cx + (cx - S[0] > 0 ? 1 : -1) * r * 0.8} y={cy + r * 0.8} r={r * 0.9} c="#3a1a8a" o={0.16} />
+      <Cahaya x={cx} y={cy + r * 0.05} r={r * 0.6} c="#ffd0a8" o={0.35 * (1 - redam)} />
+      {Array.from({ length: nButir }, (_, i) => { const z = zona[i % zona.length], a = i * 2.399 + seed, q = Math.sqrt(R(seed + i, 9)) * 0.86, k = r * (0.018 + R(seed + i, 11) * 0.03);
+        return <circle key={i} cx={f(z[0] + Math.cos(a) * q * z[2])} cy={f(z[1] + Math.sin(a) * q * z[3])} r={f(k)} fill={tutup(g.butir[i % g.butir.length])} opacity={0.88} />; })}
+      {/* benang kromatin: dua sampai tiga untai tipis melengkung antar lobus */}
+      {lob.slice(1).map((p, i) => [0, 1, 2].map((j) => { const a = lob[i], mx = (a[0] + p[0]) / 2, my = (a[1] + p[1]) / 2, nx = -(p[1] - a[1]), ny = p[0] - a[0], h = Math.hypot(nx, ny) || 1, o = (j - 1) * 0.22 + Math.sin(t * 0.8 + i + j) * 0.03;
+        return <path key={`${i}-${j}`} d={`M${f(a[0])} ${f(a[1])}Q${f(mx + (nx / h) * r * o)} ${f(my + (ny / h) * r * o)} ${f(p[0])} ${f(p[1])}`} stroke={tutup(g.benang)} strokeWidth={r * 0.016} fill="none" strokeLinecap="round" opacity={0.85} />; }))}
+      {lob.map(([px, py, k, a], i) => { const an = (a * Math.PI) / 180, kc = Math.cos(an), ks = Math.sin(an);
+        // lobus bentuk kacang: elips dengan lekuk di satu sisi
+        const P = (u: number, v: number) => `${f(px + u * kc - v * ks)} ${f(py + u * ks + v * kc)}`;
+        const kd = `M${P(-k, 0)}C${P(-k, -k * 0.85)} ${P(k, -k * 0.85)} ${P(k, 0)}C${P(k, k * 0.8)} ${P(k * 0.3, k * 0.75)} ${P(0, k * 0.45)}C${P(-k * 0.3, k * 0.75)} ${P(-k, k * 0.8)} ${P(-k, 0)}Z`;
+        return (<g key={i}>
+          <Organ d={kd} x={px} y={py} r={k} w={redam ? pudar(g.inti, "#3a1a5a", redam) : g.inti} S={S}>
+            <ellipse cx={px - k * 0.25} cy={py - k * 0.3} rx={k * 0.42} ry={k * 0.22} fill={g.inti[3]} opacity={0.45} transform={`rotate(${a - 20} ${px - k * 0.25} ${py - k * 0.3})`} />
+          </Organ>
+          <ellipse cx={px - k * 0.4} cy={py - k * 0.42} rx={k * 0.14} ry={k * 0.07} fill="#ffffff" opacity={0.55} transform={`rotate(${a - 25} ${px - k * 0.4} ${py - k * 0.42})`} />
+        </g>); })}
+      {/* pita membran: lebih terang di tepi, isi terlihat lewat kaca */}
+      <path d={d} fill="none" stroke={tutup(g.membran)} strokeWidth={r * 0.18} opacity={0.55} />
+      <path d={d} fill="none" stroke={tutup(g.tepi)} strokeWidth={r * 0.05} opacity={0.9} />
+    </g>
+  </g>);
+};
+
+/** tata letak lobus: 2 sampai 5 lobus mengelilingi pusat, seperti acuan (empat kacang besar membentuk cincin) */
+export const tataLobus = (n: number, r: number, seed: number, t: number, sx = 1, sy = 1): Lobus[] =>
+  Array.from({ length: n }, (_, i) => { const a = (-135 + i * (n > 1 ? 360 / n : 0) + Math.sin(t * 0.6 + i) * 3) * Math.PI / 180, q = r * (n > 2 ? 0.37 : 0.26);
+    return [Math.cos(a) * q * sx + r * 0.05, Math.sin(a) * q * sy, r * (0.27 + R(seed + i, 7) * 0.03), (a * 180) / Math.PI + 90 + (R(seed + i, 8) - 0.5) * 40]; });
+
+/** neutrofil (C06, C13): protagonis. rim = cincin kuning tipis di luar kontur bawah (penanda protagonis, 03-visual.json) */
+export const Neutrofil: React.FC<{ x: number; y: number; r: number; S: V2; t: number; seed?: number; sx?: number; sy?: number; rot?: number; lobus?: number; rim?: boolean; redam?: number; nyala?: number; gaya?: GayaNeutrofil }> = ({ x, y, r, S, t, seed = 3, sx = 1, sy = 1, rot = 0, lobus = 4, rim = false, redam = 0, nyala = 1, gaya = NEUTROFIL_HIDUP }) => {
+  const badan = gumpal(0, 0, r * sx, r * sy, seed, 0.05, 12, t);
   const Sx: V2 = [S[0] - x, S[1] - y];
   return (
     <g transform={`translate(${f(x)} ${f(y)}) rotate(${rot})`}>
-      <Cahaya x={0} y={0} r={r * 1.75} c="#b49cff" o={0.32 * nyala} />
-      <Organ d={badan} x={0} y={0} r={r} w={b} S={Sx} terang>
-        {/* butiran halus: senjata (C14), lebih rapat di tepi */}
-        <Cahaya x={-r * 0.25 * sx} y={-r * 0.3 * sy} r={r * 0.9} c="#ffffff" o={0.35} />
-        {Array.from({ length: 64 }, (_, i) => { const a = i * 2.399 + seed, q = Math.sqrt((i + 0.5) / 64) * r * 0.88, k = r * (0.026 + R(seed + i, 11) * 0.026);
-          return <circle key={i} cx={f(Math.cos(a) * q * sx)} cy={f(Math.sin(a) * q * sy)} r={f(k)} fill={i % 3 ? butir : "#ff6cbc"} opacity={0.9} />; })}
-        {/* benang penghubung lobus */}
-        {L.slice(1).map((p, i) => <path key={i} d={`M${f(L[i][0])} ${f(L[i][1])}Q${f((L[i][0] + p[0]) / 2 + r * 0.06)} ${f((L[i][1] + p[1]) / 2 + r * 0.05)} ${f(p[0])} ${f(p[1])}`} stroke={n[1]} strokeWidth={r * 0.045} fill="none" strokeLinecap="round" />)}
-        {L.map(([px, py, k], i) => <Organ key={i} d={gumpal(px, py, k, k * 0.82, seed + 20 + i, 0.12, 8, t)} x={px} y={py} r={k} w={n} S={Sx}>
-          <path d={gumpal(px + k * 0.15, py + k * 0.1, k * 0.38, k * 0.3, seed + 40 + i, 0.2, 7)} fill={n[0]} opacity={0.45} /></Organ>)}
-      </Organ>
-      {/* sabit highlight membran dan titik kilap */}
-      <path d={sabit(0, 0, r * sx * 0.9, r * sy * 0.88, -125, -55, 0.05)} fill="#ffffff" opacity={0.7} />
-      <circle cx={f(-r * sx * 0.36)} cy={f(-r * sy * 0.7)} r={f(r * 0.035)} fill="#fff" opacity={0.85} />
-      {rim && <path d={sabit(0, 0, r * sx * 1.04, r * sy * 1.04, 15, 165, 0.075)} fill={RIM} opacity={1} />}
+      <BadanNeutrofil d={badan} cx={0} cy={0} r={r} S={Sx} t={t} lob={tataLobus(lobus, r, seed, t, sx, sy)} seed={seed} g={gaya} redam={redam} nyala={nyala} />
+      <path d={sabit(0, 0, r * sx * 0.86, r * sy * 0.86, -75, -25, 0.06)} fill={gaya.kilau} opacity={0.75} />
+      <ellipse cx={f(r * sx * 0.42)} cy={f(-r * sy * 0.6)} rx={f(r * 0.12)} ry={f(r * 0.05)} fill="#fff" opacity={0.6} transform={`rotate(-40 ${f(r * sx * 0.42)} ${f(-r * sy * 0.6)})`} />
+      {rim && <path d={busur(r * sx * 0.99, r * sy * 0.99, 30, 150, 0.04)} fill={RIM} opacity={0.95} />}
     </g>);
 };
 
@@ -59,22 +99,16 @@ export const NeutrofilJamPasir: React.FC<{ x: number; y0: number; r: number; k: 
   const w = Math.sin(t * 2) * 2;
   const d = `M${f(-c)} ${f(y0)}C${f(-c)} ${f(y0 - A * 0.35)} ${f(-A * 0.96)} ${f(ya + A * 0.55)} ${f(-A)} ${f(ya)}A${f(A)} ${f(A * 0.96 + w)} 0 1 1 ${f(A)} ${f(ya)}C${f(A * 0.96)} ${f(ya + A * 0.55)} ${f(c)} ${f(y0 - A * 0.35)} ${f(c)} ${f(y0)}C${f(c)} ${f(y0 + B * 0.35)} ${f(B * 0.96)} ${f(yb - B * 0.55)} ${f(B)} ${f(yb)}A${f(B)} ${f(B * 0.94 - w)} 0 1 1 ${f(-B)} ${f(yb)}C${f(-B * 0.96)} ${f(yb - B * 0.55)} ${f(-c)} ${f(y0 + B * 0.35)} ${f(-c)} ${f(y0)}Z`;
   const Sx: V2 = [S[0] - x, S[1]];
-  const nAtas = Math.round(4 * (1 - k)), lob = Array.from({ length: 4 }, (_, i) => { const atas = i < nAtas, R0 = atas ? A : B, cy = atas ? ya : yb, j = atas ? i : i - nAtas, m = atas ? nAtas : 4 - nAtas;
-    const a = ((-150 + (j / Math.max(1, m - 1)) * 120) * Math.PI) / 180 * (m > 1 ? 1 : 0) + (m > 1 ? 0 : Math.PI / 2 * (atas ? 1 : -1) * 0.2);
-    return [Math.cos(a) * R0 * 0.38, cy + Math.sin(a) * R0 * 0.3 + (atas ? A * 0.2 : -B * 0.05), r * 0.21] as [number, number, number]; });
+  // lobus pindah satu per satu: posisi tiap lobus bergerak dari bulatan atas lewat leher ke bulatan bawah
+  const lob: Lobus[] = Array.from({ length: 4 }, (_, i) => { const u = Math.min(1, Math.max(0, k * 4 - (3 - i) * 0.75)), atas: V2 = [(i % 2 ? 1 : -1) * A * 0.38, ya + (i < 2 ? -A * 0.3 : A * 0.25)], bawah: V2 = [(i % 2 ? 1 : -1) * B * 0.38, yb + (i < 2 ? B * 0.3 : -B * 0.25)];
+    const e = u * u * (3 - 2 * u), py = atas[1] + (bawah[1] - atas[1]) * e, lebar = Math.abs(py - y0) < r * 0.3 ? 0.35 : 1;
+    return [(atas[0] + (bawah[0] - atas[0]) * e) * lebar, py, r * 0.21 * (lebar < 1 ? 0.75 : 1), (i % 2 ? 30 : -30) + (lebar < 1 ? 90 : 0)]; });
   return (
     <g transform={`translate(${f(x)} 0)`}>
-      <Cahaya x={0} y={y0} r={r * 1.9} c="#b49cff" o={0.34} />
-      <Organ d={d} x={0} y={y0} r={r} w={N_BADAN} S={Sx} terang>
-        <Cahaya x={-A * 0.3} y={ya - A * 0.3} r={A * 0.9} c="#ffffff" o={0.35} />
-        {Array.from({ length: 70 }, (_, i) => { const atas = i < 70 * (A * A) / (A * A + B * B), R0 = atas ? A : B, cy = atas ? ya : yb, a = i * 2.399, q = Math.sqrt(R(i, 5)) * R0 * 0.85;
-          return <circle key={i} cx={f(Math.cos(a) * q)} cy={f(cy + Math.sin(a) * q * 0.9)} r={f(r * (0.026 + R(i, 6) * 0.024))} fill={i % 3 ? "#ff9ad6" : "#ff6cbc"} opacity={0.9} />; })}
-        {lob.slice(1).map((p, i) => Math.abs(p[1] - lob[i][1]) < r * 1.2 && <path key={i} d={`M${f(lob[i][0])} ${f(lob[i][1])}L${f(p[0])} ${f(p[1])}`} stroke={N_INTI[1]} strokeWidth={r * 0.045} strokeLinecap="round" />)}
-        {lob.map(([px, py, kk], i) => <Organ key={i} d={gumpal(px, py, kk, kk * 0.8, 60 + i, 0.12, 8, t)} x={px} y={py} r={kk} w={N_INTI} S={Sx} />)}
-      </Organ>
-      <path d={sabit(0, ya, A * 0.88, A * 0.84, -135, -60, 0.05)} fill="#fff" opacity={0.7} />
-      <path d={sabit(0, yb, B * 1.04, B * 0.98, 15, 165, 0.07)} fill={RIM} />
-      <path d={sabit(0, ya, A * 1.04, A * 1.0, -20, -160 + 360, 0.0)} fill="none" />
+      <BadanNeutrofil d={d} cx={0} cy={y0} r={r} S={Sx} t={t} lob={lob} seed={7} g={NEUTROFIL_HIDUP} nButir={90} area={[[0, ya, A, A], [0, yb, B, B]]} />
+      <path d={sabit(0, ya, A * 0.86, A * 0.84, -80, -25, 0.06)} fill="#fff" opacity={0.75} />
+      <path d={`M${f(0)} ${f(yb)}`} />
+      <g transform={`translate(0 ${f(yb)})`}><path d={busur(B * 1.03, B * 1.0, 30, 150, 0.06)} fill={RIM} opacity={0.95} /></g>
     </g>);
 };
 

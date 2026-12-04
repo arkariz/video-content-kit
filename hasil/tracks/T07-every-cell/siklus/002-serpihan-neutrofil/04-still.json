@@ -18,30 +18,18 @@
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 2 (JPEG 760 px). Shot 1 kini terbaca sebagai jari dengan kuku dan papan kayu sumber serpihan, tetapi masih terlalu polos. Shot 2: neutrofil pucat dan terbaca; dinding masih pita datar.",
+      "catatan": "Putaran 3. Shot 2 memakai neutrofil baru dan lebih terbaca; shot 1 (jari) belum diubah.",
       "kritik": [
         {
-          "masalah": "shot 1: ujung jari punya tepi gelap tebal seperti tutup, sehingga terbaca sosis",
-          "penyebab": "bayangan Organ jatuh di sisi kiri karena S di kanan atas dan ujung jauh dari cahaya",
-          "perbaikan": "geser S lebih ke kiri atas atau tambah pantulan hangat dari papan di tepi bawah; kurangi lebar sabit gelap",
-          "hasil": ""
+          "masalah": "neutrofil di putaran 2 jauh dari acuan 07-neutrofil.jpg (catatan kreator): opak, lobus kecil, isi kusam",
+          "penyebab": "komponen lama memakai Organ bertingkat lilac pekat dan lobus gumpal kecil",
+          "perbaikan": "digambar ulang (BadanNeutrofil): membran kaca biru-lilac dengan pita tepi terang, isi menyala merah muda ke jingga, empat lobus nila berbentuk kacang dengan kilap, benang tiga untai, butiran warna-warni beragam ukuran, kilap putih kanan atas",
+          "hasil": "putaran 3: arah warna dan susunan sudah mengikuti acuan; sisa selisih di kritik berikut"
         },
         {
-          "masalah": "shot 1: kulit polos, lipatan bantalan nyaris tak terlihat, kuku seperti stiker",
-          "penyebab": "lipatan opacity 0.3 dan tipis; kuku berupa pelat lurus tanpa kutikula",
-          "perbaikan": "lipatan lebih banyak dan kontras (0.45), tambah ruas sendi di pangkal, kuku melengkung dengan kutikula dan bulan sabit putih",
-          "hasil": ""
-        },
-        {
-          "masalah": "shot 1: serpihan tipis dan titik masuk kurang dramatis untuk hook",
-          "penyebab": "lebar 58 dan lekuk kecil",
-          "perbaikan": "serpihan lebih lebar (80), kulit terangkat di titik masuk, sedikit kemerahan muncul",
-          "hasil": ""
-        },
-        {
-          "masalah": "shot 2: dinding venula pita lurus seperti trotoar, dermis kosong",
-          "penyebab": "DindingVenula datar tanpa lengkung; dermis hanya serat tipis",
-          "perbaikan": "dinding sedikit melengkung, sel endotel menggembung dengan tinggi berbeda; dermis diberi sel jaringan samar dan serat lebih tebal",
+          "masalah": "shot 1 jari dan shot 2 dinding belum diperbaiki",
+          "penyebab": "fokus putaran ini neutrofil",
+          "perbaikan": "lihat kritik putaran 2",
           "hasil": ""
         }
       ],
@@ -112,6 +100,54 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 2,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-2/s01-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-2/s01-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 3,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 3,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 2 (JPEG 760 px). Shot 1 kini terbaca sebagai jari dengan kuku dan papan kayu sumber serpihan, tetapi masih terlalu polos. Shot 2: neutrofil pucat dan terbaca; dinding masih pita datar.",
+          "kritik": [
+            {
+              "masalah": "shot 1: ujung jari punya tepi gelap tebal seperti tutup, sehingga terbaca sosis",
+              "penyebab": "bayangan Organ jatuh di sisi kiri karena S di kanan atas dan ujung jauh dari cahaya",
+              "perbaikan": "geser S lebih ke kiri atas atau tambah pantulan hangat dari papan di tepi bawah; kurangi lebar sabit gelap",
+              "hasil": ""
+            },
+            {
+              "masalah": "shot 1: kulit polos, lipatan bantalan nyaris tak terlihat, kuku seperti stiker",
+              "penyebab": "lipatan opacity 0.3 dan tipis; kuku berupa pelat lurus tanpa kutikula",
+              "perbaikan": "lipatan lebih banyak dan kontras (0.45), tambah ruas sendi di pangkal, kuku melengkung dengan kutikula dan bulan sabit putih",
+              "hasil": ""
+            },
+            {
+              "masalah": "shot 1: serpihan tipis dan titik masuk kurang dramatis untuk hook",
+              "penyebab": "lebar 58 dan lekuk kecil",
+              "perbaikan": "serpihan lebih lebar (80), kulit terangkat di titik masuk, sedikit kemerahan muncul",
+              "hasil": ""
+            },
+            {
+              "masalah": "shot 2: dinding venula pita lurus seperti trotoar, dermis kosong",
+              "penyebab": "DindingVenula datar tanpa lengkung; dermis hanya serat tipis",
+              "perbaikan": "dinding sedikit melengkung, sel endotel menggembung dengan tinggi berbeda; dermis diberi sel jaringan samar dan serat lebih tebal",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -125,31 +161,37 @@
         "kompleksitas": 3,
         "hierarki": 4,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 3,
         "komposisi": 4,
         "kedalaman": 3,
         "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 2. Potret neutrofil di samping sel darah merah terbaca jelas; lensa mikroskop bersih. Masih kurang tekstur, dan inti kurang menyatu.",
+      "catatan": "Putaran 3 (JPEG 760 px, dibandingkan langsung dengan acuan 07-neutrofil.jpg). Neutrofil kini kaca menyala dengan empat lobus besar; masih terlalu simetris.",
       "kritik": [
         {
-          "masalah": "shot 1: lobus inti seperti empat butir terpisah, benang penghubung kaku",
-          "penyebab": "lobus Organ bulat seragam dihubungkan garis lurus",
-          "perbaikan": "lobus lebih memanjang dan saling tumpuk, benang melengkung tebal",
+          "masalah": "neutrofil di putaran 2 jauh dari acuan 07-neutrofil.jpg (catatan kreator): opak, lobus kecil, isi kusam",
+          "penyebab": "komponen lama memakai Organ bertingkat lilac pekat dan lobus gumpal kecil",
+          "perbaikan": "digambar ulang (BadanNeutrofil): membran kaca biru-lilac dengan pita tepi terang, isi menyala merah muda ke jingga, empat lobus nila berbentuk kacang dengan kilap, benang tiga untai, butiran warna-warni beragam ukuran, kilap putih kanan atas",
+          "hasil": "putaran 3: arah warna dan susunan sudah mengikuti acuan; sisa selisih di kritik berikut"
+        },
+        {
+          "masalah": "shot 1: empat lobus tersusun simetris seperti bunga dengan lubang di tengah; acuan lebih organik",
+          "penyebab": "tataLobus menaruh lobus berjarak sudut sama di cincin dan sudut lobus mengikuti tangen",
+          "perbaikan": "acak sudut dan jarak (±20°, ±15%), satu lobus lebih besar, geser pusat ke kanan; benang melengkung lebih panjang terlihat",
           "hasil": ""
         },
         {
-          "masalah": "shot 1: rim kuning tipis seperti senyum yang memotong badan",
-          "penyebab": "sabit digambar di atas badan pada sudut 15-165",
-          "perbaikan": "pindahkan rim ke luar kontur (r 1.06) dan pertebal, atau pakai cahaya pinggir di sisi bawah saja",
+          "masalah": "shot 1: rim kuning melayang terpisah dari kontur bergelombang",
+          "penyebab": "busur elips sempurna sementara badan gumpal",
+          "perbaikan": "gambar rim sebagai stroke path badan yang di-clip ke sektor bawah",
           "hasil": ""
         },
         {
-          "masalah": "shot 2: neutrofil di lensa terlalu kecil untuk menyampaikan WEAPONS",
-          "penyebab": "r = 0.2 R0",
-          "perbaikan": "r 0.28 R0, butiran ungu-merah lebih pekat seperti pewarnaan Wright",
+          "masalah": "shot 2: kotak krem di tengah sel apus",
+          "penyebab": "Cahaya hangat #ffd0a8 dipakai juga untuk gaya apus",
+          "perbaikan": "warna cahaya tengah dari gaya (isi[0]) dan dimatikan untuk apus",
           "hasil": ""
         }
       ],
@@ -196,6 +238,48 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 2,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-2/s08-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-2/s08-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 3,
+            "komposisi": 4,
+            "kedalaman": 3,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 2. Potret neutrofil di samping sel darah merah terbaca jelas; lensa mikroskop bersih. Masih kurang tekstur, dan inti kurang menyatu.",
+          "kritik": [
+            {
+              "masalah": "shot 1: lobus inti seperti empat butir terpisah, benang penghubung kaku",
+              "penyebab": "lobus Organ bulat seragam dihubungkan garis lurus",
+              "perbaikan": "lobus lebih memanjang dan saling tumpuk, benang melengkung tebal",
+              "hasil": ""
+            },
+            {
+              "masalah": "shot 1: rim kuning tipis seperti senyum yang memotong badan",
+              "penyebab": "sabit digambar di atas badan pada sudut 15-165",
+              "perbaikan": "pindahkan rim ke luar kontur (r 1.06) dan pertebal, atau pakai cahaya pinggir di sisi bawah saja",
+              "hasil": ""
+            },
+            {
+              "masalah": "shot 2: neutrofil di lensa terlalu kecil untuk menyampaikan WEAPONS",
+              "penyebab": "r = 0.2 R0",
+              "perbaikan": "r 0.28 R0, butiran ungu-merah lebih pekat seperti pewarnaan Wright",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -208,31 +292,25 @@
         "kompleksitas": 3,
         "hierarki": 4,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 2. Jam pasir kini satu badan kontinu dan terbaca sebagai sel yang memeras lewat celah; staph terlihat. Dinding tidak bereaksi pada leher, dan dermis kosong.",
+      "catatan": "Putaran 3. Jam pasir memakai badan neutrofil baru; lobus berpindah lewat leher terbaca. Dinding dan dermis belum diperbaiki (kritik putaran 2 masih berlaku).",
       "kritik": [
         {
-          "masalah": "dinding tidak membuka di sekitar leher; sel terlihat menembus ubin",
-          "penyebab": "celahX/buka 14 terlalu kecil dibanding leher",
-          "perbaikan": "buka sesuai lebar leher, ujung dua sel endotel melengkung mengikuti leher",
-          "hasil": ""
+          "masalah": "neutrofil di putaran 2 jauh dari acuan 07-neutrofil.jpg (catatan kreator): opak, lobus kecil, isi kusam",
+          "penyebab": "komponen lama memakai Organ bertingkat lilac pekat dan lobus gumpal kecil",
+          "perbaikan": "digambar ulang (BadanNeutrofil): membran kaca biru-lilac dengan pita tepi terang, isi menyala merah muda ke jingga, empat lobus nila berbentuk kacang dengan kilap, benang tiga untai, butiran warna-warni beragam ukuran, kilap putih kanan atas",
+          "hasil": "putaran 3: arah warna dan susunan sudah mengikuti acuan; sisa selisih di kritik berikut"
         },
         {
-          "masalah": "bagian bawah hanya satu lobus, kesan inti tertinggal",
-          "penyebab": "pembagian lobus berdasarkan k membulatkan 4*(1-k)",
-          "perbaikan": "pindahkan lobus bertahap dan tampilkan satu lobus di leher saat k sekitar 0.5",
-          "hasil": ""
-        },
-        {
-          "masalah": "dermis kosong dan gelap, tanpa tujuan visual selain staph kecil",
-          "penyebab": "serat tipis, tidak ada sel jaringan atau serpihan di bingkai",
-          "perbaikan": "tambah ujung serpihan di kanan bawah dalam bingkai, serat lebih tebal, kabut toska memanjang dari serpihan ke neutrofil",
+          "masalah": "dinding tidak membuka di sekitar leher; dermis kosong",
+          "penyebab": "belum dikerjakan di putaran ini (fokus neutrofil)",
+          "perbaikan": "lihat kritik putaran 2: buka celah selebar leher, ujung sel endotel melengkung, serpihan dan kabut toska di dermis",
           "hasil": ""
         }
       ],
@@ -284,6 +362,47 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 2,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-2/s21-Master16x9-shot1.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 3,
+            "akurasi": 4,
+            "polesan": 3
+          },
+          "catatan": "Putaran 2. Jam pasir kini satu badan kontinu dan terbaca sebagai sel yang memeras lewat celah; staph terlihat. Dinding tidak bereaksi pada leher, dan dermis kosong.",
+          "kritik": [
+            {
+              "masalah": "dinding tidak membuka di sekitar leher; sel terlihat menembus ubin",
+              "penyebab": "celahX/buka 14 terlalu kecil dibanding leher",
+              "perbaikan": "buka sesuai lebar leher, ujung dua sel endotel melengkung mengikuti leher",
+              "hasil": ""
+            },
+            {
+              "masalah": "bagian bawah hanya satu lobus, kesan inti tertinggal",
+              "penyebab": "pembagian lobus berdasarkan k membulatkan 4*(1-k)",
+              "perbaikan": "pindahkan lobus bertahap dan tampilkan satu lobus di leher saat k sekitar 0.5",
+              "hasil": ""
+            },
+            {
+              "masalah": "dermis kosong dan gelap, tanpa tujuan visual selain staph kecil",
+              "penyebab": "serat tipis, tidak ada sel jaringan atau serpihan di bingkai",
+              "perbaikan": "tambah ujung serpihan di kanan bawah dalam bingkai, serat lebih tebal, kabut toska memanjang dari serpihan ke neutrofil",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     }
@@ -291,6 +410,6 @@
   "kreator": {
     "disetujui": false
   },
-  "dirender": "2026-12-04T06:51:05.768Z",
-  "putaran": 1
+  "dirender": "2026-12-04T06:54:57.031Z",
+  "putaran": 2
 }
