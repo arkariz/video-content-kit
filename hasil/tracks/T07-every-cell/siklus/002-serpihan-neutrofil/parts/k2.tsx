@@ -8,7 +8,7 @@ import { Frame, Lapis, R, mix, seg, shot, useShot } from "@r3";
 import type { V2 } from "@r3/art";
 import { Eritrosit } from "../../001-sel-darah-merah/parts/biologi";
 import { Gelap, Langit, Palet } from "../../001-sel-darah-merah/parts/sinema";
-import { Cahaya, DindingVenula, LANGIT_LUAR, LANGIT_PEMBULUH, MosaikEndotel, Neutrofil, NeutrofilJamPasir, Staph, Trombosit, UjungJari, gumpal, jariTitik } from "./sel";
+import { Cahaya, DindingVenula, SerpihKayu, LANGIT_LUAR, LANGIT_PEMBULUH, MosaikEndotel, Neutrofil, NeutrofilJamPasir, Staph, Trombosit, UjungJari, gumpal, jariTitik } from "./sel";
 import { DalamVenula, k } from "./hero";
 import { CincinWaktu, Irisan, Makrofag, PotonganKulit, SelMast, Venula, halus, kotakT } from "./aset2";
 import { Dermis, JariSerpih, LuarJari, Panggung, PutihLain, W, geo } from "./k1";
@@ -119,7 +119,7 @@ const S14: React.FC = () => {
       return <g key={i} opacity={bocor * (1 - u * 0.6)}><circle cx={x} cy={y} r={11} fill="#9ae8ff" opacity={0.7} /><circle cx={x - 3} cy={y - 3} r={4} fill="#fff" opacity={0.8} /></g>; })}
     <SelMast x={mx} y={vertical ? 420 : 380} r={vertical ? 80 : 100} S={S} t={t} lepas={lepas} nyala={0.5} />
     {/* awan granul ungu dari sel mast melayang ke pembuluh  */}
-    {Array.from({ length: 22 }, (_, i) => { const my = vertical ? 420 : 380, u = ((t * 0.28 + R(i, 141)) % 1), a = (R(i, 142) - 0.5) * 2.2, x = mx + Math.cos(a) * (40 + u * (vertical ? 260 : 420)) * (i % 2 ? 1 : -0.6), y = mix(my + 40, vy - 70, u) + Math.sin(u * 6 + i) * 18, rr = 7 + R(i, 143) * 7;
+    {Array.from({ length: 22 }, (_, i) => { const my = vertical ? 420 : 380, u = ((t * 0.28 + R(i, 141)) % 1), a = (R(i, 142) - 0.5) * 2.2, x = mix(mx + a * 40, mx + (R(i, 144) - 0.35) * (vertical ? 360 : 640), u), y = mix(my + 50, vy - 40, u) + Math.sin(u * 6 + i) * 14, rr = 10 + R(i, 143) * 9;
       return <g key={`g${i}`} opacity={lepas * Math.sin(u * Math.PI)}><circle cx={f(x)} cy={f(y)} r={rr * 1.8} fill="#c87aff" opacity={0.25} /><circle cx={f(x)} cy={f(y)} r={rr} fill="#a04ae0" /><circle cx={f(x - rr * 0.3)} cy={f(y - rr * 0.3)} r={rr * 0.35} fill="#f0d8ff" /></g>; })}
   </Dermis>);
 };
@@ -155,6 +155,9 @@ const Luar: React.FC<{ t: number; merah: number; bengkak: number }> = ({ t, mera
     <Langit S={S} t={t} kuat={0.8} />
     <g transform={`translate(140 300) scale(${0.62 * (1 + bengkak * 0.06)})`}>
       <JariSerpih t={t} vertical={false} S={S} merah={merah} tampak={0.85} />
+      {/* pangkal serpihan yang mencuat di luar kulit */}
+      <Cahaya x={740} y={740} r={150} c="#ffd27a" o={0.45} />
+      <SerpihKayu x={650} y={872} len={270} w={62} a={-58} S={S} />
       {merah > 0 && <g><Cahaya x={771} y={684} r={260} c="#ff2a2a" o={0.7 * merah} /><ellipse cx={771} cy={684} rx={110} ry={70} fill="#ff5a4a" opacity={0.35 * merah} /></g>}
     </g>
   </Palet>);
@@ -271,7 +274,7 @@ const S17c: React.FC = () => {
     <Lapis cam={cam} d={1}>
       <g transform="translate(960 540) scale(1.25 1.05) translate(-960 -540)"><MosaikEndotel y0={-120} y1={1250} S={S} o={0.92} /></g>
       <Cahaya x={vertical ? 1000 : 1250} y={560} r={380} c="#ffb070" o={0.3} />
-      {[0, 1, 2].map((i) => { const x = ((t * 200 + i * 800) % 2400) - 200, y = 260 + i * 280; return <g key={i}><Cahaya x={x + 26} y={y + 46} r={110} c="#2a0618" o={0.55} /><Eritrosit x={x} y={y} r={60 * (0.9 + i * 0.1)} S={S} tilt={0.25 + i * 0.22} rot={i * 40 - 20} t={t} seed={i} w={undefined} /></g>; })}
+      {[0, 1, 2, 3, 4].map((i) => { const x = ((t * 200 + i * 520 + (i % 2) * 180) % 2400) - 200, y = 200 + (i % 3) * 290 + (i > 2 ? 120 : 0); return <g key={i}><Cahaya x={x + 30} y={y + 54} r={140} c="#2a0618" o={0.55} /><Eritrosit x={x} y={y} r={78 * (0.88 + (i % 3) * 0.1)} S={S} tilt={0.25 + i * 0.22} rot={i * 40 - 20} t={t} seed={i} w={undefined} /></g>; })}
     </Lapis>
     <Gelap S={S} o={0.45} />
   </Frame></Palet>);

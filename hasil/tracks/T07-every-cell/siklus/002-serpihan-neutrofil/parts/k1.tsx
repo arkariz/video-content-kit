@@ -433,7 +433,7 @@ export const k1 = {
   ],
   s07: [
     shot(S07a, k({ labels: { "RED CELLS": L(560, 170), PLATELETS: L(1360, 170) }, focus: 960 }, [{ at: 0, x: 860, y: 520, z: 1.06 }, { at: "akhir", x: 1060, y: 500, z: 1.1 }])),
-    shot(S07b, k({ labels: { "PLUG LEAKS": L(560, 170), FIGHT: L(1360, 170) }, focus: 900 }, [{ at: 0, x: 880, y: 560, z: 1.12 }, { at: "akhir", x: 880, y: 600, z: 1.24 }])),
+    shot(S07b, k({ labels: { "PLUG LEAKS": L(560, 250), FIGHT: L(1360, 250) }, focus: 900 }, [{ at: 0, x: 880, y: 560, z: 1.1 }, { at: "akhir", x: 880, y: 590, z: 1.16 }])),
     shot(S07c, k({ labels: { NEUTROPHIL: L(900, 170) }, focus: 900 }, [{ at: 0, x: 900, y: 500, z: 0.96 }, { at: "akhir", x: 900, y: 480, z: 1.14 }])),
   ],
   s09: [

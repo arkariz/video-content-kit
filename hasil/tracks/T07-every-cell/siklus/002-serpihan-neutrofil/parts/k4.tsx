@@ -117,8 +117,8 @@ const S35b: React.FC = () => {
     {ganda > 0.4 && <Staph x={S[0] - (vertical ? 150 : 200)} y={S[1] + 60} r={vertical ? 13 : 16} n={Math.round(mix(3, 14, ganda))} S={S} t={t} seed={9} />}
     {Array.from({ length: 7 }, (_, i) => { const { u, x, y } = keluar(i); return <g key={i} opacity={clamp(u * 6) * clamp((1 - u) * 5)}><PutihLain x={x} y={y} r={vertical ? 46 : 58} S={S} t={t} seed={i + 90} nyala={0.5} /></g>; })}
     {/* tumpukan sel yang gugur di samping serpihan */}
-    {tumpuk > 0 && <Cahaya x={S[0] - (vertical ? 200 : 380)} y={S[1] + 300} r={vertical ? 220 : 320} c="#c8b8ff" o={0.45 * tumpuk} />}
-    {Array.from({ length: Math.round(11 * tumpuk) }, (_, i) => { const px = S[0] - (vertical ? 110 : 220) - (i % 4) * (vertical ? 52 : 78) - Math.floor(i / 4) * (vertical ? 22 : 36), py = S[1] + 340 - Math.floor(i / 4) * (vertical ? 44 : 58) + (R(i, 131) - 0.5) * 16, rr = (vertical ? 40 : 54) * (0.85 + R(i, 132) * 0.3); return <g key={`m${i}`} transform={`translate(${f(px)} ${f(py)}) rotate(${f((R(i, 133) - 0.5) * 50)}) scale(1 0.66) translate(${f(-px)} ${f(-py)})`}><Paket x={px} y={py} r={rr} S={S} t={t} p={1} /></g>; })}
+    {tumpuk > 0 && <Cahaya x={S[0] - (vertical ? 260 : 680)} y={S[1] + (vertical ? 170 : 300)} r={vertical ? 220 : 320} c="#c8b8ff" o={0.45 * tumpuk} />}
+    {Array.from({ length: Math.round(11 * tumpuk) }, (_, i) => { const px = S[0] - (vertical ? 170 : 520) - (i % 4) * (vertical ? 52 : 78) - Math.floor(i / 4) * (vertical ? 22 : 36), py = S[1] + (vertical ? 200 : 340) - Math.floor(i / 4) * (vertical ? 44 : 58) + (R(i, 131) - 0.5) * 16, rr = (vertical ? 40 : 54) * (0.85 + R(i, 132) * 0.3); return <g key={`m${i}`} transform={`translate(${f(px)} ${f(py)}) rotate(${f((R(i, 133) - 0.5) * 50)}) scale(1 0.66) translate(${f(-px)} ${f(-py)})`}><Paket x={px} y={py} r={rr} S={S} t={t} p={1} /></g>; })}
     <Neutrofil x={S[0] - (vertical ? 260 : 420)} y={S[1] + 20} r={vertical ? 80 : 100} S={S} t={t} rim />
   </Dermis>);
 };
@@ -442,7 +442,7 @@ const S45: React.FC = () => {
 export const k4 = {
   s35: [
     shot(S35a, k({ focus: 1000 }, [{ at: 0, x: 960, y: 560, z: 1.0 }, { at: "akhir", x: 1040, y: 540, z: 1.1 }])),
-    shot(S35b, k({ labels: { "WAVE AFTER WAVE": L(560, 170), "THEY DIE": L(560, 260) }, focus: 1040 }, [{ at: 0, x: 960, y: 560, z: 1.02 }, { at: "akhir", x: 1100, y: 540, z: 1.1 }])),
+    shot(S35b, k({ labels: { "WAVE AFTER WAVE": L(560, 170), "THEY DIE": L(560, 260) }, focus: 900 }, [{ at: 0, x: 960, y: 560, z: 1.02 }, { at: "akhir", x: 1100, y: 540, z: 1.1 }])),
   ],
   s36: [
     shot(S36a, k({ labels: { NEUTROPHILS: L(480, 140), TISSUE: L(960, 140), BACTERIA: L(1440, 140) }, focus: 960 }, [{ at: 0, x: 760, y: 560, z: 1.14 }, { at: "akhir", x: 1160, y: 560, z: 1.14 }])),
@@ -457,7 +457,7 @@ export const k4 = {
   s38: [shot(S38, k({ labels: { CAPSULE: L(560, 140) }, focus: 960 }, [{ at: 0, x: 960, y: 560, z: 1.12 }, { at: "akhir", x: 960, y: 560, z: 1.0 }]))],
   s39: [
     shot(S39a, k({ focus: 1000 }, [{ at: 0, x: 960, y: 580, z: 1.0 }, { at: "akhir", x: 1060, y: 480, z: 1.16 }])),
-    shot(S39b, k({ labels: { SHALLOW: L(560, 170) }, focus: 900 }, [{ at: 0, x: 900, y: 520, z: 1.1 }, { at: "akhir", x: 900, y: 460, z: 1.16 }])),
+    shot(S39b, k({ labels: { SHALLOW: L(560, 220) }, focus: 900 }, [{ at: 0, x: 900, y: 520, z: 1.1 }, { at: "akhir", x: 900, y: 440, z: 1.32 }])),
     shot(S39c, { labels: { "NOT FOUND": L(560, 140) }, drift: false, focus: 960 }),
   ],
   s40: [

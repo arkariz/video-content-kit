@@ -22,6 +22,6 @@ export default defineShots({
     shot(S08b, { labels: { WEAPONS: [960, 70, "none"], MICROSCOPE: [960, 990, "none"] }, focus: 960 }),
   ],
   s21: [
-    shot(S21, k({ labels: { "FORCES THROUGH": [560, 170, "none"], OUT: [560, 250, "none"] }, focus: 920 }, [{ at: 0, x: 920, y: 520, z: 1.08 }, { at: "forces", x: 910, y: 560, z: 1.16 }, { at: "akhir", x: 900, y: 620, z: 1.24 }])),
+    shot(S21, k({ labels: { "FORCES THROUGH": [560, 240, "none"], OUT: [560, 320, "none"] }, focus: 920 }, [{ at: 0, x: 920, y: 520, z: 1.08 }, { at: "forces", x: 910, y: 560, z: 1.14 }, { at: "akhir", x: 900, y: 600, z: 1.18 }])),
   ],
 });

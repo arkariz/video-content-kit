@@ -472,9 +472,14 @@ const S29c: React.FC = () => {
     {Array.from({ length: 2 }, (_, row) => Array.from({ length: 7 }, (_, i) => { const jalan = 1 - 0.9 * jatuh, x = x0 + 30 + i * ((x1 - x0 - 60) / 6) + t * 40 * jalan + (row % 2) * 60, miring = jatuh * Math.sin(i * 2.3 + row) * 10;
       return <g key={`${row}-${i}`} transform={`rotate(${f(miring)} ${f(x)} ${tanah + 10 + row * 50})`}><Prajurit x={x} y={tanah + 10 + row * 50} s={(vertical ? 1.15 : 1.5) * (0.9 + R(i + row * 7, 91) * 0.2) * (0.92 + row * 0.08)} t={t} jalan={jalan} /></g>; }))}
     {/* jaring: tali menyilang, simpul, pemberat di tepi bawah */}
-    {Array.from({ length: rows }, (_, j) => <path key={`h${j}`} d={`M${Array.from({ length: cols }, (_, i) => jaring(i, j).map(f).join(" ")).join("L")}`} stroke="#d8c8a0" strokeWidth={3.5} fill="none" strokeLinejoin="round" opacity={0.85} />)}
-    {Array.from({ length: cols }, (_, i) => <path key={`v${i}`} d={`M${Array.from({ length: rows }, (_, j) => jaring(i, j).map(f).join(" ")).join("L")}`} stroke="#c8b890" strokeWidth={3} fill="none" strokeLinejoin="round" opacity={0.85} />)}
-    {Array.from({ length: cols }, (_, i) => Array.from({ length: rows }, (_, j) => { const [x, y] = jaring(i, j); return <circle key={`k${i}-${j}`} cx={f(x)} cy={f(y)} r={4} fill="#f0e0b8" />; }))}
+    {/* jaring ikan: mata jala belah ketupat (tali diagonal), simpul tak beraturan, tali tepi atas tebal */}
+    {(() => { const J = (i: number, j: number): V2 => { const [x, y] = jaring(i, j), g = i > 0 && i < cols - 1 && j > 0 && j < rows - 1 ? 1 : 0.3; return [x + (R(i * 17 + j, 206) - 0.5) * 26 * g, y + (R(i * 13 + j, 207) - 0.5) * 18 * g]; };
+      const seg2: React.ReactNode[] = [];
+      for (let i = 0; i < cols - 1; i++) for (let j = 0; j < rows - 1; j++) { if ((i + j) % 2) continue; const a = J(i, j), b = J(i + 1, j + 1), c = J(i + 1, j), e = J(i, j + 1);
+        seg2.push(<path key={`d${i}-${j}`} d={`M${f(a[0])} ${f(a[1])}Q${f((a[0] + b[0]) / 2 + 4)} ${f((a[1] + b[1]) / 2 + 6)} ${f(b[0])} ${f(b[1])}M${f(c[0])} ${f(c[1])}Q${f((c[0] + e[0]) / 2 - 4)} ${f((c[1] + e[1]) / 2 + 6)} ${f(e[0])} ${f(e[1])}`} stroke="#c8a878" strokeWidth={3} fill="none" opacity={0.9} />); }
+      const atas = Array.from({ length: cols }, (_, i) => J(i, 0));
+      return <g>{seg2}<path d={`M${atas.map((p) => p.map(f).join(" ")).join("L")}`} stroke="#8a6a40" strokeWidth={8} fill="none" strokeLinejoin="round" /><path d={`M${atas.map((p) => p.map(f).join(" ")).join("L")}`} stroke="#e8d0a0" strokeWidth={3} fill="none" strokeLinejoin="round" />
+        {Array.from({ length: cols }, (_, i) => Array.from({ length: rows }, (_, j) => { if ((i + j) % 2) return null; const [x, y] = J(i, j); return <circle key={`k${i}-${j}`} cx={f(x)} cy={f(y)} r={5} fill="#f0dcb0" stroke="#6a4a28" strokeWidth={1.5} />; }))}</g>; })()}
     {Array.from({ length: cols }, (_, i) => { const [x, y] = jaring(i, rows - 1); return <circle key={`b${i}`} cx={f(x)} cy={f(y + 6)} r={12} fill="#6a6a7a" />; })}
     <Gelap S={[960, 200]} o={0.3} />
   </Frame>);
@@ -627,7 +632,7 @@ export const k3 = {
     shot(S23c, k({ labels: { SMOKE: L(560, 170) }, focus: 900 }, [{ at: 0, x: 900, y: 600, z: 1.0 }, { at: "akhir", x: 1000, y: 560, z: 1.08 }])),
   ],
   s24: [
-    shot(S24a, k({ labels: { "10-20 µM/MIN": L(560, 140) }, focus: 840 }, [{ at: 0, x: 760, y: 540, z: 1.04 }, { at: "akhir", x: 1060, y: 540, z: 1.08 }])),
+    shot(S24a, k({ labels: { "10-20 µM/MIN": L(560, 140) }, focus: 900 }, [{ at: 0, x: 760, y: 540, z: 1.04 }, { at: "akhir", x: 1060, y: 540, z: 1.08 }])),
     shot(S24b, k({ labels: { "2 BODY LENGTHS": L(560, 170) }, focus: 900 }, [{ at: 0, x: 900, y: 560, z: 1.08 }, { at: "akhir", x: 960, y: 560, z: 1.12 }])),
     shot(S24c, k({ labels: { "1 MM": L(560, 200), "1 HOUR+": L(1300, 200) }, focus: 920 }, [{ at: 0, x: 960, y: 560, z: 1.04 }, { at: "millimeter", x: 1040, y: 540, z: 1.14 }, { at: "akhir", x: 1060, y: 540, z: 1.18 }])),
   ],
