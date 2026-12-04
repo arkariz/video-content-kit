@@ -5,7 +5,7 @@ niche: "Biologi sel manusia sebagai dokumenter animasi"
 sudut: "Every Cell in Your Body: satu sel protagonis, satu masalah biologis yang dipecahkannya"
 tahap: validasi
 channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
-bahasa_konten: "master-en + audio-id"
+bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 002-serpihan-neutrofil
 langkah_berikutnya: "siklus 002: setelah naskah disetujui, produksi lewat pipeline (aturan baku sebelum still: baca EVALUASI.md P01b dan gambar target, lalu tulis 04-shots.tsx dan putaran still); acuan subjek di 04-kunci-visual/acuan-subjek/"
