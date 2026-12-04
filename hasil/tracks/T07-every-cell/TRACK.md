@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 002-serpihan-neutrofil
-langkah_berikutnya: "siklus 002: setelah naskah disetujui, produksi lewat pipeline (aturan baku sebelum still: baca EVALUASI.md P01b dan gambar target, lalu tulis 04-shots.tsx dan putaran still); acuan subjek di 04-kunci-visual/acuan-subjek/"
-menunggu_keputusan: null
+langkah_berikutnya: "siklus 002: setelah arah still hero (s01, s08, s21) disetujui, tulis komponen 42 scene lain di 04-shots.tsx dengan gaya yang sama, putaran still, lalu QA anti-slop sebelum render (tanpa TTS ID)"
+menunggu_keputusan: "Setujui arah still hero 002 putaran 8 (s01 jari, s08 neutrofil, s21 menerobos dinding) sebagai acuan gaya untuk 42 scene lain? Opsi: setuju / revisi dengan catatan"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---

@@ -7,23 +7,23 @@
         "produksi/render/T07/002/stills/s01-Master16x9-shot2.png"
       ],
       "skor": {
-        "siluet": 3,
+        "siluet": 4,
         "kompleksitas": 3,
-        "hierarki": 3,
+        "hierarki": 4,
         "material": 3,
         "cahaya": 4,
         "lingkungan": 4,
-        "komposisi": 3,
+        "komposisi": 4,
         "kedalaman": 4,
-        "akurasi": 3,
+        "akurasi": 4,
         "polesan": 3
       },
-      "catatan": "Putaran 7. Tudung jamur hilang; serpihan masuk ke bantalan terbaca. Jari masih kapsul seperti sosis, kuku janggal.",
+      "catatan": "Putaran 8. Jari dilihat tiga perempat: kuku dengan ujung bebas, bulan sabit, kutikula, kerut buku jari; langsung terbaca jari. Serpihan dari papan masuk ke bantalan. Shot 2 tetap.",
       "kritik": [
         {
-          "masalah": "jari masih terbaca sosis dan kuku seperti pelat tempel",
-          "penyebab": "bentuk dasar kapsul dengan sedikit lancip tidak cukup; tidak ada acuan rupa jari di acuan-subjek",
-          "perbaikan": "minta atau buat acuan ujung jari dari samping (bantalan menggembung, kuku melengkung menyatu dengan kulit), lalu gambar ulang dari acuan itu",
+          "masalah": "kuku agak panjang dan sempit untuk ujung jari",
+          "penyebab": "pangkal kuku di u 1.7r",
+          "perbaikan": "pangkal di u 1.45r, lebar v -0.9r sampai -0.2r",
           "hasil": ""
         }
       ],
@@ -280,6 +280,36 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 7,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-7/s01-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-7/s01-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 3,
+            "material": 3,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 3,
+            "kedalaman": 4,
+            "akurasi": 3,
+            "polesan": 3
+          },
+          "catatan": "Putaran 7. Tudung jamur hilang; serpihan masuk ke bantalan terbaca. Jari masih kapsul seperti sosis, kuku janggal.",
+          "kritik": [
+            {
+              "masalah": "jari masih terbaca sosis dan kuku seperti pelat tempel",
+              "penyebab": "bentuk dasar kapsul dengan sedikit lancip tidak cukup; tidak ada acuan rupa jari di acuan-subjek",
+              "perbaikan": "minta atau buat acuan ujung jari dari samping (bantalan menggembung, kuku melengkung menyatu dengan kulit), lalu gambar ulang dari acuan itu",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -300,7 +330,7 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 7. Kilap membran lebih tebal. Siap dinilai kreator bersama s21 setelah satu pemeriksaan 9:16.",
+      "catatan": "Putaran 8. Tidak berubah dari putaran 7; dicek di 9:16 (Short9x16): neutrofil di tengah, dinding dan sel darah merah terbaca. Calon untuk persetujuan kreator.",
       "kritik": [],
       "lulus": false,
       "riwayat": [
@@ -537,6 +567,29 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 7,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-7/s08-Master16x9-shot1.jpg",
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-7/s08-Master16x9-shot2.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Putaran 7. Kilap membran lebih tebal. Siap dinilai kreator bersama s21 setelah satu pemeriksaan 9:16.",
+          "kritik": [],
+          "lulus": false
         }
       ]
     },
@@ -556,12 +609,12 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 7. Leher lebih lebar, terbaca sel yang memeras lewat celah dua sel endotel; lobus berpindah lewat leher.",
+      "catatan": "Putaran 8. 16:9 baik. Di 9:16 (zoom lebih dekat) leher terbaca seperti tabung panjang.",
       "kritik": [
         {
-          "masalah": "sel endotel di kiri-kanan leher tidak melengkung; leher seperti menembus di depan dinding",
-          "penyebab": "celah dibuka dengan menggeser ujung sel, tanpa deformasi",
-          "perbaikan": "ujung dua sel tetangga dibuat cekung mengikuti leher dan sedikit tertekan ke samping",
+          "masalah": "9:16: leher jam pasir terlihat seperti tabung panjang",
+          "penyebab": "lengkung leher dimulai A*0.35 dari ujung leher, ditambah leher 38 px",
+          "perbaikan": "lengkung A*0.2 dan leher 30 px; cek ulang 9:16",
           "hasil": ""
         }
       ],
@@ -782,6 +835,35 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 7,
+          "tanggal": "2026-12-04",
+          "still": [
+            "hasil/tracks/T07-every-cell/siklus/002-serpihan-neutrofil/04-still/putaran-7/s21-Master16x9-shot1.jpg"
+          ],
+          "skor": {
+            "siluet": 4,
+            "kompleksitas": 4,
+            "hierarki": 4,
+            "material": 4,
+            "cahaya": 4,
+            "lingkungan": 4,
+            "komposisi": 4,
+            "kedalaman": 4,
+            "akurasi": 4,
+            "polesan": 4
+          },
+          "catatan": "Putaran 7. Leher lebih lebar, terbaca sel yang memeras lewat celah dua sel endotel; lobus berpindah lewat leher.",
+          "kritik": [
+            {
+              "masalah": "sel endotel di kiri-kanan leher tidak melengkung; leher seperti menembus di depan dinding",
+              "penyebab": "celah dibuka dengan menggeser ujung sel, tanpa deformasi",
+              "perbaikan": "ujung dua sel tetangga dibuat cekung mengikuti leher dan sedikit tertekan ke samping",
+              "hasil": ""
+            }
+          ],
+          "lulus": false
         }
       ]
     }
@@ -789,6 +871,6 @@
   "kreator": {
     "disetujui": false
   },
-  "dirender": "2026-12-04T07:05:48.068Z",
-  "putaran": 6
+  "dirender": "2026-12-04T07:07:46.055Z",
+  "putaran": 7
 }

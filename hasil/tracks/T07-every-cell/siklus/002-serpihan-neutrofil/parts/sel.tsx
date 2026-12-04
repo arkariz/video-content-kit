@@ -202,22 +202,31 @@ export const UjungJari: React.FC<{ x: number; y: number; r: number; a?: number; 
   const d = `M${q(L, -r * 1.12)}C${q(L * 0.5, -r * 1.1)} ${q(r * 0.8, -r * 0.98)} ${q(0, -r * 0.9)}C${q(-r * K, -r * 0.9)} ${q(-r * 0.95, -r * K * 0.9)} ${q(-r * 0.95, 0)}C${q(-r * 0.95, r * K * 1.15)} ${q(-r * 0.5, r * 1.14)} ${q(r * 0.35, r * 1.13)}C${q(r * 1.4, r * 1.12)} ${q(L * 0.5, r * 1.0)} ${q(L, r * 1.1)}Z`;
   const w: Warna = merah ? (KULIT.map((c, i) => i === 2 ? "#e8705e" : c) as Warna) : KULIT;
   const lip = (rr: number, a0: number, a1: number) => { const p = (th: number, m = 1) => q(rr * m * Math.cos((th * Math.PI) / 180), rr * m * Math.sin((th * Math.PI) / 180)); return `M${p(a0)}Q${p((a0 + a1) / 2, 1.12)} ${p(a1)}`; };
-  const kd = `M${q(r * 0.05, -r * 0.97)}C${q(r * 0.5, -r * 1.06)} ${q(r * 1.3, -r * 1.1)} ${q(r * 1.75, -r * 1.06)}L${q(r * 1.8, -r * 0.8)}C${q(r * 1.2, -r * 0.84)} ${q(r * 0.5, -r * 0.8)} ${q(r * 0.12, -r * 0.7)}Z`;
+  // kuku dilihat tiga perempat dari atas: lempeng di permukaan atas, ujung bebas putih, kutikula dan bulan sabit di pangkal
+  const kd = `M${q(r * 1.7, -r * 0.86)}L${q(r * 0.35, -r * 0.86)}C${q(-r * 0.1, -r * 0.86)} ${q(-r * 0.36, -r * 0.7)} ${q(-r * 0.42, -r * 0.55)}C${q(-r * 0.36, -r * 0.38)} ${q(-r * 0.1, -r * 0.26)} ${q(r * 0.35, -r * 0.26)}L${q(r * 1.7, -r * 0.3)}C${q(r * 1.98, -r * 0.33)} ${q(r * 1.98, -r * 0.83)} ${q(r * 1.7, -r * 0.86)}Z`;
+  const ujungBebas = `M${q(r * 0.3, -r * 0.86)}C${q(-r * 0.1, -r * 0.86)} ${q(-r * 0.36, -r * 0.7)} ${q(-r * 0.42, -r * 0.55)}C${q(-r * 0.36, -r * 0.38)} ${q(-r * 0.1, -r * 0.26)} ${q(r * 0.3, -r * 0.26)}C${q(-r * 0.02, -r * 0.34)} ${q(-r * 0.2, -r * 0.45)} ${q(-r * 0.24, -r * 0.56)}C${q(-r * 0.2, -r * 0.68)} ${q(-r * 0.02, -r * 0.8)} ${q(r * 0.3, -r * 0.86)}Z`;
+  const lunula = `M${q(r * 1.72, -r * 0.78)}C${q(r * 1.45, -r * 0.74)} ${q(r * 1.42, -r * 0.42)} ${q(r * 1.72, -r * 0.38)}C${q(r * 1.86, -r * 0.45)} ${q(r * 1.86, -r * 0.72)} ${q(r * 1.72, -r * 0.78)}Z`;
   return (<g>
     <Organ d={d} x={x} y={y} r={r * 1.3} w={w} S={S} terang>
-      {Array.from({ length: 10 }, (_, i) => <path key={i} d={lip(r * (0.93 - i * 0.065), 100 + i * 3, 215 - i * 5)} stroke={KULIT[1]} strokeWidth={r * 0.02} fill="none" opacity={0.45} strokeLinecap="round" />)}
-      {[0, 1].map((i) => <path key={`s${i}`} d={`M${q(r * (2.5 + i * 0.12), -r * 1.02)}C${q(r * (2.35 + i * 0.12), -r * 0.3)} ${q(r * (2.35 + i * 0.12), r * 0.4)} ${q(r * (2.5 + i * 0.12), r * 1.1)}`} stroke={KULIT[1]} strokeWidth={r * 0.025} fill="none" opacity={0.5} strokeLinecap="round" />)}
+      {Array.from({ length: 10 }, (_, i) => <path key={i} d={lip(r * (0.93 - i * 0.065), 100 + i * 3, 205 - i * 5)} stroke={KULIT[1]} strokeWidth={r * 0.02} fill="none" opacity={0.4} strokeLinecap="round" />)}
+      {/* kerut buku jari di sisi atas ruas */}
+      {[0, 1, 2].map((i) => <path key={`k${i}`} d={`M${q(r * (2.55 + i * 0.13), -r * 1.0)}Q${q(r * (2.45 + i * 0.13), -r * 0.75)} ${q(r * (2.58 + i * 0.13), -r * 0.5)}`} stroke={KULIT[1]} strokeWidth={r * 0.022} fill="none" opacity={0.45} strokeLinecap="round" />)}
       <Cahaya x={P(-r * 0.2, r * 0.7)[0]} y={P(-r * 0.2, r * 0.7)[1]} r={r * 0.9} c="#ffb070" o={0.35} />
       {merah > 0 && <Cahaya x={P(-r * 0.4, r * 0.5)[0]} y={P(-r * 0.4, r * 0.5)[1]} r={r * 0.7} c="#ff4a4a" o={0.45 * merah} />}
+      {kuku && <g>
+        {/* lipatan kulit di sisi kuku */}
+        <path d={kd} fill="none" stroke={KULIT[1]} strokeWidth={r * 0.06} opacity={0.35} />
+        <Organ d={kd} x={P(r * 0.7, -r * 0.56)[0]} y={P(r * 0.7, -r * 0.56)[1]} r={r * 0.8} w={["#a85a68", "#e89aa0", "#f8c8c4", "#fff4f0"]} S={S} terang>
+          <path d={lunula} fill="#fff2ee" opacity={0.7} />
+          <path d={`M${q(r * 1.5, -r * 0.72)}C${q(r * 0.9, -r * 0.76)} ${q(r * 0.4, -r * 0.74)} ${q(r * 0.05, -r * 0.66)}`} stroke="#ffffff" strokeWidth={r * 0.05} fill="none" opacity={0.65} strokeLinecap="round" />
+        </Organ>
+        <path d={ujungBebas} fill="#fff6ee" opacity={0.92} />
+        {/* kutikula: lipatan kulit menutup pangkal kuku */}
+        <path d={`M${q(r * 1.72, -r * 0.88)}C${q(r * 1.98, -r * 0.8)} ${q(r * 1.98, -r * 0.36)} ${q(r * 1.72, -r * 0.28)}`} stroke={KULIT[2]} strokeWidth={r * 0.09} fill="none" strokeLinecap="round" />
+      </g>}
       {children}
     </Organ>
-    {kuku && <Organ d={kd} x={P(r, -r * 0.9)[0]} y={P(r, -r * 0.9)[1]} r={r * 0.7} w={["#8a4a5a", "#d8909a", "#f6c4c0", "#fff4ee"]} S={S} terang>
-      <path d={`M${q(r * 0.12, -r * 0.74)}C${q(r * 0.5, -r * 0.82)} ${q(r * 1.2, -r * 0.86)} ${q(r * 1.8, -r * 0.82)}`} stroke="#fff4ee" strokeWidth={r * 0.05} fill="none" opacity={0.6} strokeLinecap="round" />
-      <path d={`M${q(r * 1.78, -r * 1.05)}C${q(r * 1.45, -r * 1.02)} ${q(r * 1.4, -r * 0.84)} ${q(r * 1.78, -r * 0.82)}Z`} fill="#fff0ea" opacity={0.75} />
-      <path d={`M${q(r * 0.12, -r * 0.98)}L${q(r * 0.3, -r * 0.94)}`} stroke="#fff8f4" strokeWidth={r * 0.04} strokeLinecap="round" opacity={0.8} />
-    </Organ>}
     <path d={sabit(x, y, r * 0.98, r * 0.98, a + 205, a + 255, 0.05)} fill="#ffe8d4" opacity={0.8} />
-    <path d={`M${q(r * 1.8, -r * 0.82)}C${q(r * 1.9, -r * 0.92)} ${q(r * 1.9, -r * 1.0)} ${q(r * 1.8, -r * 1.06)}`} stroke={KULIT[1]} strokeWidth={r * 0.03} fill="none" opacity={0.6} strokeLinecap="round" />
   </g>);
 };
 
