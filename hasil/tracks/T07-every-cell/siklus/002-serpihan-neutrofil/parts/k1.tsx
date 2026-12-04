@@ -92,7 +92,7 @@ const S02a: React.FC = () => {
     <LuarJari S={S} t={t} cam={cam} vertical={vertical}>
       <JariSerpih t={t} vertical={vertical} S={S} />
       {/* ibu jari dari kiri, ujungnya menyapu permukaan bantalan */}
-      <UjungJari x={mix(vertical ? 520 : 240, vertical ? 1400 : 1700, u)} y={vertical ? 800 : 780} r={vertical ? 190 : 220} a={196} S={S} t={t} />
+      <UjungJari x={mix(vertical ? 560 : 300, vertical ? 1300 : 1500, u)} y={vertical ? 860 : 860} r={vertical ? 170 : 200} a={160} S={S} t={t} kuku={false} />
     </LuarJari>);
 };
 
@@ -100,7 +100,7 @@ const S02a: React.FC = () => {
 const S02b: React.FC = () => {
   const { t, word, vertical, cam } = useShot();
   const m = W(word, "microbes", 1.5);
-  const x = vertical ? 600 : 140, w = vertical ? 760 : 1640, y = vertical ? 440 : 420, h = vertical ? 520 : 560;
+  const x = vertical ? 560 : -120, w = vertical ? 840 : 2160, y = vertical ? 440 : 420, h = vertical ? 560 : 620;
   const S: V2 = [vertical ? 1100 : 1300, 120];
   return (
     <Palet p={LANGIT_LUAR}>
@@ -121,7 +121,7 @@ const S02b: React.FC = () => {
 const S02c: React.FC = () => {
   const { t, word, vertical, cam } = useShot();
   const l = W(word, "layer", 1.4), v = W(word, "vessels", 3.2), dorong = seg(t, l - 0.5, l + 0.4, Easing.out(Easing.back(1.2)));
-  const x = vertical ? 600 : 140, w = vertical ? 760 : 1640, y = vertical ? 440 : 420, h = vertical ? 520 : 560;
+  const x = vertical ? 560 : -120, w = vertical ? 840 : 2160, y = vertical ? 440 : 420, h = vertical ? 560 : 620;
   const S: V2 = [vertical ? 1100 : 1300, 120], ux = x + w * 0.62, uy = mix(y + h * 0.05, y + h * 0.44, dorong);
   return (
     <Palet p={LANGIT_LUAR}>
@@ -130,7 +130,7 @@ const S02c: React.FC = () => {
         <Lapis cam={cam} d={0.6}><Butir S={S} n={vertical ? 14 : 26} seed={9} t={t} r={[2, 5]} /></Lapis>
         <Lapis cam={cam} d={1}>
           <PotonganKulit x={x} y={y} w={w} h={h} S={S} t={t} isiPembuluh={mix(0.25, 1, seg(t, v - 0.3, v + 0.8))} sorotDermis={seg(t, v - 0.3, v + 0.8)}
-            serpih={{ ux, uy, a: 64, len: vertical ? 520 : 680, w: vertical ? 50 : 70 }} />
+            serpih={{ ux: vertical ? ux - 60 : x + w * 0.56, uy, a: 64, len: vertical ? 520 : 680, w: vertical ? 50 : 70 }} />
           {[260, 470, 1010, 1500].filter((_, i) => !vertical || i % 2).map((mx, i) => <Staph key={i} x={vertical ? 700 + i * 380 : mx} y={y - 16} r={vertical ? 8 : 11} n={6} S={S} t={t} seed={i * 3} />)}
         </Lapis>
         <Gelap S={S} o={0.5} />
@@ -142,7 +142,7 @@ const S02c: React.FC = () => {
 /** s03a: gugus staph tergelincir dari permukaan menyusuri batang serpihan ke dalam luka (C27) */
 const S03a: React.FC = () => {
   const { t, dur, vertical, cam } = useShot();
-  const x = vertical ? 560 : 60, w = vertical ? 900 : 1900, y = vertical ? 300 : 260, h = vertical ? 700 : 760;
+  const x = vertical ? 520 : -120, w = vertical ? 900 : 2160, y = vertical ? 300 : 260, h = vertical ? 800 : 860;
   const S: V2 = [vertical ? 1100 : 1350, 80], a = 64, len = vertical ? 700 : 900, ux = x + w * (vertical ? 0.55 : 0.58), uy = y + h * 0.48;
   const ar = (a * Math.PI) / 180, bx = ux - Math.cos(ar) * len, by = uy - Math.sin(ar) * len;
   return (
@@ -221,7 +221,7 @@ const S04: React.FC = () => {
 const S05 = (tahap: 0 | 1 | 2 | 3): React.FC => () => {
   const { t, word, vertical, cam } = useShot();
   const g = geo(vertical), S: V2 = [g.cx, g.y - 40];
-  const naik = tahap === 0 ? seg(t, 0, 1.4, Easing.out(Easing.cubic)) : 1;
+  const naik = tahap === 0 ? 0.35 + 0.65 * seg(t, 0, 0.5, Easing.out(Easing.cubic)) : 1;
   const ve = W(word, "vessels", 1.2), de = W(word, "dermis", 1.2), cl = W(word, "clock", 1);
   const sorotEpi = tahap === 1 ? seg(t, ve - 0.6, ve + 0.3) : 0, sorotDermis = tahap === 2 ? seg(t, de - 0.3, de + 0.6) : 0;
   const isi = tahap === 1 ? 0.35 : tahap === 2 ? mix(0.35, 1, seg(t, de, de + 1.2)) : 1;
@@ -270,11 +270,10 @@ const S07b: React.FC = () => {
   return (
     <DalamVenula S={S} t={t} cam={cam} vertical={vertical} serpih={false}>
       {/* sobekan kecil di lapisan dinding: celah gelap */}
-      <path d={`M${nx - 40} ${dy - 4}Q${nx} ${dy + 30} ${nx + 40} ${dy - 4}Z`} fill="#140a36" />
-      <Cahaya x={nx} y={dy} r={90} c="#ff6a5a" o={0.4} />
-      <g transform={`translate(${mix(nx - 420, nx, nempel)} ${mix(dy - 200, dy - 16, nempel)}) scale(${mix(1, 1.5, nempel)} ${mix(1, 0.55, nempel)}) translate(${-nx} ${-dy})`}>
-        <Trombosit x={nx} y={dy} r={vertical ? 30 : 36} S={S} t={t} seed={3} />
-      </g>
+      <path d={`M${nx - 80} ${dy - 4}Q${nx} ${dy + 50} ${nx + 80} ${dy - 4}Z`} fill="#140a36" />
+      <Cahaya x={nx} y={dy} r={160} c="#ff6a5a" o={0.5} />
+      {[0, 1, 2].map((i) => { const tx = nx + (i - 1) * 46, n = seg(t, l - 0.9 + i * 0.25, l + 0.1 + i * 0.25, Easing.out(Easing.cubic));
+        return <g key={i} transform={`translate(${mix(tx - 420, tx, n)} ${mix(dy - 220, dy - 20 - (i % 2) * 18, n)}) scale(${mix(1, 1.4, n)} ${mix(1, 0.6, n)}) translate(${-tx} ${-dy})`}><Trombosit x={tx} y={dy} r={vertical ? 36 : 44} S={S} t={t} seed={3 + i} /></g>; })}
       <PutihLain x={mix(vertical ? 600 : 100, vertical ? 1400 : 1700, seg(t, fi - 1.5, fi + 1.5))} y={430} r={vertical ? 95 : 120} S={S} t={t} seed={21} nyala={0.4 * Math.sin(seg(t, fi - 0.3, fi + 0.9) * Math.PI)} />
     </DalamVenula>);
 };
@@ -312,7 +311,7 @@ const S09a: React.FC = () => {
         <Lapis cam={cam} d={1}>
           <Venula p={pv} w={vertical ? 120 : 150} t={t} nyala={0.5} />
           {Array.from({ length: 12 }, (_, i) => { const u = ((i / 12) + t * 0.09) % 1, [px, py] = titik(u), lepas = u > 0.75 ? (u - 0.75) * 4 : 0;
-            return <g key={i} opacity={1 - lepas}><Neutrofil x={px + Math.sin(i * 2.1) * 20} y={py - lepas * 60} r={vertical ? 30 : 38} S={S} t={t} seed={i + 2} lobus={3 + (i % 3)} nyala={0.5} /></g>; })}
+            return <g key={i} opacity={1 - lepas}><Eritrosit x={titik((u + 0.04) % 1)[0]} y={titik((u + 0.04) % 1)[1] + 20} r={vertical ? 20 : 26} S={S} tilt={0.5} rot={i * 40} t={t} seed={i} /><Neutrofil x={px + Math.sin(i * 2.1) * 20} y={py - lepas * 60} r={vertical ? 30 : 38} S={S} t={t} seed={i + 2} lobus={3 + (i % 3)} nyala={0.5} /></g>; })}
           <DialHari x={vertical ? 1100 : 1480} y={vertical ? 240 : 250} r={vertical ? 100 : 130} p={sapu} t={t} />
         </Lapis>
         <Gelap S={S} o={0.5} />
@@ -329,10 +328,11 @@ const S09b: React.FC = () => {
     <Palet p={LANGIT_PEMBULUH}>
       <Frame vignette={0.55}>
         <Lapis cam={cam} d={0.25}><Langit S={S} t={t} kuat={0.55} /></Lapis>
+        <Lapis cam={cam} d={0.5}><Buram b={7} o={0.75}><JaringanLatar box={[-300, -100, 2500, 1300]} n={24} seed={41} t={t} r={[50, 90]} bintik={40} /></Buram></Lapis>
         <Lapis cam={cam} d={1}>
-          <Venula p={[[-200, vy], [2200, vy]]} w={vertical ? 300 : 360} t={t} nyala={0.35} />
-          {Array.from({ length: 8 }, (_, i) => { const x = 120 + i * 240 + t * 30; return <g key={`k${i}`} opacity={1 - ganti}><g transform={`translate(${ganti * 220} ${ganti * (i % 2 ? -60 : 60)})`}><Neutrofil x={x} y={vy + (i % 2 ? -40 : 40)} r={vertical ? 58 : 70} S={S} t={t} seed={i} redam={0.55} nyala={0} /></g></g>; })}
-          {Array.from({ length: 8 }, (_, i) => { const x = mix(-1900, 0, ganti) + 120 + i * 240 + t * 30; return <Neutrofil key={`b${i}`} x={x} y={vy + (i % 2 ? 40 : -40)} r={vertical ? 58 : 70} S={S} t={t} seed={i + 40} nyala={0.7} />; })}
+          <Venula p={[[-200, vy + 60], [500, vy - 30], [1200, vy + 40], [2200, vy - 40]]} w={vertical ? 300 : 360} t={t} nyala={0.35} />
+          {Array.from({ length: 8 }, (_, i) => { const x = 120 + i * 240 + t * 30; return <g key={`k${i}`} opacity={1 - ganti}><g transform={`translate(${ganti * 220} ${ganti * (i % 2 ? -60 : 60)})`}><Neutrofil x={x} y={vy + (i % 2 ? -40 : 40) + Math.sin(x * 0.003) * 40} r={vertical ? 58 : 70} S={S} t={t} seed={i} redam={0.4 + 0.5 * ganti} nyala={0} /></g></g>; })}
+          {Array.from({ length: 8 }, (_, i) => { const x = mix(-1900, 0, ganti) + 120 + i * 240 + t * 30; return <Neutrofil key={`b${i}`} x={x} y={vy + (i % 2 ? 40 : -40) + Math.sin(x * 0.003) * 40} r={vertical ? 58 : 70} S={S} t={t} seed={i + 40} nyala={0.7} />; })}
           <DialHari x={vertical ? 960 : 1600} y={vertical ? 280 : 250} r={vertical ? 80 : 100} p={0.85 + ganti * 0.15} t={t} o={0.9} />
         </Lapis>
         <Gelap S={S} o={0.5} />
@@ -394,7 +394,7 @@ const S11 = (larut: boolean): React.FC => () => {
   const V = (u: number, v: number): V2 => [g.x + u * g.w, g.y + v * g.h];
   const jalan: V2[] = [V(-0.02, 0.62), V(0.2, 0.58), V(0.42, 0.66), V(0.56, 0.62)];
   const pos = (u: number): V2 => { const n = jalan.length - 1, q = Math.min(n - 1e-6, u * n), i = Math.floor(q), r = q - i; return [jalan[i][0] + (jalan[i + 1][0] - jalan[i][0]) * r, jalan[i][1] + (jalan[i + 1][1] - jalan[i][1]) * r]; };
-  const lilac: Warna = N_BADAN;
+  const lilac: Warna = ["#2a1450", "#6a4fb0", "#a890f0", "#f4efff"];
   return (
     <Panggung S={S} t={t} cam={cam} vertical={vertical}>
       <Irisan cx={g.cx} cy={g.cy} s={g.s} S={S} t={t} isiPembuluh={larut ? mRoad : 0.2} radang={0.4} sorotEpi={larut ? 0.6 * mWall : 0}
@@ -404,7 +404,7 @@ const S11 = (larut: boolean): React.FC => () => {
           <g opacity={1 - mRoad}>
             <path d={`M${jalan.map((p) => `${p[0]} ${p[1]}`).join("L")}`} stroke="#2a1a3a" strokeWidth={46 * g.s} fill="none" strokeLinecap="round" strokeLinejoin="round" />
             <path d={`M${jalan.map((p) => `${p[0]} ${p[1]}`).join("L")}`} stroke="#6a5a70" strokeWidth={30 * g.s} fill="none" strokeLinecap="round" strokeLinejoin="round" strokeDasharray={`${18 * g.s} ${14 * g.s}`} />
-            {Array.from({ length: 9 }, (_, i) => { const u = clamp((i / 9) * 0.8 + maju * 0.18 + ((t * 0.04) % 0.05)); const [px, py] = pos(u); return <Penjaga key={i} x={px} y={py + 6 * g.s} s={0.75 * g.s} S={S} t={t + i} warna={lilac} />; })}
+            {Array.from({ length: 9 }, (_, i) => { const u = clamp((i / 9) * 0.8 + maju * 0.18 + ((t * 0.04) % 0.05)); const [px, py] = pos(u); return <Penjaga key={i} x={px} y={py + 6 * g.s} s={1.05 * g.s} S={S} t={t + i} warna={lilac} />; })}
           </g>
           {/* yang nyata: makrofag dan sel mast di posisi penjaga */}
           <g opacity={mJaga}>
@@ -451,7 +451,7 @@ export const k1 = {
   s10: [
     shot(S10(false), k({ focus: 960 }, [{ at: 0, x: 960, y: 520, z: 1.0 }, { at: "akhir", x: 980, y: 520, z: 1.04 }])),
     shot(S10(true), k({ labels: { STAPH: L(1180, 300), "1/10": L(560, 170) }, focus: 900 }, [{ at: 0, x: 900, y: 560, z: 1.0 }, { at: "tenth", x: 900, y: 600, z: 1.06 }, { at: "akhir", x: 900, y: 600, z: 1.08 }])),
-    shot(S10c, k({ labels: { FOOTBALL: L(760, 170), GRAPE: L(1300, 620) }, focus: 960 }, [{ at: 0, x: 960, y: 540, z: 1.0 }, { at: "akhir", x: 1000, y: 580, z: 1.08 }])),
+    shot(S10c, k({ labels: { FOOTBALL: L(760, 170), GRAPE: L(1300, 620) }, focus: 960 }, [{ at: 0, x: 960, y: 540, z: 1.0 }, { at: "grape", x: 1020, y: 620, z: 1.1 }, { at: "akhir", x: 1060, y: 660, z: 1.28 }])),
   ],
   s11: [
     shot(S11(false), k({ labels: { BREACH: L(960, 140), REINFORCEMENTS: L(560, 250) }, focus: 960 }, [{ at: 0, x: 960, y: 520, z: 1.04 }, { at: "reinforcements", x: 900, y: 560, z: 1.14 }, { at: "akhir", x: 900, y: 560, z: 1.16 }])),

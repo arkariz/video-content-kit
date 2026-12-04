@@ -23,7 +23,7 @@ const Aliran: React.FC<{ S: V2; t: number; y0: number; y1: number; n: number; se
  * Di dalam venula, dilihat dari samping: rongga koral gelap dengan aliran sel, dinding bawah dari sel endotel,
  * di bawah dinding dermis plum dengan serat dan ujung serpihan. Anak digambar di lapisan subjek.
  */
-export const DalamVenula: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; dinding?: number; serpih?: boolean; nyala?: number; celahX?: number; buka?: number; children?: React.ReactNode; depan?: React.ReactNode }> = ({ S, t, cam, vertical, dinding = 790, serpih = true, nyala = 0, celahX, buka = 0, children, depan }) => (
+export const DalamVenula: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; dinding?: number; serpih?: boolean; nyala?: number; celahX?: number; buka?: number; tebal?: number; children?: React.ReactNode; depan?: React.ReactNode }> = ({ S, t, cam, vertical, dinding = 790, serpih = true, nyala = 0, celahX, buka = 0, tebal = 110, children, depan }) => (
   <Palet p={LANGIT_PEMBULUH}>
     <Frame vignette={0.55}>
       <Lapis cam={cam} d={0.25}><Langit S={S} t={t} kuat={0.55} /></Lapis>
@@ -39,7 +39,7 @@ export const DalamVenula: React.FC<{ S: V2; t: number; cam: any; vertical: boole
         <Buram b={4} o={0.9}><JaringanLatar box={[-300, dinding + 70, 2500, 520]} n={22} seed={13} t={t} r={[60, 95]} bintik={80} /></Buram>
         <Serat n={22} seed={5} box={[-300, dinding + 50, 2500, 440]} c="#6a3aa0" t={t} w={8} o={0.55} />
         {serpih && <SerpihKayu x={2200} y={1180} len={900} w={150} a={-165} S={S} />}
-        <DindingVenula x0={-300} x1={2300} y={dinding} h={110} S={S} t={t} n={13} b={-20} celahX={celahX} buka={buka} nyala={nyala} />
+        <DindingVenula x0={-300} x1={2300} y={dinding} h={tebal} S={S} t={t} n={13} b={-20} celahX={celahX} buka={buka} nyala={nyala} />
         {children}
       </Lapis>
       <Lapis cam={cam} d={1.2}><Debu t={t} x={S[0]} y={S[1]} n={vertical ? 14 : 26} arah={0} sebar={30} warna="#ffd890" /></Lapis>
@@ -133,7 +133,7 @@ export const S21: React.FC = () => {
   const f0 = atau(word("forces"), 0.4), kk = mix(0.2, 0.92, seg(t, f0, Math.max(f0 + 1, dur - 0.3), Easing.inOut(Easing.cubic)));
   const x = vertical ? 960 : 900, y0 = 560;
   return (
-    <DalamVenula S={S} t={t} cam={cam} vertical={vertical} dinding={y0} celahX={x} buka={22} nyala={0.5}
+    <DalamVenula S={S} t={t} cam={cam} vertical={vertical} dinding={y0} celahX={x} buka={22} nyala={0.5} tebal={88}
       depan={<Lapis cam={cam} d={1.3}><Bingkai t={t} sisi={vertical ? ["kiri", "kanan"] : ["kiri", "bawah"]} jenis="sel" warna={["#14041a", "#2a0a2e", "#4a1440"]} tebal={vertical ? 110 : 150} blur={10} seed={71} /></Lapis>}>
       {/* sinyal dari luka di bawah: kabut toska tipis menarik ke bawah (C11) */}
       <Cahaya x={x + 360} y={900} r={480} c="#3ed6c4" o={0.3} />

@@ -20,8 +20,13 @@ const DERMIS = ["#2a0c30", "#4a1640", "#6a2450"]; // jauh ke dekat
 export const kotakT = (x: number, y: number, w: number, h: number, r: number) => `M${f(x + r)} ${f(y)}H${f(x + w - r)}Q${f(x + w)} ${f(y)} ${f(x + w)} ${f(y + r)}V${f(y + h - r)}Q${f(x + w)} ${f(y + h)} ${f(x + w - r)} ${f(y + h)}H${f(x + r)}Q${f(x)} ${f(y + h)} ${f(x)} ${f(y + h - r)}V${f(y + r)}Q${f(x)} ${f(y)} ${f(x + r)} ${f(y)}Z`;
 
 /** venula di dermis dilihat samping: tabung toska berisi aliran sel merah. p = titik [x,y] polyline, nyala 0..1 = terisi/bercahaya */
+/** kurva halus lewat titik p (Catmull-Rom ke bezier) */
+export const halus = (p: V2[]) => { if (p.length < 3) return `M${p.map(([x, y]) => `${f(x)} ${f(y)}`).join("L")}`; let d = `M${f(p[0][0])} ${f(p[0][1])}`;
+  for (let i = 0; i < p.length - 1; i++) { const a = p[Math.max(0, i - 1)], b = p[i], c = p[i + 1], e = p[Math.min(p.length - 1, i + 2)];
+    d += `C${f(b[0] + (c[0] - a[0]) / 6)} ${f(b[1] + (c[1] - a[1]) / 6)} ${f(c[0] - (e[0] - b[0]) / 6)} ${f(c[1] - (e[1] - b[1]) / 6)} ${f(c[0])} ${f(c[1])}`; }
+  return d; };
 export const Venula: React.FC<{ p: V2[]; w: number; t: number; nyala?: number; laju?: number; lebar?: number }> = ({ p, w, t, nyala = 1, laju = 1, lebar = 1 }) => {
-  const d = `M${p.map(([x, y]) => `${f(x)} ${f(y)}`).join("L")}`, W = w * lebar;
+  const d = halus(p), W = w * lebar;
   return (<g>
     <path d={d} stroke="#12051e" strokeWidth={W * 1.25} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={0.6} transform={`translate(0 ${f(w * 0.25)})`} />
     <path d={d} stroke={ENDO[1]} strokeWidth={W * 1.1} fill="none" strokeLinecap="round" strokeLinejoin="round" />
@@ -47,7 +52,7 @@ export const PotonganKulit: React.FC<{ x: number; y: number; w: number; h: numbe
   const id = React.useId().replace(/:/g, "");
   // venula bercabang di dermis (posisi relatif kotak)
   const V = (u: number, v: number): V2 => [x + u * w, y + v * h];
-  const pembuluh: V2[][] = [[V(-0.02, 0.62), V(0.2, 0.58), V(0.42, 0.66), V(0.62, 0.6), V(0.82, 0.68), V(1.02, 0.63)], [V(0.42, 0.66), V(0.48, 0.5), V(0.55, 0.42), V(0.6, 0.36)], [V(0.82, 0.68), V(0.86, 0.82), V(0.95, 0.92)], [V(0.2, 0.58), V(0.16, 0.44), V(0.2, 0.36)]];
+  const pembuluh: V2[][] = [[V(-0.05, 0.64), V(0.1, 0.6), V(0.24, 0.6), V(0.42, 0.67), V(0.6, 0.61), V(0.8, 0.68), V(1.05, 0.62)], [V(0.42, 0.665), V(0.47, 0.55), V(0.53, 0.46), V(0.6, 0.4)], [V(0.8, 0.68), V(0.84, 0.8), V(0.93, 0.9)], [V(0.24, 0.6), V(0.2, 0.5), V(0.23, 0.4)]];
   // sel epidermis: baris dari bawah (bulat) ke atas (pipih, pucat)
   const baris = 6;
   return (<g>
@@ -64,7 +69,7 @@ export const PotonganKulit: React.FC<{ x: number; y: number; w: number; h: numbe
       {/* saraf: benda pucat bercabang (C32 dermis), menyala saat ditekan */}
       <path d={`M${f(x - 10)} ${f(y + h * 0.86)}C${f(x + w * 0.25)} ${f(y + h * 0.8)} ${f(x + w * 0.4)} ${f(y + h * 0.95)} ${f(x + w * 0.7)} ${f(y + h * 0.78)}S${f(x + w * 0.85)} ${f(y + h * 0.5)} ${f(x + w * 0.9)} ${f(y + h * 0.42)}`} stroke="#ffe8a8" strokeWidth={h * (0.008 + 0.008 * saraf)} fill="none" opacity={0.45 + 0.5 * saraf} strokeLinecap="round" />
       {saraf > 0 && <Cahaya x={x + w * 0.7} y={y + h * 0.78} r={h * 0.18} c="#fff0a0" o={0.7 * saraf} />}
-      {pembuluh.map((p, i) => <Venula key={i} p={p} w={h * (i === 0 ? 0.05 : 0.032)} t={t} nyala={isiPembuluh} laju={i ? 0.6 : 1} />)}
+      {pembuluh.map((p, i) => <Venula key={i} p={p} w={h * (i === 0 ? 0.055 : 0.03)} t={t} nyala={isiPembuluh} laju={i ? 0.6 : 1} />)}
       {isiPembuluh > 0.5 && <Cahaya x={x + w * 0.42} y={y + h * 0.62} r={w * 0.4} c="#ff4a5a" o={0.18 * isiPembuluh} />}
       {/* epidermis: sel bertumpuk tanpa pembuluh */}
       <path d={epiD} fill={EPI[0][1]} />
@@ -107,8 +112,9 @@ export const Makrofag: React.FC<{ x: number; y: number; r: number; S: V2; t: num
   const ki = `M${f(x - r * 0.42)} ${f(y - r * 0.05)}C${f(x - r * 0.42)} ${f(y - r * 0.38)} ${f(x + r * 0.15)} ${f(y - r * 0.42)} ${f(x + r * 0.2)} ${f(y - r * 0.12)}C${f(x + r * 0.05)} ${f(y - r * 0.02)} ${f(x + r * 0.05)} ${f(y + r * 0.12)} ${f(x + r * 0.2)} ${f(y + r * 0.22)}C${f(x + r * 0.12)} ${f(y + r * 0.45)} ${f(x - r * 0.42)} ${f(y + r * 0.35)} ${f(x - r * 0.42)} ${f(y - r * 0.05)}Z`;
   return (<g>
     {nyala > 0 && <Cahaya x={x} y={y} r={r * 2.2} c="#ffae5a" o={0.38 * nyala} />}
-    {lengan.map(([a, p], i) => { const an = ((a + Math.sin(t * 0.7 + i * 1.7) * 6) * Math.PI) / 180, L = r * (p + (i === 2 ? raih : 0) + Math.sin(t * 0.9 + i) * 0.05), m: V2 = [x + Math.cos(an) * r * 0.55, y + Math.sin(an) * r * 0.55], u: V2 = [x + Math.cos(an) * (r * 0.6 + L), y + Math.sin(an) * (r * 0.6 + L)];
-      return <g key={i}><Organ d={tirus(m, u, r * 0.5, r * 0.12)} x={(m[0] + u[0]) / 2} y={(m[1] + u[1]) / 2} r={r * 0.4} w={w} S={S} /><circle cx={f(u[0])} cy={f(u[1])} r={f(r * 0.07)} fill={w[2]} /></g>; })}
+    {lengan.map(([a, p], i) => { const an = ((a + Math.sin(t * 0.7 + i * 1.7) * 6) * Math.PI) / 180, cs = Math.cos(an), sn = Math.sin(an), L = r * (p + (i === 2 ? raih : 0) + Math.sin(t * 0.9 + i) * 0.05), bk = (i % 2 ? 1 : -1) * 0.25;
+      const awal: V2 = [x + cs * r * 0.45, y + sn * r * 0.45], m: V2 = [cs * L * 0.55 - sn * r * bk, sn * L * 0.55 + cs * r * bk], u: V2 = [cs * (r * 0.3 + L), sn * (r * 0.3 + L)];
+      return <g key={i} transform={`translate(${f(awal[0])} ${f(awal[1])})`}><Organ d={tirus(m, u, r * 0.55, r * 0.12)} x={m[0]} y={m[1]} r={r * 0.35} w={w} S={[S[0] - awal[0], S[1] - awal[1]]} /><circle cx={f(u[0])} cy={f(u[1])} r={f(r * 0.07)} fill={w[2]} /></g>; })}
     <Organ d={gumpal(x, y, r, r * 0.86, seed, 0.13, 12, t)} x={x} y={y} r={r} w={w} S={S} terang>
       {Array.from({ length: 5 }, (_, i) => { const a = i * 1.9 + 2.2, q = r * 0.55, px = x + Math.cos(a) * q, py = y + Math.sin(a) * q * 0.8, k = r * (0.12 + R(seed + i, 7) * 0.06);
         return <g key={i}><circle cx={f(px)} cy={f(py)} r={f(k)} fill={w[0]} opacity={0.55} /><circle cx={f(px + k * 0.15)} cy={f(py + k * 0.1)} r={f(k * 0.45)} fill={pudar(["#8a5a20", "#8a5a20", "#8a5a20", "#8a5a20"], "#2a0e40", redam)[0]} opacity={0.8} /></g>; })}
@@ -124,7 +130,7 @@ export { Eritrosit };
 
 /** Jangkar: irisan ujung jari di atas alas batu bercahaya. Irisan digambar sebagai muka depan (PotonganKulit) + muka atas miring berdesain sidik jari. */
 export const Irisan: React.FC<{ cx: number; cy: number; s: number; S: V2; t: number; serpih?: boolean; sorotEpi?: number; sorotDermis?: number; isiPembuluh?: number; cincin?: number; jam?: number; radang?: number; children?: React.ReactNode; atasIris?: React.ReactNode }> = ({ cx, cy, s, S, t, serpih = true, sorotEpi = 0, sorotDermis = 0, isiPembuluh = 1, cincin = 0, jam = 0, radang = 0, children, atasIris }) => {
-  const w = 1100 * s, h = 380 * s, x = cx - w / 2, y = cy - h / 2, dz = 120 * s; // dz = kedalaman irisan ke belakang (miring ke atas kanan)
+  const w = 1100 * s, h = 380 * s, x = cx - w / 2, y = cy - h / 2, dz = 70 * s; // dz = kedalaman irisan ke belakang (miring ke atas kanan)
   const batu: Warna = ["#1c0c44", "#36206a", "#5a3a92", "#b090d8"];
   const atas = `M${f(x)} ${f(y)}L${f(x + dz * 0.9)} ${f(y - dz)}L${f(x + w + dz * 0.9)} ${f(y - dz)}L${f(x + w)} ${f(y)}Z`;
   const kanan = `M${f(x + w)} ${f(y)}L${f(x + w + dz * 0.9)} ${f(y - dz)}L${f(x + w + dz * 0.9)} ${f(y + h - dz)}L${f(x + w)} ${f(y + h)}Z`;
@@ -139,9 +145,11 @@ export const Irisan: React.FC<{ cx: number; cy: number; s: number; S: V2; t: num
     {/* cincin waktu di permukaan alas: 4 penanda (menit 0, jam awal, hari 1-3, hari 4) */}
     {cincin > 0 && <CincinWaktu cx={cx + dz * 0.25} cy={y + h + 40 * s} rx={(w * 0.72 + dz * 0.25) * 0.92} ry={110 * s * 0.92} p={jam} t={t} gambar={cincin} s={s} />}
     {/* muka kanan dan atas irisan */}
-    <Organ d={kanan} x={x + w + dz * 0.45} y={y + h * 0.45} r={h * 0.6} w={["#1a0628", "#34103c", "#4a1a4c", "#8a4a7a"]} S={S} />
+    <Organ d={kanan} x={x + w + dz * 0.45} y={y + h * 0.45} r={h * 0.6} w={["#1a0628", "#34103c", "#4a1a4c", "#8a4a7a"]} S={S}>
+      <path d={`M${f(x + w)} ${f(y)}L${f(x + w + dz * 0.9)} ${f(y - dz)}L${f(x + w + dz * 0.9)} ${f(y - dz + h * 0.22)}L${f(x + w)} ${f(y + h * 0.22)}Z`} fill="#a04c5a" />
+    </Organ>
     <Organ d={atas} x={x + w / 2} y={y - dz / 2} r={w * 0.4} w={KULIT} S={S} terang>
-      {Array.from({ length: 16 }, (_, i) => { const u = (i + 0.5) / 16; return <path key={i} d={`M${f(x + dz * 0.9 * u + 10)} ${f(y - dz * u)}C${f(x + w * 0.3 + dz * 0.9 * u)} ${f(y - dz * u - 10 * s)} ${f(x + w * 0.7 + dz * 0.9 * u)} ${f(y - dz * u + 10 * s)} ${f(x + w + dz * 0.9 * u - 10)} ${f(y - dz * u)}`} stroke="#a85a64" strokeWidth={3 * s} fill="none" opacity={0.5} />; })}
+      {Array.from({ length: 9 }, (_, i) => { const rx = w * (0.08 + i * 0.07), ry = dz * (0.12 + i * 0.1), mx = x + w * 0.5 + dz * 0.45, my = y - dz * 0.5; return <ellipse key={i} cx={f(mx)} cy={f(my)} rx={f(rx)} ry={f(ry)} stroke="#b0606a" strokeWidth={3 * s} fill="none" opacity={0.45} />; })}
       {radang > 0 && <Cahaya x={sx + dz * 0.4} y={y - dz * 0.5} r={w * 0.22} c="#ff4a4a" o={0.55 * radang} />}
     </Organ>
     <PotonganKulit x={x} y={y} w={w} h={h} S={S} t={t} sorotEpi={sorotEpi} sorotDermis={sorotDermis} isiPembuluh={isiPembuluh} merah={radang}
@@ -159,7 +167,7 @@ export const CincinWaktu: React.FC<{ cx: number; cy: number; rx: number; ry: num
   const jarum = titik(p);
   return (<g>
     <ellipse cx={f(cx)} cy={f(cy)} rx={f(rx)} ry={f(ry)} fill="none" stroke="#4a2c10" strokeWidth={14 * s} opacity={0.6 * gambar} />
-    <ellipse cx={f(cx)} cy={f(cy)} rx={f(rx)} ry={f(ry)} fill="none" stroke="#ffe24a" strokeWidth={7 * s} strokeDasharray={`${f(L * gambar)} ${f(L)}`} transform={`rotate(-90 ${f(cx)} ${f(cy)})`} opacity={0.9} />
+    <path d={`M${f(cx)} ${f(cy - ry)}A${f(rx)} ${f(ry)} 0 0 1 ${f(cx)} ${f(cy + ry)}A${f(rx)} ${f(ry)} 0 0 1 ${f(cx)} ${f(cy - ry)}`} fill="none" stroke="#ffe24a" strokeWidth={7 * s} strokeDasharray={`${f(L * gambar)} ${f(L * 1.1)}`} opacity={0.9} />
     {[0, 1, 2, 3].map((k) => { const [px, py] = titik(k), on = k <= p + 0.01; return gambar > k / 4 ? <g key={k}><circle cx={f(px)} cy={f(py)} r={f(14 * s)} fill={on ? "#ffe24a" : "#5a3a1a"} /><circle cx={f(px - 4 * s)} cy={f(py - 4 * s)} r={f(5 * s)} fill="#fff6c8" opacity={on ? 0.9 : 0.3} /></g> : null; })}
     {gambar > 0.9 && <g><Cahaya x={jarum[0]} y={jarum[1]} r={60 * s} c="#ffe24a" o={0.6 + Math.sin(t * 4) * 0.1} /><circle cx={f(jarum[0])} cy={f(jarum[1])} r={f(20 * s)} fill="#fff3a0" /></g>}
   </g>);
@@ -203,6 +211,7 @@ export const BolaSepak: React.FC<{ x: number; y: number; r: number; S: V2; t: nu
 export const Anggur: React.FC<{ x: number; y: number; r: number; S: V2 }> = ({ x, y, r, S }) => (<g>
   <ellipse cx={x} cy={y + r * 0.95} rx={r * 1.1} ry={r * 0.25} fill="#04020e" opacity={0.6} />
   <Organ d={bulat(x, y, r * 0.92, r)} x={x} y={y} r={r} w={["#4a2c00", "#a8780e", "#ffcc34", "#fff3b4"]} S={S} terang />
+  <Cahaya x={x} y={y} r={r * 3} c="#ffd23a" o={0.35} />
   <path d={sabit(x, y, r * 0.8, r * 0.85, -140, -60, 0.1)} fill="#fffbe0" opacity={0.85} />
   <path d={`M${f(x)} ${f(y - r)}l${f(r * 0.12)} ${f(-r * 0.3)}`} stroke="#5a3a10" strokeWidth={r * 0.12} strokeLinecap="round" />
 </g>);
