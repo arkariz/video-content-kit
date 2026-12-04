@@ -16,8 +16,8 @@ Tujuh gambar dari kreator sebagai **acuan rupa subjek** (bentuk, bagian dalam, r
 
 - **Bakteri di gambar 01, 02, 03, 07 berbentuk batang hijau.** Skenario kita S. aureus: bola kecil bergerombol seperti anggur (C27), sekitar sepersepuluh diameter neutrofil.
 - **Jaring DNA dari neutrofil yang intinya masih utuh (03, 07).** Saat melepas NET, kromatin keluar dan pembentukan NET dikaitkan dengan kematian sel (C15, DeLeo). Gambarkan inti yang terurai lalu sel pecah, atau tandai sebagai `simplified` di `03-visual.json`. NET salah satu senjata, bukan selalu terjadi.
-- **Platelet (04) digambar seperti sel bintang seukuran sel darah merah.** Platelet adalah pecahan sel yang jauh lebih kecil dari sel darah merah; ukurannya belum punya klaim di riset 002 (001 punya trombosit "bukan sel utuh", C02 siklus 001). Tambahkan klaim ukuran sebelum menggambar.
-- **Pembuluh (06) lebar, berisi beberapa neutrofil berdampingan.** Kapiler sempit (sel darah merah lewat satu-satu, siklus 001). Pembuluh tempat neutrofil keluar perlu klaim tersendiri (lokasi ekstravasasi belum ada di tabel); sampai ada, sebut "blood vessel", jangan "capillary".
+- **Platelet (04) digambar seperti sel bintang seukuran sel darah merah.** Platelet adalah pecahan sel yang jauh lebih kecil dari sel darah merah; Ukurannya 2 sampai 4 µm (C29), sekitar sepertiga sampai setengah diameter sel darah merah.
+- **Pembuluh (06) lebar, berisi beberapa neutrofil berdampingan.** Kapiler sempit (sel darah merah lewat satu-satu, siklus 001). Neutrofil keluar terutama di venula (C30, 8 sampai 100 µm), jadi pembuluh lebar boleh; narasi menyebut "vessel", jangan "capillary".
 - **Warna sel tidak literal.** Ungu, jingga, biru inti adalah gaya, bukan warna asli (sama seperti 001). Rona hijau nanah punya dasar (C16).
 - **Sel mast (04) diberi label "Cytokines" dan "Histamine".** Histamin dari sel mast didukung C03; label istilah tidak diucapkan (anggaran konsep).
 

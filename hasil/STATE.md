@@ -24,7 +24,7 @@ File ini adalah memori kerja tingkat portfolio. Progres dan langkah berikutnya p
 | T04 | Sejarah dan cara kerja uang | Asian business empires | usulan | Channel uang (atau pilar channel Asia Tenggara) | - | 2026-11-24: cadangan |
 | T05 | Indonesia dan Asia Tenggara dari dalam | Nusantara before the maps | usulan | Channel Asia Tenggara | - | 2026-11-24: cadangan |
 | T06 | Indonesia dan Asia Tenggara dari dalam | Indonesia dalam 60 detik (Shorts ID) | usulan | Channel Asia Tenggara + FB/IG | - | 2026-11-24: cadangan |
-| T07 | Biologi sel manusia | Every Cell in Your Body | validasi | Microcosm - Every Cell in Your Body (@microcosmis) | 7 | 2026-12-04: 001 tayang, 002 riset |
+| T07 | Biologi sel manusia | Every Cell in Your Body | validasi | Microcosm - Every Cell in Your Body (@microcosmis) | 7 | 2026-12-04: 001 tayang, 002 naskah menunggu persetujuan |
 
 Tahap: `usulan` → `validasi` → `aktif` ⇄ `jeda` → `drop`. Lihat `instruksi/02-validasi-niche.md` dan `instruksi/09-review-portfolio.md`.
 

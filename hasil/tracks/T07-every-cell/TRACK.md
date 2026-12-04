@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 7
 siklus_aktif: 002-serpihan-neutrofil
-langkah_berikutnya: "siklus 002: brief + naskah (instruksi/04-naskah.md) dengan sudut A (garis waktu serpihan, neutrofil protagonis, payoff nanah); nanah sebagai klimaks bersyarat infeksi, makrofag penjaga sebelum neutrofil; anggaran konsep 6 (+NET opsional); hook draf baru; pilih 2 dari 3 calon Short; lihat bagian Verifikasi feedback di 01-riset-viral.md"
-menunggu_keputusan: null
+langkah_berikutnya: "siklus 002: setelah naskah disetujui, produksi lewat pipeline (aturan baku sebelum still: baca EVALUASI.md P01b dan gambar target, lalu tulis 04-shots.tsx dan putaran still); acuan subjek di 04-kunci-visual/acuan-subjek/"
+menunggu_keputusan: "Setujui naskah siklus 002 (03-naskah.md)? Opsi: (1) setujui apa adanya [rekomendasi], (2) setujui dengan revisi kalimat atau judul tertentu, (3) ubah struktur (misalnya pindahkan NET atau pendekkan bab alarm)"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
@@ -56,7 +56,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | Siklus | Topik | Status | Tanggal tayang | Catatan |
 | --- | --- | --- | --- | --- |
 | 001 | Sel darah merah tanpa inti (V2 variasi A) | tayang | 2026-12-03 (master), 2026-12-04 (S1, S2) | Uji A/B judul: The Cell That Throws Away Its Brain vs Why Would a Cell Delete Its Own DNA?; alur sudut A |
-| 002 | Serpihan dan neutrofil (V2 variasi B) | brief | - | Sudut A dipilih otomatis: garis waktu menit sampai hari 3, payoff nanah, satu pendalaman keluar pembuluh |
+| 002 | Serpihan dan neutrofil (V2 variasi B) | naskah (menunggu persetujuan) | - | Sudut A: garis waktu menit sampai hari 4, nanah bersyarat infeksi, pendalaman keluar pembuluh; 45 scene, 1.310 kata; uji A/B "You Just Got a Splinter. Here's What Happens Next" vs "The Cell That Squeezes Out of Your Blood" |
 
 ## Keputusan
 
