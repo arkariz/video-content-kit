@@ -23,15 +23,27 @@ export function stillStatus(dir, script) {
   if (!fs.existsSync(f)) return { ok: false, alasan: ["04-still.json belum ada"] };
   const st = readJson(f, {}); const shots = path.join(dir, "04-shots.tsx");
   if (fs.existsSync(shots) && fs.statSync(shots).mtimeMs > fs.statSync(f).mtimeMs) alasan.push("04-shots.tsx berubah setelah still dinilai");
+  // pengecualian_kreator per scene hanya berlaku bila kreator.disetujui true; skor rendah tetap dilaporkan sebagai temuan
+  const disetujui = st.kreator?.disetujui === true; const temuan = [];
   for (const s of (script.scenes || []).filter((x) => x.shots?.length)) {
     const n = st.scenes?.[s.id];
     if (!n) { alasan.push(`${s.id}: belum ada still`); continue; }
     const rendah = MIN4.filter((k) => !(Number(n.skor?.[k]) >= 4));
+    const kecuali = disetujui && typeof n.pengecualian_kreator === "string" && n.pengecualian_kreator.trim() !== "";
+    if (kecuali && (rendah.length || n.lulus !== true)) {
+      const rinci = [...rendah.map((k) => `${k} ${n.skor?.[k] ?? "kosong"}`), ...(n.lulus !== true ? ["lulus belum true"] : [])];
+      temuan.push(`${s.id}: pengecualian kreator (${rinci.join(", ")})`); continue;
+    }
     if (rendah.length) alasan.push(`${s.id}: skor di bawah 4 atau kosong (${rendah.join(", ")})`);
     if (n.lulus !== true) alasan.push(`${s.id}: lulus belum true`);
   }
-  if (st.kreator?.disetujui !== true) alasan.push("kreator belum menyetujui still (kreator.disetujui)");
-  return { ok: !alasan.length, alasan };
+  if (!disetujui) alasan.push("kreator belum menyetujui still (kreator.disetujui)");
+  return { ok: !alasan.length, alasan, temuan };
+}
+
+/** Teks temuan pengecualian kreator untuk dicetak di --cek dan run.mjs (kosong bila tidak ada). */
+export function teksTemuanStill(s, indent = "  ") {
+  return s.temuan?.length ? `${indent}temuan (${s.temuan.length}, pengecualian kreator):\n${indent}  - ${s.temuan.join(`\n${indent}  - `)}` : "";
 }
 
 /** Pindahkan penilaian sekarang ke riwayat tiap scene dan arsipkan still-nya. Hasil: nomor putaran. */
@@ -50,7 +62,7 @@ if (isMain) {
   const o = args(); const { dir } = resolveCycle(o.track, o.siklus); const script = readJson(path.join(dir, "03-script.json"));
   if (o.tutup) { const f = path.join(dir, "04-still.json"); const st = readJson(f, null); if (!st) throw new Error("04-still.json belum ada"); const n = tutupPutaran(dir, st); writeJson(f, st); console.log(`still: putaran ${n} ditutup dan diarsip ke 04-still/putaran-${n}/`); process.exit(0); }
   if (!stillBerlaku(dir, script)) { console.log("still: tidak berlaku (naskah tanpa visual_spec versi 2)"); process.exit(0); }
-  if (o.cek) { const s = stillStatus(dir, script); console.log(s.ok ? "still: LULUS dan disetujui" : `still: menunggu\n  - ${s.alasan.join("\n  - ")}`); process.exit(s.ok ? 0 : 3); }
+  if (o.cek) { const s = stillStatus(dir, script); console.log(s.ok ? "still: LULUS dan disetujui" : `still: menunggu\n  - ${s.alasan.join("\n  - ")}`); const t = teksTemuanStill(s); if (t) console.log(t); process.exit(s.ok ? 0 : 3); }
   const ids = o.scenes ? String(o.scenes).split(",") : script.scenes.filter((s) => s.shots?.length).map((s) => s.id);
   const r = spawnSync("node", ["scripts/produksi/render.mjs", "--track", o.track, "--siklus", o.siklus, "--still", ids.join(",")], { cwd: ROOT, stdio: "inherit" });
   if (r.status) process.exit(1);

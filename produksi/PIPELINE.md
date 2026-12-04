@@ -355,6 +355,7 @@ Engine tetap fokus pada waktu, kamera, dan render; ia tidak menjadi editor ilust
   - setiap scene bernilai `lulus: true`;
   - `kreator.disetujui: true`;
   - file itu lebih baru dari `04-shots.tsx`.
+- **Pengecualian kreator:** scene dengan `pengecualian_kreator` (teks alasan, tidak kosong) dibebaskan dari dua syarat pertama, tetapi hanya bila `kreator.disetujui: true`. Skor agent tidak dinaikkan; skor rendahnya dicetak sebagai temuan oleh `--cek` dan `run.mjs`, seperti `pengecualian_qa` di QA. Contoh: `produksi/contoh-r3/P01b-s01-benchmark/04-still.json`.
 - Perintah:
   - render dan buat kerangka penilaian: `node scripts/pipeline/still.mjs --track <ID> --siklus <NNN>`;
   - cek status: tambah `--cek`.

@@ -1,7 +1,7 @@
 // Penggerak produksi satu siklus. Pemakaian: node --env-file=.env scripts/pipeline/run.mjs --track T01 --siklus 001 [--from tahap] [--only tahap] [--dry]
 // Tiap tahap idempotent dan bisa dilanjutkan. Tahap LLM butuh CLI `claude` atau agen di sesi Claude Code (kode keluar 3).
 import fs from "node:fs"; import path from "node:path"; import { spawnSync } from "node:child_process";
-import { ROOT, args, resolveCycle, readJson, writeJson } from "../produksi/lib.mjs"; import { runPrompt } from "./llm.mjs"; import { stillBerlaku, stillStatus } from "./still.mjs"; import { statusGate } from "./qa-gate.mjs";
+import { ROOT, args, resolveCycle, readJson, writeJson } from "../produksi/lib.mjs"; import { runPrompt } from "./llm.mjs"; import { stillBerlaku, stillStatus, teksTemuanStill } from "./still.mjs"; import { statusGate } from "./qa-gate.mjs";
 const o = args(); const { dir, cycleId } = resolveCycle(o.track, o.siklus); const trackdir = path.basename(path.dirname(path.dirname(dir)));
 const E = (f) => fs.existsSync(path.join(dir, f)); const node = (s, extra = []) => spawnSync("node", ["--env-file=.env", `scripts/${s}`, "--track", o.track, "--siklus", o.siklus, ...extra], { cwd: ROOT, stdio: "inherit" }).status;
 const script = () => readJson(path.join(dir, "03-script.json"), { scenes: [] });
@@ -33,11 +33,13 @@ const stages = [
 ];
 const state = readJson(path.join(dir, ".pipeline.json"), { log: [] });
 console.log(`Pipeline ${o.track}/${cycleId}`);
-if (o.dry) { for (const s of stages) console.log(`${s.done() ? "SELESAI" : "BELUM  "} ${s.id}${s.llm ? " (LLM)" : ""}`); process.exit(0); }
+// temuan gate still (pengecualian_kreator) tetap tampil meski gate lulus, seperti pengecualian_qa di QA
+const cetakTemuanStill = () => { if (!stillBerlaku(dir, script())) return; const t = teksTemuanStill(stillStatus(dir, script()), "    "); if (t) console.log(t); };
+if (o.dry) { for (const s of stages) { console.log(`${s.done() ? "SELESAI" : "BELUM  "} ${s.id}${s.llm ? " (LLM)" : ""}`); if (s.id === "still") cetakTemuanStill(); } process.exit(0); }
 let started = !o.from;
 for (const s of stages) {
   if (o.only && s.id !== o.only) continue; if (!started) { if (s.id === o.from) started = true; else continue; }
-  if (s.done() && s.id !== o.only && !["qa", "paket-review"].includes(s.id)) { console.log(`✓ ${s.id}`); continue; }
+  if (s.done() && s.id !== o.only && !["qa", "paket-review"].includes(s.id)) { console.log(`✓ ${s.id}`); if (s.id === "still") cetakTemuanStill(); continue; }
   console.log(`▶ ${s.id}`); const t0 = Date.now();
   const code = s.build?.() ? node("produksi/build-visual.mjs") : s.llm ? runPrompt(s.llm, { track: o.track, siklus: o.siklus, trackdir }) : s.run();
   state.log.push({ tahap: s.id, kode: code, detik: Math.round((Date.now() - t0) / 1000), waktu: new Date().toISOString() }); writeJson(path.join(dir, ".pipeline.json"), state);
