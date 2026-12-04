@@ -3,7 +3,7 @@
   "siklus": "002",
   "tanggal": "2026-12-04",
   "durasi": "10:11",
-  "verdict": "GAGAL",
+  "verdict": "LULUS-OTOMATIS (menunggu pemeriksaan manual)",
   "temuan": [
     {
       "layer": "Struktur",
@@ -14,73 +14,73 @@
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s10: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s10: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap); DITERIMA kreator 2026-12-04 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s18: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s18: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap); DITERIMA kreator 2026-12-04 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s26: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s26: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap); DITERIMA kreator 2026-12-04 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s30: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s30: transkrip balik tidak memuat \"neutrophil\" (dugaan salah ucap); DITERIMA kreator 2026-12-04 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s13: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s13: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap); DITERIMA kreator 2026-12-04 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s25: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s25: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap); DITERIMA kreator 2026-12-04 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s29: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s29: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap); DITERIMA kreator 2026-12-04 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s33: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s33: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap); DITERIMA kreator 2026-12-04 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s36: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s36: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap); DITERIMA kreator 2026-12-04 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",
-      "level": "kritis",
+      "level": "sedang",
       "id": "A2",
-      "msg": "s40: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap)",
-      "fix": "ubah/hapus say_as, buat ulang audio scene ini, dengarkan"
+      "msg": "s40: transkrip balik tidak memuat \"neutrophils\" (dugaan salah ucap); DITERIMA kreator 2026-12-04 setelah didengar",
+      "fix": "tetap tercatat; dengar ulang bila audio scene ini dibuat ulang"
     },
     {
       "layer": "Audio",

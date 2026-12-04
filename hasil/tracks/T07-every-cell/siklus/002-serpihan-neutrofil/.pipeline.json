@@ -35,6 +35,24 @@
       "kode": 2,
       "detik": 1,
       "waktu": "2026-12-04T13:56:38.241Z"
+    },
+    {
+      "tahap": "kontrak",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-04T14:03:18.506Z"
+    },
+    {
+      "tahap": "qa-pra",
+      "kode": 0,
+      "detik": 1,
+      "waktu": "2026-12-04T14:03:19.336Z"
+    },
+    {
+      "tahap": "qa-anti-slop",
+      "kode": 3,
+      "detik": 0,
+      "waktu": "2026-12-04T14:03:19.357Z"
     }
   ]
 }
