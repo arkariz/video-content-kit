@@ -58,7 +58,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | --- | --- | --- | --- | --- |
 | 001 | Sel darah merah tanpa inti (V2 variasi A) | tayang | 2026-12-03 (master), 2026-12-04 (S1, S2) | Uji A/B judul: The Cell That Throws Away Its Brain vs Why Would a Cell Delete Its Own DNA?; alur sudut A |
 | 002 | Serpihan dan neutrofil (V2 variasi B) | tayang | 2026-12-05 (master); S1 terjadwal 2026-12-07, S2 2026-12-08 | Judul tayang: Inside the Microscopic Siege Triggered by One Tiny Splinter. Sudut A: garis waktu menit sampai hari 4, nanah bersyarat infeksi, pendalaman keluar pembuluh; 45 scene, 1.391 kata, nada perang; uji A/B "You Just Got a Splinter. Here's What Happens Next" vs "The Cell That Squeezes Out of Your Blood" |
-| 003 | Sel otot jantung (long-form, di luar paket V2) | brief | - | Judul kerja Most of Your Heart Cells Have Been With You Since Birth |
+| 003 | Sel otot jantung (long-form, di luar paket V2) | brief | - | Judul kerja It Took Nuclear Bombs to Learn How Old Your Heart Cells Are |
 
 ## Keputusan
 
@@ -80,6 +80,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-05 | Siklus 003 berupa long-form, di luar paket uji V2; rencana V2 tidak diubah | Keputusan kreator | siklus/003-sel-jantung/arsip-riset-neuron.md |
 | 2026-12-05 | Siklus 003 sudut A (satu neuron motorik, masalah pengiriman sejauh sekitar 1 m) | Mode gate otomatis, sesuai rekomendasi: permintaan kinesin besar, sudut sel belum ramai | idem |
 | 2026-12-05 | Siklus 003 diganti ke sel otot jantung; sudut neuron diarsipkan; playlist seri darah mengikat 001, 002, Short trombosit, dan 003 | Keputusan kreator setelah penentuan topik oleh agen Opus; lebih dekat ke video lain | siklus/003-sel-jantung/01-riset-viral.md |
+| 2026-12-05 | Siklus 003 judul kerja diganti ke "It Took Nuclear Bombs to Learn How Old Your Heart Cells Are", hook kontras pulih vs tidak pulih dengan bom karbon (C07) | Keputusan kreator setelah menilai feedback judul dan hook | siklus/003-sel-jantung/01-riset-viral.md |
 
 ## Log
 

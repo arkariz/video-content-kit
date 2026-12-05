@@ -42,9 +42,9 @@ Metode: YouTube Data API 2026-12-05 (`01-outlier-youtube.md`: 4 kata kunci, 365 
 
 | Judul kerja | Hook draf | Risiko slop |
 | --- | --- | --- |
-| Most of Your Heart Cells Have Been With You Since Birth (cadangan: The Cell That Can Only Eat Between Beats) | "Put two fingers on your neck. Most of the cells making that bump have been with you since you were born, and every one of them has to eat between beats." | Melebar jadi kuliah potensial aksi atau penyakit jantung |
+| It Took Nuclear Bombs to Learn How Old Your Heart Cells Are (ID: Butuh Bom Nuklir untuk Tahu Umur Sel Jantungmu; judul lama: Most of Your Heart Cells Have Been With You Since Birth) | "Cut your skin, it closes in days. Break a bone, it knits back. But the cells squeezing your heart right now? Scientists only found out how often they get replaced by tracing fallout from Cold War nuclear tests. The answer: less than one percent a year." Kontras pulih dan tidak pulih tanpa cerita serangan jantung; klaim kecepatan pulih kulit dan tulang belum bersumber, wajib dicari sebelum naskah | Melebar jadi kuliah potensial aksi atau penyakit jantung; kata "never replaced" dilarang (C07) |
 
-Hook draf dari penentuan topik ("hasn't stopped since week three") **tidak dipakai**: jantung mulai berdenyut sekitar hari ke-21 atau 22 (C01), tetapi jumlah penuh sel ototnya terbentuk di sekitar kelahiran (C06).
+Judul dan hook diganti kreator 2026-12-05 (judul lama terasa datar; bom karbon C07 jadi pembeda). Hook draf dari penentuan topik ("hasn't stopped since week three") **tidak dipakai**: jantung mulai berdenyut sekitar hari ke-21 atau 22 (C01), tetapi jumlah penuh sel ototnya terbentuk di sekitar kelahiran (C06).
 
 **Metadata channel:** kata kunci `human cells`, `inside the human body`, `anatomy and physiology`, `red blood cells`, `cell biology`. Playlist seri: `Your Bloodstream, Cell by Cell` (001, 002, Short trombosit, 003). Tag topik calon: `heart cell`, `cardiomyocyte`, `heart muscle`, `how your heart beats`, `pacemaker cells`, `human heart`.
 
