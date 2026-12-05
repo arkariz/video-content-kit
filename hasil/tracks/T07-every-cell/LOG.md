@@ -81,3 +81,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-05: Thumbnail A/B dan thumbnail kedua Short ternyata masih gambar pengganti; adegan thumbnail ditulis di thumbnail/04-shots.tsx (modul terpisah, still adegan tidak berubah), dirender ulang, dan lapisan visual QA diperiksa ulang (05-qa.md, sidik 175ed9634060, tetap LULUS). Menunggu persetujuan kreator untuk thumbnail.
 - 2026-12-05: Siklus 002 disetujui kreator lewat dashboard dan dikirim ke YouTube: master tayang publik, S1 terjadwal 2026-12-07, S2 2026-12-08 (00:43 WIB).
 - 2026-12-05: Metadata channel terpasang dibaca dari halaman publik dan dicatat di channel/channel.md bersama aturan metadata per siklus (mulai 003). Berikutnya: siklus 003, dua Short V2 variasi C.
+- 2026-12-05: Riset siklus 003 (long-form di luar paket V2, keputusan kreator): outlier YouTube, komentar, dan 19 klaim dari OpenStax dan PMC. Sudut A dipilih (mode otomatis). Berikutnya: brief dan naskah.

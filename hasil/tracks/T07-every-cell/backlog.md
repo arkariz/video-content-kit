@@ -14,7 +14,7 @@ Untuk track ini kolom "bukti milik kreator" diganti **kekuatan sudut visual** (k
 | 11 | Where old red blood cells go to die | 2 | 4/5 | 4/5, segar 3/5 | Ada animasi papan tulis 869 rb (2014) | baru |
 | 11 | The cell that throws its DNA as a net | 2 | 4/5 | 4/5, segar 3/5 | Ada animasi 111 rb (2014) | baru |
 | 11 | How a killer T cell orders another cell to self destruct | 2 | 5/5 | 4/5, segar 2/5 | Sudah banyak | baru |
-| 11 | Kinesin: the protein that walks inside your cells | 3 | 5/5 | 4/5, segar 2/5 | Outlier kecil 1,67 jt (Short) | baru |
+| 11 | Kinesin: the protein that walks inside your cells | 3 | 5/5 | 4/5, segar 2/5 | Outlier kecil 1,67 jt (Short) | siklus 003 (dibingkai neuron motorik) |
 | 10 | Your gut lining is rebuilt every few days | 1 | 3/5 | 3/5, segar 4/5 | Sudut terbuka: teratas 1,3 rb | baru |
 | 10 | Why an itch happens: the mast cell trigger | 2 | 4/5 | 3/5, segar 3/5 | Sudut terbuka: yang besar soal sindrom MCAS | baru |
 | 10 | Many cells, one fiber: how muscle cells merge | 1 | 2/5 | 4/5, segar 4/5 | Sudut terbuka: hasil teratas tidak relevan | baru |
@@ -32,3 +32,5 @@ Untuk track ini kolom "bukti milik kreator" diganti **kekuatan sudut visual** (k
 | 11 | Neutrophil swarms: how one dying cell calls the crowd | 2 | 3/5 | 5/5, segar 4/5 | Dari riset 002 (C12, data tikus); tidak ada outlier dengan sudut ini | baru |
 | 10 | Why snot and pus turn green (a green enzyme inside your white cells) | 3 | 4/5 | 4/5, segar 3/5 | Dari riset 002 (C16); sumber pigmen bakteri belum dicek | baru |
 | 10 | Macrophage types: one cell, many jobs | 2 | 3/5 | 3/5, segar 3/5 | Permintaan dari komentar Phy The Neutrophil (2026-12-04) | baru |
+| 11 | Two motors pulling one bag: kinesin against dynein | 3 | 4/5 | 4/5, segar 3/5 | Dari riset 003; Short Animiotics 213 rb; calon Short | baru |
+| 11 | The parts of your nerve that move a millimeter a day | 1 | 3/5 | 4/5, segar 4/5 | Dari riset 003 (C12, C13); dipakai di long-form, calon Short | baru |
