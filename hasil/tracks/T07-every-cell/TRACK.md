@@ -7,8 +7,8 @@ tahap: validasi
 channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
-siklus_aktif: 003-sel-saraf-terpanjang
-langkah_berikutnya: "siklus 003 (long-form, di luar paket V2): riset selesai, sudut A dipilih; lanjut brief dan naskah (instruksi/04). Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
+siklus_aktif: 003-sel-jantung
+langkah_berikutnya: "siklus 003 sel otot jantung (long-form, di luar paket V2): riset selesai; lanjut brief dan naskah (instruksi/04). Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
@@ -58,7 +58,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | --- | --- | --- | --- | --- |
 | 001 | Sel darah merah tanpa inti (V2 variasi A) | tayang | 2026-12-03 (master), 2026-12-04 (S1, S2) | Uji A/B judul: The Cell That Throws Away Its Brain vs Why Would a Cell Delete Its Own DNA?; alur sudut A |
 | 002 | Serpihan dan neutrofil (V2 variasi B) | tayang | 2026-12-05 (master); S1 terjadwal 2026-12-07, S2 2026-12-08 | Judul tayang: Inside the Microscopic Siege Triggered by One Tiny Splinter. Sudut A: garis waktu menit sampai hari 4, nanah bersyarat infeksi, pendalaman keluar pembuluh; 45 scene, 1.391 kata, nada perang; uji A/B "You Just Got a Splinter. Here's What Happens Next" vs "The Cell That Squeezes Out of Your Blood" |
-| 003 | Neuron motorik dari pinggang ke jempol kaki; kinesin dan dynein (long-form, di luar paket V2) | brief | - | Sudut A; judul kerja The Cell That Stretches From Your Back to Your Big Toe |
+| 003 | Sel otot jantung (long-form, di luar paket V2) | brief | - | Judul kerja Most of Your Heart Cells Have Been With You Since Birth |
 
 ## Keputusan
 
@@ -77,8 +77,9 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-04 | Naskah siklus 002 disetujui (versi nada perang) | Kreator menyetujui di sesi; lanjut produksi | siklus/002-serpihan-neutrofil/03-naskah.md |
 | 2026-12-04 | Makrofag digambar mengikuti acuan 01-makrofag.jpg; jangkar kulit jadi penampang berbentuk ujung jari tanpa latar sel; s11 tanpa tembok batu dan pion (pengepungan lewat sel nyata) | Keputusan kreator setelah still putaran 10 | siklus/002-serpihan-neutrofil/04-still.json |
 | 2026-12-05 | Metadata channel yang terpasang jadi acuan metadata siklus 003 dan seterusnya | Permintaan kreator | channel/channel.md |
-| 2026-12-05 | Siklus 003 berupa long-form, di luar paket uji V2; rencana V2 tidak diubah | Keputusan kreator | siklus/003-sel-saraf-terpanjang/01-riset-viral.md |
+| 2026-12-05 | Siklus 003 berupa long-form, di luar paket uji V2; rencana V2 tidak diubah | Keputusan kreator | siklus/003-sel-jantung/arsip-riset-neuron.md |
 | 2026-12-05 | Siklus 003 sudut A (satu neuron motorik, masalah pengiriman sejauh sekitar 1 m) | Mode gate otomatis, sesuai rekomendasi: permintaan kinesin besar, sudut sel belum ramai | idem |
+| 2026-12-05 | Siklus 003 diganti ke sel otot jantung; sudut neuron diarsipkan; playlist seri darah mengikat 001, 002, Short trombosit, dan 003 | Keputusan kreator setelah penentuan topik oleh agen Opus; lebih dekat ke video lain | siklus/003-sel-jantung/01-riset-viral.md |
 
 ## Log
 

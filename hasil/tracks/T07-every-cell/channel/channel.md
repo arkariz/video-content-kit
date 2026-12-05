@@ -50,7 +50,7 @@ Metadata membantu YouTube dan pencarian mengenali topik. Rekomendasi terutama me
 | `tag` (`03-script.json`) | Urutan: 5 sampai 8 tag topik, lalu tag inti `Every Cell in Your Body, Microcosm, cell biology, human body, science animation`; tambah kata kunci channel hanya bila topiknya memang itu. Total ≤500 karakter |
 | Tagar Short | `#cellbiology #humanbody` + satu tagar topik + `#Shorts` |
 | Terjemahan Indonesia | Judul wajar (bukan kata per kata); deskripsi memuat "biologi sel" dan "tubuh manusia" dalam kalimat |
-| Playlist (`06-teks-rilis.json`) | Satu per pilar: `Strange Cells of Your Body` (1), `Your Body Under Attack` (2), `Machines Inside Your Cells` (3) |
+| Playlist (`06-teks-rilis.json`) | Seri darah `Your Bloodstream, Cell by Cell` untuk 001, 002, Short trombosit, dan 003 (keputusan kreator 2026-12-05). Video di luar seri memakai playlist pilar: `Strange Cells of Your Body`, `Your Body Under Attack`, `Machines Inside Your Cells` |
 
 Blok channel di deskripsi master:
 
