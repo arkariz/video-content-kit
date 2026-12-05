@@ -7,13 +7,13 @@ import { S02, S10a, S10b, S11, S25, S36a, S36b, S46 } from "./parts/hero";
 const k = (opts: ShotOpts, kamera: KunciKamera[]) => ({ paralaks: true, ...opts, kamera });
 
 export default defineShots({
-  s02: [shot(S02, k({ labels: { "HEART MUSCLE": [560, 140, "none"], "YOUR AGE": [470, 235, "none"] }, focus: 940 }, [{ at: 0, x: 960, y: 540, z: 1.02 }, { at: "muscle+0.8", x: 900, y: 520, z: 1.12 }, { at: "old-0.9", x: 910, y: 515, z: 1.13 }, { at: "old+0.4", x: 940, y: 520, z: 1.06 }, { at: "akhir", x: 945, y: 520, z: 1.08 }]))],
+  s02: [shot(S02, k({ labels: { "HEART MUSCLE": [560, 140, "none"], "YOUR AGE": [400, 232, "none"] }, focus: 940 }, [{ at: 0, x: 960, y: 540, z: 1.02 }, { at: "muscle+0.8", x: 900, y: 520, z: 1.12 }, { at: "old-0.9", x: 910, y: 515, z: 1.13 }, { at: "old+0.4", x: 940, y: 520, z: 1.06 }, { at: "akhir", x: 945, y: 520, z: 1.08 }]))],
   s10: [
     shot(S10a, k({ labels: { CALENDAR: [1260, 190, "none"] }, focus: 960 }, [{ at: 0, x: 920, y: 540, z: 1.08 }, { at: "calendar+0.8", x: 960, y: 540, z: 1.02 }, { at: "akhir", x: 970, y: 540, z: 1.05 }])),
     shot(S10b, k({ labels: { "THE YEAR": [560, 110, "none"] }, focus: 960 }, [{ at: 0, x: 960, y: 520, z: 1.0 }, { at: "year", x: 990, y: 530, z: 1.08 }, { at: "akhir", x: 1000, y: 535, z: 1.1 }])),
   ],
   s11: [shot(S11, k({ labels: { "HEART MUSCLE CELL": [640, 265, "none"], BRANCHED: [1215, 300, "none"], STRIPED: [520, 430, "none"], NUCLEUS: [1080, 735, "none"] }, focus: 900 }, [{ at: 0, x: 940, y: 540, z: 0.96 }, { at: "branched", x: 915, y: 535, z: 1.08 }, { at: "nucleus-0.8", x: 910, y: 540, z: 1.12 }, { at: "nucleus+0.5", x: 885, y: 545, z: 1.4 }, { at: "akhir", x: 885, y: 545, z: 1.46 }]))],
-  s25: [shot(S25, k({ labels: { RIVETS: [675, 190, "none"], "TINY DOORS": [1320, 190, "none"] }, focus: 960 }, [{ at: 0, x: 980, y: 540, z: 1.0 }, { at: "rivets+0.6", x: 1000, y: 525, z: 1.12 }, { at: "doors+0.4", x: 1005, y: 515, z: 1.26 }, { at: "akhir", x: 1010, y: 515, z: 1.3 }]))],
+  s25: [shot(S25, k({ labels: { RIVETS: [600, 190, "none"], "TINY DOORS": [1320, 270, "none"] }, focus: 960 }, [{ at: 0, x: 980, y: 540, z: 1.0 }, { at: "rivets+0.6", x: 1000, y: 525, z: 1.12 }, { at: "doors+0.4", x: 1005, y: 515, z: 1.26 }, { at: "akhir", x: 1010, y: 515, z: 1.3 }]))],
   s36: [
     shot(S36a, k({ labels: { "FEEDING VESSELS": [480, 180, "none"] }, focus: 940 }, [{ at: 0, x: 960, y: 540, z: 1.0 }, { at: "akhir", x: 990, y: 520, z: 1.12 }])),
     shot(S36b, k({ labels: { PINCHED: [560, 100, "none"] }, focus: 940 }, [{ at: 0, x: 960, y: 540, z: 1.0 }, { at: "pinches", x: 950, y: 535, z: 1.1 }, { at: "akhir", x: 945, y: 535, z: 1.14 }])),

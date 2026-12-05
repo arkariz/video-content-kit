@@ -27,8 +27,8 @@ const WJ: Warna = ["#3a0a1a", "#8e2236", "#d9545e", "#ffb09a"];
 /** bayangan jantung bayi: kecil, amber, tembus; penanda waktu (bukan sel yang sama sejak embrio) */
 const JantungHantu: React.FC<{ x: number; y: number; r: number; t: number; o: number; peras: number }> = ({ x, y, r, t, o, peras }) => (
   <g transform={`translate(${x} ${y}) scale(${r * (1 - 0.09 * peras)})`} opacity={o}>
-    <Cahaya x={0} y={0.1} r={1.9} c={LAHIR[2]} o={0.7} />
-    <g opacity={0.72}><PangkalJantung w={LAHIR} />
+    <Cahaya x={0} y={0.1} r={2.2} c="#ffc060" o={0.95} />
+    <g opacity={0.95}><PangkalJantung w={LAHIR} />
       <path d={JANTUNG} fill={LAHIR[2]} />
       <path d="M-0.18 -0.4C-0.6 -0.52 -0.86 -0.16 -0.72 0.22C-0.5 0.04 -0.36 -0.28 -0.18 -0.4Z" fill={LAHIR[3]} />
       <path d="M0.94 -0.14C1.02 0.32 0.74 0.86 0.46 1.1C0.5 0.7 0.82 0.34 0.94 -0.14Z" fill={LAHIR[1]} />
@@ -62,7 +62,7 @@ const Dinding: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; peras: 
             <Pendukung x={L * 0.62} y={-L * 0.44} r={L * 0.08} a={14} S={Sl} t={t} seed={9} />
             {[-1, 1].map((s) => <SelOtot key={s} x={s * sama} y={0} L={L} S={Sl} t={t} peras={peras} haze={0.3} seed={40 + s} />)}
           </g>
-          {hantu > 0 && <JantungHantu x={vertical ? 830 : 470} y={vertical ? 330 : 440} r={vertical ? 105 : 150} t={t} o={hantu} peras={peras} />}
+          {hantu > 0 && <JantungHantu x={vertical ? 800 : 385} y={vertical ? 430 : 450} r={vertical ? 100 : 135} t={t} o={hantu} peras={peras} />}
           <SelOtot x={cx} y={cy} L={L} a={a} S={S} t={t} peras={peras} rim w={["#4a0a28", "#c02c52", "#ff6a72", "#ffd0c0"]} seed={2} />
         </Lapis>
         <Lapis cam={cam} d={1.2}><Debu t={t} x={S[0]} y={S[1]} n={vertical ? 14 : 26} arah={150} sebar={50} warna="#ffd890" /></Lapis>
@@ -134,12 +134,12 @@ export const S10a: React.FC = () => {
             </g>; })}
           {/* air tenang di depan tiang: pantulan pita */}
           <path d="M-400 880C300 850 1300 900 2320 862L2320 1500L-400 1500Z" fill="#3a1450" />
-          <Buram b={5} o={0.75}><path d={`M${Array.from({ length: 61 }, (_, i) => `${f(px(i / 60) + Math.sin(i * 1.3 + t * 2) * 5)} ${f(892 + kadar(i / 60) * 150)}`).join("L")}L${Array.from({ length: 61 }, (_, i) => `${f(px(1 - i / 60))} ${f(920 + kadar(1 - i / 60) * 165)}`).join("L")}Z`} fill={KARBON[1]} /></Buram>
+          {Array.from({ length: 30 }, (_, i) => { const u = i / 29; return [0, 1].map((k) => <rect key={`${i}.${k}`} x={px(u) - 18 + Math.sin(i * 1.7 + t * 2 + k) * 12} y={894 + kadar(u) * 135 + k * 22} width={36 - k * 10} height={7 - k * 2} rx={3} fill={KARBON[2]} opacity={(0.55 - k * 0.22) * (R(i * 3 + k, 58) > 0.2 ? 1 : 0.25)} />); })}
           {Array.from({ length: 34 }, (_, i) => { const x = ((R(i, 55) * 2200 + t * 12) % 2200) - 100, y = 892 + R(i, 56) * 170; return <rect key={i} x={x} y={y} width={30 + R(i, 57) * 120} height={4} rx={2} fill={i % 3 ? "#c87aa0" : "#7ae8da"} opacity={0.45} />; })}
           {/* pengamat kecil dan pohon sebagai skala */}
           {(vertical ? [[1215, 862]] : [[1700, 858], [1752, 862]]).map(([x, y], i) => <g key={i} transform={`translate(${x} ${y}) scale(${i ? 0.78 : 1})`}><ellipse cx={0} cy={4} rx={30} ry={6} fill="#0e0420" opacity={0.7} /><path d="M-18 2L-14 -54C-12 -70 12 -70 14 -54L18 2L6 2L0 -26L-6 2Z" fill="#140628" /><circle cx={0} cy={-80} r={13} fill="#140628" /><path d="M2 -92C14 -90 16 -78 12 -70C12 -80 8 -88 2 -92Z" fill="#ff9a6a" /></g>)}
           {(vertical ? [[700, 850, 0.8]] : [[130, 856, 1.25], [215, 862, 0.85], [1900, 850, 1.1]]).map(([x, y, k], i) => <g key={i} transform={`translate(${x} ${y}) scale(${k})`}><rect x={-5} y={-46} width={10} height={50} fill="#14062a" /><path d={gp(0, -92 + Math.sin(t + i) * 2, 52, 60, 90 + i, 0.16, 10, t * 0.6)} fill="#1c0834" /><path d={sabit(0, -92, 46, 52, -80, 10, 0.1)} fill="#a8506e" /></g>)}
-          {([[0, "1955"], [0.25, "1963"]] as [number, string][]).map(([u, s]) => <g key={s}><rect x={px(u) - 52} y={tanah + 24} width={104} height={44} rx={9} fill="#f6d6a0" /><text x={px(u)} y={tanah + 56} textAnchor="middle" fontSize={31} fontWeight={800} fill="#2a1a2e" fontFamily="inherit">{s}</text></g>)}
+          {([[0, "1955"], [0.25, "1963"]] as [number, string][]).map(([u, s]) => <g key={s}><rect x={px(u) - 52} y={tanah + (vertical ? -62 : 24)} width={104} height={44} rx={9} fill="#f6d6a0" /><text x={px(u)} y={tanah + (vertical ? -30 : 56)} textAnchor="middle" fontSize={31} fontWeight={800} fill="#2a1a2e" fontFamily="inherit">{s}</text></g>)}
           <Cahaya x={px(0.25)} y={py(0.25)} r={150} c="#c8fff4" o={0.65} />
         </Lapis>
         <Lapis cam={cam} d={1.4}>
@@ -174,7 +174,8 @@ export const S10b: React.FC = () => {
         <Lapis cam={cam} d={1}>
           <Cahaya x={cx} y={cy} r={rx * 2.2} c="#b46ae0" o={0.35} />
           <Organ d={sel} x={cx} y={cy} r={ry} w={["#220a4a", "#46207e", "#7040a8", "#e0b0e8"]} S={S} terang>
-            {[-1, 1].map((s) => <path key={s} d={gp(cx + s * d, cy, rx * 0.64, ry * 0.7, 20 + s, 0.05, 12, t)} fill="#2e1262" opacity={0.65} />)}
+            {[-1, 1].map((s) => <path key={s} d={gp(cx + s * d * (s < 0 ? 0.95 : 1.08), cy + s * 34, rx * (s < 0 ? 0.74 : 0.62), ry * (s < 0 ? 0.62 : 0.68), 20 + s, 0.17, 11, t)} fill="#2e1262" opacity={0.36} />)}
+            <path d={gp(cx, cy + 10, rx * 0.9, leher * 0.55, 33, 0.2, 12, t)} fill="#a85ac0" opacity={0.25} />
             {Array.from({ length: 40 }, (_, i) => { const s = i % 2 ? 1 : -1; return <circle key={i} cx={cx + s * d + (R(i, 61) - 0.5) * rx * 1.4} cy={cy + (R(i, 62) - 0.5) * ry * 1.7} r={3 + R(i, 63) * 9} fill="#e0b0e8" opacity={0.25} />; })}
           </Organ>
           {Array.from({ length: 9 }, (_, i) => { const s = i % 2 ? 1 : -1, x = cx + s * (d + (R(i, 65) - 0.35) * rx * 0.75), y = cy + (i % 4 < 2 ? -1 : 1) * ry * (0.58 + R(i, 66) * 0.24), a = R(i, 67) * 180; return <g key={i} transform={`translate(${f(x)} ${f(y)}) rotate(${f(a + Math.sin(t * 0.7 + i) * 8)})`}><ellipse rx={36} ry={17} fill="#a8508e" /><ellipse rx={28} ry={11} fill="#e8809a" /><path d="M-20 0Q-12 -9 -4 0T12 0T24 0" stroke="#7a2a6a" strokeWidth={4} fill="none" strokeLinecap="round" /></g>; })}
@@ -183,7 +184,7 @@ export const S10b: React.FC = () => {
           <path d={sabit(cx + d, cy, rx * 0.72, ry * 0.9, -75, -15, 0.05)} fill="#ffe8d0" opacity={0.85} />
           <path d={sabit(cx - d, cy, rx * 0.72, ry * 0.9, -135, -80, 0.04)} fill="#ffe8d0" opacity={0.6} />
           {/* untai lama (abu-lila) penuh, untai baru tumbuh butir demi butir */}
-          {Array.from({ length: n }, (_, i) => { const u = (i + 0.5) / n; return <path key={i} d={`M${f(ox(u))} ${f(atas(u))}L${f(ox(u))} ${f(i < maju ? bawah(u) : mix(atas(u), bawah(u), 0.42))}`} stroke="#d8c8ff" strokeWidth={9} strokeLinecap="round" opacity={0.55} />; })}
+          {Array.from({ length: n }, (_, i) => { const u = (i + 0.5) / n; return <path key={i} d={`M${f(ox(u))} ${f(atas(u))}L${f(ox(u))} ${f(i < maju ? bawah(u) : mix(atas(u), bawah(u), 0.42))}`} stroke="#d8c8ff" strokeWidth={7} strokeLinecap="round" opacity={0.35} />; })}
           <path d={jalur(atas)} stroke="#b49cff" strokeWidth={24} fill="none" strokeLinecap="round" />
           <path d={jalur((u) => atas(u) - 6)} stroke="#e8dcff" strokeWidth={6} fill="none" strokeLinecap="round" />
           <path d={jalur(bawah, Math.min(1, maju / n))} stroke="#f0e4ff" strokeWidth={24} fill="none" strokeLinecap="round" />
@@ -303,7 +304,7 @@ export const S25: React.FC = () => {
             {buka > 0 && datar.map(([x, y], i) => Array.from({ length: 4 }, (_, j) => { const u = (t * 0.9 + j / 4 + i * 0.13) % 1;
               const px = u < 0.45 ? mix(x - 150 - R(i * 5 + j, 3) * 90, x, u / 0.45) : u < 0.6 ? x : mix(x, x + 120 + R(i * 5 + j, 4) * 160, (u - 0.6) / 0.4);
               const py = u < 0.45 ? mix(y + 120 + R(i * 5 + j, 5) * 90, y + 34, u / 0.45) : u < 0.6 ? mix(y + 34, y - 34, (u - 0.45) / 0.15) : mix(y - 34, y - 120 - R(i * 5 + j, 6) * 70, (u - 0.6) / 0.4);
-              return <g key={`${i}.${j}`} opacity={alir * Math.sin(Math.PI * Math.min(1, u * 1.05))}><Cahaya x={px} y={py} r={58} c="#ffe24a" o={0.95} /><circle cx={px} cy={py} r={14} fill="#fffbe0" /></g>; }))}
+              return <g key={`${i}.${j}`} opacity={alir * Math.min(1, 2.6 * Math.sin(Math.PI * Math.min(1, u * 1.05)))}><Cahaya x={px} y={py} r={44} c="#ffe24a" o={1} /><circle cx={px} cy={py} r={17} fill="#ffe24a" /><circle cx={px - 4} cy={py - 5} r={7} fill="#fffef0" /></g>; }))}
           </g>
         </Lapis>
         <Lapis cam={cam} d={1.3}><Debu t={t} x={S[0]} y={S[1]} n={16} arah={150} sebar={50} warna="#ffd890" /></Lapis>
@@ -330,7 +331,7 @@ const PEMBULUH: Cabang[] = [
 const meruncing = ([a, m, u]: Cabang, w0: number, w1: number) => {
   const kiri: string[] = [], kanan: string[] = [];
   for (let i = 0; i <= 16; i++) { const q = i / 16, v = 1 - q, x = v * v * a[0] + 2 * v * q * m[0] + q * q * u[0], y = v * v * a[1] + 2 * v * q * m[1] + q * q * u[1];
-    const dx = v * (m[0] - a[0]) + q * (u[0] - m[0]), dy = v * (m[1] - a[1]) + q * (u[1] - m[1]), l = Math.hypot(dx, dy) || 1, goyang = Math.sin(q * 12 + a[0] * 9) * 0.012 * Math.sin(q * Math.PI), w = (w0 + (w1 - w0) * q) / 2;
+    const dx = v * (m[0] - a[0]) + q * (u[0] - m[0]), dy = v * (m[1] - a[1]) + q * (u[1] - m[1]), l = Math.hypot(dx, dy) || 1, goyang = Math.sin(q * 11 + a[0] * 9 + a[1] * 5) * 0.026 * Math.sin(q * Math.PI), w = (w0 + (w1 - w0) * q) / 2;
     const nx = -dy / l, ny = dx / l; kiri.push(`${(x + nx * (w + goyang)).toFixed(3)} ${(y + ny * (w + goyang)).toFixed(3)}`); kanan.unshift(`${(x - nx * (w - goyang)).toFixed(3)} ${(y - ny * (w - goyang)).toFixed(3)}`); }
   return `M${kiri.join("L")}L${kanan.join("L")}Z`;
 };
@@ -342,6 +343,7 @@ const JantungBelah: React.FC<{ x: number; y: number; r: number; t: number; nyala
       <PangkalJantung w={WJ} />
       <path d={JANTUNG} fill={WJ[1]} />
       <path d={JANTUNG} transform="translate(0.015 -0.01) scale(0.95 0.955)" fill={WJ[2]} />
+      <g transform="translate(0.03 0.1) scale(0.82 0.8)">
       {/* muka belahan: dinding otot lebih terang */}
       <path d="M-0.5 -0.44C-0.72 -0.4 -0.76 -0.26 -0.68 -0.14C-0.8 0.16 -0.66 0.44 -0.42 0.6C-0.14 0.78 0.16 0.78 0.52 0.96C0.78 0.76 0.98 0.34 0.88 -0.02C0.82 -0.18 0.74 -0.24 0.8 -0.38C0.76 -0.52 0.52 -0.52 0.3 -0.4C0.16 -0.46 0.0 -0.46 -0.12 -0.4C-0.22 -0.48 -0.38 -0.48 -0.5 -0.44Z" fill="#c24456" />
       {/* serat otot melingkar di dinding tebal kiri */}
@@ -352,17 +354,18 @@ const JantungBelah: React.FC<{ x: number; y: number; r: number; t: number; nyala
       {rongga("M0.18 -0.3C0.28 -0.44 0.58 -0.42 0.66 -0.26C0.58 -0.1 0.34 -0.08 0.2 -0.14Z", "sr")}
       {rongga("M0.22 0.02C0.32 -0.06 0.46 -0.04 0.5 0.08C0.55 0.3 0.5 0.5 0.42 0.68C0.3 0.52 0.2 0.26 0.22 0.02Z", "br")}
       <path d="M-0.48 -0.06L-0.34 0.03L-0.22 -0.06M0.26 -0.08L0.35 0.01L0.45 -0.07" stroke="#ffb09a" strokeWidth={0.028} fill="none" strokeLinecap="round" />
+      </g>
       <path d="M-0.78 -0.5C-0.62 -0.7 -0.34 -0.66 -0.2 -0.52C-0.42 -0.6 -0.64 -0.6 -0.78 -0.5ZM-0.8 -0.1C-0.88 0.14 -0.78 0.4 -0.6 0.56C-0.7 0.36 -0.76 0.12 -0.8 -0.1Z" fill={WJ[3]} opacity={0.8} />
       {/* pembuluh jantung sendiri: bercabang dari pangkal aorta lalu menyusup ke dinding (C10) */}
       {PEMBULUH.map((c, i) => { const p = Math.min(1, Math.max(0, (nyala - c[5]) / 0.3));
         return <g key={i}>
           <path d={meruncing(c, c[3] * 1.35, c[4] * 1.5)} fill="#5a0414" />
           <path d={meruncing(c, c[3], c[4])} fill="#d81c30" />
-          {p > 0 && <g opacity={p}><path d={meruncing(c, c[3] * 2.6, c[4] * 3)} fill="#ff7a4a" opacity={0.2} /><path d={meruncing(c, c[3] * 0.7, c[4] * 0.7)} fill="#ff8a5a" /><path d={`M${c[0]}Q${c[1]} ${c[2]}`} stroke="#fff0d0" strokeWidth={c[4] * 0.8} strokeDasharray="0.03 0.13" strokeDashoffset={-t * 0.22} fill="none" strokeLinecap="round" /></g>}
+          {p > 0 && <g opacity={p}><path d={meruncing(c, c[3] * 2.6, c[4] * 3)} fill="#ff7a4a" opacity={0.2} /><path d={meruncing(c, c[3] * 0.7, c[4] * 0.7)} fill="#ff8a5a" /><path d={`M${c[0]}Q${c[1]} ${c[2]}`} stroke="#ffe0b0" strokeWidth={c[4] * 0.45} strokeDasharray="0.012 0.2" strokeDashoffset={-t * 0.22} fill="none" strokeLinecap="round" /></g>}
         </g>; })}
       {/* titik protagonis di dinding bilik kiri */}
-      <circle cx={0.62} cy={0.25} r={0.15 + 0.015 * Math.sin(t * 4)} fill={RIM} opacity={0.28} />
-      <circle cx={0.62} cy={0.25} r={0.052} fill={RIM} />
+      <circle cx={0.56} cy={0.3} r={0.14 + 0.015 * Math.sin(t * 4)} fill={RIM} opacity={0.32} />
+      <circle cx={0.56} cy={0.3} r={0.052} fill={RIM} />
     </g>);
 };
 
@@ -410,9 +413,8 @@ export const S36b: React.FC = () => {
           <Kapiler y={cy} x0={-300} x1={2220} h={200} S={S} t={t} jepit={jepit} xj={xj} lebarJepit={560} laju={130} />
           {[-1, 1].map((s) => <g key={s}>
             <Buram b={12} o={0.55}><ellipse cx={xj} cy={cy + s * (gap - 118)} rx={380} ry={30} fill="#1a0d3d" /></Buram>
-            <SelOtot x={xj - 800} y={cy + s * (gap + 40)} L={L} a={s * 5} S={S} t={t} peras={jepit * 0.7} seed={50 + s} />
-            <SelOtot x={xj + 810} y={cy + s * (gap + 45)} L={L} a={-s * 6} S={S} t={t} peras={jepit * 0.7} seed={60 + s} />
-            <g transform={`translate(${xj} ${cy + s * gap}) scale(1 ${s})`}><SelOtot x={0} y={0} L={L} a={0} S={[S[0] - xj, (S[1] - cy - s * gap) * s]} t={t} peras={jepit} rim={s > 0} seed={70 + s} /></g>
+            {[-1, 1].map((u) => <SelOtot key={u} x={xj + u * L * (1 - 0.14 * jepit * 0.85)} y={cy + s * gap} L={L} a={0} S={S} t={t} peras={jepit * 0.7} seed={55 + s * 5 + u} />)}
+            <g transform={`translate(${xj} ${cy + s * gap}) scale(1 ${-s})`}><SelOtot x={0} y={0} L={L} a={0} S={[S[0] - xj, (S[1] - cy - s * gap) * -s]} t={t} peras={jepit} rim={s > 0} seed={70 + s} /></g>
           </g>)}
           {jepit > 0.3 && [-1, 1].map((s) => [-150, 0, 150].map((o) => <path key={`${s}${o}`} d={`M${xj + o - 30} ${cy + s * 58}L${xj + o} ${cy + s * 34}L${xj + o + 30} ${cy + s * 58}L${xj + o} ${cy + s * 48}Z`} fill="#ffe24a" opacity={(jepit - 0.3) * 1.2 * (0.7 + 0.3 * Math.sin(t * 6))} />))}
         </Lapis>

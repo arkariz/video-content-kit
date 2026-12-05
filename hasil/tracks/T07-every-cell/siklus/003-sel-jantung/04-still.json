@@ -13,21 +13,21 @@
     "material": 4,
     "cahaya": 4,
     "lingkungan": 4,
-    "komposisi": 3,
+    "komposisi": 4,
     "kedalaman": 4,
     "akurasi": 4,
-    "polesan": 3
+    "polesan": 4
    },
-   "catatan": "Putaran 2 (JPEG 760 px). Protagonis kini menonjol dan sambungan mengunci; bayangan jantung bayi kusam dan tertimpa label.",
+   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Protagonis menonjol, anyaman saling mengunci, bayangan jantung bayi terbaca sebagai penanda waktu.",
    "kritik": [
     {
-     "masalah": "jantung bayi seperti benda cokelat kusam di bawah label",
-     "penyebab": "opasitas 0,72 di atas latar gelap, posisi dekat label",
-     "perbaikan": "opasitas dan pendar dinaikkan, diturunkan dan digeser menjauh dari label",
-     "hasil": ""
+     "masalah": "9:16 bayangan jantung terpotong dan tertutup label",
+     "penyebab": "posisi tegak terlalu tinggi dan ke tepi",
+     "perbaikan": "diturunkan",
+     "hasil": "diterapkan sesudah penilaian, dicek di putaran 4"
     }
    ],
-   "lulus": false,
+   "lulus": true,
    "riwayat": [
     {
      "putaran": 1,
@@ -76,6 +76,36 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-2/s02-Master16x9-shot1.jpg",
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-2/s02-Master16x9-shot2.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 4,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 3,
+      "kedalaman": 4,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "catatan": "Putaran 2 (JPEG 760 px). Protagonis kini menonjol dan sambungan mengunci; bayangan jantung bayi kusam dan tertimpa label.",
+     "kritik": [
+      {
+       "masalah": "jantung bayi seperti benda cokelat kusam di bawah label",
+       "penyebab": "opasitas 0,72 di atas latar gelap, posisi dekat label",
+       "perbaikan": "opasitas dan pendar dinaikkan, diturunkan dan digeser menjauh dari label",
+       "hasil": ""
+      }
+     ],
+     "lulus": false
     }
    ]
   },
@@ -85,30 +115,24 @@
     "produksi/render/T07/003/stills/s10-Master16x9-shot2.png"
    ],
    "skor": {
-    "siluet": 3,
+    "siluet": 4,
     "kompleksitas": 3,
-    "hierarki": 3,
+    "hierarki": 4,
     "material": 3,
-    "cahaya": 3,
+    "cahaya": 4,
     "lingkungan": 4,
-    "komposisi": 3,
-    "kedalaman": 3,
-    "akurasi": 3,
+    "komposisi": 4,
+    "kedalaman": 4,
+    "akurasi": 4,
     "polesan": 3
    },
-   "catatan": "Putaran 2 (JPEG 760 px). Tanah kini berlapis; pantulan terbaca garis terpisah; sel membelah masih seperti kacamata.",
+   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Kalender sepanjang kurva dan tanah berlapis terbaca; sel membelah masih cenderung simetris dan polos.",
    "kritik": [
     {
-     "masalah": "pantulan seperti kurva kedua",
-     "penyebab": "pita pantulan utuh dan pekat",
-     "perbaikan": "dipecah menjadi potongan mendatar",
-     "hasil": ""
-    },
-    {
-     "masalah": "sel membelah seperti dua lensa",
-     "penyebab": "dua cakram gelap simetris",
-     "perbaikan": "cakram diganti sitoplasma tak beraturan berbeda ukuran, opasitas turun",
-     "hasil": ""
+     "masalah": "9:16 angka tahun tertimpa caption",
+     "penyebab": "papan tahun di bawah garis tanah",
+     "perbaikan": "papan tahun dinaikkan pada tegak",
+     "hasil": "diterapkan sesudah penilaian, dicek di putaran 4"
     }
    ],
    "lulus": false,
@@ -148,6 +172,42 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-2/s10-Master16x9-shot1.jpg",
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-2/s10-Master16x9-shot2.jpg"
+     ],
+     "skor": {
+      "siluet": 3,
+      "kompleksitas": 3,
+      "hierarki": 3,
+      "material": 3,
+      "cahaya": 3,
+      "lingkungan": 4,
+      "komposisi": 3,
+      "kedalaman": 3,
+      "akurasi": 3,
+      "polesan": 3
+     },
+     "catatan": "Putaran 2 (JPEG 760 px). Tanah kini berlapis; pantulan terbaca garis terpisah; sel membelah masih seperti kacamata.",
+     "kritik": [
+      {
+       "masalah": "pantulan seperti kurva kedua",
+       "penyebab": "pita pantulan utuh dan pekat",
+       "perbaikan": "dipecah menjadi potongan mendatar",
+       "hasil": ""
+      },
+      {
+       "masalah": "sel membelah seperti dua lensa",
+       "penyebab": "dua cakram gelap simetris",
+       "perbaikan": "cakram diganti sitoplasma tak beraturan berbeda ukuran, opasitas turun",
+       "hasil": ""
+      }
+     ],
+     "lulus": false
     }
    ]
   },
@@ -168,16 +228,9 @@
     "akurasi": 4,
     "polesan": 4
    },
-   "catatan": "Putaran 2 (JPEG 760 px). Label menempel pada bagiannya, inti berDNA terbaca.",
-   "kritik": [
-    {
-     "masalah": "rim kuning agak tebal saat zoom",
-     "penyebab": "lebar tetap terhadap L",
-     "perbaikan": "dipertahankan; ditinjau kreator",
-     "hasil": ""
-    }
-   ],
-   "lulus": false,
+   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Potret sel dengan label pada bagiannya.",
+   "kritik": [],
+   "lulus": true,
    "riwayat": [
     {
      "putaran": 1,
@@ -214,6 +267,36 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-2/s11-Master16x9-shot1.jpg",
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-2/s11-Master16x9-shot2.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 4,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 4,
+      "kedalaman": 3,
+      "akurasi": 4,
+      "polesan": 4
+     },
+     "catatan": "Putaran 2 (JPEG 760 px). Label menempel pada bagiannya, inti berDNA terbaca.",
+     "kritik": [
+      {
+       "masalah": "rim kuning agak tebal saat zoom",
+       "penyebab": "lebar tetap terhadap L",
+       "perbaikan": "dipertahankan; ditinjau kreator",
+       "hasil": ""
+      }
+     ],
+     "lulus": false
     }
    ]
   },
@@ -226,20 +309,20 @@
     "kompleksitas": 4,
     "hierarki": 4,
     "material": 4,
-    "cahaya": 3,
+    "cahaya": 4,
     "lingkungan": 3,
     "komposisi": 4,
     "kedalaman": 3,
     "akurasi": 4,
-    "polesan": 3
+    "polesan": 4
    },
-   "catatan": "Putaran 2 (JPEG 760 px). Label utuh; partikel sinyal masih pucat.",
+   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Paku keling berserat dan pintu kecil terbaca; sinyal kuning melompat. Lingkungan sengaja rapat karena pembesaran sambungan.",
    "kritik": [
     {
-     "masalah": "partikel terbaca titik putih pudar",
-     "penyebab": "opasitas mengikuti sin dan lingkaran pucat",
-     "perbaikan": "isi kuning pekat, pendar lebih kecil dan terang",
-     "hasil": ""
+     "masalah": "9:16 label saling menimpa",
+     "penyebab": "dua label pada y sama",
+     "perbaikan": "TINY DOORS diturunkan",
+     "hasil": "diterapkan sesudah penilaian, dicek di putaran 4"
     }
    ],
    "lulus": false,
@@ -278,6 +361,35 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-2/s25-Master16x9-shot1.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 4,
+      "cahaya": 3,
+      "lingkungan": 3,
+      "komposisi": 4,
+      "kedalaman": 3,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "catatan": "Putaran 2 (JPEG 760 px). Label utuh; partikel sinyal masih pucat.",
+     "kritik": [
+      {
+       "masalah": "partikel terbaca titik putih pudar",
+       "penyebab": "opasitas mengikuti sin dan lingkaran pucat",
+       "perbaikan": "isi kuning pekat, pendar lebih kecil dan terang",
+       "hasil": ""
+      }
+     ],
+     "lulus": false
     }
    ]
   },
@@ -289,30 +401,17 @@
    "skor": {
     "siluet": 3,
     "kompleksitas": 4,
-    "hierarki": 3,
+    "hierarki": 4,
     "material": 3,
-    "cahaya": 3,
-    "lingkungan": 3,
-    "komposisi": 3,
+    "cahaya": 4,
+    "lingkungan": 4,
+    "komposisi": 4,
     "kedalaman": 3,
-    "akurasi": 3,
+    "akurasi": 4,
     "polesan": 3
    },
-   "catatan": "Putaran 2 (JPEG 760 px). Shot 1 pembuluh bercabang tapi masih mengikuti tepi seperti jahitan; shot 2 sambungan renggang dan cabang menusuk kapiler.",
-   "kritik": [
-    {
-     "masalah": "pembuluh terbaca garis tepi berjahit",
-     "penyebab": "muka belahan mengisi hampir seluruh siluet, garis putus putih tebal",
-     "perbaikan": "muka belahan diperkecil agar pembuluh berada di permukaan luar, garis putus ditipiskan",
-     "hasil": ""
-    },
-    {
-     "masalah": "sel samping tidak tersambung, cabang Y masuk ke kapiler",
-     "penyebab": "jarak dan sudut sel samping berbeda; cermin vertikal terbalik",
-     "perbaikan": "jarak mengikuti skala kontraksi, sudut nol, cabang menjauhi kapiler",
-     "hasil": ""
-    }
-   ],
+   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Kapiler terjepit sangat jelas; jantung peta masih bergaya ikon dan pembuluhnya mirip garis hias.",
+   "kritik": [],
    "lulus": false,
    "riwayat": [
     {
@@ -356,6 +455,42 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-2/s36-Master16x9-shot1.jpg",
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-2/s36-Master16x9-shot2.jpg"
+     ],
+     "skor": {
+      "siluet": 3,
+      "kompleksitas": 4,
+      "hierarki": 3,
+      "material": 3,
+      "cahaya": 3,
+      "lingkungan": 3,
+      "komposisi": 3,
+      "kedalaman": 3,
+      "akurasi": 3,
+      "polesan": 3
+     },
+     "catatan": "Putaran 2 (JPEG 760 px). Shot 1 pembuluh bercabang tapi masih mengikuti tepi seperti jahitan; shot 2 sambungan renggang dan cabang menusuk kapiler.",
+     "kritik": [
+      {
+       "masalah": "pembuluh terbaca garis tepi berjahit",
+       "penyebab": "muka belahan mengisi hampir seluruh siluet, garis putus putih tebal",
+       "perbaikan": "muka belahan diperkecil agar pembuluh berada di permukaan luar, garis putus ditipiskan",
+       "hasil": ""
+      },
+      {
+       "masalah": "sel samping tidak tersambung, cabang Y masuk ke kapiler",
+       "penyebab": "jarak dan sudut sel samping berbeda; cermin vertikal terbalik",
+       "perbaikan": "jarak mengikuti skala kontraksi, sudut nol, cabang menjauhi kapiler",
+       "hasil": ""
+      }
+     ],
+     "lulus": false
     }
    ]
   },
@@ -373,17 +508,10 @@
     "komposisi": 4,
     "kedalaman": 4,
     "akurasi": 4,
-    "polesan": 3
+    "polesan": 4
    },
-   "catatan": "Putaran 2 (JPEG 760 px). Pantulan dan air berlapis; pendayung masih sederhana (sesuai larangan wajah).",
-   "kritik": [
-    {
-     "masalah": "pendayung seragam",
-     "penyebab": "metafora regu sengaja serempak",
-     "perbaikan": "dipertahankan; ditinjau kreator",
-     "hasil": ""
-    }
-   ],
+   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Regu dan fajar terbaca; pendayung sederhana tanpa wajah.",
+   "kritik": [],
    "lulus": false,
    "riwayat": [
     {
@@ -426,6 +554,35 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 2,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-2/s46-Master16x9-shot1.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 3,
+      "hierarki": 4,
+      "material": 3,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 4,
+      "kedalaman": 4,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "catatan": "Putaran 2 (JPEG 760 px). Pantulan dan air berlapis; pendayung masih sederhana (sesuai larangan wajah).",
+     "kritik": [
+      {
+       "masalah": "pendayung seragam",
+       "penyebab": "metafora regu sengaja serempak",
+       "perbaikan": "dipertahankan; ditinjau kreator",
+       "hasil": ""
+      }
+     ],
+     "lulus": false
     }
    ]
   }
@@ -433,6 +590,6 @@
  "kreator": {
   "disetujui": false
  },
- "dirender": "2026-12-05T12:41:01.219Z",
- "putaran": 1
+ "dirender": "2026-12-05T12:42:52.372Z",
+ "putaran": 2
 }
