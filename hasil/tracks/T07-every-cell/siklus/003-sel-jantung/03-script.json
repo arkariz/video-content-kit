@@ -160,8 +160,8 @@
    "role": "hook",
    "chapter": "Old cells",
    "narration": {
-    "en": "Your body is constantly rebuilding itself. The outer layer of your skin is replaced about every four weeks, and a broken bone can heal without a trace.",
-    "id": "Tubuhmu terus-menerus membangun ulang dirinya. Lapisan terluar kulitmu diganti kira-kira tiap empat minggu, dan tulang yang patah bisa pulih tanpa bekas."
+    "en": "Your body rebuilds itself all the time. New skin on the outside every four weeks, and broken bones that heal without a trace.",
+    "id": "Tubuhmu terus membangun ulang dirinya. Kulit luar baru tiap empat minggu, dan tulang patah yang pulih tanpa bekas."
    },
    "shots": [
     {
@@ -202,7 +202,7 @@
     }
    ],
    "tts": {
-    "en": "[warmly] Your body is constantly rebuilding itself. [curious] The outer layer of your skin is replaced about every four weeks, and a broken bone can heal without a trace."
+    "en": "[warmly] Your body rebuilds itself all the time. [curious] New skin on the outside every four weeks, and broken bones that heal without a trace."
    }
   },
   {
@@ -235,7 +235,7 @@
      "transition": "hold",
      "labels": [
       {
-       "text": "AS OLD AS YOU",
+       "text": "YOUR AGE",
        "word": "old"
       }
      ]
@@ -314,9 +314,8 @@
       }
      ],
      "count": {
-      "kind": "timeline",
-      "from": 1955,
-      "to": 1962
+      "value": 1962,
+      "as": "timeline"
      }
     },
     {
@@ -540,9 +539,8 @@
       }
      ],
      "count": {
-      "kind": "timeline",
-      "from": 1963,
-      "to": 2009
+      "value": 2009,
+      "as": "timeline"
      }
     }
    ],
@@ -680,7 +678,7 @@
    "shots": [
     {
      "sentence": 1,
-     "show": "a careful lab scene: a sample tube labelled with a small heart icon is placed into a rack under a lamp",
+     "show": "a careful lab scene: a sample tube marked with a small heart drawing is placed into a rack under a lamp",
      "scale": "object",
      "motion": "tube slides into the rack, the lamp hums",
      "transition": "cut"
@@ -916,8 +914,8 @@
       }
      ],
      "count": {
-      "kind": "grid",
-      "n": 100
+      "value": 100,
+      "as": "dots"
      }
     }
    ],
@@ -954,9 +952,8 @@
       }
      ],
      "count": {
-      "kind": "grid",
-      "n": 100,
-      "highlight": 60
+      "value": 60,
+      "as": "dots"
      }
     },
     {
@@ -1006,7 +1003,8 @@
       }
      ],
      "count": {
-      "kind": "split"
+      "value": 2,
+      "as": "split"
      }
     },
     {
@@ -1108,8 +1106,8 @@
       }
      ],
      "count": {
-      "kind": "counter",
-      "to": 3000000000
+      "value": 3000000000,
+      "as": "items"
      }
     }
    ],
@@ -2215,7 +2213,7 @@
      "transition": "push",
      "labels": [
       {
-       "text": "AS OLD AS YOU",
+       "text": "YOUR AGE",
        "word": "old"
       },
       {
@@ -2247,7 +2245,7 @@
    "chapter": "The same crew",
    "narration": {
     "en": "Statistically, you've known these cells longer than any friend, any phone, or any haircut.",
-    "id": "Secara statistik, kamu sudah mengenal sel-sel ini lebih lama dari teman mana pun, ponsel mana pun, atau potongan rambut mana pun."
+    "id": "Secara statistik, kamu mengenal sel-sel ini lebih lama dari teman, ponsel, atau potongan rambut mana pun."
    },
    "shots": [
     {

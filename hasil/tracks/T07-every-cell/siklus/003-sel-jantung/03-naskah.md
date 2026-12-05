@@ -3,16 +3,16 @@
 **Judul kerja:** It Took Nuclear Bombs to Learn How Old Your Heart Cells Are  
 **Janji:** Setelah menonton, penonton bisa menjelaskan kenapa sebagian besar sel otot jantungnya seumur dengan dirinya, bagaimana karbon-14 dari uji bom nuklir menjadi cap tanggal di DNA sel itu, dan tiga cara satu sel bertahan: berpegangan pada tetangganya, jeda supaya tidak kram, dan makan di sela denyut. Penutupnya mengungkap bahwa denyut di lehermu dikerjakan sel yang sebagian besar sudah ada sejak kamu lahir.
 
-Status: draf versi 3 (in a nutshell + humor kering + arah emosi suara, revisi kreator 2026-12-05), **disetujui kreator 2026-12-05**. 47 scene, 995 kata Inggris (sasaran sekitar 7 menit setelah TTS). `03-visual.json` dan gate anti-slop teks belum dijalankan.
+Status: draf versi 3 (in a nutshell + humor kering + arah emosi suara, revisi kreator 2026-12-05), **disetujui kreator 2026-12-05**. 47 scene, 995 kata Inggris (sasaran sekitar 7 menit setelah TTS). `03-visual.json` versi 2 ditulis (47 scene, lolos validator V-1 sampai V-14); gate anti-slop teks LULUS (lihat bawah).
 
 Perubahan dari versi 2: 13 scene baru (contoh, logika detektif 1940, pembanding sel darah merah, ember cat, lelucon kering), "cramp" diganti "lock up", dan baris **Suara** per scene untuk ElevenLabs v3 (`tts.en`). Baris Suara hanya untuk TTS; caption memakai baris EN.
 
 ## Old cells
 
 **s01** (hook; C17, C18)  
-EN: Your body is constantly rebuilding itself. The outer layer of your skin is replaced about every four weeks, and a broken bone can heal without a trace.  
-Suara: `[warmly] Your body is constantly rebuilding itself. [curious] The outer layer of your skin is replaced about every four weeks, and a broken bone can heal without a trace.`  
-ID: Tubuhmu terus-menerus membangun ulang dirinya. Lapisan terluar kulitmu diganti kira-kira tiap empat minggu, dan tulang yang patah bisa pulih tanpa bekas.
+EN: Your body rebuilds itself all the time. New skin on the outside every four weeks, and broken bones that heal without a trace.  
+Suara: `[warmly] Your body rebuilds itself all the time. [curious] New skin on the outside every four weeks, and broken bones that heal without a trace.`  
+ID: Tubuhmu terus membangun ulang dirinya. Kulit luar baru tiap empat minggu, dan tulang patah yang pulih tanpa bekas.
 
 **s02** (hook; C21, C03)  
 EN: But the muscle cells squeezing your heart right now? Most of them are about as old as you are.  
@@ -242,7 +242,7 @@ ID: Jadi letakkan dua jari di lehermu. Sebagian besar sel yang membuat denyut it
 **s45** (payoff; C21)  
 EN: Statistically, you've known these cells longer than any friend, any phone, or any haircut.  
 Suara: `[amused] Statistically, you've known these cells longer than any friend, any phone, or any haircut.`  
-ID: Secara statistik, kamu sudah mengenal sel-sel ini lebih lama dari teman mana pun, ponsel mana pun, atau potongan rambut mana pun.
+ID: Secara statistik, kamu mengenal sel-sel ini lebih lama dari teman, ponsel, atau potongan rambut mana pun.
 
 **s46** (payoff; C21)  
 EN: Same crew. Same boat. Since the very beginning.  
@@ -276,4 +276,27 @@ ID: Tinggal satu pertanyaan: siapa sekelompok kecil sel yang berteriak mendayung
 
 - Lelucon tidak menempel pada klaim inti dan tidak memuat fakta baru; "humanity had just put a date stamp on everything that eats" bersandar pada C19 (tumbuhan dan hewan pemakannya).
 - Penyederhanaan: "about as old as you are" (C21), "eats between beats" (C10, ada simpanan C12), "shuts the door" (C09), "a few cells... made after the tests began" (C20, B09: DNA dibuat setelah 1955).
-- Anti-slop teks (EN dan ID): belum dijalankan.
+
+
+## Gate anti-slop teks (skill `video-anti-slop`, lapisan 1, 2026-12-05)
+
+**Keputusan: LULUS** (humanizer dan stop-slop dipakai lewat `references/spoken-script-rules.md` dan `pola-slop-indonesia.md`).
+
+| Dimensi | Skor | Catatan |
+| --- | --- | --- |
+| Directness | 8 | tanpa pembuka basa-basi; hook masuk ke tubuh penonton di kalimat pertama |
+| Rhythm | 8 | kalimat pendek diselingi kalimat panjang; fragmen berirama hanya di lelucon dan penutup |
+| Trust | 9 | setiap angka dan klaim punya id C01-C23; penyederhanaan dicatat |
+| Authenticity | 7 | suara humor kering konsisten; narator sintetis tanpa persona |
+| Density | 8 | tidak ada kalimat pengisi; lelucon selalu menempel pada fakta di sebelahnya |
+| **Total** | **40/50** | ambang 35 |
+
+Pemindaian pola: kata penekan hanya "absolutely" (s21, bagian lelucon, dipertahankan) dan "Not really" (s41, jawaban wajar). Tidak ada kontras "not X but Y", pembuka basa-basi, atau penutup ringkasan. Bahasa Indonesia: tidak ada frasa dari daftar pola slop.
+
+| Temuan | Tingkat | Perbaikan |
+| --- | --- | --- |
+| s01 terlalu panjang sehingga janji judul (umur sel) baru terdengar sekitar detik 12 | sedang | s01 dipadatkan: "Your body rebuilds itself all the time. New skin on the outside every four weeks, and broken bones that heal without a trace." Umur sel sekarang sekitar detik 9 sampai 17, bom sekitar detik 17; tetap di atas 10 detik dari aturan skill, diterima karena kontras kulit dan tulang yang membuat janjinya terasa; dinilai ulang dari retensi |
+| s45 versi Indonesia 43% lebih panjang dari Inggris (batas 15%) | kecil | dipersingkat: "Secara statistik, kamu mengenal sel-sel ini lebih lama dari teman, ponsel, atau potongan rambut mana pun." |
+| "any friend, any phone, or any haircut" dan "Same crew. Same boat." berbentuk triad dan fragmen | kecil | dipertahankan: lelucon dan callback penutup yang disengaja, bukan pengisi |
+
+Lapisan visual, audio, dan channel: tidak diperiksa di gate ini (diperiksa pipeline setelah TTS dan still, `05-qa.md`).

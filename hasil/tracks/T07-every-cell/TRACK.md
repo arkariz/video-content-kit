@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 003-sel-jantung
-langkah_berikutnya: "siklus 003: naskah v3 disetujui; tulis 03-visual.json versi 2 (gaya-visual.md bagian 2a dan 3), gate kesiapan visual, anti-slop teks EN dan ID, lalu pipeline produksi (TTS eleven_v3). Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
+langkah_berikutnya: "siklus 003: 03-visual.json dan anti-slop teks selesai; berikutnya kode adegan 04-shots.tsx dan putaran still (baca EVALUASI.md baris 4-5 dan gambar target), mulai dari scene hero s02, s10, s11, s25, s36, s46; lalu persetujuan still kreator. Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
@@ -58,7 +58,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | --- | --- | --- | --- | --- |
 | 001 | Sel darah merah tanpa inti (V2 variasi A) | tayang | 2026-12-03 (master), 2026-12-04 (S1, S2) | Uji A/B judul: The Cell That Throws Away Its Brain vs Why Would a Cell Delete Its Own DNA?; alur sudut A |
 | 002 | Serpihan dan neutrofil (V2 variasi B) | tayang | 2026-12-05 (master); S1 terjadwal 2026-12-07, S2 2026-12-08 | Judul tayang: Inside the Microscopic Siege Triggered by One Tiny Splinter. Sudut A: garis waktu menit sampai hari 4, nanah bersyarat infeksi, pendalaman keluar pembuluh; 45 scene, 1.391 kata, nada perang; uji A/B "You Just Got a Splinter. Here's What Happens Next" vs "The Cell That Squeezes Out of Your Blood" |
-| 003 | Sel otot jantung (long-form, di luar paket V2) | naskah disetujui | - | Judul kerja It Took Nuclear Bombs to Learn How Old Your Heart Cells Are; draf v3 47 scene in a nutshell + humor kering + emosi suara v3; pertama memakai aturan uji detik 20-60 |
+| 003 | Sel otot jantung (long-form, di luar paket V2) | produksi | - | Judul kerja It Took Nuclear Bombs to Learn How Old Your Heart Cells Are; draf v3 47 scene in a nutshell + humor kering + emosi suara v3; pertama memakai aturan uji detik 20-60 |
 
 ## Keputusan
 

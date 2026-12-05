@@ -88,3 +88,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-05: Naskah 003 versi 2 gaya "in a nutshell" (arahan kreator): 34 scene, 725 kata, 4 angka, 6 konsep baru. Berikutnya: penilaian kreator, 03-visual.json, anti-slop.
 - 2026-12-05: Naskah 003 versi 3: 47 scene, sekitar 1.000 kata, humor kering, klaim C23, arah emosi suara (tts.en) untuk eleven_v3. tts.mjs mendukung voice/tts opt-in; uji satu kalimat v3 berhasil. Berikutnya: penilaian kreator, 03-visual.json, anti-slop.
 - 2026-12-05: Kreator menyetujui naskah 003 versi 3. Berikutnya: 03-visual.json, gate kesiapan visual, anti-slop teks, lalu produksi.
+- 2026-12-05: Siklus 003: 03-visual.json versi 2 (47 scene, lolos V-1 sampai V-14), gate anti-slop teks LULUS 40/50 dengan dua perbaikan kecil (s01 dipadatkan, s45 ID dipersingkat). Status siklus: produksi. Berikutnya: 04-shots.tsx dan putaran still.
