@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 003-sel-jantung
-langkah_berikutnya: "siklus 003: still hero s02, s10, s11, s25, s36, s46 putaran 4 menunggu persetujuan arah dari kreator (hasil/review/T07-003-hero/hero-16x9.jpg); sesudah itu 41 scene lain (TTS EN sisanya, kode, putaran still). Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
-menunggu_keputusan: "siklus 003: setujui arah visual still hero, atau sebutkan scene yang diubah (s10, s25, s36, s46 masih di bawah ambang gate menurut agen)"
+langkah_berikutnya: "siklus 003: arah still hero disetujui kreator 2026-12-05; kerjakan 41 scene lain (kode dan putaran still), poles s36, lalu persetujuan still penuh. Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
+menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
@@ -85,6 +85,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-05 | Naskah 003 ditulis ulang gaya "in a nutshell": angka dipangkas jadi 4, konsep baru 6, kalsium dan mitokondria tidak diucapkan | Arahan kreator: tetap asik dan seru, jangan terlalu kompleks | siklus/003-sel-jantung/03-naskah.md |
 | 2026-12-05 | Naskah 003 versi 3: durasi ditambah lewat contoh dan humor kering tanpa konsep baru; suara memakai ElevenLabs eleven_v3 dengan audio tag per scene (opt-in di tts.mjs) | Permintaan kreator: VO monoton, tambah durasi dan humor | produksi/PIPELINE.md |
 | 2026-12-05 | Naskah 003 versi 3 disetujui (narasi dan arah emosi suara) | Kreator menyetujui di sesi | siklus/003-sel-jantung/03-naskah.md |
+| 2026-12-05 | Arah visual still hero 003 disetujui; lanjut ke 41 scene lain (persetujuan still penuh menyusul) | Kreator menyetujui di sesi | siklus/003-sel-jantung/04-still.json |
 
 ## Log
 
