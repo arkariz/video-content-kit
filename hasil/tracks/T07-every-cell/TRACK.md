@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 002-serpihan-neutrofil
-langkah_berikutnya: "siklus 002: musik latar dan efek suara dicampur (04-audio.json: musik utama D minor + 5 mood, 15 efek sepalet, 26 cue; -14 LUFS, musik 11-16 dB di bawah narasi). QA otomatis LULUS-OTOMATIS, A4 selesai. Berikutnya: kreator menonton paket review hasil/review/T07-002-serpihan-neutrofil/ dan menyetujui rilis sendiri (SETUJU diketik kreator)"
+langkah_berikutnya: "siklus baru 003: dua Short berdiri sendiri (V2 variasi C: trombosit pecahan sel; lensa mata tanpa inti), mulai dari riset viral. Ikuti channel/channel.md bagian 'Aturan metadata per siklus'. Analitik 001 dan 002 menunggu data minimal 7 hari"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
@@ -43,6 +43,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 - Mesin dan alur kit (R3); `rencana-lengkap.md` hanya bahan brief dan palet.
 - Akurasi: tabel klaim bersumber primer atau buku ajar, pemeriksaan visual terhadap klaim, persetujuan kreator. Tidak ada peninjau berlatar biologi (risiko diterima kreator 2026-12-03).
 - Master 8 sampai 10 menit; anggaran konsep mengikuti `learnings-global.md`.
+- Mulai siklus 003, topik, brief, naskah (`tags`, `promise`), dan teks rilis mengikuti `channel/channel.md` bagian "Aturan metadata per siklus" (permintaan kreator 2026-12-05).
 
 ## KPI
 
@@ -56,7 +57,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | Siklus | Topik | Status | Tanggal tayang | Catatan |
 | --- | --- | --- | --- | --- |
 | 001 | Sel darah merah tanpa inti (V2 variasi A) | tayang | 2026-12-03 (master), 2026-12-04 (S1, S2) | Uji A/B judul: The Cell That Throws Away Its Brain vs Why Would a Cell Delete Its Own DNA?; alur sudut A |
-| 002 | Serpihan dan neutrofil (V2 variasi B) | naskah disetujui | - | Sudut A: garis waktu menit sampai hari 4, nanah bersyarat infeksi, pendalaman keluar pembuluh; 45 scene, 1.391 kata, nada perang; uji A/B "You Just Got a Splinter. Here's What Happens Next" vs "The Cell That Squeezes Out of Your Blood" |
+| 002 | Serpihan dan neutrofil (V2 variasi B) | tayang | 2026-12-05 (master); S1 terjadwal 2026-12-07, S2 2026-12-08 | Judul tayang: Inside the Microscopic Siege Triggered by One Tiny Splinter. Sudut A: garis waktu menit sampai hari 4, nanah bersyarat infeksi, pendalaman keluar pembuluh; 45 scene, 1.391 kata, nada perang; uji A/B "You Just Got a Splinter. Here's What Happens Next" vs "The Cell That Squeezes Out of Your Blood" |
 
 ## Keputusan
 
@@ -74,6 +75,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-04 | Siklus 002 sudut A (garis waktu serpihan, neutrofil protagonis, payoff nanah) | Mode gate otomatis, sesuai rekomendasi: pola kejadian sehari-hari + nanah, celah garis waktu utuh | siklus/002-serpihan-neutrofil/01-riset-viral.md |
 | 2026-12-04 | Naskah siklus 002 disetujui (versi nada perang) | Kreator menyetujui di sesi; lanjut produksi | siklus/002-serpihan-neutrofil/03-naskah.md |
 | 2026-12-04 | Makrofag digambar mengikuti acuan 01-makrofag.jpg; jangkar kulit jadi penampang berbentuk ujung jari tanpa latar sel; s11 tanpa tembok batu dan pion (pengepungan lewat sel nyata) | Keputusan kreator setelah still putaran 10 | siklus/002-serpihan-neutrofil/04-still.json |
+| 2026-12-05 | Metadata channel yang terpasang jadi acuan metadata siklus 003 dan seterusnya | Permintaan kreator | channel/channel.md |
 
 ## Log
 

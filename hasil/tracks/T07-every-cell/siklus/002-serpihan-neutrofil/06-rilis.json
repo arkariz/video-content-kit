@@ -13,7 +13,7 @@
   "items": [
     {
       "nama": "master",
-      "jadwal": "",
+      "jadwal": "2026-12-05T00:47",
       "subtitle": [
         {
           "bahasa": "en",
@@ -31,7 +31,7 @@
       },
       "file": "produksi/render/T07/002/Master16x9-en.mp4",
       "thumbnail": "produksi/render/T07/002/Thumbnail-A.png",
-      "judul": "You Just Got a Splinter. Here's What Happens Next",
+      "judul": "Inside the Microscopic Siege Triggered by One Tiny Splinter",
       "deskripsi": "A splinter breaks through your skin's top layer. Within hours, white blood cells called neutrophils roll along the vessel wall, grip it, squeeze out, and hunt the bacteria that came in with the wood. This video follows one of them from the blood to the end of its short life, explains where the green in pus comes from, and why a clean splinter can heal without any pus at all.\n\n0:00 The splinter\n0:55 Who is there\n2:56 The alarm\n4:14 The escape\n5:02 The hunt\n6:27 The net\n6:53 The timer\n7:36 The white stuff\n8:36 The honest part\n9:02 Repair\n\nNarration uses a synthetic voice.\n\nSources:\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response\nhttps://pubmed.ncbi.nlm.nih.gov/17717539/\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin\nhttps://www.cdc.gov/staphylococcus-aureus/about/index.html\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6244748/\nhttps://cwoer.ccbcmd.edu/science/microbiology/lab%20manual/lab1/gpstaph.html\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/4-6-tissue-injury-and-aging\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10050134/\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3879961/\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3545676/\nhttps://pubmed.ncbi.nlm.nih.gov/15001782/\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4450319/\nhttps://www.msdmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/abscesses\nhttps://www.aafp.org/pubs/afp/issues/2003/0615/p2557.html\nhttps://www.cincinnatichildrens.org/health/s/splinters\n\n#splinter #neutrophil #whitebloodcells",
       "tag": [
         "splinter",
@@ -53,7 +53,7 @@
     },
     {
       "nama": "S1-squeeze-out",
-      "jadwal": "",
+      "jadwal": "2026-12-07T00:43",
       "subtitle": [
         {
           "bahasa": "en",
@@ -87,7 +87,7 @@
     },
     {
       "nama": "S2-white-dot",
-      "jadwal": "",
+      "jadwal": "2026-12-08T00:43",
       "subtitle": [
         {
           "bahasa": "en",
@@ -120,8 +120,80 @@
       }
     }
   ],
-  "persetujuan": null,
-  "hasil": {},
+  "persetujuan": {
+    "sidik": "99fa8ca366a02ef46291c974ea38d0b144d4e95ca610e9c7ca85205ac7f84e63",
+    "waktu": "2026-12-04T17:44:08.376Z",
+    "via": "dashboard",
+    "qa_manual": "Keputusan: LULUS"
+  },
+  "hasil": {
+    "master": {
+      "youtube": {
+        "sumber": "alat",
+        "videoId": "GJH3r2KG6r8",
+        "url": "https://www.youtube.com/watch?v=GJH3r2KG6r8",
+        "privasi": "public",
+        "publishAt": null,
+        "diunggah": "2026-12-04T17:46:20.959Z",
+        "selesai": {
+          "subtitle-en": "2026-12-04T17:46:23.308Z",
+          "subtitle-id": "2026-12-04T17:46:25.196Z",
+          "thumbnail": "2026-12-04T17:46:29.812Z"
+        },
+        "galat": [],
+        "dilihat": {
+          "judul": "Inside the Microscopic Siege Triggered by One Tiny Splinter",
+          "deskripsi": "A splinter breaks through your skin's top layer. Within hours, white blood cells called neutrophils roll along the vessel wall, grip it, squeeze out, and hunt the bacteria that came in with the wood. This video follows one of them from the blood to the end of its short life, explains where the green in pus comes from, and why a clean splinter can heal without any pus at all.\n\n0:00 The splinter\n0:55 Who is there\n2:56 The alarm\n4:14 The escape\n5:02 The hunt\n6:27 The net\n6:53 The timer\n7:36 The white stuff\n8:36 The honest part\n9:02 Repair\n\nNarration uses a synthetic voice.\n\nSources:\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response\nhttps://pubmed.ncbi.nlm.nih.gov/17717539/\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin\nhttps://www.cdc.gov/staphylococcus-aureus/about/index.html\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6244748/\nhttps://cwoer.ccbcmd.edu/science/microbiology/lab%20manual/lab1/gpstaph.html\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/4-6-tissue-injury-and-aging\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10050134/\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3879961/\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3545676/\nhttps://pubmed.ncbi.nlm.nih.gov/15001782/\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4450319/\nhttps://www.msdmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/abscesses\nhttps://www.aafp.org/pubs/afp/issues/2003/0615/p2557.html\nhttps://www.cincinnatichildrens.org/health/s/splinters\n\n#splinter #neutrophil #whitebloodcells"
+        },
+        "komentar": {
+          "id": "UgysL6_yrptts3QBNeV4AaABAg",
+          "url": "https://www.youtube.com/watch?v=GJH3r2KG6r8&lc=UgysL6_yrptts3QBNeV4AaABAg",
+          "sudahAda": false,
+          "waktu": "2026-12-04T17:50:13.583Z"
+        }
+      }
+    },
+    "S1-squeeze-out": {
+      "youtube": {
+        "sumber": "alat",
+        "videoId": "b12pJ-pFxCM",
+        "url": "https://www.youtube.com/watch?v=b12pJ-pFxCM",
+        "privasi": "private",
+        "publishAt": "2026-12-06T17:43:00.000Z",
+        "diunggah": "2026-12-04T17:46:41.809Z",
+        "selesai": {
+          "subtitle-en": "2026-12-04T17:46:44.091Z",
+          "subtitle-id": "2026-12-04T17:46:46.131Z",
+          "thumbnail": "2026-12-04T17:47:17.257Z"
+        },
+        "galat": [],
+        "dilihat": {
+          "judul": "This cell has to break out of your blood to fight for you.",
+          "deskripsi": "This cell has to break out of your blood to fight for you.\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#splinter #neutrophil #whitebloodcells #Shorts"
+        }
+      }
+    },
+    "S2-white-dot": {
+      "youtube": {
+        "sumber": "alat",
+        "videoId": "rkmFeZ_-IgE",
+        "url": "https://www.youtube.com/watch?v=rkmFeZ_-IgE",
+        "privasi": "private",
+        "publishAt": "2026-12-07T17:43:00.000Z",
+        "diunggah": "2026-12-04T17:46:51.625Z",
+        "selesai": {
+          "subtitle-en": "2026-12-04T17:46:53.822Z",
+          "subtitle-id": "2026-12-04T17:46:55.855Z",
+          "thumbnail": "2026-12-04T17:47:37.344Z"
+        },
+        "galat": [],
+        "dilihat": {
+          "judul": "That white dot by your splinter is mostly you.",
+          "deskripsi": "That white dot by your splinter is mostly you.\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#splinter #neutrophil #whitebloodcells #Shorts"
+        }
+      }
+    }
+  },
   "checklist": {},
   "teks_sidik": "0e28b93607be421b51956a203ee862f159cff8bc1ad0da9c16647739cfca7ceb"
 }
