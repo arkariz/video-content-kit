@@ -1,215 +1,181 @@
 # Naskah: T07 siklus 003
 
 **Judul kerja:** It Took Nuclear Bombs to Learn How Old Your Heart Cells Are  
-**Janji:** Setelah menonton, penonton bisa menjelaskan kenapa sebagian besar sel otot jantungnya seumur dengan dirinya, bagaimana karbon-14 dari uji bom nuklir menjadi cap tanggal di DNA sel itu, dan tiga cara satu sel bertahan: tersambung ke tetangganya, jeda anti-kram, dan makan di sela denyut. Penutupnya mengungkap bahwa denyut di lehermu dikerjakan sel yang sebagian besar sudah ada sejak kamu lahir.
+**Janji:** Setelah menonton, penonton bisa menjelaskan kenapa sebagian besar sel otot jantungnya seumur dengan dirinya, bagaimana karbon-14 dari uji bom nuklir menjadi cap tanggal di DNA sel itu, dan tiga cara satu sel bertahan: berpegangan pada tetangganya, jeda supaya tidak kram, dan makan di sela denyut. Penutupnya mengungkap bahwa denyut di lehermu dikerjakan sel yang sebagian besar sudah ada sejak kamu lahir.
 
-Status: draf, menunggu persetujuan kreator. 41 scene, 979 kata Inggris (perkiraan 7 menit). `03-visual.json` dan gate anti-slop teks belum dijalankan.
+Status: draf versi 2 (gaya "in a nutshell", revisi kreator 2026-12-05), menunggu persetujuan. 34 scene, 725 kata Inggris (perkiraan 5 menit). `03-visual.json` dan gate anti-slop teks belum dijalankan.
+
+Yang berubah dari versi 1: kalimat lebih pendek dan bernada obrolan, angka dipangkas dari 11 menjadi 4 (4 minggu, kurang dari 1%, 60%, 3 miliar), kalsium dan mitokondria tidak diucapkan, tiap mekanisme dijelaskan lewat regu dayung, konsep baru turun dari 8 ke 6.
 
 ## Old cells
 
 **s01** (hook; C17, C18)  
-EN: Your body replaces the outer layer of your skin about every four weeks. A broken bone can heal so well that, from the outside, there's no trace left.  
-ID: Tubuhmu mengganti lapisan terluar kulitmu kira-kira tiap empat minggu. Tulang yang patah bisa pulih begitu baik sampai dari luar tidak ada bekasnya.
+EN: Your body is constantly rebuilding itself. The outer layer of your skin is replaced about every four weeks, and a broken bone can heal without a trace.  
+ID: Tubuhmu terus-menerus membangun ulang dirinya. Lapisan terluar kulitmu diganti kira-kira tiap empat minggu, dan tulang yang patah bisa pulih tanpa bekas.
 
 **s02** (hook; C21, C03)  
-EN: But the muscle cells squeezing your heart right now? Most of them have been with you since around the day you were born.  
-ID: Tapi sel otot yang sedang memeras jantungmu saat ini? Sebagian besar sudah bersamamu sejak sekitar hari kamu lahir.
+EN: But the muscle cells squeezing your heart right now? Most of them are about as old as you are.  
+ID: Tapi sel otot yang sedang memeras jantungmu saat ini? Sebagian besar kira-kira seumur denganmu.
 
-## The date stamp
+## The bomb calendar
 
-**s03** (rehook; C19, C20)  
-EN: We only know that because of nuclear bombs. And the proof is sitting inside those cells.  
-ID: Kita tahu itu hanya karena bom nuklir. Dan buktinya tersimpan di dalam sel-sel itu.
+**s03** (rehook; C19)  
+EN: We know this thanks to nuclear bombs. Which sounds like a terrible way to learn anything, but it worked.  
+ID: Kita tahu ini berkat bom nuklir. Kedengarannya cara yang buruk untuk belajar apa pun, tapi berhasil.
 
 **s04** (body; C19)  
-EN: In the late 1950s, during the Cold War, nuclear weapons were tested above ground, again and again.  
-ID: Di akhir 1950-an, pada masa Perang Dingin, senjata nuklir diuji di atas tanah, lagi dan lagi.
+EN: In the late 1950s, during the Cold War, countries tested nuclear weapons out in the open air. Over and over.  
+ID: Di akhir 1950-an, pada masa Perang Dingin, negara-negara menguji senjata nuklir di udara terbuka. Lagi dan lagi.
 
 **s05** (body; C19)  
-EN: The blasts pumped a rare kind of carbon, carbon-14, into the air. Within a few years, the amount in the sky had shot up all around the planet.  
-ID: Ledakan itu memompa sejenis karbon yang langka, karbon-14, ke udara. Dalam beberapa tahun, kadarnya di langit melonjak di seluruh planet.
+EN: Every test pumped a rare kind of carbon into the sky: carbon-14. Within a few years, the whole planet's air had a lot more of it.  
+ID: Setiap uji memompa sejenis karbon langka ke langit: karbon-14. Dalam beberapa tahun, udara di seluruh planet mengandung jauh lebih banyak karbon itu.
 
 **s06** (body; C19)  
-EN: Plants take in carbon from the air to grow. You eat those plants, or animals that ate them, so the carbon in your body matches the air of the years you're living in.  
-ID: Tumbuhan mengambil karbon dari udara untuk tumbuh. Kamu memakan tumbuhan itu, atau hewan yang memakannya, jadi karbon di tubuhmu sama dengan udara di tahun-tahun kamu hidup.
+EN: Plants breathe that carbon in. You eat the plants, or the animals that ate them. So without anyone asking you, a bit of that bomb carbon ended up in you.  
+ID: Tumbuhan menghirup karbon itu. Kamu memakan tumbuhan itu, atau hewan yang memakannya. Jadi tanpa ada yang bertanya padamu, sedikit karbon bom itu masuk ke tubuhmu.
 
 **s07** (body; C19)  
-EN: In 1963, a test-ban treaty was signed. From then on, the carbon-14 in the air fell, year after year.  
-ID: Pada 1963, sebuah traktat larangan uji ditandatangani. Sejak itu, karbon-14 di udara turun, tahun demi tahun.
+EN: In 1963, a treaty was signed, and the extra carbon-14 in the air started to fade, year after year.  
+ID: Pada 1963, sebuah traktat ditandatangani, dan kelebihan karbon-14 di udara mulai memudar, tahun demi tahun.
 
 **s08** (body; C19, C20)  
-EN: That rise and fall works like a calendar. When a cell divides, it builds a fresh copy of its DNA from the carbon in your food, and that carbon carries the year.  
-ID: Naik turunnya itu bekerja seperti kalender. Saat sebuah sel membelah, ia membuat salinan DNA baru dari karbon di makananmu, dan karbon itu membawa tahunnya.
+EN: That turned the sky into a calendar. Every time a cell divides, it builds new DNA out of the carbon you ate, and that carbon quietly records the year.  
+ID: Itu membuat langit menjadi kalender. Setiap kali sel membelah, ia membangun DNA baru dari karbon yang kamu makan, dan karbon itu diam-diam mencatat tahunnya.
 
-**s09** (context; C03)  
-EN: In your heart, that DNA sits in the nucleus of cells like this one. Short, branched and striped, with one nucleus in the middle. This is a heart muscle cell.  
-ID: Di jantungmu, DNA itu berada di inti sel seperti ini. Pendek, bercabang, dan bergaris, dengan satu inti di tengah. Inilah sel otot jantung.
+**s09** (context; C03, C20)  
+EN: So scientists looked inside the cells of your heart muscle. They're short, branched and striped, with one nucleus in the middle, where the DNA lives.  
+ID: Jadi ilmuwan melihat ke dalam sel otot jantung. Sel ini pendek, bercabang, dan bergaris, dengan satu inti di tengah, tempat DNA berada.
 
 **s10** (body; C20)  
-EN: In 2009, scientists separated the nuclei of these cells from the left side of the heart, and measured their carbon-14.  
-ID: Pada 2009, ilmuwan memisahkan inti sel-sel ini dari bagian kiri jantung, lalu mengukur karbon-14 di dalamnya.
+EN: In 2009, a team measured the carbon-14 in that DNA. And the calendar gave a clear answer.  
+ID: Pada 2009, sebuah tim mengukur karbon-14 di DNA itu. Dan kalendernya memberi jawaban yang jelas.
 
-**s11** (body; C07, C20)  
-EN: People born before the tests still had bomb carbon in that DNA. So some of their heart muscle cells had been made later in life. They do get replaced.  
-ID: Orang yang lahir sebelum uji bom tetap punya karbon bom di DNA itu. Jadi sebagian sel otot jantung mereka dibuat belakangan. Sel ini memang diganti.
+**s11** (body; C07)  
+EN: Heart muscle cells do get replaced, but barely. Less than one percent a year once you're an adult.  
+ID: Sel otot jantung memang diganti, tapi sedikit sekali. Kurang dari satu persen per tahun setelah dewasa.
 
-**s12** (body; C07)  
-EN: But only barely. About one percent of them a year at age twenty. By seventy-five, about a third of a percent.  
-ID: Tapi hanya sedikit sekali. Sekitar satu persen per tahun di usia dua puluh. Di usia tujuh puluh lima, sekitar sepertiga persen.
-
-**s13** (payoff; C21)  
-EN: Add it up, and at fifty, about sixty percent of your heart muscle cells are still the ones from around your birth. Most will never be swapped out at all.  
-ID: Kalau dijumlahkan, di usia lima puluh sekitar enam puluh persen sel otot jantungmu masih sel dari sekitar waktu kamu lahir. Sebagian besar tidak akan pernah diganti sama sekali.
-
-**s14** (body; C22)  
-EN: Not everything in your heart is that old. The other cells in there, the ones that aren't muscle, are replaced far faster: around eighteen percent a year.  
-ID: Tidak semua yang ada di jantungmu setua itu. Sel-sel lain di sana, yang bukan otot, diganti jauh lebih cepat: sekitar delapan belas persen per tahun.
+**s12** (payoff; C21)  
+EN: By fifty, about sixty percent of them are still the ones you had around birth. Most will never be swapped out at all.  
+ID: Di usia lima puluh, sekitar enam puluh persen masih sel yang kamu punya sekitar waktu lahir. Sebagian besar tidak akan pernah diganti sama sekali.
 
 ## A crew for life
 
-**s15** (rehook; C21)  
-EN: So the muscle itself is a crew with almost no reserves. Picture a rowing boat that never reaches the dock, and nobody waiting on shore to take over.  
-ID: Jadi ototnya sendiri adalah regu yang hampir tanpa cadangan. Bayangkan perahu dayung yang tidak pernah merapat, dan tidak ada yang menunggu di dermaga untuk menggantikan.
+**s13** (rehook; C21)  
+EN: So your heart is run by a crew with no reserves. Picture a rowing boat that never reaches shore, where nobody is waiting to take over.  
+ID: Jadi jantungmu dijalankan regu tanpa cadangan. Bayangkan perahu dayung yang tidak pernah merapat, dan tidak ada yang menunggu untuk menggantikan.
 
-**s16** (body; C02)  
-EN: And this crew never stops. At seventy-five beats a minute, that's about a hundred and eight thousand beats a day, and nearly three billion over seventy-five years.  
-ID: Dan regu ini tidak pernah berhenti. Pada tujuh puluh lima denyut per menit, itu sekitar seratus delapan ribu denyut sehari, dan hampir tiga miliar dalam tujuh puluh lima tahun.
+**s14** (body; C02)  
+EN: And the crew never stops. More than a hundred thousand beats a day, nearly three billion in a long life.  
+ID: Dan regu ini tidak pernah berhenti. Lebih dari seratus ribu denyut sehari, hampir tiga miliar seumur hidup.
 
-**s17** (context; C15, C16)  
-EN: Our cell works here. Your heart is about the size of your fist, and the wall on its left side is the thickest, because it pushes blood around your whole body.  
-ID: Sel kita bekerja di sini. Jantungmu kira-kira sebesar kepalanmu, dan dinding di sisi kirinya paling tebal, karena ia mendorong darah ke seluruh tubuhmu.
+**s15** (context; C15, C16)  
+EN: Our cell lives here, in the left side of your fist-sized heart, where the wall is thickest, because it pushes blood around your whole body.  
+ID: Sel kita tinggal di sini, di sisi kiri jantungmu yang sebesar kepalan, tempat dindingnya paling tebal, karena ia mendorong darah ke seluruh tubuhmu.
 
 ## Three problems
 
-**s18** (rehook; C04, C09, C10)  
-EN: To last a lifetime without a replacement, one cell has to solve three problems. It can't work alone. It can't cramp. And it has to eat while it works.  
+**s16** (rehook; C04, C09, C10)  
+EN: To last a lifetime with no replacement, one cell has to solve three problems. It can't work alone. It can't cramp. And it has to eat on the job.  
 ID: Untuk bertahan seumur hidup tanpa pengganti, satu sel harus memecahkan tiga masalah. Ia tidak bisa bekerja sendiri. Ia tidak boleh kram. Dan ia harus makan sambil bekerja.
 
-## Problem one: the team
+**s17** (body; C04)  
+EN: One cell squeezing on its own is useless. So it holds on to its neighbors, end to end.  
+ID: Satu sel yang memeras sendirian tidak ada gunanya. Jadi ia berpegangan pada tetangganya, ujung ke ujung.
+
+**s18** (body; C04, C05)  
+EN: At each joint there are rivets, so the cells don't rip apart when they pull, and tiny doors, so the signal to squeeze can pass straight through.  
+ID: Di setiap sambungan ada paku keling, supaya sel tidak tercabut saat menarik, dan pintu-pintu kecil, supaya sinyal untuk memeras bisa langsung lewat.
 
 **s19** (body; C04)  
-EN: On its own, one cell squeezing would do almost nothing. It's locked into a web of neighbors, end to end, through joints at its tips.  
-ID: Sendirian, satu sel yang memeras hampir tidak berarti apa-apa. Ia terkunci dalam jalinan tetangga, ujung ke ujung, lewat sambungan di ujung-ujungnya.
+EN: One cell squeezes, the next one gets the message, and the whole wall moves together. Like rowers with a hand on each other's shoulder.  
+ID: Satu sel memeras, sel berikutnya menerima pesannya, dan seluruh dinding bergerak bersama. Seperti pendayung yang memegang bahu satu sama lain.
 
-**s20** (body; C05)  
-EN: Part of each joint works like rivets, holding the ends together so they don't tear apart when the whole web pulls.  
-ID: Sebagian sambungan itu bekerja seperti paku keling, menahan ujung-ujung sel agar tidak tercabut saat seluruh jalinan menarik.
+**s20** (body; C14)  
+EN: So who shouts row? Not your brain. A small patch of pacemaker cells in the heart fires all by itself. Your brain only tells it to hurry up or slow down.  
+ID: Jadi siapa yang berteriak mendayung? Bukan otakmu. Sekelompok kecil sel pacu di jantung menyala dengan sendirinya. Otakmu hanya menyuruhnya lebih cepat atau lebih lambat.
 
-**s21** (body; C04)  
-EN: Other parts are tiny doors. Charged particles slip through them, so the signal to squeeze passes straight from one cell to the next.  
-ID: Bagian lain adalah pintu-pintu kecil. Partikel bermuatan menyelinap lewat pintu itu, sehingga sinyal untuk memeras langsung berpindah dari satu sel ke sel berikutnya.
+**s21** (rehook; C09)  
+EN: Problem two. If a muscle gets signals too fast, it can lock up in one long squeeze, like a cramp. For a heart, that's not an option.  
+ID: Masalah kedua. Kalau otot menerima sinyal terlalu cepat, ia bisa terkunci dalam satu remasan panjang, seperti kram. Untuk jantung, itu tidak boleh terjadi.
 
-**s22** (body; C04)  
-EN: That's why the web squeezes together, like rowers who each keep a hand on the next one's shoulder.  
-ID: Karena itu jalinan ini memeras bersama-sama, seperti para pendayung yang masing-masing memegang bahu pendayung di depannya.
+**s22** (body; C09)  
+EN: So after every squeeze, the cell shuts the door for a moment and ignores new signals. It has to relax before it can go again.  
+ID: Jadi setelah setiap remasan, sel menutup pintunya sebentar dan mengabaikan sinyal baru. Ia harus rileks dulu sebelum bisa memeras lagi.
 
-**s23** (body; C14)  
-EN: So who calls the stroke? Most people guess the brain. It doesn't. A small patch of pacemaker cells in the heart fires on its own, about eighty to a hundred times a minute if nothing slows it down.  
-ID: Jadi siapa yang memberi aba-aba? Kebanyakan orang menebak otak. Bukan. Sekelompok kecil sel pacu di jantung menyala sendiri, sekitar delapan puluh sampai seratus kali per menit kalau tidak ada yang memperlambatnya.
+**s23** (body; C09)  
+EN: The oar has to come out of the water. Every single stroke.  
+ID: Dayungnya harus keluar dari air. Setiap kayuhan.
 
-**s24** (body; C14)  
-EN: Your nerves and hormones only nudge the pace, faster when you run and slower when you rest. The call itself starts in the heart.  
-ID: Saraf dan hormonmu hanya menggeser tempo, lebih cepat saat berlari dan lebih lambat saat beristirahat. Aba-abanya sendiri berasal dari jantung.
+**s24** (rehook; C10)  
+EN: And that little break solves problem three: lunch.  
+ID: Dan jeda kecil itu memecahkan masalah ketiga: makan siang.
 
-## The squeeze
+**s25** (body; C11, C12)  
+EN: Heart muscle cells burn a lot of fuel, mostly fat and sugar, and they're packed with tiny power plants to do it.  
+ID: Sel otot jantung membakar banyak bahan bakar, terutama lemak dan gula, dan sel ini penuh dengan pembangkit tenaga kecil untuk melakukannya.
 
-**s25** (body; C13)  
-EN: When the signal reaches our cell, calcium rushes in, and most of it comes from outside the cell.  
-ID: Saat sinyal sampai ke sel kita, kalsium membanjir masuk, dan sebagian besar datang dari luar sel.
+**s26** (body; C10)  
+EN: The catch: the blood vessels that feed them run right through the muscle. Every squeeze pinches them nearly shut.  
+ID: Masalahnya, pembuluh darah yang memberi mereka makan menembus otot itu. Setiap remasan menjepitnya hampir tertutup.
 
-**s26** (body; C13, C03, C05)  
-EN: Calcium is what lets the cell contract. It shortens, and tugs on its neighbors through the rivets.  
-ID: Kalsium itulah yang membuat sel bisa berkontraksi. Ia memendek, lalu menarik tetangganya lewat paku keling tadi.
+**s27** (body; C10)  
+EN: So the blood rushes in when the muscle relaxes. Your heart muscle eats between beats.  
+ID: Jadi darah mengalir deras saat otot rileks. Otot jantungmu makan di sela denyut.
 
-**s27** (body; C16)  
-EN: Cell after cell shortens, and the wall squeezes. At rest, your heart moves about five liters of blood a minute.  
-ID: Sel demi sel memendek, dan dindingnya memeras. Saat istirahat, jantungmu memindahkan sekitar lima liter darah per menit.
-
-## Problem two: no cramp
-
-**s28** (rehook; C09)  
-EN: Now the second problem. If the signals came too fast, a muscle could lock into one long squeeze. A heart can't afford that.  
-ID: Sekarang masalah kedua. Kalau sinyalnya datang terlalu cepat, otot bisa terkunci dalam satu remasan panjang. Jantung tidak boleh begitu.
-
-**s29** (body; C09)  
-EN: So after each signal, our cell locks itself out. For about a fifth of a second, a new signal can't make it squeeze again.  
-ID: Jadi setelah tiap sinyal, sel kita mengunci dirinya. Selama sekitar seperlima detik, sinyal baru tidak bisa membuatnya memeras lagi.
-
-**s30** (body; C09)  
-EN: Every squeeze has to finish, and the cell has to relax before the next one. The oar comes out of the water every single time.  
-ID: Setiap remasan harus selesai, dan sel harus rileks sebelum remasan berikutnya. Dayung harus keluar dari air setiap kali.
-
-## Problem three: food
-
-**s31** (rehook; C10)  
-EN: And that pause solves the third problem: food.  
-ID: Dan jeda itu memecahkan masalah ketiga: makan.
-
-**s32** (body; C11, C12)  
-EN: This cell burns fat and sugar with oxygen, inside power stations called mitochondria, and it is packed with them. It even keeps small stores of fuel on hand.  
-ID: Sel ini membakar lemak dan gula dengan oksigen, di dalam pembangkit tenaga bernama mitokondria, dan sel ini penuh dengannya. Ia bahkan menyimpan sedikit cadangan bahan bakar.
-
-**s33** (body; C10)  
-EN: Its blood comes through the heart's own vessels, which run right through the muscle. When the muscle squeezes, it pinches them nearly shut.  
-ID: Darahnya datang lewat pembuluh milik jantung sendiri, yang menembus otot itu. Saat otot memeras, pembuluh itu terjepit hampir tertutup.
-
-**s34** (body; C10)  
-EN: Blood rushes through when the muscle relaxes. So your heart muscle gets most of its blood between beats.  
-ID: Darah mengalir deras saat otot rileks. Jadi otot jantungmu mendapat sebagian besar darahnya di sela denyut.
-
-**s35** (body; C09, C10)  
-EN: People say the heart never rests. Each of its cells rests every single beat, and that rest is when it eats, like a rower who drinks only between strokes.  
-ID: Orang bilang jantung tidak pernah istirahat. Setiap selnya beristirahat di setiap denyut, dan saat istirahat itulah ia makan, seperti pendayung yang hanya minum di sela kayuhan.
+**s28** (body; C09, C10)  
+EN: People say the heart never rests. It actually rests every beat. That's when it eats.  
+ID: Orang bilang jantung tidak pernah istirahat. Sebenarnya ia istirahat di setiap denyut. Saat itulah ia makan.
 
 ## The honest part
 
-**s36** (rehook; C21)  
-EN: So is a heart built from such old cells a bad design?  
-ID: Jadi, apakah jantung yang dibangun dari sel setua ini rancangan yang buruk?
+**s29** (rehook; C21)  
+EN: So is a heart made of old cells a bad idea?  
+ID: Jadi, apakah jantung dari sel-sel tua itu ide yang buruk?
 
-**s37** (body; C06, C07, C22)  
-EN: Not entirely. The number of these muscle cells stays steady through your life, some are still replaced, and the cells around them refresh quickly.  
-ID: Tidak sepenuhnya. Jumlah sel otot ini tetap stabil sepanjang hidupmu, sebagian masih diganti, dan sel-sel di sekitarnya cepat diperbarui.
+**s30** (body; C06, C22)  
+EN: Not really. The number of muscle cells stays steady your whole life, and the cells around them refresh quickly.  
+ID: Tidak juga. Jumlah sel ototnya tetap stabil seumur hidupmu, dan sel-sel di sekitarnya cepat diperbarui.
 
-**s38** (body; C08)  
-EN: But there's a cost. When these muscle cells are damaged, they have an extremely limited ability to repair themselves or make new ones.  
-ID: Tapi ada harganya. Saat sel-sel otot ini rusak, kemampuan mereka untuk memperbaiki diri atau membuat sel baru sangat terbatas.
+**s31** (body; C08)  
+EN: The cost is repair. When these muscle cells are damaged, they're very bad at fixing themselves or making new ones.  
+ID: Harganya ada di perbaikan. Saat sel otot ini rusak, mereka sangat buruk dalam memperbaiki diri atau membuat sel baru.
 
 ## The same crew
 
-**s39** (payoff; C20, C21)  
-EN: Put two fingers on your neck. Most of the cells making that pulse were made around the time you were born, and their DNA still carries the carbon of those years.  
-ID: Letakkan dua jari di lehermu. Sebagian besar sel yang membuat denyut itu dibuat sekitar waktu kamu lahir, dan DNA-nya masih membawa karbon dari tahun-tahun itu.
+**s32** (payoff; C20, C21)  
+EN: So put two fingers on your neck. Most of the cells making that pulse are as old as you are, and they still carry a little calendar from the year they were made.  
+ID: Jadi letakkan dua jari di lehermu. Sebagian besar sel yang membuat denyut itu seumur denganmu, dan mereka masih membawa kalender kecil dari tahun mereka dibuat.
 
-**s40** (payoff; C02, C21)  
-EN: The same crew, in the same boat, since the beginning, rowing about a hundred thousand strokes a day.  
-ID: Regu yang sama, di perahu yang sama, sejak awal, mendayung sekitar seratus ribu kayuhan sehari.
+**s33** (payoff; C21)  
+EN: Same crew. Same boat. Since the very beginning.  
+ID: Regu yang sama. Perahu yang sama. Sejak awal.
 
-**s41** (cta; C14)  
-EN: But who calls every one of those strokes? Next, we follow the pacemaker cells, the tiny patch that starts your heartbeat.  
-ID: Tapi siapa yang memberi aba-aba untuk setiap kayuhan itu? Berikutnya, kita ikuti sel pacu, sekelompok kecil sel yang memulai detak jantungmu.
+**s34** (cta; C14)  
+EN: Which leaves one question: who is that little patch shouting row? That's the next cell we'll follow, the pacemaker.  
+ID: Tinggal satu pertanyaan: siapa sekelompok kecil sel yang berteriak mendayung itu? Itulah sel berikutnya yang akan kita ikuti, sel pacu.
 
 ## Checklist cerita (`gaya-cerita.md`)
 
 - [x] Scene 1: "your body" di momen yang dikenal, 2 kalimat.
-- [x] Satu metafora muncul di fondasi dan kembali di penutup: regu dayung (s15 → s40).
-- [x] Tebakan dipatahkan: tidak pernah diganti (s11), otak memberi aba-aba (s23), jantung tidak pernah istirahat (s35).
-- [x] Mesin insentif: tanpa pengganti, tiga masalah yang harus dipecahkan satu sel (s18-s35).
-- [x] Callback dengan pelintiran: cap tanggal DNA s08 → denyut di leher s39; jeda s29 → waktu makan s35.
-- [x] Steelman: s36-s38.
-- [x] Penutup membingkai ulang (s39-s40) dan ajakan spesifik ke video sel pacu (s41).
-- [x] Setiap klaim di narasi, label, dan angka punya id klaim `terverifikasi` atau `disederhanakan` (C01-C22).
-- [x] Subtipe disebut spesifik: sel otot jantung dibedakan dari sel non-otot di jantung (s14) dan sel pacu (s23).
+- [x] Satu metafora muncul di fondasi dan kembali di penutup: regu dayung (s13 → s33).
+- [x] Tebakan dipatahkan: tidak pernah diganti (s11), otak memberi aba-aba (s20), jantung tidak pernah istirahat (s28).
+- [x] Mesin insentif: tiga masalah satu sel tanpa pengganti (s16-s28).
+- [x] Callback dengan pelintiran: kalender DNA s08 → denyut di leher s32; jeda s22 → waktu makan s28.
+- [x] Steelman: s29-s31.
+- [x] Penutup membingkai ulang (s32-s33) dan ajakan spesifik ke video sel pacu (s34).
+- [x] Setiap klaim di narasi, label, dan angka punya id klaim `terverifikasi` atau `disederhanakan`.
+- [x] Subtipe disebut spesifik: sel otot jantung dibedakan dari sel di sekitarnya (s30) dan sel pacu (s20).
 
 ## Aturan uji detik 20 sampai 60 (`learnings-global.md`)
 
 - [x] Tanpa peta jalan, daftar pemain, atau "in this video" di menit pertama.
-- [x] Jawaban sebagian di s02-s03 (detik ~16-22) memunculkan pertanyaan kedua (bagaimana bom menunjukkan umur?); pertanyaan utama ditutup di s13.
-- [x] Scene s04-s08 masing-masing di bawah 10 detik dan menambah satu hal.
-- [x] Sel otot jantung didefinisikan di s09 saat cerita membutuhkannya; peta jantung baru di s17.
+- [x] Jawaban sebagian di s02-s03 memunculkan pertanyaan kedua (bagaimana bom tahu umur sel?); pertanyaan utama ditutup di s12.
+- [x] s04-s08 masing-masing pendek dan menambah satu hal.
+- [x] Sel otot jantung didefinisikan di s09 saat dibutuhkan; peta jantung baru di s15.
 
 ## Catatan
 
-- Durasi sekitar 7 menit, di bawah target track 8 sampai 10 menit. Sesuai `learnings-global.md` poin 8, konsep tidak ditambah demi durasi; bila perlu, contoh bisa ditambah (misalnya pembanding umur sel darah merah 001), keputusan kreator.
-- "Most will never be swapped out" bersandar pada B09 (C21), bukan semua sel.
+- Durasi sekitar 5 menit, di bawah target track 8 sampai 10 menit. Konsep tidak ditambah demi durasi (`learnings-global.md` poin 8); keputusan kreator.
+- Kalimat yang menyederhanakan: "about as old as you are" (C21: sekitar 60% dari sekitar kelahiran di usia 50), "eats between beats" (C10, sel juga punya simpanan, C12), "shuts the door" untuk jeda (C09).
 - Anti-slop teks (EN dan ID): belum dijalankan.

@@ -85,3 +85,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-05: Kreator memilih sel otot jantung untuk 003. Riset viral dan 16 klaim (OpenStax, Bergmann 2009 dan 2015) ditulis; riset neuron diarsipkan. Berikutnya: brief dan naskah.
 - 2026-12-05: Kreator mengganti judul kerja 003 ke "It Took Nuclear Bombs to Learn How Old Your Heart Cells Are" dan hook kontras pulih vs tidak pulih (C07). Berikutnya: brief dan naskah; cari sumber kecepatan pulih kulit dan tulang.
 - 2026-12-05: Siklus 003: klaim C17-C22 (OpenStax kulit dan tulang, Bergmann 2009), brief, 03-script.json dan 03-naskah.md draf (41 scene, 979 kata). Urutan mengikuti aturan uji baru detik 20 sampai 60. Berikutnya: penilaian kreator, 03-visual.json, anti-slop.
+- 2026-12-05: Naskah 003 versi 2 gaya "in a nutshell" (arahan kreator): 34 scene, 725 kata, 4 angka, 6 konsep baru. Berikutnya: penilaian kreator, 03-visual.json, anti-slop.
