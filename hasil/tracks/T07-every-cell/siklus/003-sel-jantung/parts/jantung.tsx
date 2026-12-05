@@ -25,16 +25,16 @@ export const jalurSel = (L: number) => {
   const p = (x: number, y: number) => `${f(x * L)} ${f(y * L)}`;
   return `M${p(-0.5, -0.145)}C${p(-0.34, -0.185)} ${p(-0.14, -0.13)} ${p(0.02, -0.155)}C${p(0.15, -0.18)} ${p(0.2, -0.35)} ${p(0.37, -0.39)}`
     + `L${p(0.395, -0.34)}L${p(0.43, -0.352)}L${p(0.455, -0.285)}L${p(0.49, -0.297)}L${p(0.515, -0.225)}`
-    + `C${p(0.42, -0.19)} ${p(0.33, -0.15)} ${p(0.29, -0.085)}C${p(0.33, -0.05)} ${p(0.42, -0.075)} ${p(0.5, -0.07)}`
-    + `L${p(0.5, -0.005)}L${p(0.46, -0.005)}L${p(0.46, 0.075)}L${p(0.5, 0.075)}L${p(0.5, 0.155)}`
-    + `C${p(0.34, 0.185)} ${p(0.14, 0.125)} ${p(-0.04, 0.155)}C${p(-0.22, 0.185)} ${p(-0.37, 0.14)} ${p(-0.5, 0.165)}`
+    + `C${p(0.42, -0.19)} ${p(0.33, -0.15)} ${p(0.29, -0.1)}C${p(0.34, -0.085)} ${p(0.42, -0.15)} ${p(0.5, -0.145)}`
+    + `L${p(0.5, -0.035)}L${p(0.54, -0.035)}L${p(0.54, 0.085)}L${p(0.5, 0.085)}L${p(0.5, 0.165)}`
+    + `C${p(0.34, 0.19)} ${p(0.14, 0.125)} ${p(-0.04, 0.155)}C${p(-0.22, 0.185)} ${p(-0.37, 0.14)} ${p(-0.5, 0.165)}`
     + `L${p(-0.5, 0.085)}L${p(-0.46, 0.085)}L${p(-0.46, -0.035)}L${p(-0.5, -0.035)}Z`;
 };
 const tangga = (L: number) => {
   const q = (a: P[]) => "M" + a.map(([x, y]) => `${f(x * L)} ${f(y * L)}`).join("L");
   return [
     q([[-0.5, -0.145], [-0.5, -0.035], [-0.46, -0.035], [-0.46, 0.085], [-0.5, 0.085], [-0.5, 0.165]]),
-    q([[0.5, -0.07], [0.5, -0.005], [0.46, -0.005], [0.46, 0.075], [0.5, 0.075], [0.5, 0.155]]),
+    q([[0.5, -0.145], [0.5, -0.035], [0.54, -0.035], [0.54, 0.085], [0.5, 0.085], [0.5, 0.165]]),
     q([[0.37, -0.39], [0.395, -0.34], [0.43, -0.352], [0.455, -0.285], [0.49, -0.297], [0.515, -0.225]]),
   ];
 };
@@ -68,17 +68,17 @@ export const SelOtot: React.FC<PropSel> = ({ x, y, L, a = 0, S, t, peras = 0, ri
   const sx = 1 - 0.14 * peras, sy = 1 + 0.15 * peras;
   const ar = (-a * Math.PI) / 180, dx = S[0] - x, dy = S[1] - y;
   const Sl: V2 = [(dx * Math.cos(ar) - dy * Math.sin(ar)) / sx, (dx * Math.sin(ar) + dy * Math.cos(ar)) / sy];
-  const d = jalurSel(L), n = 25;
+  const d = jalurSel(L), n = 19;
   const c = haze ? pudar(w, "#4e1650", haze) : w;
   return (
     <g transform={`translate(${f(x)} ${f(y)}) rotate(${f(a)}) scale(${sx.toFixed(3)} ${sy.toFixed(3)})`}>
-      {rim && <Cahaya x={0} y={0} r={L * 0.72} c={RIM} o={0.26} />}
+      {rim && <><Cahaya x={0} y={0} r={L * 0.74} c={RIM} o={0.32} /><path d={d} fill="none" stroke={RIM} strokeWidth={L * 0.034} strokeLinejoin="round" opacity={0.28} /><path d={d} fill="none" stroke={RIM} strokeWidth={L * 0.017} strokeLinejoin="round" /></>}
       <Organ d={d} x={0} y={0} r={L * 0.24} w={c} S={Sl} terang={!haze}>
         {/* lurik melintang dua nada, sedikit melengkung (C03) */}
         {lurik > 0 && Array.from({ length: n }, (_, i) => { const u = (-0.47 + (i / (n - 1)) * 0.95) * L, lg = L * 0.012;
           return <g key={i} opacity={lurik}>
-            <path d={`M${f(u)} ${f(-0.42 * L)}Q${f(u + L * 0.022)} 0 ${f(u)} ${f(0.22 * L)}`} stroke={c[0]} strokeWidth={lg * 1.25} fill="none" opacity={0.42} />
-            <path d={`M${f(u + lg * 1.3)} ${f(-0.42 * L)}Q${f(u + L * 0.022 + lg * 1.3)} 0 ${f(u + lg * 1.3)} ${f(0.22 * L)}`} stroke={c[3]} strokeWidth={lg * 0.5} fill="none" opacity={0.32} />
+            <path d={`M${f(u)} ${f(-0.42 * L)}Q${f(u + L * 0.022)} 0 ${f(u)} ${f(0.22 * L)}`} stroke={c[0]} strokeWidth={lg * 1.4} fill="none" opacity={0.28} />
+            <path d={`M${f(u + lg * 1.3)} ${f(-0.42 * L)}Q${f(u + L * 0.022 + lg * 1.3)} 0 ${f(u + lg * 1.3)} ${f(0.22 * L)}`} stroke={c[3]} strokeWidth={lg * 0.6} fill="none" opacity={0.22} />
           </g>; })}
         {/* serat memanjang samar dan bintik di sisi bayangan */}
         {[-0.075, 0.02, 0.1].map((v, i) => <path key={i} d={`M${f(-0.5 * L)} ${f(v * L)}C${f(-0.2 * L)} ${f((v - 0.025) * L)} ${f(0.18 * L)} ${f((v + 0.025) * L)} ${f(0.5 * L)} ${f(v * L)}`} stroke={c[0]} strokeWidth={L * 0.006} fill="none" opacity={0.3} />)}
@@ -144,7 +144,7 @@ export const Anyaman: React.FC<{ S: V2; t: number; a: number; L: number; cx: num
   const ar = (-a * Math.PI) / 180, dx = S[0] - cx, dy = S[1] - cy, Sl: V2 = [dx * Math.cos(ar) - dy * Math.sin(ar), dx * Math.sin(ar) + dy * Math.cos(ar)];
   const n = Math.ceil(2800 / L);
   return (<g transform={`translate(${f(cx)} ${f(cy)}) rotate(${a})`}>
-    {baris.map((b) => Array.from({ length: n * 2 + 1 }, (_, j) => { const i = j - n, off = ((((b * 0.37 + geser) % 1) + 1) % 1), x = (i + off) * L * (1 - 0.13 * peras), y = b * L * jarak + Math.sin(i * 1.7 + b) * L * 0.018;
+    {baris.map((b) => Array.from({ length: n * 2 + 1 }, (_, j) => { const i = j - n, off = ((((b * 0.37 + geser) % 1) + 1) % 1), x = (i + off) * L * (1 - 0.14 * peras), y = b * L * jarak;
       return Math.abs(x) > 1700 ? null : <SelOtot key={`${b}:${i}`} x={x} y={y} L={L} S={Sl} t={t} peras={peras} haze={haze} lurik={lurik} seed={seed + b * 7 + i} inti={!haze || haze < 0.6} w={(i + b) % 3 === 0 ? ["#32082c", "#8e1e50", "#d0486a", "#ffa8ac"] : OTOT} />; }))}
   </g>);
 };
