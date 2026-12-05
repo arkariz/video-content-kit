@@ -1,2489 +1,2507 @@
 {
- "cycle": "003-sel-jantung",
- "track": "T07",
- "title_options": [
-  "It Took Nuclear Bombs to Learn How Old Your Heart Cells Are",
-  "Most of Your Heart Cells Are as Old as You",
-  "Why Your Heart Can't Swap Out Its Cells"
- ],
- "title_chosen": "It Took Nuclear Bombs to Learn How Old Your Heart Cells Are",
- "thumbnail_text": [
-  "AS OLD AS YOU",
-  "DATED BY BOMBS"
- ],
- "promise": "Setelah menonton, penonton bisa menjelaskan kenapa sebagian besar sel otot jantungnya seumur dengan dirinya, bagaimana karbon-14 dari uji bom nuklir menjadi cap tanggal di DNA sel itu, dan tiga cara satu sel bertahan: berpegangan pada tetangganya, jeda supaya tidak kram, dan makan di sela denyut. Penutupnya mengungkap bahwa denyut di lehermu dikerjakan sel yang sebagian besar sudah ada sejak kamu lahir.",
- "creator_evidence": [],
- "pronunciations": [
-  {
-   "term": "carbon-14",
-   "say_as": "carbon fourteen"
+  "cycle": "003-sel-jantung",
+  "track": "T07",
+  "title_options": [
+    "It Took Nuclear Bombs to Learn How Old Your Heart Cells Are",
+    "Most of Your Heart Cells Are as Old as You",
+    "Why Your Heart Can't Swap Out Its Cells"
+  ],
+  "title_chosen": "It Took Nuclear Bombs to Learn How Old Your Heart Cells Are",
+  "thumbnail_text": [
+    "AS OLD AS YOU",
+    "DATED BY BOMBS"
+  ],
+  "promise": "Setelah menonton, penonton bisa menjelaskan kenapa sebagian besar sel otot jantungnya seumur dengan dirinya, bagaimana karbon-14 dari uji bom nuklir menjadi cap tanggal di DNA sel itu, dan tiga cara satu sel bertahan: berpegangan pada tetangganya, jeda supaya tidak kram, dan makan di sela denyut. Penutupnya mengungkap bahwa denyut di lehermu dikerjakan sel yang sebagian besar sudah ada sejak kamu lahir.",
+  "creator_evidence": [],
+  "pronunciations": [
+    {
+      "term": "carbon-14",
+      "say_as": "carbon fourteen"
+    }
+  ],
+  "anchor": {
+    "kind": "map",
+    "desc": "jantung seukuran kepalan di atas alas bercahaya, terbelah memperlihatkan bilik; dinding kiri tebal dengan titik menyala tempat sel protagonis; sel pacu di serambi kanan atas. Muncul di s15, s20, s21, s26, s28, s29, s34. Metafora regu dayung (s13, s19, s20, s23, s28, s33) dan pita kurva karbon-14 (s05, s07, s08, s10) adalah jangkar pendamping."
+  },
+  "cast": [
+    "aksolotl"
+  ],
+  "visual_spec": "03-visual.json",
+  "shorts_cuts": [
+    {
+      "name": "S1-bomb-dated",
+      "scene_ids": [
+        "s05",
+        "s07",
+        "s10",
+        "s17"
+      ],
+      "hook_override": "Nuclear bomb tests left a date stamp inside your heart cells.",
+      "thumbnail": {
+        "lines": [
+          {
+            "text": "DATED",
+            "color": "#ffffff",
+            "size": 170
+          },
+          {
+            "text": "BY BOMBS",
+            "color": "#ffffff",
+            "size": 150
+          }
+        ],
+        "gaya": "polos"
+      }
+    },
+    {
+      "name": "S2-eat-between-beats",
+      "scene_ids": [
+        "s36",
+        "s37",
+        "s38",
+        "s39"
+      ],
+      "hook_override": "Your heart muscle gets most of its blood between beats.",
+      "thumbnail": {
+        "lines": [
+          {
+            "text": "IT EATS",
+            "color": "#ffffff",
+            "size": 160
+          },
+          {
+            "text": "BETWEEN BEATS",
+            "color": "#ffffff",
+            "size": 130
+          }
+        ],
+        "gaya": "polos"
+      }
+    }
+  ],
+  "thumbnails": [
+    {
+      "lines": [
+        {
+          "text": "AS OLD",
+          "color": "#ffffff",
+          "size": 160
+        },
+        {
+          "text": "AS YOU",
+          "color": "#ffffff",
+          "size": 160
+        }
+      ],
+      "gaya": "polos"
+    },
+    {
+      "lines": [
+        {
+          "text": "DATED",
+          "color": "#ffffff",
+          "size": 160
+        },
+        {
+          "text": "BY BOMBS",
+          "color": "#ffffff",
+          "size": 140
+        }
+      ],
+      "gaya": "polos"
+    }
+  ],
+  "tags": [
+    "heart cell",
+    "cardiomyocyte",
+    "heart muscle",
+    "carbon-14",
+    "bomb pulse",
+    "how your heart beats",
+    "human heart",
+    "Every Cell in Your Body",
+    "Microcosm",
+    "cell biology",
+    "human body",
+    "science animation",
+    "human cells",
+    "inside the human body",
+    "anatomy and physiology"
+  ],
+  "chapters": [
+    {
+      "scene": "s01",
+      "title": "Old cells"
+    },
+    {
+      "scene": "s03",
+      "title": "The bomb calendar"
+    },
+    {
+      "scene": "s19",
+      "title": "A crew for life"
+    },
+    {
+      "scene": "s23",
+      "title": "Three problems"
+    },
+    {
+      "scene": "s40",
+      "title": "The honest part"
+    },
+    {
+      "scene": "s44",
+      "title": "The same crew"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "role": "hook",
+      "chapter": "Old cells",
+      "narration": {
+        "en": "Your body rebuilds itself all the time. New skin on the outside every four weeks, and broken bones that heal without a trace.",
+        "id": "Tubuhmu terus membangun ulang dirinya. Kulit luar baru tiap empat minggu, dan tulang patah yang pulih tanpa bekas."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "hero: a forearm whose skin surface gently sheds pale flakes while fresh cells rise from below, under warm central light",
+          "scale": "place",
+          "motion": "flakes already drifting off on the first frame",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "cross-section of skin: flat dead cells peel off the top as new ones push up beside a small ring dial; then a match-cut to an ivory bone whose clean break fills with a soft bridge and smooths seamless",
+          "scale": "inside",
+          "motion": "layers rise and shed as the dial loops once; the bridge grows and the break line fades",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "4 WEEKS",
+              "word": "weeks"
+            },
+            {
+              "text": "NO TRACE",
+              "word": "trace"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "claim": "Lapisan terluar kulit diganti seluruhnya dalam sekitar 4 minggu",
+          "id": "C17"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair",
+          "claim": "Patah tulang sembuh lewat kalus dan remodeling, sering tanpa bekas dari luar",
+          "id": "C18"
+        }
+      ],
+      "tts": {
+        "en": "[warmly] Your body rebuilds itself all the time. [curious] New skin on the outside every four weeks, and broken bones that heal without a trace."
+      }
+    },
+    {
+      "id": "s02",
+      "role": "hook",
+      "chapter": "Old cells",
+      "narration": {
+        "en": "But the muscle cells squeezing your heart right now? Most of them are about as old as you are.",
+        "id": "Tapi sel otot yang sedang memeras jantungmu saat ini? Sebagian besar kira-kira seumur denganmu."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "hero: inside the thick heart wall, a web of coral branched striped muscle cells squeezes in unison; one cell has a yellow rim",
+          "scale": "inside",
+          "motion": "the web beats, camera pushes to the rimmed cell",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "HEART MUSCLE",
+              "word": "muscle"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the rimmed cell with a faint ghost of a newborn's tiny heart beating behind it in the same rhythm",
+          "scale": "inside",
+          "motion": "ghost heart beats in sync, then fades",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "YOUR AGE",
+              "word": "old"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
+          "id": "C21"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
+          "claim": "Sel otot jantung bercabang, berlurik, umumnya satu inti di tengah",
+          "id": "C03"
+        }
+      ],
+      "tts": {
+        "en": "[softly, intrigued] But the muscle cells squeezing your heart right now? ... Most of them are about as old as you are."
+      },
+      "duration_ms": {
+        "en": 6880
+      }
+    },
+    {
+      "id": "s03",
+      "role": "rehook",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "We know this thanks to nuclear bombs. Which sounds like a terrible way to learn anything, but it worked.",
+        "id": "Kita tahu ini berkat bom nuklir. Kedengarannya cara yang buruk untuk belajar apa pun, tapi berhasil."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "far horizon at dusk: a small, quiet mushroom-cloud silhouette over the sea; no flash, no people",
+          "scale": "map",
+          "motion": "cloud rises slowly far away, teal specks drift upward",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "the axolotl on a rock in the foreground glances at the distant cloud, then at the camera",
+          "scale": "map",
+          "motion": "axolotl blinks, gills twitch",
+          "transition": "hold"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
+          "id": "C19"
+        }
+      ],
+      "tts": {
+        "en": "[deadpan] We know this thanks to nuclear bombs. [sarcastic] Which sounds like a terrible way to learn anything, but it worked."
+      }
+    },
+    {
+      "id": "s04",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "In the late 1950s, during the Cold War, countries tested nuclear weapons out in the open air. Over and over.",
+        "id": "Di akhir 1950-an, pada masa Perang Dingin, negara-negara menguji senjata nuklir di udara terbuka. Lagi dan lagi."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "1950s-toned panorama: distant test clouds rise one after another across sea and desert; a year counter in the sky climbs from 1955",
+          "scale": "map",
+          "motion": "clouds pop up left to right, year ticks",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "COLD WAR",
+              "word": "War"
+            }
+          ],
+          "count": {
+            "value": 1962,
+            "as": "timeline"
+          }
+        },
+        {
+          "sentence": 2,
+          "show": "the clouds keep appearing in quick succession",
+          "scale": "map",
+          "motion": "one more, then another",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "OVER AND OVER",
+              "word": "over"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
+          "id": "C19"
+        }
+      ],
+      "tts": {
+        "en": "[serious] In the late 1950s, during the Cold War, countries tested nuclear weapons out in the open air. [dryly] Over and over."
+      }
+    },
+    {
+      "id": "s05",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "Every test pumped a rare kind of carbon into the sky: carbon-14. Within a few years, the whole planet's air had a lot more of it.",
+        "id": "Setiap uji memompa sejenis karbon langka ke langit: karbon-14. Dalam beberapa tahun, udara di seluruh planet mengandung jauh lebih banyak karbon itu."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "teal specks rise from the distant clouds into the upper sky",
+          "scale": "map",
+          "motion": "specks spiral upward into thin teal streams",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "CARBON-14",
+              "word": "carbon-14"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the planet from space at dusk wrapped in a thin teal haze; a glowing ribbon curve climbs over the horizon",
+          "scale": "map",
+          "motion": "haze spreads around the globe, ribbon rises",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "WHOLE PLANET",
+              "word": "planet"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
+          "id": "C19"
+        }
+      ],
+      "tts": {
+        "en": "[curious] Every test pumped a rare kind of carbon into the sky: carbon-14. [amazed] Within a few years, the whole planet's air had a lot more of it."
+      }
+    },
+    {
+      "id": "s06",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "The wind mixed it so well that the whole planet ended up with about the same amount. Global teamwork, completely by accident.",
+        "id": "Angin mengaduknya begitu rata sampai seluruh planet mendapat kadar yang kira-kira sama. Kerja sama global, yang sepenuhnya tidak disengaja."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "wind currents drawn as soft teal ribbons wrap the globe and even out the haze from patchy to smooth",
+          "scale": "map",
+          "motion": "patches blend into an even layer",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "WHOLE PLANET",
+              "word": "planet"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the axolotl on a tiny globe gives a slow, unimpressed clap",
+          "scale": "map",
+          "motion": "one clap, then a shrug",
+          "transition": "hold"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
+          "id": "C19"
+        }
+      ],
+      "tts": {
+        "en": "The wind mixed it so well that the whole planet ended up with about the same amount. [deadpan] Global teamwork, completely by accident."
+      }
+    },
+    {
+      "id": "s07",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "Plants breathe that carbon in. You eat the plants, or the animals that ate them. So without anyone asking you, a bit of that bomb carbon ended up in you.",
+        "id": "Tumbuhan menghirup karbon itu. Kamu memakan tumbuhan itu, atau hewan yang memakannya. Jadi tanpa ada yang bertanya padamu, sedikit karbon bom itu masuk ke tubuhmu."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a wheat field under a teal-tinged sky; teal specks settle into the leaves",
+          "scale": "place",
+          "motion": "leaves sway, specks sink in and glow faintly",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "a bowl of bread and rice; teal specks glow inside the food",
+          "scale": "place",
+          "motion": "specks shimmer in the bowl",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "YOU EAT",
+              "word": "eat"
+            }
+          ]
+        },
+        {
+          "sentence": 3,
+          "show": "the specks flow along a curved path into a person's silhouette and settle there",
+          "scale": "place",
+          "motion": "specks follow the path and settle",
+          "transition": "wipe"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
+          "id": "C19"
+        }
+      ],
+      "tts": {
+        "en": "[storytelling] Plants breathe that carbon in. You eat the plants, or the animals that ate them. [mischievously] So without anyone asking you, a bit of that bomb carbon ended up in you."
+      }
+    },
+    {
+      "id": "s08",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "Nobody planned it, but humanity had just put a date stamp on everything that eats. Including you.",
+        "id": "Tidak ada yang merencanakannya, tapi manusia baru saja menempelkan cap tanggal pada semua yang makan. Termasuk kamu."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a parade of silhouettes: a cow, a fish, a child with a sandwich, each with a faint teal glow inside",
+          "scale": "place",
+          "motion": "silhouettes pass left to right, glows blink on",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "DATE STAMP",
+              "word": "date"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
+          "id": "C19"
+        }
+      ],
+      "tts": {
+        "en": "[thoughtful] Nobody planned it, but humanity had just put a date stamp on everything that eats. [whispers] Including you."
+      }
+    },
+    {
+      "id": "s09",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "In 1963, a treaty was signed, and the extra carbon-14 in the air started to fade, year after year.",
+        "id": "Pada 1963, sebuah traktat ditandatangani, dan kelebihan karbon-14 di udara mulai memudar, tahun demi tahun."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the ribbon curve peaks at a 1963 marker, then slopes smoothly down toward the present",
+          "scale": "map",
+          "motion": "ribbon pauses at the peak, then draws downward as the year counter rolls",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "1963",
+              "word": "1963"
+            },
+            {
+              "text": "FADING",
+              "word": "fade"
+            }
+          ],
+          "count": {
+            "value": 2009,
+            "as": "timeline"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
+          "id": "C19"
+        }
+      ],
+      "tts": {
+        "en": "[calm] In 1963, a treaty was signed, and the extra carbon-14 in the air started to fade, year after year."
+      }
+    },
+    {
+      "id": "s10",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "That turned the sky into a calendar. Every time a cell divides, it builds new DNA out of the carbon you ate, and that carbon quietly records the year.",
+        "id": "Itu membuat langit menjadi kalender. Setiap kali sel membelah, ia membangun DNA baru dari karbon yang kamu makan, dan karbon itu diam-diam mencatat tahunnya."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the ribbon curve becomes a calendar strip, each year tinted by how much teal it holds",
+          "scale": "object",
+          "motion": "pages flip along the curve",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "CALENDAR",
+              "word": "calendar"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "hero: a cell splitting in two; a new DNA strand is assembled from incoming carbon beads, a few teal, and a small year tag snaps onto it",
+          "scale": "inside",
+          "motion": "strand zips together bead by bead, the tag lights on 'year'",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "THE YEAR",
+              "word": "year"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
+          "id": "C19"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
+          "id": "C20"
+        }
+      ],
+      "tts": {
+        "en": "[excited] That turned the sky into a calendar. Every time a cell divides, it builds new DNA out of the carbon you ate, and that carbon quietly records the year."
+      },
+      "duration_ms": {
+        "en": 10800
+      }
+    },
+    {
+      "id": "s11",
+      "role": "context",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "So scientists looked inside the cells of your heart muscle. They're short, branched and striped, with one nucleus in the middle, where the DNA lives.",
+        "id": "Jadi ilmuwan melihat ke dalam sel otot jantung. Sel ini pendek, bercabang, dan bergaris, dengan satu inti di tengah, tempat DNA berada."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "hero portrait: one heart muscle cell floating on dark plum, turning slowly",
+          "scale": "inside",
+          "motion": "cell rotates a quarter turn, stripes catch the light",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "HEART MUSCLE CELL",
+              "word": "heart"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the same cell, its Y-shaped branches, fine cross stripes and central oval nucleus with glowing DNA",
+          "scale": "inside",
+          "motion": "camera glides to the nucleus",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "BRANCHED",
+              "word": "branched"
+            },
+            {
+              "text": "STRIPED",
+              "word": "striped"
+            },
+            {
+              "text": "NUCLEUS",
+              "word": "nucleus"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
+          "claim": "Sel otot jantung bercabang, berlurik, umumnya satu inti di tengah",
+          "id": "C03"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
+          "id": "C20"
+        }
+      ],
+      "tts": {
+        "en": "[curious] So scientists looked inside the cells of your heart muscle. They're short, branched and striped, with one nucleus in the middle, where the DNA lives."
+      },
+      "duration_ms": {
+        "en": 10960
+      }
+    },
+    {
+      "id": "s12",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "Which meant someone had to measure the carbon inside cells from human hearts. Not a job you put on a business card.",
+        "id": "Artinya, seseorang harus mengukur karbon di dalam sel dari jantung manusia. Bukan pekerjaan yang biasa ditulis di kartu nama."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a careful lab scene: a sample tube marked with a small heart drawing is placed into a rack under a lamp",
+          "scale": "object",
+          "motion": "tube slides into the rack, the lamp hums",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "a blank business card on the bench; a pen hovers, then gives up",
+          "scale": "object",
+          "motion": "pen lowers, then lifts away",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "BUSINESS CARD",
+              "word": "card"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
+          "id": "C20"
+        }
+      ],
+      "tts": {
+        "en": "[matter-of-fact] Which meant someone had to measure the carbon inside cells from human hearts. [dryly] Not a job you put on a business card."
+      }
+    },
+    {
+      "id": "s13",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "In 2009, a team measured the carbon-14 in that DNA. And the calendar gave a clear answer.",
+        "id": "Pada 2009, sebuah tim mengukur karbon-14 di DNA itu. Dan kalendernya memberi jawaban yang jelas."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a lab bench: a glass tube of tiny glowing nuclei passes through a measuring instrument with a dial",
+          "scale": "object",
+          "motion": "dial needle swings and settles",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "2009",
+              "word": "2009"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the needle points to a spot on the calendar ribbon",
+          "scale": "object",
+          "motion": "ribbon point lights",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "ANSWER",
+              "word": "answer"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
+          "id": "C20"
+        }
+      ],
+      "tts": {
+        "en": "[serious] In 2009, a team measured the carbon-14 in that DNA. ... And the calendar gave a clear answer."
+      }
+    },
+    {
+      "id": "s14",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "Here's the clever part. Take someone born in 1940. If their heart muscle cells had never been replaced, their DNA would only hold old, pre-bomb carbon.",
+        "id": "Ini bagian cerdasnya. Ambil seseorang yang lahir tahun 1940. Kalau sel otot jantungnya tidak pernah diganti, DNA-nya hanya akan berisi karbon lama, dari sebelum bom."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the calendar ribbon with a spotlight",
+          "scale": "map",
+          "motion": "spotlight sweeps along it",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "CLEVER",
+              "word": "clever"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "a birth marker at 1940 on the ribbon, before the rise",
+          "scale": "map",
+          "motion": "marker drops onto the ribbon",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "1940",
+              "word": "1940"
+            }
+          ]
+        },
+        {
+          "sentence": 3,
+          "show": "a nucleus whose DNA holds only grey, pre-bomb carbon beads",
+          "scale": "inside",
+          "motion": "grey beads glow dimly",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "PRE-BOMB",
+              "word": "pre-bomb"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
+          "id": "C20"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Pergantian kardiomiosit sekitar 1% per tahun di usia 20 dan 0,3% di usia 75; kurang dari 50% diganti seumur hidup",
+          "id": "C07"
+        }
+      ],
+      "tts": {
+        "en": "[excited] Here's the clever part. [curious] Take someone born in 1940. If their heart muscle cells had never been replaced, their DNA would only hold old, pre-bomb carbon."
+      }
+    },
+    {
+      "id": "s15",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "It doesn't. There's bomb carbon in there. So some of those cells were made after the tests began.",
+        "id": "Ternyata tidak. Ada karbon bom di dalamnya. Jadi sebagian sel itu dibuat setelah uji bom dimulai."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the grey DNA flickers",
+          "scale": "inside",
+          "motion": "flicker",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "teal bomb-carbon beads light up among the grey ones",
+          "scale": "inside",
+          "motion": "teal beads appear one by one",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "BOMB CARBON",
+              "word": "bomb"
+            }
+          ]
+        },
+        {
+          "sentence": 3,
+          "show": "a few cells in the web glow teal among the older ones",
+          "scale": "inside",
+          "motion": "teal cells fade in",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "MADE AFTER",
+              "word": "after"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Pergantian kardiomiosit sekitar 1% per tahun di usia 20 dan 0,3% di usia 75; kurang dari 50% diganti seumur hidup",
+          "id": "C07"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
+          "id": "C20"
+        }
+      ],
+      "tts": {
+        "en": "[triumphant] It doesn't. There's bomb carbon in there. So some of those cells were made after the tests began."
+      }
+    },
+    {
+      "id": "s16",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "So heart muscle cells do get replaced, but barely. Less than one percent a year once you're an adult.",
+        "id": "Jadi sel otot jantung memang diganti, tapi sedikit sekali. Kurang dari satu persen per tahun setelah dewasa."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "in the beating web, one new cell with teal specks fades in among older amber ones",
+          "scale": "inside",
+          "motion": "the new cell appears",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "REPLACED",
+              "word": "replaced"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "a field of 100 heart muscle cells laid out like tiles on the heart wall; less than one tile turns teal",
+          "scale": "inside",
+          "motion": "a sliver of one tile flips",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "<1% A YEAR",
+              "word": "percent"
+            }
+          ],
+          "count": {
+            "value": 100,
+            "as": "dots"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Pergantian kardiomiosit sekitar 1% per tahun di usia 20 dan 0,3% di usia 75; kurang dari 50% diganti seumur hidup",
+          "id": "C07"
+        }
+      ],
+      "tts": {
+        "en": "[matter-of-fact] So heart muscle cells do get replaced, but barely. ... Less than one percent a year once you're an adult."
+      }
+    },
+    {
+      "id": "s17",
+      "role": "payoff",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "By fifty, about sixty percent of them are still the ones you had around birth. Most will never be swapped out at all.",
+        "id": "Di usia lima puluh, sekitar enam puluh persen masih sel yang kamu punya sekitar waktu lahir. Sebagian besar tidak akan pernah diganti sama sekali."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the 100-cell field: 60 cells glow warm amber (from birth), 40 cool teal (made later)",
+          "scale": "inside",
+          "motion": "amber rows light one at a time while a counter climbs to 60",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "60%",
+              "word": "sixty"
+            }
+          ],
+          "count": {
+            "value": 60,
+            "as": "dots"
+          }
+        },
+        {
+          "sentence": 2,
+          "show": "camera pulls back from the field to the living web, the amber cells still beating",
+          "scale": "inside",
+          "motion": "web resumes its beat",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "NEVER",
+              "word": "never"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
+          "id": "C21"
+        }
+      ],
+      "tts": {
+        "en": "[amazed] By fifty, about sixty percent of them are still the ones you had around birth. [softly] Most will never be swapped out at all."
+      }
+    },
+    {
+      "id": "s18",
+      "role": "body",
+      "chapter": "The bomb calendar",
+      "narration": {
+        "en": "Compare that with your red blood cells, which we met in an earlier video. They last about four months before they're recycled.",
+        "id": "Bandingkan dengan sel darah merahmu, yang kita temui di video sebelumnya. Mereka hanya bertahan sekitar empat bulan sebelum didaur ulang."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "split: on the left the amber heart muscle cells beating; on the right a stream of coral red blood cells, biconcave discs, tumbling through a vessel",
+          "scale": "inside",
+          "motion": "both sides animate, camera slides to the right",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "RED BLOOD CELLS",
+              "word": "red"
+            }
+          ],
+          "count": {
+            "value": 2,
+            "as": "split"
+          }
+        },
+        {
+          "sentence": 2,
+          "show": "one older, paler disc drifts out of the stream toward a recycling glow while new discs arrive",
+          "scale": "inside",
+          "motion": "pale disc slips away, fresh ones replace it",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "4 MONTHS",
+              "word": "months"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+          "claim": "Sel darah merah hidup sekitar 120 hari",
+          "id": "C23"
+        }
+      ],
+      "tts": {
+        "en": "[matter-of-fact] Compare that with your red blood cells, which we met in an earlier video. They last about four months before they're recycled."
+      }
+    },
+    {
+      "id": "s19",
+      "role": "rehook",
+      "chapter": "A crew for life",
+      "narration": {
+        "en": "So your heart is run by a crew with no reserves. Picture a rowing boat that never reaches shore, where nobody is waiting to take over.",
+        "id": "Jadi jantungmu dijalankan regu tanpa cadangan. Bayangkan perahu dayung yang tidak pernah merapat, dan tidak ada yang menunggu untuk menggantikan."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "metaphor: a long rowing boat at dusk on a dark sea, rowers in coral jackets pulling in rhythm",
+          "scale": "place",
+          "motion": "oars dip in unison, boat glides",
+          "transition": "wipe",
+          "labels": [
+            {
+              "text": "NO RESERVES",
+              "word": "reserves"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "an empty dock on the far shore, lanterns lit, no one waiting",
+          "scale": "place",
+          "motion": "camera pans past the empty dock",
+          "transition": "hold"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
+          "id": "C21"
+        }
+      ],
+      "tts": {
+        "en": "[thoughtful] So your heart is run by a crew with no reserves. Picture a rowing boat that never reaches shore, where nobody is waiting to take over."
+      }
+    },
+    {
+      "id": "s20",
+      "role": "body",
+      "chapter": "A crew for life",
+      "narration": {
+        "en": "And the crew never stops. More than a hundred thousand beats a day, nearly three billion in a long life.",
+        "id": "Dan regu ini tidak pernah berhenti. Lebih dari seratus ribu denyut sehari, hampir tiga miliar seumur hidup."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "back in the heart wall, the web beats steadily, with a small beat counter ticking",
+          "scale": "inside",
+          "motion": "each beat advances the counter",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "the counter rolls past 100,000 around a day-night dial, then races along a lifetime timeline toward 3 billion",
+          "scale": "object",
+          "motion": "dial sweeps a day, timeline lights end to end",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "100,000 A DAY",
+              "word": "day"
+            },
+            {
+              "text": "3 BILLION",
+              "word": "billion"
+            }
+          ],
+          "count": {
+            "value": 3000000000,
+            "as": "items"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Pada 75 denyut per menit: sekitar 108.000 per hari dan hampir 3 miliar dalam 75 tahun",
+          "id": "C02"
+        }
+      ],
+      "tts": {
+        "en": "[impressed] And the crew never stops. More than a hundred thousand beats a day, nearly three billion in a long life."
+      }
+    },
+    {
+      "id": "s21",
+      "role": "body",
+      "chapter": "A crew for life",
+      "narration": {
+        "en": "And you don't have to remember to make it beat. Which is good, because you would absolutely forget.",
+        "id": "Dan kamu tidak perlu ingat untuk membuatnya berdenyut. Untung saja, karena kamu pasti lupa."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a person dozing on a couch with a phone sliding from their hand; the heart glows steadily in their chest",
+          "scale": "place",
+          "motion": "phone slips, heart keeps beating",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "the axolotl next to a forgotten sticky note that reads only a heart doodle",
+          "scale": "place",
+          "motion": "axolotl nods knowingly",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "FORGET",
+              "word": "forget"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Nodus SA memicu sekitar 80 sampai 100 kali per menit tanpa kendali saraf atau hormon",
+          "id": "C14"
+        }
+      ],
+      "tts": {
+        "en": "[warmly] And you don't have to remember to make it beat. [sarcastic] Which is good, because you would absolutely forget."
+      }
+    },
+    {
+      "id": "s22",
+      "role": "context",
+      "chapter": "A crew for life",
+      "narration": {
+        "en": "Our cell lives here, in the left side of your fist-sized heart, where the wall is thickest, because it pushes blood around your whole body.",
+        "id": "Sel kita tinggal di sini, di sisi kiri jantungmu yang sebesar kepalan, tempat dindingnya paling tebal, karena ia mendorong darah ke seluruh tubuhmu."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the fixed map: a fist-sized heart on a glowing stand, cut open, a fist beside it for size; a bright dot marks our cell in the thick left wall, and blood streams out of the left side",
+          "scale": "map",
+          "motion": "camera orbits slightly, the dot pulses, the left wall thickens in contrast to the thin right",
+          "transition": "iris",
+          "labels": [
+            {
+              "text": "OUR CELL",
+              "word": "cell"
+            },
+            {
+              "text": "FIST",
+              "word": "fist"
+            },
+            {
+              "text": "THICKEST",
+              "word": "thickest"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Otot bilik kiri jauh lebih tebal karena mendorong ke sirkuit tubuh",
+          "id": "C15"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Jantung seukuran kepalan; sekitar 5,25 liter per menit",
+          "id": "C16"
+        }
+      ],
+      "tts": {
+        "en": "[storytelling] Our cell lives here, in the left side of your fist-sized heart, where the wall is thickest, because it pushes blood around your whole body."
+      }
+    },
+    {
+      "id": "s23",
+      "role": "rehook",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "To last a lifetime with no replacement, one cell has to solve three problems. It can't work alone. It can't lock up. And it has to eat on the job.",
+        "id": "Untuk bertahan seumur hidup tanpa pengganti, satu sel harus memecahkan tiga masalah. Ia tidak bisa bekerja sendiri. Ia tidak boleh terkunci. Dan ia harus makan sambil bekerja."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "dive from the map dot into the rimmed cell in the beating web",
+          "scale": "inside",
+          "motion": "push through the wall",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "THREE PROBLEMS",
+              "word": "three"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the rimmed cell alone in empty space, twitching uselessly",
+          "scale": "inside",
+          "motion": "it squeezes, nothing moves",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "ALONE",
+              "word": "alone"
+            }
+          ]
+        },
+        {
+          "sentence": 3,
+          "show": "the cell stuck in a clenched shape",
+          "scale": "inside",
+          "motion": "it freezes mid-squeeze",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "LOCK UP",
+              "word": "lock"
+            }
+          ]
+        },
+        {
+          "sentence": 4,
+          "show": "a vessel beside the cell with red blood cells waiting at a pinch",
+          "scale": "inside",
+          "motion": "blood cells trickle",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "EAT",
+              "word": "eat"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Sel tersambung di ujungnya lewat diskus interkalaris; sambungan celah meloloskan ion dan menyinkronkan kontraksi",
+          "id": "C04"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
+          "id": "C09"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
+          "id": "C10"
+        }
+      ],
+      "tts": {
+        "en": "[serious] To last a lifetime with no replacement, one cell has to solve three problems. [counting] It can't work alone. It can't lock up. And it has to eat on the job."
+      }
+    },
+    {
+      "id": "s24",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "One cell squeezing on its own is useless, like one person doing the wave in an empty stadium. So it holds on to its neighbors, end to end.",
+        "id": "Satu sel yang memeras sendirian tidak ada gunanya, seperti satu orang yang membuat gelombang penonton di stadion kosong. Jadi ia berpegangan pada tetangganya, ujung ke ujung."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the lone cell twitches in empty space; a small inset of one fan raising their arms alone in empty stadium seats",
+          "scale": "inside",
+          "motion": "tiny squeeze, nothing moves; the fan lowers their arms",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "USELESS",
+              "word": "useless"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "neighbor cells slide in and lock to its stepped ends with dark bands",
+          "scale": "inside",
+          "motion": "cells click together into a web",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "END TO END",
+              "word": "end"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Sel tersambung di ujungnya lewat diskus interkalaris; sambungan celah meloloskan ion dan menyinkronkan kontraksi",
+          "id": "C04"
+        }
+      ],
+      "tts": {
+        "en": "[dryly] One cell squeezing on its own is useless, like one person doing the wave in an empty stadium. So it holds on to its neighbors, end to end."
+      }
+    },
+    {
+      "id": "s25",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "At each joint there are rivets, so the cells don't rip apart when they pull, and tiny doors, so the signal to squeeze can pass straight through.",
+        "id": "Di setiap sambungan ada paku keling, supaya sel tidak tercabut saat menarik, dan pintu-pintu kecil, supaya sinyal untuk memeras bisa langsung lewat."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "hero cutaway of one joint: dense rivet-like plaques with fibers anchoring into both cells, and small round channels bridging the membranes where bright particles hop through",
+          "scale": "inside",
+          "motion": "the web pulls and the rivets hold; then the channels open and a glow crosses into the neighbor",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "RIVETS",
+              "word": "rivets"
+            },
+            {
+              "text": "TINY DOORS",
+              "word": "doors"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Sel tersambung di ujungnya lewat diskus interkalaris; sambungan celah meloloskan ion dan menyinkronkan kontraksi",
+          "id": "C04"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
+          "claim": "Desmosom menambatkan ujung sel agar tidak tercabut saat memeras",
+          "id": "C05"
+        }
+      ],
+      "tts": {
+        "en": "[curious] At each joint there are rivets, so the cells don't rip apart when they pull, and tiny doors, so the signal to squeeze can pass straight through."
+      },
+      "duration_ms": {
+        "en": 9520
+      }
+    },
+    {
+      "id": "s26",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "One cell squeezes, the next one gets the message, and the whole wall moves together. Like rowers with a hand on each other's shoulder.",
+        "id": "Satu sel memeras, sel berikutnya menerima pesannya, dan seluruh dinding bergerak bersama. Seperti pendayung yang memegang bahu satu sama lain."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a glow wave sweeps through the web and each cell shortens in turn",
+          "scale": "inside",
+          "motion": "ripple of contraction",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "TOGETHER",
+              "word": "together"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "metaphor: the rowers, hands on shoulders, pull as one",
+          "scale": "place",
+          "motion": "oars hit the water together",
+          "transition": "wipe"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Sel tersambung di ujungnya lewat diskus interkalaris; sambungan celah meloloskan ion dan menyinkronkan kontraksi",
+          "id": "C04"
+        }
+      ],
+      "tts": {
+        "en": "[excited] One cell squeezes, the next one gets the message, and the whole wall moves together. Like rowers with a hand on each other's shoulder."
+      }
+    },
+    {
+      "id": "s27",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "Cell after cell shortens, and the wall squeezes, pushing out about five liters of blood a minute at rest. Roughly a big bucket of paint, every sixty seconds.",
+        "id": "Sel demi sel memendek, dan dindingnya memeras, mendorong sekitar lima liter darah per menit saat istirahat. Kira-kira satu ember cat besar, setiap enam puluh detik."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "pull back through the web to the heart map; the left wall squeezes and blood surges out",
+          "scale": "map",
+          "motion": "the heart contracts on 'squeezes'",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "5 LITERS",
+              "word": "five"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "a large paint bucket beside the heart fills with red in one minute while a small clock sweeps",
+          "scale": "map",
+          "motion": "bucket fills as the clock hand circles",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "EVERY MINUTE",
+              "word": "sixty"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Jantung seukuran kepalan; sekitar 5,25 liter per menit",
+          "id": "C16"
+        }
+      ],
+      "tts": {
+        "en": "[impressed] Cell after cell shortens, and the wall squeezes, pushing out about five liters of blood a minute at rest. [dryly] Roughly a big bucket of paint, every sixty seconds."
+      }
+    },
+    {
+      "id": "s28",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "So who shouts row? Not your brain. A small patch of pacemaker cells in the heart fires all by itself. Your brain is more like a coach on the riverbank, yelling faster or slower.",
+        "id": "Jadi siapa yang berteriak mendayung? Bukan otakmu. Sekelompok kecil sel pacu di jantung menyala dengan sendirinya. Otakmu lebih mirip pelatih di tepi sungai, yang berteriak lebih cepat atau lebih lambat."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "metaphor: the boat's empty bow seat glows",
+          "scale": "place",
+          "motion": "camera tilts to the bow",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "a brain silhouette on the far shore sends a signal line that is crossed out",
+          "scale": "map",
+          "motion": "line reaches out, then a stroke crosses it",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "NOT THE BRAIN",
+              "word": "brain"
+            }
+          ]
+        },
+        {
+          "sentence": 3,
+          "show": "the heart map: a small patch high on the right upper chamber glows and sends rings over the heart",
+          "scale": "map",
+          "motion": "the patch pulses on its own",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "PACEMAKER",
+              "word": "pacemaker"
+            }
+          ]
+        },
+        {
+          "sentence": 4,
+          "show": "metaphor: a coach with a megaphone on the riverbank; the boat's stroke speeds up, then slows",
+          "scale": "place",
+          "motion": "the coach waves, the oars quicken then ease",
+          "transition": "wipe",
+          "labels": [
+            {
+              "text": "COACH",
+              "word": "coach"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Nodus SA memicu sekitar 80 sampai 100 kali per menit tanpa kendali saraf atau hormon",
+          "id": "C14"
+        }
+      ],
+      "tts": {
+        "en": "[curious] So who shouts row? [firmly] Not your brain. A small patch of pacemaker cells in the heart fires all by itself. [amused] Your brain is more like a coach on the riverbank, yelling faster or slower."
+      }
+    },
+    {
+      "id": "s29",
+      "role": "rehook",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "Problem two. If a muscle gets signals too fast, it can lock into one long squeeze that won't let go. For a heart, that's not an option.",
+        "id": "Masalah kedua. Kalau otot menerima sinyal terlalu cepat, ia bisa terkunci dalam satu remasan panjang yang tidak mau lepas. Untuk jantung, itu tidak boleh terjadi."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "signal waves arrive at the rimmed cell closer and closer together",
+          "scale": "inside",
+          "motion": "waves bunch up",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "the cell and its neighbors freeze in a clenched shape",
+          "scale": "inside",
+          "motion": "contraction locks",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "LOCKED",
+              "word": "lock"
+            }
+          ]
+        },
+        {
+          "sentence": 3,
+          "show": "the heart map frozen mid-squeeze with a cold tint",
+          "scale": "map",
+          "motion": "heart holds still",
+          "transition": "cut"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
+          "id": "C09"
+        }
+      ],
+      "tts": {
+        "en": "[serious] Problem two. If a muscle gets signals too fast, it can lock into one long squeeze that won't let go. For a heart, that's not an option."
+      }
+    },
+    {
+      "id": "s30",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "A heart that can't let go can't fill back up with blood. A pump that only squeezes is just a very committed fist.",
+        "id": "Jantung yang tidak bisa melepas tidak bisa terisi darah lagi. Pompa yang hanya bisa meremas cuma kepalan tangan yang sangat bersungguh-sungguh."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the heart map held clenched while blood waits outside its chambers, unable to flow in",
+          "scale": "map",
+          "motion": "blood presses at the openings, nothing enters",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "a fist beside the heart squeezes and stays squeezed, very seriously",
+          "scale": "map",
+          "motion": "fist trembles slightly, stays shut",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "JUST A FIST",
+              "word": "fist"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
+          "id": "C09"
+        }
+      ],
+      "tts": {
+        "en": "[serious] A heart that can't let go can't fill back up with blood. [deadpan] A pump that only squeezes is just a very committed fist."
+      }
+    },
+    {
+      "id": "s31",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "So after every squeeze, the cell shuts the door for a moment and ignores new signals. It has to relax before it can go again.",
+        "id": "Jadi setelah setiap remasan, sel menutup pintunya sebentar dan mengabaikan sinyal baru. Ia harus rileks dulu sebelum bisa memeras lagi."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a translucent shutter slides over the cell right after a signal; a second signal bounces off",
+          "scale": "inside",
+          "motion": "shutter closes, wave bounces",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "IGNORES",
+              "word": "ignores"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the cell relaxes to full length, the shutter opens, the next wave enters",
+          "scale": "inside",
+          "motion": "full squeeze-relax cycle",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "RELAX",
+              "word": "relax"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
+          "id": "C09"
+        }
+      ],
+      "tts": {
+        "en": "[calm] So after every squeeze, the cell shuts the door for a moment and ignores new signals. It has to relax before it can go again."
+      }
+    },
+    {
+      "id": "s32",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "The oar has to come out of the water. Every single stroke.",
+        "id": "Dayungnya harus keluar dari air. Setiap kayuhan."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "metaphor: an oar lifting cleanly out of the water between strokes, droplets falling",
+          "scale": "place",
+          "motion": "oar lifts, drips, dips again",
+          "transition": "wipe"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
+          "id": "C09"
+        }
+      ],
+      "tts": {
+        "en": "[calm] The oar has to come out of the water. Every single stroke."
+      }
+    },
+    {
+      "id": "s33",
+      "role": "rehook",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "And that little break solves problem three: lunch.",
+        "id": "Dan jeda kecil itu memecahkan masalah ketiga: makan siang."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the relaxed cell; a vessel beside it opens and red blood cells stream past",
+          "scale": "inside",
+          "motion": "blood flows in the gap",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "LUNCH",
+              "word": "lunch"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
+          "id": "C10"
+        }
+      ],
+      "tts": {
+        "en": "[mischievously] And that little break solves problem three: lunch."
+      }
+    },
+    {
+      "id": "s34",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "Heart muscle cells burn a lot of fuel, mostly fat and sugar, and they're packed with tiny power plants to do it.",
+        "id": "Sel otot jantung membakar banyak bahan bakar, terutama lemak dan gula, dan sel ini penuh dengan pembangkit tenaga kecil untuk melakukannya."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "cutaway: rows of bean-shaped mitochondria packed between the stripes; fat droplets and sugar granules enter",
+          "scale": "inside",
+          "motion": "mitochondria glow as fuel arrives",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "FAT + SUGAR",
+              "word": "fat"
+            },
+            {
+              "text": "POWER PLANTS",
+              "word": "power"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Mitokondria melimpah; ATP terutama dari respirasi aerob",
+          "id": "C11"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Bahan bakar asam lemak dan glukosa; simpanan lemak, glikogen, mioglobin di dalam sel",
+          "id": "C12"
+        }
+      ],
+      "tts": {
+        "en": "[matter-of-fact] Heart muscle cells burn a lot of fuel, mostly fat and sugar, and they're packed with tiny power plants to do it."
+      }
+    },
+    {
+      "id": "s35",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "So it keeps snacks. Small stores of fat and sugar, tucked inside the cell for the moments in between.",
+        "id": "Jadi ia menyimpan camilan. Sedikit cadangan lemak dan gula, terselip di dalam sel untuk saat-saat di antaranya."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "tiny golden fat droplets and sugar granules tucked between the stripes and power plants",
+          "scale": "inside",
+          "motion": "droplets shimmer as the camera glides",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "SNACKS",
+              "word": "snacks"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "close on the stores while the cell squeezes around them",
+          "scale": "inside",
+          "motion": "stores jiggle with each beat",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "STORES",
+              "word": "stores"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Bahan bakar asam lemak dan glukosa; simpanan lemak, glikogen, mioglobin di dalam sel",
+          "id": "C12"
+        }
+      ],
+      "tts": {
+        "en": "[amused] So it keeps snacks. Small stores of fat and sugar, tucked inside the cell for the moments in between."
+      }
+    },
+    {
+      "id": "s36",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "The catch: the blood vessels that feed them run right through the muscle. Every squeeze pinches them nearly shut.",
+        "id": "Masalahnya, pembuluh darah yang memberi mereka makan menembus otot itu. Setiap remasan menjepitnya hampir tertutup."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the heart map: red vessels crown its surface and dive into the wall",
+          "scale": "map",
+          "motion": "vessels light up and branch inward",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "FEEDING VESSELS",
+              "word": "vessels"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "hero: a capillary between muscle cells pinched flat as they squeeze; red blood cells stall",
+          "scale": "inside",
+          "motion": "vessel narrows to a slit",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "PINCHED",
+              "word": "pinches"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
+          "id": "C10"
+        }
+      ],
+      "tts": {
+        "en": "[sighs] The catch: the blood vessels that feed them run right through the muscle. Every squeeze pinches them nearly shut."
+      },
+      "duration_ms": {
+        "en": 9280
+      }
+    },
+    {
+      "id": "s37",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "Imagine trying to eat lunch while someone pinches your straw a hundred thousand times a day.",
+        "id": "Bayangkan mencoba makan siang sementara seseorang menjepit sedotanmu seratus ribu kali sehari."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "metaphor: a drink with a straw that keeps getting pinched by a giant pair of fingers in rhythm",
+          "scale": "object",
+          "motion": "straw pinches, juice stops, releases, juice flows",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "PINCHED",
+              "word": "pinches"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
+          "id": "C10"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Pada 75 denyut per menit: sekitar 108.000 per hari dan hampir 3 miliar dalam 75 tahun",
+          "id": "C02"
+        }
+      ],
+      "tts": {
+        "en": "[sarcastic] Imagine trying to eat lunch while someone pinches your straw a hundred thousand times a day."
+      }
+    },
+    {
+      "id": "s38",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "So the blood rushes in when the muscle relaxes. Your heart muscle eats between beats.",
+        "id": "Jadi darah mengalir deras saat otot rileks. Otot jantungmu makan di sela denyut."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "cells relax, the capillary springs open, red blood cells surge through",
+          "scale": "inside",
+          "motion": "flow surges",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "RELAXES",
+              "word": "relaxes"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "a beat rhythm under the scene: flow pulses bright in the gaps between beats",
+          "scale": "inside",
+          "motion": "two cycles",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "BETWEEN BEATS",
+              "word": "between"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
+          "id": "C10"
+        }
+      ],
+      "tts": {
+        "en": "[relieved] So the blood rushes in when the muscle relaxes. [excited] Your heart muscle eats between beats."
+      }
+    },
+    {
+      "id": "s39",
+      "role": "body",
+      "chapter": "Three problems",
+      "narration": {
+        "en": "People say the heart never rests. It actually rests every beat. That's when it eats.",
+        "id": "Orang bilang jantung tidak pernah istirahat. Sebenarnya ia istirahat di setiap denyut. Saat itulah ia makan."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a ghost tag 'NEVER RESTS' over the heart map fades and is crossed out",
+          "scale": "map",
+          "motion": "tag dims, stroke crosses it",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "metaphor: a rower takes a quick sip between strokes",
+          "scale": "place",
+          "motion": "sip, then pull",
+          "transition": "wipe",
+          "labels": [
+            {
+              "text": "RESTS",
+              "word": "rests"
+            }
+          ]
+        },
+        {
+          "sentence": 3,
+          "show": "back to the rimmed cell, relaxed and glowing as blood flows beside it",
+          "scale": "inside",
+          "motion": "relax and flow in sync",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "EATS",
+              "word": "eats"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
+          "id": "C09"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+          "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
+          "id": "C10"
+        }
+      ],
+      "tts": {
+        "en": "[playfully] People say the heart never rests. It actually rests every beat. [warmly] That's when it eats."
+      }
+    },
+    {
+      "id": "s40",
+      "role": "rehook",
+      "chapter": "The honest part",
+      "narration": {
+        "en": "So is a heart made of old cells a bad idea?",
+        "id": "Jadi, apakah jantung dari sel-sel tua itu ide yang buruk?"
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the axolotl sits on the rim of the heart map and tilts its head at the beating heart",
+          "scale": "map",
+          "motion": "axolotl blinks, gills sway",
+          "transition": "cut"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
+          "id": "C21"
+        }
+      ],
+      "tts": {
+        "en": "[curious] So is a heart made of old cells a bad idea?"
+      }
+    },
+    {
+      "id": "s41",
+      "role": "body",
+      "chapter": "The honest part",
+      "narration": {
+        "en": "Not really. The number of muscle cells stays steady your whole life, and the cells around them refresh quickly.",
+        "id": "Tidak juga. Jumlah sel ototnya tetap stabil seumur hidupmu, dan sel-sel di sekitarnya cepat diperbarui."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the axolotl shrugs on the rim of the heart map",
+          "scale": "map",
+          "motion": "small shrug, gills sway",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "the 100-cell field stays full as an age marker slides along a lifetime line; small pale support cells between the muscle cells blink and refresh",
+          "scale": "inside",
+          "motion": "count stays the same while support cells swap out",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "STEADY",
+              "word": "steady"
+            },
+            {
+              "text": "REFRESH",
+              "word": "refresh"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26073943/",
+          "claim": "Jumlah kardiomiosit terbentuk sekitar kelahiran dan stabil sepanjang hidup",
+          "id": "C06"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Sel non-otot di jantung berganti sekitar 18% per tahun (median)",
+          "id": "C22"
+        }
+      ],
+      "tts": {
+        "en": "[reassuring] Not really. The number of muscle cells stays steady your whole life, and the cells around them refresh quickly."
+      }
+    },
+    {
+      "id": "s42",
+      "role": "body",
+      "chapter": "The honest part",
+      "narration": {
+        "en": "The cost is repair. When these muscle cells are damaged, they're very bad at fixing themselves or making new ones.",
+        "id": "Harganya ada di perbaikan. Saat sel otot ini rusak, mereka sangat buruk dalam memperbaiki diri atau membuat sel baru."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "one cell in the web dims to grey and stops; the gap stays empty while the neighbors keep working",
+          "scale": "inside",
+          "motion": "grey cell fades, no new cell arrives",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "REPAIR",
+              "word": "repair"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the axolotl looks at the gap, gills drooping",
+          "scale": "inside",
+          "motion": "axolotl sighs",
+          "transition": "hold"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Kardiomiosit yang rusak sangat terbatas kemampuannya memperbaiki diri atau membelah",
+          "id": "C08"
+        }
+      ],
+      "tts": {
+        "en": "[sighs] The cost is repair. When these muscle cells are damaged, they're very bad at fixing themselves or making new ones."
+      }
+    },
+    {
+      "id": "s43",
+      "role": "body",
+      "chapter": "The honest part",
+      "narration": {
+        "en": "Your crew is experienced. It just doesn't have a bench.",
+        "id": "Regumu berpengalaman. Hanya saja tidak punya pemain cadangan."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "metaphor: the rowing boat, its veteran crew pulling smoothly",
+          "scale": "place",
+          "motion": "oars dip in rhythm",
+          "transition": "wipe",
+          "labels": [
+            {
+              "text": "EXPERIENCED",
+              "word": "experienced"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "the boat passes an empty bench on the riverbank where reserves would sit",
+          "scale": "place",
+          "motion": "the bench slides past, empty",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "NO BENCH",
+              "word": "bench"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Kardiomiosit yang rusak sangat terbatas kemampuannya memperbaiki diri atau membelah",
+          "id": "C08"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
+          "id": "C21"
+        }
+      ],
+      "tts": {
+        "en": "[warmly] Your crew is experienced. [dryly] It just doesn't have a bench."
+      }
+    },
+    {
+      "id": "s44",
+      "role": "payoff",
+      "chapter": "The same crew",
+      "narration": {
+        "en": "So put two fingers on your neck. Most of the cells making that pulse are as old as you are, and they still carry a little calendar from the year they were made.",
+        "id": "Jadi letakkan dua jari di lehermu. Sebagian besar sel yang membuat denyut itu seumur denganmu, dan mereka masih membawa kalender kecil dari tahun mereka dibuat."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "two fingers rest on a neck; the pulse lifts the skin gently",
+          "scale": "place",
+          "motion": "pulse taps under the fingers",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "dive along the pulse to the heart wall: amber cells beating; inside one nucleus the DNA year tag from the calendar glows again",
+          "scale": "inside",
+          "motion": "camera travels into the web and into one nucleus, the tag lights",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "YOUR AGE",
+              "word": "old"
+            },
+            {
+              "text": "CALENDAR",
+              "word": "calendar"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
+          "id": "C20"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
+          "id": "C21"
+        }
+      ],
+      "tts": {
+        "en": "[softly] So put two fingers on your neck. [warmly] Most of the cells making that pulse are as old as you are, and they still carry a little calendar from the year they were made."
+      }
+    },
+    {
+      "id": "s45",
+      "role": "payoff",
+      "chapter": "The same crew",
+      "narration": {
+        "en": "Statistically, you've known these cells longer than any friend, any phone, or any haircut.",
+        "id": "Secara statistik, kamu mengenal sel-sel ini lebih lama dari teman, ponsel, atau potongan rambut mana pun."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "a quick montage strip: a childhood friend photo, a stack of old phones, a row of haircut silhouettes, all fading while the heart keeps beating",
+          "scale": "place",
+          "motion": "items fade one by one, the heart glow stays",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "LONGER",
+              "word": "longer"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
+          "id": "C21"
+        }
+      ],
+      "tts": {
+        "en": "[amused] Statistically, you've known these cells longer than any friend, any phone, or any haircut."
+      }
+    },
+    {
+      "id": "s46",
+      "role": "payoff",
+      "chapter": "The same crew",
+      "narration": {
+        "en": "Same crew. Same boat. Since the very beginning.",
+        "id": "Regu yang sama. Perahu yang sama. Sejak awal."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "metaphor: the rowing boat at dawn, the rimmed rower among the same crew, far from any dock",
+          "scale": "place",
+          "motion": "boat glides, camera pulls back wide",
+          "transition": "wipe",
+          "labels": [
+            {
+              "text": "SAME CREW",
+              "word": "crew"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+          "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
+          "id": "C21"
+        }
+      ],
+      "tts": {
+        "en": "[emotional, slow] Same crew. Same boat. Since the very beginning."
+      },
+      "duration_ms": {
+        "en": 5440
+      }
+    },
+    {
+      "id": "s47",
+      "role": "cta",
+      "chapter": "The same crew",
+      "narration": {
+        "en": "Which leaves one question: who is that little patch shouting row? That's the next cell we'll follow, the pacemaker.",
+        "id": "Tinggal satu pertanyaan: siapa sekelompok kecil sel yang berteriak mendayung itu? Itulah sel berikutnya yang akan kita ikuti, sel pacu."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "the heart map; the pacemaker patch glows and sends a ring",
+          "scale": "map",
+          "motion": "ring spreads over the heart",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "the axolotl points at the glowing patch",
+          "scale": "map",
+          "motion": "axolotl gestures, gills perk up",
+          "transition": "hold",
+          "labels": [
+            {
+              "text": "PACEMAKER",
+              "word": "pacemaker"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+          "claim": "Nodus SA memicu sekitar 80 sampai 100 kali per menit tanpa kendali saraf atau hormon",
+          "id": "C14"
+        }
+      ],
+      "tts": {
+        "en": "[curious] Which leaves one question: who is that little patch shouting row? [excited] That's the next cell we'll follow, the pacemaker."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "scene": "s01",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+      "claim": "Lapisan terluar kulit diganti seluruhnya dalam sekitar 4 minggu",
+      "id": "C17"
+    },
+    {
+      "scene": "s01",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair",
+      "claim": "Patah tulang sembuh lewat kalus dan remodeling, sering tanpa bekas dari luar",
+      "id": "C18"
+    },
+    {
+      "scene": "s02",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+      "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
+      "id": "C21"
+    },
+    {
+      "scene": "s02",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
+      "claim": "Sel otot jantung bercabang, berlurik, umumnya satu inti di tengah",
+      "id": "C03"
+    },
+    {
+      "scene": "s03",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+      "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
+      "id": "C19"
+    },
+    {
+      "scene": "s10",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+      "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
+      "id": "C20"
+    },
+    {
+      "scene": "s14",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+      "claim": "Pergantian kardiomiosit sekitar 1% per tahun di usia 20 dan 0,3% di usia 75; kurang dari 50% diganti seumur hidup",
+      "id": "C07"
+    },
+    {
+      "scene": "s18",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+      "claim": "Sel darah merah hidup sekitar 120 hari",
+      "id": "C23"
+    },
+    {
+      "scene": "s20",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "claim": "Pada 75 denyut per menit: sekitar 108.000 per hari dan hampir 3 miliar dalam 75 tahun",
+      "id": "C02"
+    },
+    {
+      "scene": "s21",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "claim": "Nodus SA memicu sekitar 80 sampai 100 kali per menit tanpa kendali saraf atau hormon",
+      "id": "C14"
+    },
+    {
+      "scene": "s22",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "claim": "Otot bilik kiri jauh lebih tebal karena mendorong ke sirkuit tubuh",
+      "id": "C15"
+    },
+    {
+      "scene": "s22",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "claim": "Jantung seukuran kepalan; sekitar 5,25 liter per menit",
+      "id": "C16"
+    },
+    {
+      "scene": "s23",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "claim": "Sel tersambung di ujungnya lewat diskus interkalaris; sambungan celah meloloskan ion dan menyinkronkan kontraksi",
+      "id": "C04"
+    },
+    {
+      "scene": "s23",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
+      "id": "C09"
+    },
+    {
+      "scene": "s23",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
+      "id": "C10"
+    },
+    {
+      "scene": "s25",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
+      "claim": "Desmosom menambatkan ujung sel agar tidak tercabut saat memeras",
+      "id": "C05"
+    },
+    {
+      "scene": "s34",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "claim": "Mitokondria melimpah; ATP terutama dari respirasi aerob",
+      "id": "C11"
+    },
+    {
+      "scene": "s34",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "claim": "Bahan bakar asam lemak dan glukosa; simpanan lemak, glikogen, mioglobin di dalam sel",
+      "id": "C12"
+    },
+    {
+      "scene": "s41",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26073943/",
+      "claim": "Jumlah kardiomiosit terbentuk sekitar kelahiran dan stabil sepanjang hidup",
+      "id": "C06"
+    },
+    {
+      "scene": "s41",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
+      "claim": "Sel non-otot di jantung berganti sekitar 18% per tahun (median)",
+      "id": "C22"
+    },
+    {
+      "scene": "s42",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+      "claim": "Kardiomiosit yang rusak sangat terbatas kemampuannya memperbaiki diri atau membelah",
+      "id": "C08"
+    }
+  ],
+  "voice": {
+    "en": {
+      "model_id": "eleven_v3",
+      "voice_settings": {
+        "stability": 0.5
+      },
+      "catatan": "Arah emosi lewat audio tag ElevenLabs v3 di scenes[].tts.en; narasi dan caption tetap memakai narration.en tanpa tag. stability 0.5 = Natural (0 Creative lebih ekspresif tapi kurang stabil)."
+    }
   }
- ],
- "anchor": {
-  "kind": "map",
-  "desc": "jantung seukuran kepalan di atas alas bercahaya, terbelah memperlihatkan bilik; dinding kiri tebal dengan titik menyala tempat sel protagonis; sel pacu di serambi kanan atas. Muncul di s15, s20, s21, s26, s28, s29, s34. Metafora regu dayung (s13, s19, s20, s23, s28, s33) dan pita kurva karbon-14 (s05, s07, s08, s10) adalah jangkar pendamping."
- },
- "cast": [
-  "aksolotl"
- ],
- "visual_spec": "03-visual.json",
- "shorts_cuts": [
-  {
-   "name": "S1-bomb-dated",
-   "scene_ids": [
-    "s05",
-    "s07",
-    "s10",
-    "s17"
-   ],
-   "hook_override": "Nuclear bomb tests left a date stamp inside your heart cells.",
-   "thumbnail": {
-    "lines": [
-     {
-      "text": "DATED",
-      "color": "#ffffff",
-      "size": 170
-     },
-     {
-      "text": "BY BOMBS",
-      "color": "#ffffff",
-      "size": 150
-     }
-    ],
-    "gaya": "polos"
-   }
-  },
-  {
-   "name": "S2-eat-between-beats",
-   "scene_ids": [
-    "s36",
-    "s37",
-    "s38",
-    "s39"
-   ],
-   "hook_override": "Your heart muscle gets most of its blood between beats.",
-   "thumbnail": {
-    "lines": [
-     {
-      "text": "IT EATS",
-      "color": "#ffffff",
-      "size": 160
-     },
-     {
-      "text": "BETWEEN BEATS",
-      "color": "#ffffff",
-      "size": 130
-     }
-    ],
-    "gaya": "polos"
-   }
-  }
- ],
- "thumbnails": [
-  {
-   "lines": [
-    {
-     "text": "AS OLD",
-     "color": "#ffffff",
-     "size": 160
-    },
-    {
-     "text": "AS YOU",
-     "color": "#ffffff",
-     "size": 160
-    }
-   ],
-   "gaya": "polos"
-  },
-  {
-   "lines": [
-    {
-     "text": "DATED",
-     "color": "#ffffff",
-     "size": 160
-    },
-    {
-     "text": "BY BOMBS",
-     "color": "#ffffff",
-     "size": 140
-    }
-   ],
-   "gaya": "polos"
-  }
- ],
- "tags": [
-  "heart cell",
-  "cardiomyocyte",
-  "heart muscle",
-  "carbon-14",
-  "bomb pulse",
-  "how your heart beats",
-  "human heart",
-  "Every Cell in Your Body",
-  "Microcosm",
-  "cell biology",
-  "human body",
-  "science animation",
-  "human cells",
-  "inside the human body",
-  "anatomy and physiology"
- ],
- "chapters": [
-  {
-   "scene": "s01",
-   "title": "Old cells"
-  },
-  {
-   "scene": "s03",
-   "title": "The bomb calendar"
-  },
-  {
-   "scene": "s19",
-   "title": "A crew for life"
-  },
-  {
-   "scene": "s23",
-   "title": "Three problems"
-  },
-  {
-   "scene": "s40",
-   "title": "The honest part"
-  },
-  {
-   "scene": "s44",
-   "title": "The same crew"
-  }
- ],
- "scenes": [
-  {
-   "id": "s01",
-   "role": "hook",
-   "chapter": "Old cells",
-   "narration": {
-    "en": "Your body rebuilds itself all the time. New skin on the outside every four weeks, and broken bones that heal without a trace.",
-    "id": "Tubuhmu terus membangun ulang dirinya. Kulit luar baru tiap empat minggu, dan tulang patah yang pulih tanpa bekas."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "hero: a forearm whose skin surface gently sheds pale flakes while fresh cells rise from below, under warm central light",
-     "scale": "place",
-     "motion": "flakes already drifting off on the first frame",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "cross-section of skin: flat dead cells peel off the top as new ones push up beside a small ring dial; then a match-cut to an ivory bone whose clean break fills with a soft bridge and smooths seamless",
-     "scale": "inside",
-     "motion": "layers rise and shed as the dial loops once; the bridge grows and the break line fades",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "4 WEEKS",
-       "word": "weeks"
-      },
-      {
-       "text": "NO TRACE",
-       "word": "trace"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
-     "claim": "Lapisan terluar kulit diganti seluruhnya dalam sekitar 4 minggu",
-     "id": "C17"
-    },
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair",
-     "claim": "Patah tulang sembuh lewat kalus dan remodeling, sering tanpa bekas dari luar",
-     "id": "C18"
-    }
-   ],
-   "tts": {
-    "en": "[warmly] Your body rebuilds itself all the time. [curious] New skin on the outside every four weeks, and broken bones that heal without a trace."
-   }
-  },
-  {
-   "id": "s02",
-   "role": "hook",
-   "chapter": "Old cells",
-   "narration": {
-    "en": "But the muscle cells squeezing your heart right now? Most of them are about as old as you are.",
-    "id": "Tapi sel otot yang sedang memeras jantungmu saat ini? Sebagian besar kira-kira seumur denganmu."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "hero: inside the thick heart wall, a web of coral branched striped muscle cells squeezes in unison; one cell has a yellow rim",
-     "scale": "inside",
-     "motion": "the web beats, camera pushes to the rimmed cell",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "HEART MUSCLE",
-       "word": "muscle"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "the rimmed cell with a faint ghost of a newborn's tiny heart beating behind it in the same rhythm",
-     "scale": "inside",
-     "motion": "ghost heart beats in sync, then fades",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "YOUR AGE",
-       "word": "old"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
-     "id": "C21"
-    },
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
-     "claim": "Sel otot jantung bercabang, berlurik, umumnya satu inti di tengah",
-     "id": "C03"
-    }
-   ],
-   "tts": {
-    "en": "[softly, intrigued] But the muscle cells squeezing your heart right now? ... Most of them are about as old as you are."
-   }
-  },
-  {
-   "id": "s03",
-   "role": "rehook",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "We know this thanks to nuclear bombs. Which sounds like a terrible way to learn anything, but it worked.",
-    "id": "Kita tahu ini berkat bom nuklir. Kedengarannya cara yang buruk untuk belajar apa pun, tapi berhasil."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "far horizon at dusk: a small, quiet mushroom-cloud silhouette over the sea; no flash, no people",
-     "scale": "map",
-     "motion": "cloud rises slowly far away, teal specks drift upward",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "the axolotl on a rock in the foreground glances at the distant cloud, then at the camera",
-     "scale": "map",
-     "motion": "axolotl blinks, gills twitch",
-     "transition": "hold"
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
-     "id": "C19"
-    }
-   ],
-   "tts": {
-    "en": "[deadpan] We know this thanks to nuclear bombs. [sarcastic] Which sounds like a terrible way to learn anything, but it worked."
-   }
-  },
-  {
-   "id": "s04",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "In the late 1950s, during the Cold War, countries tested nuclear weapons out in the open air. Over and over.",
-    "id": "Di akhir 1950-an, pada masa Perang Dingin, negara-negara menguji senjata nuklir di udara terbuka. Lagi dan lagi."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "1950s-toned panorama: distant test clouds rise one after another across sea and desert; a year counter in the sky climbs from 1955",
-     "scale": "map",
-     "motion": "clouds pop up left to right, year ticks",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "COLD WAR",
-       "word": "War"
-      }
-     ],
-     "count": {
-      "value": 1962,
-      "as": "timeline"
-     }
-    },
-    {
-     "sentence": 2,
-     "show": "the clouds keep appearing in quick succession",
-     "scale": "map",
-     "motion": "one more, then another",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "OVER AND OVER",
-       "word": "over"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
-     "id": "C19"
-    }
-   ],
-   "tts": {
-    "en": "[serious] In the late 1950s, during the Cold War, countries tested nuclear weapons out in the open air. [dryly] Over and over."
-   }
-  },
-  {
-   "id": "s05",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "Every test pumped a rare kind of carbon into the sky: carbon-14. Within a few years, the whole planet's air had a lot more of it.",
-    "id": "Setiap uji memompa sejenis karbon langka ke langit: karbon-14. Dalam beberapa tahun, udara di seluruh planet mengandung jauh lebih banyak karbon itu."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "teal specks rise from the distant clouds into the upper sky",
-     "scale": "map",
-     "motion": "specks spiral upward into thin teal streams",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "CARBON-14",
-       "word": "carbon-14"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "the planet from space at dusk wrapped in a thin teal haze; a glowing ribbon curve climbs over the horizon",
-     "scale": "map",
-     "motion": "haze spreads around the globe, ribbon rises",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "WHOLE PLANET",
-       "word": "planet"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
-     "id": "C19"
-    }
-   ],
-   "tts": {
-    "en": "[curious] Every test pumped a rare kind of carbon into the sky: carbon-14. [amazed] Within a few years, the whole planet's air had a lot more of it."
-   }
-  },
-  {
-   "id": "s06",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "The wind mixed it so well that the whole planet ended up with about the same amount. Global teamwork, completely by accident.",
-    "id": "Angin mengaduknya begitu rata sampai seluruh planet mendapat kadar yang kira-kira sama. Kerja sama global, yang sepenuhnya tidak disengaja."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "wind currents drawn as soft teal ribbons wrap the globe and even out the haze from patchy to smooth",
-     "scale": "map",
-     "motion": "patches blend into an even layer",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "WHOLE PLANET",
-       "word": "planet"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "the axolotl on a tiny globe gives a slow, unimpressed clap",
-     "scale": "map",
-     "motion": "one clap, then a shrug",
-     "transition": "hold"
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
-     "id": "C19"
-    }
-   ],
-   "tts": {
-    "en": "The wind mixed it so well that the whole planet ended up with about the same amount. [deadpan] Global teamwork, completely by accident."
-   }
-  },
-  {
-   "id": "s07",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "Plants breathe that carbon in. You eat the plants, or the animals that ate them. So without anyone asking you, a bit of that bomb carbon ended up in you.",
-    "id": "Tumbuhan menghirup karbon itu. Kamu memakan tumbuhan itu, atau hewan yang memakannya. Jadi tanpa ada yang bertanya padamu, sedikit karbon bom itu masuk ke tubuhmu."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "a wheat field under a teal-tinged sky; teal specks settle into the leaves",
-     "scale": "place",
-     "motion": "leaves sway, specks sink in and glow faintly",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "a bowl of bread and rice; teal specks glow inside the food",
-     "scale": "place",
-     "motion": "specks shimmer in the bowl",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "YOU EAT",
-       "word": "eat"
-      }
-     ]
-    },
-    {
-     "sentence": 3,
-     "show": "the specks flow along a curved path into a person's silhouette and settle there",
-     "scale": "place",
-     "motion": "specks follow the path and settle",
-     "transition": "wipe"
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
-     "id": "C19"
-    }
-   ],
-   "tts": {
-    "en": "[storytelling] Plants breathe that carbon in. You eat the plants, or the animals that ate them. [mischievously] So without anyone asking you, a bit of that bomb carbon ended up in you."
-   }
-  },
-  {
-   "id": "s08",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "Nobody planned it, but humanity had just put a date stamp on everything that eats. Including you.",
-    "id": "Tidak ada yang merencanakannya, tapi manusia baru saja menempelkan cap tanggal pada semua yang makan. Termasuk kamu."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "a parade of silhouettes: a cow, a fish, a child with a sandwich, each with a faint teal glow inside",
-     "scale": "place",
-     "motion": "silhouettes pass left to right, glows blink on",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "DATE STAMP",
-       "word": "date"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
-     "id": "C19"
-    }
-   ],
-   "tts": {
-    "en": "[thoughtful] Nobody planned it, but humanity had just put a date stamp on everything that eats. [whispers] Including you."
-   }
-  },
-  {
-   "id": "s09",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "In 1963, a treaty was signed, and the extra carbon-14 in the air started to fade, year after year.",
-    "id": "Pada 1963, sebuah traktat ditandatangani, dan kelebihan karbon-14 di udara mulai memudar, tahun demi tahun."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the ribbon curve peaks at a 1963 marker, then slopes smoothly down toward the present",
-     "scale": "map",
-     "motion": "ribbon pauses at the peak, then draws downward as the year counter rolls",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "1963",
-       "word": "1963"
-      },
-      {
-       "text": "FADING",
-       "word": "fade"
-      }
-     ],
-     "count": {
-      "value": 2009,
-      "as": "timeline"
-     }
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
-     "id": "C19"
-    }
-   ],
-   "tts": {
-    "en": "[calm] In 1963, a treaty was signed, and the extra carbon-14 in the air started to fade, year after year."
-   }
-  },
-  {
-   "id": "s10",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "That turned the sky into a calendar. Every time a cell divides, it builds new DNA out of the carbon you ate, and that carbon quietly records the year.",
-    "id": "Itu membuat langit menjadi kalender. Setiap kali sel membelah, ia membangun DNA baru dari karbon yang kamu makan, dan karbon itu diam-diam mencatat tahunnya."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the ribbon curve becomes a calendar strip, each year tinted by how much teal it holds",
-     "scale": "object",
-     "motion": "pages flip along the curve",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "CALENDAR",
-       "word": "calendar"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "hero: a cell splitting in two; a new DNA strand is assembled from incoming carbon beads, a few teal, and a small year tag snaps onto it",
-     "scale": "inside",
-     "motion": "strand zips together bead by bead, the tag lights on 'year'",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "THE YEAR",
-       "word": "year"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
-     "id": "C19"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
-     "id": "C20"
-    }
-   ],
-   "tts": {
-    "en": "[excited] That turned the sky into a calendar. Every time a cell divides, it builds new DNA out of the carbon you ate, and that carbon quietly records the year."
-   }
-  },
-  {
-   "id": "s11",
-   "role": "context",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "So scientists looked inside the cells of your heart muscle. They're short, branched and striped, with one nucleus in the middle, where the DNA lives.",
-    "id": "Jadi ilmuwan melihat ke dalam sel otot jantung. Sel ini pendek, bercabang, dan bergaris, dengan satu inti di tengah, tempat DNA berada."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "hero portrait: one heart muscle cell floating on dark plum, turning slowly",
-     "scale": "inside",
-     "motion": "cell rotates a quarter turn, stripes catch the light",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "HEART MUSCLE CELL",
-       "word": "heart"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "the same cell, its Y-shaped branches, fine cross stripes and central oval nucleus with glowing DNA",
-     "scale": "inside",
-     "motion": "camera glides to the nucleus",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "BRANCHED",
-       "word": "branched"
-      },
-      {
-       "text": "STRIPED",
-       "word": "striped"
-      },
-      {
-       "text": "NUCLEUS",
-       "word": "nucleus"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
-     "claim": "Sel otot jantung bercabang, berlurik, umumnya satu inti di tengah",
-     "id": "C03"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
-     "id": "C20"
-    }
-   ],
-   "tts": {
-    "en": "[curious] So scientists looked inside the cells of your heart muscle. They're short, branched and striped, with one nucleus in the middle, where the DNA lives."
-   }
-  },
-  {
-   "id": "s12",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "Which meant someone had to measure the carbon inside cells from human hearts. Not a job you put on a business card.",
-    "id": "Artinya, seseorang harus mengukur karbon di dalam sel dari jantung manusia. Bukan pekerjaan yang biasa ditulis di kartu nama."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "a careful lab scene: a sample tube marked with a small heart drawing is placed into a rack under a lamp",
-     "scale": "object",
-     "motion": "tube slides into the rack, the lamp hums",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "a blank business card on the bench; a pen hovers, then gives up",
-     "scale": "object",
-     "motion": "pen lowers, then lifts away",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "BUSINESS CARD",
-       "word": "card"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
-     "id": "C20"
-    }
-   ],
-   "tts": {
-    "en": "[matter-of-fact] Which meant someone had to measure the carbon inside cells from human hearts. [dryly] Not a job you put on a business card."
-   }
-  },
-  {
-   "id": "s13",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "In 2009, a team measured the carbon-14 in that DNA. And the calendar gave a clear answer.",
-    "id": "Pada 2009, sebuah tim mengukur karbon-14 di DNA itu. Dan kalendernya memberi jawaban yang jelas."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "a lab bench: a glass tube of tiny glowing nuclei passes through a measuring instrument with a dial",
-     "scale": "object",
-     "motion": "dial needle swings and settles",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "2009",
-       "word": "2009"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "the needle points to a spot on the calendar ribbon",
-     "scale": "object",
-     "motion": "ribbon point lights",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "ANSWER",
-       "word": "answer"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
-     "id": "C20"
-    }
-   ],
-   "tts": {
-    "en": "[serious] In 2009, a team measured the carbon-14 in that DNA. ... And the calendar gave a clear answer."
-   }
-  },
-  {
-   "id": "s14",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "Here's the clever part. Take someone born in 1940. If their heart muscle cells had never been replaced, their DNA would only hold old, pre-bomb carbon.",
-    "id": "Ini bagian cerdasnya. Ambil seseorang yang lahir tahun 1940. Kalau sel otot jantungnya tidak pernah diganti, DNA-nya hanya akan berisi karbon lama, dari sebelum bom."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the calendar ribbon with a spotlight",
-     "scale": "map",
-     "motion": "spotlight sweeps along it",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "CLEVER",
-       "word": "clever"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "a birth marker at 1940 on the ribbon, before the rise",
-     "scale": "map",
-     "motion": "marker drops onto the ribbon",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "1940",
-       "word": "1940"
-      }
-     ]
-    },
-    {
-     "sentence": 3,
-     "show": "a nucleus whose DNA holds only grey, pre-bomb carbon beads",
-     "scale": "inside",
-     "motion": "grey beads glow dimly",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "PRE-BOMB",
-       "word": "pre-bomb"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
-     "id": "C20"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Pergantian kardiomiosit sekitar 1% per tahun di usia 20 dan 0,3% di usia 75; kurang dari 50% diganti seumur hidup",
-     "id": "C07"
-    }
-   ],
-   "tts": {
-    "en": "[excited] Here's the clever part. [curious] Take someone born in 1940. If their heart muscle cells had never been replaced, their DNA would only hold old, pre-bomb carbon."
-   }
-  },
-  {
-   "id": "s15",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "It doesn't. There's bomb carbon in there. So some of those cells were made after the tests began.",
-    "id": "Ternyata tidak. Ada karbon bom di dalamnya. Jadi sebagian sel itu dibuat setelah uji bom dimulai."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the grey DNA flickers",
-     "scale": "inside",
-     "motion": "flicker",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "teal bomb-carbon beads light up among the grey ones",
-     "scale": "inside",
-     "motion": "teal beads appear one by one",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "BOMB CARBON",
-       "word": "bomb"
-      }
-     ]
-    },
-    {
-     "sentence": 3,
-     "show": "a few cells in the web glow teal among the older ones",
-     "scale": "inside",
-     "motion": "teal cells fade in",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "MADE AFTER",
-       "word": "after"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Pergantian kardiomiosit sekitar 1% per tahun di usia 20 dan 0,3% di usia 75; kurang dari 50% diganti seumur hidup",
-     "id": "C07"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
-     "id": "C20"
-    }
-   ],
-   "tts": {
-    "en": "[triumphant] It doesn't. There's bomb carbon in there. So some of those cells were made after the tests began."
-   }
-  },
-  {
-   "id": "s16",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "So heart muscle cells do get replaced, but barely. Less than one percent a year once you're an adult.",
-    "id": "Jadi sel otot jantung memang diganti, tapi sedikit sekali. Kurang dari satu persen per tahun setelah dewasa."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "in the beating web, one new cell with teal specks fades in among older amber ones",
-     "scale": "inside",
-     "motion": "the new cell appears",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "REPLACED",
-       "word": "replaced"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "a field of 100 heart muscle cells laid out like tiles on the heart wall; less than one tile turns teal",
-     "scale": "inside",
-     "motion": "a sliver of one tile flips",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "<1% A YEAR",
-       "word": "percent"
-      }
-     ],
-     "count": {
-      "value": 100,
-      "as": "dots"
-     }
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Pergantian kardiomiosit sekitar 1% per tahun di usia 20 dan 0,3% di usia 75; kurang dari 50% diganti seumur hidup",
-     "id": "C07"
-    }
-   ],
-   "tts": {
-    "en": "[matter-of-fact] So heart muscle cells do get replaced, but barely. ... Less than one percent a year once you're an adult."
-   }
-  },
-  {
-   "id": "s17",
-   "role": "payoff",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "By fifty, about sixty percent of them are still the ones you had around birth. Most will never be swapped out at all.",
-    "id": "Di usia lima puluh, sekitar enam puluh persen masih sel yang kamu punya sekitar waktu lahir. Sebagian besar tidak akan pernah diganti sama sekali."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the 100-cell field: 60 cells glow warm amber (from birth), 40 cool teal (made later)",
-     "scale": "inside",
-     "motion": "amber rows light one at a time while a counter climbs to 60",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "60%",
-       "word": "sixty"
-      }
-     ],
-     "count": {
-      "value": 60,
-      "as": "dots"
-     }
-    },
-    {
-     "sentence": 2,
-     "show": "camera pulls back from the field to the living web, the amber cells still beating",
-     "scale": "inside",
-     "motion": "web resumes its beat",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "NEVER",
-       "word": "never"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
-     "id": "C21"
-    }
-   ],
-   "tts": {
-    "en": "[amazed] By fifty, about sixty percent of them are still the ones you had around birth. [softly] Most will never be swapped out at all."
-   }
-  },
-  {
-   "id": "s18",
-   "role": "body",
-   "chapter": "The bomb calendar",
-   "narration": {
-    "en": "Compare that with your red blood cells, which we met in an earlier video. They last about four months before they're recycled.",
-    "id": "Bandingkan dengan sel darah merahmu, yang kita temui di video sebelumnya. Mereka hanya bertahan sekitar empat bulan sebelum didaur ulang."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "split: on the left the amber heart muscle cells beating; on the right a stream of coral red blood cells, biconcave discs, tumbling through a vessel",
-     "scale": "inside",
-     "motion": "both sides animate, camera slides to the right",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "RED BLOOD CELLS",
-       "word": "red"
-      }
-     ],
-     "count": {
-      "value": 2,
-      "as": "split"
-     }
-    },
-    {
-     "sentence": 2,
-     "show": "one older, paler disc drifts out of the stream toward a recycling glow while new discs arrive",
-     "scale": "inside",
-     "motion": "pale disc slips away, fresh ones replace it",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "4 MONTHS",
-       "word": "months"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
-     "claim": "Sel darah merah hidup sekitar 120 hari",
-     "id": "C23"
-    }
-   ],
-   "tts": {
-    "en": "[matter-of-fact] Compare that with your red blood cells, which we met in an earlier video. They last about four months before they're recycled."
-   }
-  },
-  {
-   "id": "s19",
-   "role": "rehook",
-   "chapter": "A crew for life",
-   "narration": {
-    "en": "So your heart is run by a crew with no reserves. Picture a rowing boat that never reaches shore, where nobody is waiting to take over.",
-    "id": "Jadi jantungmu dijalankan regu tanpa cadangan. Bayangkan perahu dayung yang tidak pernah merapat, dan tidak ada yang menunggu untuk menggantikan."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "metaphor: a long rowing boat at dusk on a dark sea, rowers in coral jackets pulling in rhythm",
-     "scale": "place",
-     "motion": "oars dip in unison, boat glides",
-     "transition": "wipe",
-     "labels": [
-      {
-       "text": "NO RESERVES",
-       "word": "reserves"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "an empty dock on the far shore, lanterns lit, no one waiting",
-     "scale": "place",
-     "motion": "camera pans past the empty dock",
-     "transition": "hold"
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
-     "id": "C21"
-    }
-   ],
-   "tts": {
-    "en": "[thoughtful] So your heart is run by a crew with no reserves. Picture a rowing boat that never reaches shore, where nobody is waiting to take over."
-   }
-  },
-  {
-   "id": "s20",
-   "role": "body",
-   "chapter": "A crew for life",
-   "narration": {
-    "en": "And the crew never stops. More than a hundred thousand beats a day, nearly three billion in a long life.",
-    "id": "Dan regu ini tidak pernah berhenti. Lebih dari seratus ribu denyut sehari, hampir tiga miliar seumur hidup."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "back in the heart wall, the web beats steadily, with a small beat counter ticking",
-     "scale": "inside",
-     "motion": "each beat advances the counter",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "the counter rolls past 100,000 around a day-night dial, then races along a lifetime timeline toward 3 billion",
-     "scale": "object",
-     "motion": "dial sweeps a day, timeline lights end to end",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "100,000 A DAY",
-       "word": "day"
-      },
-      {
-       "text": "3 BILLION",
-       "word": "billion"
-      }
-     ],
-     "count": {
-      "value": 3000000000,
-      "as": "items"
-     }
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Pada 75 denyut per menit: sekitar 108.000 per hari dan hampir 3 miliar dalam 75 tahun",
-     "id": "C02"
-    }
-   ],
-   "tts": {
-    "en": "[impressed] And the crew never stops. More than a hundred thousand beats a day, nearly three billion in a long life."
-   }
-  },
-  {
-   "id": "s21",
-   "role": "body",
-   "chapter": "A crew for life",
-   "narration": {
-    "en": "And you don't have to remember to make it beat. Which is good, because you would absolutely forget.",
-    "id": "Dan kamu tidak perlu ingat untuk membuatnya berdenyut. Untung saja, karena kamu pasti lupa."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "a person dozing on a couch with a phone sliding from their hand; the heart glows steadily in their chest",
-     "scale": "place",
-     "motion": "phone slips, heart keeps beating",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "the axolotl next to a forgotten sticky note that reads only a heart doodle",
-     "scale": "place",
-     "motion": "axolotl nods knowingly",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "FORGET",
-       "word": "forget"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Nodus SA memicu sekitar 80 sampai 100 kali per menit tanpa kendali saraf atau hormon",
-     "id": "C14"
-    }
-   ],
-   "tts": {
-    "en": "[warmly] And you don't have to remember to make it beat. [sarcastic] Which is good, because you would absolutely forget."
-   }
-  },
-  {
-   "id": "s22",
-   "role": "context",
-   "chapter": "A crew for life",
-   "narration": {
-    "en": "Our cell lives here, in the left side of your fist-sized heart, where the wall is thickest, because it pushes blood around your whole body.",
-    "id": "Sel kita tinggal di sini, di sisi kiri jantungmu yang sebesar kepalan, tempat dindingnya paling tebal, karena ia mendorong darah ke seluruh tubuhmu."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the fixed map: a fist-sized heart on a glowing stand, cut open, a fist beside it for size; a bright dot marks our cell in the thick left wall, and blood streams out of the left side",
-     "scale": "map",
-     "motion": "camera orbits slightly, the dot pulses, the left wall thickens in contrast to the thin right",
-     "transition": "iris",
-     "labels": [
-      {
-       "text": "OUR CELL",
-       "word": "cell"
-      },
-      {
-       "text": "FIST",
-       "word": "fist"
-      },
-      {
-       "text": "THICKEST",
-       "word": "thickest"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Otot bilik kiri jauh lebih tebal karena mendorong ke sirkuit tubuh",
-     "id": "C15"
-    },
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Jantung seukuran kepalan; sekitar 5,25 liter per menit",
-     "id": "C16"
-    }
-   ],
-   "tts": {
-    "en": "[storytelling] Our cell lives here, in the left side of your fist-sized heart, where the wall is thickest, because it pushes blood around your whole body."
-   }
-  },
-  {
-   "id": "s23",
-   "role": "rehook",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "To last a lifetime with no replacement, one cell has to solve three problems. It can't work alone. It can't lock up. And it has to eat on the job.",
-    "id": "Untuk bertahan seumur hidup tanpa pengganti, satu sel harus memecahkan tiga masalah. Ia tidak bisa bekerja sendiri. Ia tidak boleh terkunci. Dan ia harus makan sambil bekerja."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "dive from the map dot into the rimmed cell in the beating web",
-     "scale": "inside",
-     "motion": "push through the wall",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "THREE PROBLEMS",
-       "word": "three"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "the rimmed cell alone in empty space, twitching uselessly",
-     "scale": "inside",
-     "motion": "it squeezes, nothing moves",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "ALONE",
-       "word": "alone"
-      }
-     ]
-    },
-    {
-     "sentence": 3,
-     "show": "the cell stuck in a clenched shape",
-     "scale": "inside",
-     "motion": "it freezes mid-squeeze",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "LOCK UP",
-       "word": "lock"
-      }
-     ]
-    },
-    {
-     "sentence": 4,
-     "show": "a vessel beside the cell with red blood cells waiting at a pinch",
-     "scale": "inside",
-     "motion": "blood cells trickle",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "EAT",
-       "word": "eat"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Sel tersambung di ujungnya lewat diskus interkalaris; sambungan celah meloloskan ion dan menyinkronkan kontraksi",
-     "id": "C04"
-    },
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
-     "id": "C09"
-    },
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
-     "id": "C10"
-    }
-   ],
-   "tts": {
-    "en": "[serious] To last a lifetime with no replacement, one cell has to solve three problems. [counting] It can't work alone. It can't lock up. And it has to eat on the job."
-   }
-  },
-  {
-   "id": "s24",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "One cell squeezing on its own is useless, like one person doing the wave in an empty stadium. So it holds on to its neighbors, end to end.",
-    "id": "Satu sel yang memeras sendirian tidak ada gunanya, seperti satu orang yang membuat gelombang penonton di stadion kosong. Jadi ia berpegangan pada tetangganya, ujung ke ujung."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the lone cell twitches in empty space; a small inset of one fan raising their arms alone in empty stadium seats",
-     "scale": "inside",
-     "motion": "tiny squeeze, nothing moves; the fan lowers their arms",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "USELESS",
-       "word": "useless"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "neighbor cells slide in and lock to its stepped ends with dark bands",
-     "scale": "inside",
-     "motion": "cells click together into a web",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "END TO END",
-       "word": "end"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Sel tersambung di ujungnya lewat diskus interkalaris; sambungan celah meloloskan ion dan menyinkronkan kontraksi",
-     "id": "C04"
-    }
-   ],
-   "tts": {
-    "en": "[dryly] One cell squeezing on its own is useless, like one person doing the wave in an empty stadium. So it holds on to its neighbors, end to end."
-   }
-  },
-  {
-   "id": "s25",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "At each joint there are rivets, so the cells don't rip apart when they pull, and tiny doors, so the signal to squeeze can pass straight through.",
-    "id": "Di setiap sambungan ada paku keling, supaya sel tidak tercabut saat menarik, dan pintu-pintu kecil, supaya sinyal untuk memeras bisa langsung lewat."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "hero cutaway of one joint: dense rivet-like plaques with fibers anchoring into both cells, and small round channels bridging the membranes where bright particles hop through",
-     "scale": "inside",
-     "motion": "the web pulls and the rivets hold; then the channels open and a glow crosses into the neighbor",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "RIVETS",
-       "word": "rivets"
-      },
-      {
-       "text": "TINY DOORS",
-       "word": "doors"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Sel tersambung di ujungnya lewat diskus interkalaris; sambungan celah meloloskan ion dan menyinkronkan kontraksi",
-     "id": "C04"
-    },
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
-     "claim": "Desmosom menambatkan ujung sel agar tidak tercabut saat memeras",
-     "id": "C05"
-    }
-   ],
-   "tts": {
-    "en": "[curious] At each joint there are rivets, so the cells don't rip apart when they pull, and tiny doors, so the signal to squeeze can pass straight through."
-   }
-  },
-  {
-   "id": "s26",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "One cell squeezes, the next one gets the message, and the whole wall moves together. Like rowers with a hand on each other's shoulder.",
-    "id": "Satu sel memeras, sel berikutnya menerima pesannya, dan seluruh dinding bergerak bersama. Seperti pendayung yang memegang bahu satu sama lain."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "a glow wave sweeps through the web and each cell shortens in turn",
-     "scale": "inside",
-     "motion": "ripple of contraction",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "TOGETHER",
-       "word": "together"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "metaphor: the rowers, hands on shoulders, pull as one",
-     "scale": "place",
-     "motion": "oars hit the water together",
-     "transition": "wipe"
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Sel tersambung di ujungnya lewat diskus interkalaris; sambungan celah meloloskan ion dan menyinkronkan kontraksi",
-     "id": "C04"
-    }
-   ],
-   "tts": {
-    "en": "[excited] One cell squeezes, the next one gets the message, and the whole wall moves together. Like rowers with a hand on each other's shoulder."
-   }
-  },
-  {
-   "id": "s27",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "Cell after cell shortens, and the wall squeezes, pushing out about five liters of blood a minute at rest. Roughly a big bucket of paint, every sixty seconds.",
-    "id": "Sel demi sel memendek, dan dindingnya memeras, mendorong sekitar lima liter darah per menit saat istirahat. Kira-kira satu ember cat besar, setiap enam puluh detik."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "pull back through the web to the heart map; the left wall squeezes and blood surges out",
-     "scale": "map",
-     "motion": "the heart contracts on 'squeezes'",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "5 LITERS",
-       "word": "five"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "a large paint bucket beside the heart fills with red in one minute while a small clock sweeps",
-     "scale": "map",
-     "motion": "bucket fills as the clock hand circles",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "EVERY MINUTE",
-       "word": "sixty"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Jantung seukuran kepalan; sekitar 5,25 liter per menit",
-     "id": "C16"
-    }
-   ],
-   "tts": {
-    "en": "[impressed] Cell after cell shortens, and the wall squeezes, pushing out about five liters of blood a minute at rest. [dryly] Roughly a big bucket of paint, every sixty seconds."
-   }
-  },
-  {
-   "id": "s28",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "So who shouts row? Not your brain. A small patch of pacemaker cells in the heart fires all by itself. Your brain is more like a coach on the riverbank, yelling faster or slower.",
-    "id": "Jadi siapa yang berteriak mendayung? Bukan otakmu. Sekelompok kecil sel pacu di jantung menyala dengan sendirinya. Otakmu lebih mirip pelatih di tepi sungai, yang berteriak lebih cepat atau lebih lambat."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "metaphor: the boat's empty bow seat glows",
-     "scale": "place",
-     "motion": "camera tilts to the bow",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "a brain silhouette on the far shore sends a signal line that is crossed out",
-     "scale": "map",
-     "motion": "line reaches out, then a stroke crosses it",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "NOT THE BRAIN",
-       "word": "brain"
-      }
-     ]
-    },
-    {
-     "sentence": 3,
-     "show": "the heart map: a small patch high on the right upper chamber glows and sends rings over the heart",
-     "scale": "map",
-     "motion": "the patch pulses on its own",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "PACEMAKER",
-       "word": "pacemaker"
-      }
-     ]
-    },
-    {
-     "sentence": 4,
-     "show": "metaphor: a coach with a megaphone on the riverbank; the boat's stroke speeds up, then slows",
-     "scale": "place",
-     "motion": "the coach waves, the oars quicken then ease",
-     "transition": "wipe",
-     "labels": [
-      {
-       "text": "COACH",
-       "word": "coach"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Nodus SA memicu sekitar 80 sampai 100 kali per menit tanpa kendali saraf atau hormon",
-     "id": "C14"
-    }
-   ],
-   "tts": {
-    "en": "[curious] So who shouts row? [firmly] Not your brain. A small patch of pacemaker cells in the heart fires all by itself. [amused] Your brain is more like a coach on the riverbank, yelling faster or slower."
-   }
-  },
-  {
-   "id": "s29",
-   "role": "rehook",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "Problem two. If a muscle gets signals too fast, it can lock into one long squeeze that won't let go. For a heart, that's not an option.",
-    "id": "Masalah kedua. Kalau otot menerima sinyal terlalu cepat, ia bisa terkunci dalam satu remasan panjang yang tidak mau lepas. Untuk jantung, itu tidak boleh terjadi."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "signal waves arrive at the rimmed cell closer and closer together",
-     "scale": "inside",
-     "motion": "waves bunch up",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "the cell and its neighbors freeze in a clenched shape",
-     "scale": "inside",
-     "motion": "contraction locks",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "LOCKED",
-       "word": "lock"
-      }
-     ]
-    },
-    {
-     "sentence": 3,
-     "show": "the heart map frozen mid-squeeze with a cold tint",
-     "scale": "map",
-     "motion": "heart holds still",
-     "transition": "cut"
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
-     "id": "C09"
-    }
-   ],
-   "tts": {
-    "en": "[serious] Problem two. If a muscle gets signals too fast, it can lock into one long squeeze that won't let go. For a heart, that's not an option."
-   }
-  },
-  {
-   "id": "s30",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "A heart that can't let go can't fill back up with blood. A pump that only squeezes is just a very committed fist.",
-    "id": "Jantung yang tidak bisa melepas tidak bisa terisi darah lagi. Pompa yang hanya bisa meremas cuma kepalan tangan yang sangat bersungguh-sungguh."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the heart map held clenched while blood waits outside its chambers, unable to flow in",
-     "scale": "map",
-     "motion": "blood presses at the openings, nothing enters",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "a fist beside the heart squeezes and stays squeezed, very seriously",
-     "scale": "map",
-     "motion": "fist trembles slightly, stays shut",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "JUST A FIST",
-       "word": "fist"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
-     "id": "C09"
-    }
-   ],
-   "tts": {
-    "en": "[serious] A heart that can't let go can't fill back up with blood. [deadpan] A pump that only squeezes is just a very committed fist."
-   }
-  },
-  {
-   "id": "s31",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "So after every squeeze, the cell shuts the door for a moment and ignores new signals. It has to relax before it can go again.",
-    "id": "Jadi setelah setiap remasan, sel menutup pintunya sebentar dan mengabaikan sinyal baru. Ia harus rileks dulu sebelum bisa memeras lagi."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "a translucent shutter slides over the cell right after a signal; a second signal bounces off",
-     "scale": "inside",
-     "motion": "shutter closes, wave bounces",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "IGNORES",
-       "word": "ignores"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "the cell relaxes to full length, the shutter opens, the next wave enters",
-     "scale": "inside",
-     "motion": "full squeeze-relax cycle",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "RELAX",
-       "word": "relax"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
-     "id": "C09"
-    }
-   ],
-   "tts": {
-    "en": "[calm] So after every squeeze, the cell shuts the door for a moment and ignores new signals. It has to relax before it can go again."
-   }
-  },
-  {
-   "id": "s32",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "The oar has to come out of the water. Every single stroke.",
-    "id": "Dayungnya harus keluar dari air. Setiap kayuhan."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "metaphor: an oar lifting cleanly out of the water between strokes, droplets falling",
-     "scale": "place",
-     "motion": "oar lifts, drips, dips again",
-     "transition": "wipe"
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
-     "id": "C09"
-    }
-   ],
-   "tts": {
-    "en": "[calm] The oar has to come out of the water. Every single stroke."
-   }
-  },
-  {
-   "id": "s33",
-   "role": "rehook",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "And that little break solves problem three: lunch.",
-    "id": "Dan jeda kecil itu memecahkan masalah ketiga: makan siang."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the relaxed cell; a vessel beside it opens and red blood cells stream past",
-     "scale": "inside",
-     "motion": "blood flows in the gap",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "LUNCH",
-       "word": "lunch"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
-     "id": "C10"
-    }
-   ],
-   "tts": {
-    "en": "[mischievously] And that little break solves problem three: lunch."
-   }
-  },
-  {
-   "id": "s34",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "Heart muscle cells burn a lot of fuel, mostly fat and sugar, and they're packed with tiny power plants to do it.",
-    "id": "Sel otot jantung membakar banyak bahan bakar, terutama lemak dan gula, dan sel ini penuh dengan pembangkit tenaga kecil untuk melakukannya."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "cutaway: rows of bean-shaped mitochondria packed between the stripes; fat droplets and sugar granules enter",
-     "scale": "inside",
-     "motion": "mitochondria glow as fuel arrives",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "FAT + SUGAR",
-       "word": "fat"
-      },
-      {
-       "text": "POWER PLANTS",
-       "word": "power"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Mitokondria melimpah; ATP terutama dari respirasi aerob",
-     "id": "C11"
-    },
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Bahan bakar asam lemak dan glukosa; simpanan lemak, glikogen, mioglobin di dalam sel",
-     "id": "C12"
-    }
-   ],
-   "tts": {
-    "en": "[matter-of-fact] Heart muscle cells burn a lot of fuel, mostly fat and sugar, and they're packed with tiny power plants to do it."
-   }
-  },
-  {
-   "id": "s35",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "So it keeps snacks. Small stores of fat and sugar, tucked inside the cell for the moments in between.",
-    "id": "Jadi ia menyimpan camilan. Sedikit cadangan lemak dan gula, terselip di dalam sel untuk saat-saat di antaranya."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "tiny golden fat droplets and sugar granules tucked between the stripes and power plants",
-     "scale": "inside",
-     "motion": "droplets shimmer as the camera glides",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "SNACKS",
-       "word": "snacks"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "close on the stores while the cell squeezes around them",
-     "scale": "inside",
-     "motion": "stores jiggle with each beat",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "STORES",
-       "word": "stores"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Bahan bakar asam lemak dan glukosa; simpanan lemak, glikogen, mioglobin di dalam sel",
-     "id": "C12"
-    }
-   ],
-   "tts": {
-    "en": "[amused] So it keeps snacks. Small stores of fat and sugar, tucked inside the cell for the moments in between."
-   }
-  },
-  {
-   "id": "s36",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "The catch: the blood vessels that feed them run right through the muscle. Every squeeze pinches them nearly shut.",
-    "id": "Masalahnya, pembuluh darah yang memberi mereka makan menembus otot itu. Setiap remasan menjepitnya hampir tertutup."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the heart map: red vessels crown its surface and dive into the wall",
-     "scale": "map",
-     "motion": "vessels light up and branch inward",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "FEEDING VESSELS",
-       "word": "vessels"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "hero: a capillary between muscle cells pinched flat as they squeeze; red blood cells stall",
-     "scale": "inside",
-     "motion": "vessel narrows to a slit",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "PINCHED",
-       "word": "pinches"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
-     "id": "C10"
-    }
-   ],
-   "tts": {
-    "en": "[sighs] The catch: the blood vessels that feed them run right through the muscle. Every squeeze pinches them nearly shut."
-   }
-  },
-  {
-   "id": "s37",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "Imagine trying to eat lunch while someone pinches your straw a hundred thousand times a day.",
-    "id": "Bayangkan mencoba makan siang sementara seseorang menjepit sedotanmu seratus ribu kali sehari."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "metaphor: a drink with a straw that keeps getting pinched by a giant pair of fingers in rhythm",
-     "scale": "object",
-     "motion": "straw pinches, juice stops, releases, juice flows",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "PINCHED",
-       "word": "pinches"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
-     "id": "C10"
-    },
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Pada 75 denyut per menit: sekitar 108.000 per hari dan hampir 3 miliar dalam 75 tahun",
-     "id": "C02"
-    }
-   ],
-   "tts": {
-    "en": "[sarcastic] Imagine trying to eat lunch while someone pinches your straw a hundred thousand times a day."
-   }
-  },
-  {
-   "id": "s38",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "So the blood rushes in when the muscle relaxes. Your heart muscle eats between beats.",
-    "id": "Jadi darah mengalir deras saat otot rileks. Otot jantungmu makan di sela denyut."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "cells relax, the capillary springs open, red blood cells surge through",
-     "scale": "inside",
-     "motion": "flow surges",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "RELAXES",
-       "word": "relaxes"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "a beat rhythm under the scene: flow pulses bright in the gaps between beats",
-     "scale": "inside",
-     "motion": "two cycles",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "BETWEEN BEATS",
-       "word": "between"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
-     "id": "C10"
-    }
-   ],
-   "tts": {
-    "en": "[relieved] So the blood rushes in when the muscle relaxes. [excited] Your heart muscle eats between beats."
-   }
-  },
-  {
-   "id": "s39",
-   "role": "body",
-   "chapter": "Three problems",
-   "narration": {
-    "en": "People say the heart never rests. It actually rests every beat. That's when it eats.",
-    "id": "Orang bilang jantung tidak pernah istirahat. Sebenarnya ia istirahat di setiap denyut. Saat itulah ia makan."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "a ghost tag 'NEVER RESTS' over the heart map fades and is crossed out",
-     "scale": "map",
-     "motion": "tag dims, stroke crosses it",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "metaphor: a rower takes a quick sip between strokes",
-     "scale": "place",
-     "motion": "sip, then pull",
-     "transition": "wipe",
-     "labels": [
-      {
-       "text": "RESTS",
-       "word": "rests"
-      }
-     ]
-    },
-    {
-     "sentence": 3,
-     "show": "back to the rimmed cell, relaxed and glowing as blood flows beside it",
-     "scale": "inside",
-     "motion": "relax and flow in sync",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "EATS",
-       "word": "eats"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
-     "id": "C09"
-    },
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-     "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
-     "id": "C10"
-    }
-   ],
-   "tts": {
-    "en": "[playfully] People say the heart never rests. It actually rests every beat. [warmly] That's when it eats."
-   }
-  },
-  {
-   "id": "s40",
-   "role": "rehook",
-   "chapter": "The honest part",
-   "narration": {
-    "en": "So is a heart made of old cells a bad idea?",
-    "id": "Jadi, apakah jantung dari sel-sel tua itu ide yang buruk?"
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the axolotl sits on the rim of the heart map and tilts its head at the beating heart",
-     "scale": "map",
-     "motion": "axolotl blinks, gills sway",
-     "transition": "cut"
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
-     "id": "C21"
-    }
-   ],
-   "tts": {
-    "en": "[curious] So is a heart made of old cells a bad idea?"
-   }
-  },
-  {
-   "id": "s41",
-   "role": "body",
-   "chapter": "The honest part",
-   "narration": {
-    "en": "Not really. The number of muscle cells stays steady your whole life, and the cells around them refresh quickly.",
-    "id": "Tidak juga. Jumlah sel ototnya tetap stabil seumur hidupmu, dan sel-sel di sekitarnya cepat diperbarui."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the axolotl shrugs on the rim of the heart map",
-     "scale": "map",
-     "motion": "small shrug, gills sway",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "the 100-cell field stays full as an age marker slides along a lifetime line; small pale support cells between the muscle cells blink and refresh",
-     "scale": "inside",
-     "motion": "count stays the same while support cells swap out",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "STEADY",
-       "word": "steady"
-      },
-      {
-       "text": "REFRESH",
-       "word": "refresh"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pubmed.ncbi.nlm.nih.gov/26073943/",
-     "claim": "Jumlah kardiomiosit terbentuk sekitar kelahiran dan stabil sepanjang hidup",
-     "id": "C06"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Sel non-otot di jantung berganti sekitar 18% per tahun (median)",
-     "id": "C22"
-    }
-   ],
-   "tts": {
-    "en": "[reassuring] Not really. The number of muscle cells stays steady your whole life, and the cells around them refresh quickly."
-   }
-  },
-  {
-   "id": "s42",
-   "role": "body",
-   "chapter": "The honest part",
-   "narration": {
-    "en": "The cost is repair. When these muscle cells are damaged, they're very bad at fixing themselves or making new ones.",
-    "id": "Harganya ada di perbaikan. Saat sel otot ini rusak, mereka sangat buruk dalam memperbaiki diri atau membuat sel baru."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "one cell in the web dims to grey and stops; the gap stays empty while the neighbors keep working",
-     "scale": "inside",
-     "motion": "grey cell fades, no new cell arrives",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "REPAIR",
-       "word": "repair"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "the axolotl looks at the gap, gills drooping",
-     "scale": "inside",
-     "motion": "axolotl sighs",
-     "transition": "hold"
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Kardiomiosit yang rusak sangat terbatas kemampuannya memperbaiki diri atau membelah",
-     "id": "C08"
-    }
-   ],
-   "tts": {
-    "en": "[sighs] The cost is repair. When these muscle cells are damaged, they're very bad at fixing themselves or making new ones."
-   }
-  },
-  {
-   "id": "s43",
-   "role": "body",
-   "chapter": "The honest part",
-   "narration": {
-    "en": "Your crew is experienced. It just doesn't have a bench.",
-    "id": "Regumu berpengalaman. Hanya saja tidak punya pemain cadangan."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "metaphor: the rowing boat, its veteran crew pulling smoothly",
-     "scale": "place",
-     "motion": "oars dip in rhythm",
-     "transition": "wipe",
-     "labels": [
-      {
-       "text": "EXPERIENCED",
-       "word": "experienced"
-      }
-     ]
-    },
-    {
-     "sentence": 2,
-     "show": "the boat passes an empty bench on the riverbank where reserves would sit",
-     "scale": "place",
-     "motion": "the bench slides past, empty",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "NO BENCH",
-       "word": "bench"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Kardiomiosit yang rusak sangat terbatas kemampuannya memperbaiki diri atau membelah",
-     "id": "C08"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
-     "id": "C21"
-    }
-   ],
-   "tts": {
-    "en": "[warmly] Your crew is experienced. [dryly] It just doesn't have a bench."
-   }
-  },
-  {
-   "id": "s44",
-   "role": "payoff",
-   "chapter": "The same crew",
-   "narration": {
-    "en": "So put two fingers on your neck. Most of the cells making that pulse are as old as you are, and they still carry a little calendar from the year they were made.",
-    "id": "Jadi letakkan dua jari di lehermu. Sebagian besar sel yang membuat denyut itu seumur denganmu, dan mereka masih membawa kalender kecil dari tahun mereka dibuat."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "two fingers rest on a neck; the pulse lifts the skin gently",
-     "scale": "place",
-     "motion": "pulse taps under the fingers",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "dive along the pulse to the heart wall: amber cells beating; inside one nucleus the DNA year tag from the calendar glows again",
-     "scale": "inside",
-     "motion": "camera travels into the web and into one nucleus, the tag lights",
-     "transition": "push",
-     "labels": [
-      {
-       "text": "YOUR AGE",
-       "word": "old"
-      },
-      {
-       "text": "CALENDAR",
-       "word": "calendar"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
-     "id": "C20"
-    },
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
-     "id": "C21"
-    }
-   ],
-   "tts": {
-    "en": "[softly] So put two fingers on your neck. [warmly] Most of the cells making that pulse are as old as you are, and they still carry a little calendar from the year they were made."
-   }
-  },
-  {
-   "id": "s45",
-   "role": "payoff",
-   "chapter": "The same crew",
-   "narration": {
-    "en": "Statistically, you've known these cells longer than any friend, any phone, or any haircut.",
-    "id": "Secara statistik, kamu mengenal sel-sel ini lebih lama dari teman, ponsel, atau potongan rambut mana pun."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "a quick montage strip: a childhood friend photo, a stack of old phones, a row of haircut silhouettes, all fading while the heart keeps beating",
-     "scale": "place",
-     "motion": "items fade one by one, the heart glow stays",
-     "transition": "cut",
-     "labels": [
-      {
-       "text": "LONGER",
-       "word": "longer"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
-     "id": "C21"
-    }
-   ],
-   "tts": {
-    "en": "[amused] Statistically, you've known these cells longer than any friend, any phone, or any haircut."
-   }
-  },
-  {
-   "id": "s46",
-   "role": "payoff",
-   "chapter": "The same crew",
-   "narration": {
-    "en": "Same crew. Same boat. Since the very beginning.",
-    "id": "Regu yang sama. Perahu yang sama. Sejak awal."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "metaphor: the rowing boat at dawn, the rimmed rower among the same crew, far from any dock",
-     "scale": "place",
-     "motion": "boat glides, camera pulls back wide",
-     "transition": "wipe",
-     "labels": [
-      {
-       "text": "SAME CREW",
-       "word": "crew"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-     "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
-     "id": "C21"
-    }
-   ],
-   "tts": {
-    "en": "[emotional, slow] Same crew. Same boat. Since the very beginning."
-   }
-  },
-  {
-   "id": "s47",
-   "role": "cta",
-   "chapter": "The same crew",
-   "narration": {
-    "en": "Which leaves one question: who is that little patch shouting row? That's the next cell we'll follow, the pacemaker.",
-    "id": "Tinggal satu pertanyaan: siapa sekelompok kecil sel yang berteriak mendayung itu? Itulah sel berikutnya yang akan kita ikuti, sel pacu."
-   },
-   "shots": [
-    {
-     "sentence": 1,
-     "show": "the heart map; the pacemaker patch glows and sends a ring",
-     "scale": "map",
-     "motion": "ring spreads over the heart",
-     "transition": "cut"
-    },
-    {
-     "sentence": 2,
-     "show": "the axolotl points at the glowing patch",
-     "scale": "map",
-     "motion": "axolotl gestures, gills perk up",
-     "transition": "hold",
-     "labels": [
-      {
-       "text": "PACEMAKER",
-       "word": "pacemaker"
-      }
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-     "claim": "Nodus SA memicu sekitar 80 sampai 100 kali per menit tanpa kendali saraf atau hormon",
-     "id": "C14"
-    }
-   ],
-   "tts": {
-    "en": "[curious] Which leaves one question: who is that little patch shouting row? [excited] That's the next cell we'll follow, the pacemaker."
-   }
-  }
- ],
- "sources": [
-  {
-   "scene": "s01",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
-   "claim": "Lapisan terluar kulit diganti seluruhnya dalam sekitar 4 minggu",
-   "id": "C17"
-  },
-  {
-   "scene": "s01",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair",
-   "claim": "Patah tulang sembuh lewat kalus dan remodeling, sering tanpa bekas dari luar",
-   "id": "C18"
-  },
-  {
-   "scene": "s02",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-   "claim": "Di usia 50 sekitar 60% kardiomiosit berasal dari sekitar kelahiran; mayoritas tidak pernah diganti",
-   "id": "C21"
-  },
-  {
-   "scene": "s02",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
-   "claim": "Sel otot jantung bercabang, berlurik, umumnya satu inti di tengah",
-   "id": "C03"
-  },
-  {
-   "scene": "s03",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-   "claim": "Uji bom Perang Dingin melonjakkan karbon-14 atmosfer; turun setelah traktat 1963; kadar di tubuh mencerminkan atmosfer lewat tumbuhan dan makanan",
-   "id": "C19"
-  },
-  {
-   "scene": "s10",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-   "claim": "Karbon-14 di DNA menandai kapan DNA sel dibuat; diukur pada inti kardiomiosit bilik kiri",
-   "id": "C20"
-  },
-  {
-   "scene": "s14",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-   "claim": "Pergantian kardiomiosit sekitar 1% per tahun di usia 20 dan 0,3% di usia 75; kurang dari 50% diganti seumur hidup",
-   "id": "C07"
-  },
-  {
-   "scene": "s18",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
-   "claim": "Sel darah merah hidup sekitar 120 hari",
-   "id": "C23"
-  },
-  {
-   "scene": "s20",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-   "claim": "Pada 75 denyut per menit: sekitar 108.000 per hari dan hampir 3 miliar dalam 75 tahun",
-   "id": "C02"
-  },
-  {
-   "scene": "s21",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-   "claim": "Nodus SA memicu sekitar 80 sampai 100 kali per menit tanpa kendali saraf atau hormon",
-   "id": "C14"
-  },
-  {
-   "scene": "s22",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-   "claim": "Otot bilik kiri jauh lebih tebal karena mendorong ke sirkuit tubuh",
-   "id": "C15"
-  },
-  {
-   "scene": "s22",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-   "claim": "Jantung seukuran kepalan; sekitar 5,25 liter per menit",
-   "id": "C16"
-  },
-  {
-   "scene": "s23",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-   "claim": "Sel tersambung di ujungnya lewat diskus interkalaris; sambungan celah meloloskan ion dan menyinkronkan kontraksi",
-   "id": "C04"
-  },
-  {
-   "scene": "s23",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-   "claim": "Periode refrakter panjang (absolut sekitar 200 ms) mencegah tetani",
-   "id": "C09"
-  },
-  {
-   "scene": "s23",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
-   "claim": "Aliran darah koroner memuncak saat otot rileks dan hampir berhenti saat memeras",
-   "id": "C10"
-  },
-  {
-   "scene": "s25",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
-   "claim": "Desmosom menambatkan ujung sel agar tidak tercabut saat memeras",
-   "id": "C05"
-  },
-  {
-   "scene": "s34",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-   "claim": "Mitokondria melimpah; ATP terutama dari respirasi aerob",
-   "id": "C11"
-  },
-  {
-   "scene": "s34",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-   "claim": "Bahan bakar asam lemak dan glukosa; simpanan lemak, glikogen, mioglobin di dalam sel",
-   "id": "C12"
-  },
-  {
-   "scene": "s41",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26073943/",
-   "claim": "Jumlah kardiomiosit terbentuk sekitar kelahiran dan stabil sepanjang hidup",
-   "id": "C06"
-  },
-  {
-   "scene": "s41",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/",
-   "claim": "Sel non-otot di jantung berganti sekitar 18% per tahun (median)",
-   "id": "C22"
-  },
-  {
-   "scene": "s42",
-   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
-   "claim": "Kardiomiosit yang rusak sangat terbatas kemampuannya memperbaiki diri atau membelah",
-   "id": "C08"
-  }
- ],
- "voice": {
-  "en": {
-   "model_id": "eleven_v3",
-   "voice_settings": {
-    "stability": 0.5
-   },
-   "catatan": "Arah emosi lewat audio tag ElevenLabs v3 di scenes[].tts.en; narasi dan caption tetap memakai narration.en tanpa tag. stability 0.5 = Natural (0 Creative lebih ekspresif tapi kurang stabil)."
-  }
- }
 }

@@ -1,0 +1,241 @@
+{
+ "_catatan": "Gate still (PIPELINE.md Mesin R3 10). Agent mengisi skor 1-5 per dimensi dan lulus; kreator mengisi kreator.disetujui setelah melihat still.",
+ "scenes": {
+  "s02": {
+   "still": [
+    "produksi/render/T07/003/stills/s02-Master16x9-shot1.png",
+    "produksi/render/T07/003/stills/s02-Master16x9-shot2.png"
+   ],
+   "skor": {
+    "siluet": 3,
+    "kompleksitas": 4,
+    "hierarki": 3,
+    "material": 4,
+    "cahaya": 4,
+    "lingkungan": 4,
+    "komposisi": 3,
+    "kedalaman": 4,
+    "akurasi": 3,
+    "polesan": 3
+   },
+   "catatan": "Putaran 1 (JPEG 760 px, dibandingkan dengan target P01b putaran 7). Dunia dinding jantung terbaca; protagonis tenggelam, bayangan jantung bayi tidak muncul.",
+   "kritik": [
+    {
+     "masalah": "protagonis sama terang dengan tetangga, rim kuning hanya dua pita tipis",
+     "penyebab": "w dan haze tetangga sama dengan protagonis",
+     "perbaikan": "rim mengelilingi badan, tetangga dipudarkan 0,4",
+     "hasil": ""
+    },
+    {
+     "masalah": "ujung sel yang bersambung memperlihatkan lubang persegi gelap",
+     "penyebab": "path ujung kanan adalah cermin ujung kiri, bukan salinannya; offset y tiap sel bergoyang",
+     "perbaikan": "ujung kanan = ujung kiri digeser L; goyang y dibuang; jarak mengikuti skala kontraksi",
+     "hasil": ""
+    },
+    {
+     "masalah": "bayangan jantung bayi dan perubahan shot 2 tidak tampak",
+     "penyebab": "transisi hold menggabungkan shot; hanya komponen shot pertama yang dirender, dan hantu berada di belakang sel",
+     "perbaikan": "satu komponen untuk dua kalimat; hantu di celah gelap kiri atas di depan tetangga",
+     "hasil": ""
+    },
+    {
+     "masalah": "lurik terbaca seperti kain bergaris",
+     "penyebab": "25 pita gelap berkontras tinggi",
+     "perbaikan": "19 pita, opasitas diturunkan",
+     "hasil": ""
+    }
+   ],
+   "lulus": false,
+   "riwayat": []
+  },
+  "s10": {
+   "still": [
+    "produksi/render/T07/003/stills/s10-Master16x9-shot1.png",
+    "produksi/render/T07/003/stills/s10-Master16x9-shot2.png"
+   ],
+   "skor": {
+    "siluet": 3,
+    "kompleksitas": 3,
+    "hierarki": 3,
+    "material": 3,
+    "cahaya": 3,
+    "lingkungan": 3,
+    "komposisi": 3,
+    "kedalaman": 3,
+    "akurasi": 3,
+    "polesan": 3
+   },
+   "catatan": "Putaran 1 (JPEG 760 px, dibandingkan dengan target P01b putaran 7). Kurva dan kalender terbaca; sepertiga bawah kosong; sel membelah terbaca sebagai lambang tak hingga.",
+   "kritik": [
+    {
+     "masalah": "puncak kurva runcing seperti grafik; tanah datar kosong",
+     "penyebab": "kadar() dua potong dengan sudut tajam; tidak ada benda tengah",
+     "perbaikan": "puncak dibulatkan; air dengan pantulan pita, pengamat kecil, dan pohon",
+     "hasil": ""
+    },
+    {
+     "masalah": "sel membelah terbaca seperti simbol tak hingga",
+     "penyebab": "leher terlalu dalam, dua cuping simetris sempurna",
+     "perbaikan": "leher lebih lebar, bentuk asimetris, organel; butir karbon terus masuk dari luar",
+     "hasil": ""
+    }
+   ],
+   "lulus": false,
+   "riwayat": []
+  },
+  "s11": {
+   "still": [
+    "produksi/render/T07/003/stills/s11-Master16x9-shot1.png",
+    "produksi/render/T07/003/stills/s11-Master16x9-shot2.png"
+   ],
+   "skor": {
+    "siluet": 4,
+    "kompleksitas": 4,
+    "hierarki": 4,
+    "material": 4,
+    "cahaya": 4,
+    "lingkungan": 3,
+    "komposisi": 3,
+    "kedalaman": 3,
+    "akurasi": 3,
+    "polesan": 3
+   },
+   "catatan": "Putaran 1 (JPEG 760 px, dibandingkan dengan target P01b putaran 7). Potret sel kuat; label berjajar di atas, tidak menempel pada bagiannya; shot 2 tidak memperlihatkan inti berDNA.",
+   "kritik": [
+    {
+     "masalah": "label BRANCHED, STRIPED, NUCLEUS jauh dari bagiannya, kamera tidak mendekati inti",
+     "penyebab": "hold: opsi shot kedua diabaikan engine",
+     "perbaikan": "satu komponen dan satu opsi shot; posisi label dalam koordinat dunia",
+     "hasil": ""
+    },
+    {
+     "masalah": "latar hampir kosong",
+     "penyebab": "anyaman jauh terlalu buram dan gelap",
+     "perbaikan": "anyaman jauh diperjelas, sel pendukung dan kapiler jauh ditambah",
+     "hasil": ""
+    }
+   ],
+   "lulus": false,
+   "riwayat": []
+  },
+  "s25": {
+   "still": [
+    "produksi/render/T07/003/stills/s25-Master16x9-shot1.png"
+   ],
+   "skor": {
+    "siluet": 4,
+    "kompleksitas": 4,
+    "hierarki": 4,
+    "material": 4,
+    "cahaya": 3,
+    "lingkungan": 3,
+    "komposisi": 4,
+    "kedalaman": 3,
+    "akurasi": 4,
+    "polesan": 3
+   },
+   "catatan": "Putaran 1 (JPEG 760 px, dibandingkan dengan target P01b putaran 7). Paku keling berserat dan pintu kecil terbaca; label terpotong di tepi atas; sinyal lemah.",
+   "kritik": [
+    {
+     "masalah": "label RIVETS dan TINY DOORS terpotong",
+     "penyebab": "posisi label koordinat dunia, kamera zoom 1,3",
+     "perbaikan": "posisi dihitung ulang dari kamera akhir",
+     "hasil": ""
+    },
+    {
+     "masalah": "sinyal yang melompat hampir tidak terlihat",
+     "penyebab": "partikel radius 9",
+     "perbaikan": "partikel dan pendar diperbesar",
+     "hasil": ""
+    }
+   ],
+   "lulus": false,
+   "riwayat": []
+  },
+  "s36": {
+   "still": [
+    "produksi/render/T07/003/stills/s36-Master16x9-shot1.png",
+    "produksi/render/T07/003/stills/s36-Master16x9-shot2.png"
+   ],
+   "skor": {
+    "siluet": 2,
+    "kompleksitas": 3,
+    "hierarki": 3,
+    "material": 3,
+    "cahaya": 3,
+    "lingkungan": 3,
+    "komposisi": 3,
+    "kedalaman": 3,
+    "akurasi": 3,
+    "polesan": 2
+   },
+   "catatan": "Putaran 1 (JPEG 760 px, dibandingkan dengan target P01b putaran 7). Shot 1 jantung terbaca sebagai hati simbol bergaris tepi; shot 2 kapiler terjepit terbaca jelas, sambungan sel berlubang.",
+   "kritik": [
+    {
+     "masalah": "jantung terbaca sebagai ikon hati",
+     "penyebab": "pembuluh digambar mengikuti kontur dan sekat dengan lebar tetap; siluet simetris",
+     "perbaikan": "siluet anatomis (serambi, apeks miring), pembuluh meruncing berkelok dari pangkal aorta, ranting masuk ke dinding",
+     "hasil": ""
+    },
+    {
+     "masalah": "bayangan di alas terbaca lubang",
+     "penyebab": "elips tajam",
+     "perbaikan": "bayangan diburamkan",
+     "hasil": ""
+    },
+    {
+     "masalah": "sambungan sel berlubang persegi (shot 2)",
+     "penyebab": "ujung bertangga tidak saling mengunci",
+     "perbaikan": "ikut perbaikan path ujung",
+     "hasil": ""
+    }
+   ],
+   "lulus": false,
+   "riwayat": []
+  },
+  "s46": {
+   "still": [
+    "produksi/render/T07/003/stills/s46-Master16x9-shot1.png"
+   ],
+   "skor": {
+    "siluet": 4,
+    "kompleksitas": 3,
+    "hierarki": 3,
+    "material": 3,
+    "cahaya": 4,
+    "lingkungan": 3,
+    "komposisi": 3,
+    "kedalaman": 3,
+    "akurasi": 4,
+    "polesan": 3
+   },
+   "catatan": "Putaran 1 (JPEG 760 px, dibandingkan dengan target P01b putaran 7). Fajar dan perahu terbaca; label terpotong; separuh bawah datar; pendayung seragam kaku.",
+   "kritik": [
+    {
+     "masalah": "label SAME CREW terpotong",
+     "penyebab": "posisi koordinat dunia saat zoom 1,22",
+     "perbaikan": "posisi dihitung ulang",
+     "hasil": ""
+    },
+    {
+     "masalah": "air separuh bawah kosong",
+     "penyebab": "hanya garis riak tipis",
+     "perbaikan": "pantulan perahu dan jaket, pita ombak, buih depan diperkuat",
+     "hasil": ""
+    },
+    {
+     "masalah": "pendayung seperti pion",
+     "penyebab": "tanpa kaki, lengan tidak memegang dayung",
+     "perbaikan": "lengan ke pegangan dayung, lutut, variasi tinggi kecil",
+     "hasil": ""
+    }
+   ],
+   "lulus": false,
+   "riwayat": []
+  }
+ },
+ "kreator": {
+  "disetujui": false
+ },
+ "dirender": "2026-12-05T12:37:43.643Z"
+}
