@@ -54,7 +54,7 @@ Judul dan hook diganti kreator 2026-12-05 (judul lama terasa datar; bom karbon C
 
 Kutipan dari teks halaman yang dibuka di browser bawaan 2026-12-05 (disaring per kalimat; PubMed 26073943 hanya abstrak). Tidak ada peninjau berlatar biologi.
 
-Sumber: [OS191] https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy · [OS192] https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity · [OS195] https://openstax.org/books/anatomy-and-physiology-2e/pages/19-5-development-of-the-heart · [OS107] https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue · [B09] https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/ · [B15] https://pubmed.ncbi.nlm.nih.gov/26073943/ · [OS51] https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin · [OS65] https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair
+Sumber: [OS191] https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy · [OS192] https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity · [OS195] https://openstax.org/books/anatomy-and-physiology-2e/pages/19-5-development-of-the-heart · [OS107] https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue · [B09] https://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/ · [B15] https://pubmed.ncbi.nlm.nih.gov/26073943/ · [OS183] https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes · [OS51] https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin · [OS65] https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair
 
 | id | Klaim | Sumber | Kutipan | Status | Catatan |
 | --- | --- | --- | --- | --- | --- |
@@ -80,6 +80,7 @@ Sumber: [OS191] https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-
 | C20 | Karbon-14 masuk ke DNA saat sel membelah, sehingga kadarnya menandai "tanggal lahir" sel; dipakai pada inti sel otot jantung dari bilik kiri | B09 | "allows retrospective birth dating"; "cells from the left ventricle myocardium" | disederhanakan | "saat DNA dibuat" disebut "saat sel lahir" |
 | C21 | Di usia 50, sekitar 60% kardiomiosit masih berasal dari sekitar waktu lahir; dengan laju ini mayoritas tidak pernah diganti sepanjang hidup | B09 | "At the age of 50, 60% of the cardiomyocytes remain from the time around birth"; "the majority of cardiomyocytes will never be exchanged" | terverifikasi | angka model 2009; B15 merevisi laju, kesimpulan "mayoritas tetap" sama |
 | C22 | Sel non-otot di jantung jauh lebih cepat berganti: median sekitar 18% per tahun | B09 | "median annual turnover of 18%" | terverifikasi | jantung bukan organ yang semuanya tua |
+| C23 | Sel darah merah hidup sekitar 120 hari | OS183 | klaim yang sama dipakai di siklus 001 | terverifikasi | pembanding: "about four months" |
 
 **Subjek yang akan digambar:** kardiomiosit (L1) memanjang bercabang, berlurik, satu inti, penuh mitokondria (C03, C11); ujungnya diskus interkalaris dengan pintu kecil dan paku pengikat (C04, C05); tetangga membentuk jalinan; kapiler yang terjepit saat memeras (C10); gelombang sinyal dari sel pacu (C14); peta tetap: jantung seukuran kepalan dengan posisi sel di dinding kiri (C15, C16).
 

@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 003-sel-jantung
-langkah_berikutnya: "siklus 003: kreator menilai draf naskah versi 2 (gaya in a nutshell, 34 scene, sekitar 5 menit); lalu 03-visual.json versi 2, gate anti-slop teks EN dan ID, persetujuan. Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
-menunggu_keputusan: "Naskah 003 versi 2 (in a nutshell): setujui narasi? Durasi sekitar 5 menit (di bawah 8-10): (A) terima sebagai long-form pendek, (B) tambah contoh tanpa konsep baru sampai sekitar 7 menit. Rekomendasi A"
+langkah_berikutnya: "siklus 003: kreator menilai naskah versi 3 (47 scene, sekitar 7 menit, humor kering, emosi suara v3); lalu 03-visual.json versi 2, gate anti-slop teks EN dan ID, persetujuan. Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
+menunggu_keputusan: "Naskah 003 versi 3: setujui narasi dan arah emosi suara (eleven_v3)?"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
@@ -58,7 +58,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | --- | --- | --- | --- | --- |
 | 001 | Sel darah merah tanpa inti (V2 variasi A) | tayang | 2026-12-03 (master), 2026-12-04 (S1, S2) | Uji A/B judul: The Cell That Throws Away Its Brain vs Why Would a Cell Delete Its Own DNA?; alur sudut A |
 | 002 | Serpihan dan neutrofil (V2 variasi B) | tayang | 2026-12-05 (master); S1 terjadwal 2026-12-07, S2 2026-12-08 | Judul tayang: Inside the Microscopic Siege Triggered by One Tiny Splinter. Sudut A: garis waktu menit sampai hari 4, nanah bersyarat infeksi, pendalaman keluar pembuluh; 45 scene, 1.391 kata, nada perang; uji A/B "You Just Got a Splinter. Here's What Happens Next" vs "The Cell That Squeezes Out of Your Blood" |
-| 003 | Sel otot jantung (long-form, di luar paket V2) | naskah | - | Judul kerja It Took Nuclear Bombs to Learn How Old Your Heart Cells Are; draf v2 34 scene gaya in a nutshell, pertama memakai aturan uji detik 20-60 |
+| 003 | Sel otot jantung (long-form, di luar paket V2) | naskah | - | Judul kerja It Took Nuclear Bombs to Learn How Old Your Heart Cells Are; draf v3 47 scene in a nutshell + humor kering + emosi suara v3; pertama memakai aturan uji detik 20-60 |
 
 ## Keputusan
 
@@ -83,6 +83,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-05 | Siklus 003 judul kerja diganti ke "It Took Nuclear Bombs to Learn How Old Your Heart Cells Are", hook kontras pulih vs tidak pulih dengan bom karbon (C07) | Keputusan kreator setelah menilai feedback judul dan hook | siklus/003-sel-jantung/01-riset-viral.md |
 | 2026-12-05 | Naskah 003 disusun tanpa blok fondasi: sesudah hook langsung ke cerita bom (aturan uji detik 20 sampai 60) | Permintaan kreator soal retensi; T02 001 turun dari 70% ke 50% di detik 21 sampai 48 saat blok pemain dan peta jalan | hasil/learnings-global.md |
 | 2026-12-05 | Naskah 003 ditulis ulang gaya "in a nutshell": angka dipangkas jadi 4, konsep baru 6, kalsium dan mitokondria tidak diucapkan | Arahan kreator: tetap asik dan seru, jangan terlalu kompleks | siklus/003-sel-jantung/03-naskah.md |
+| 2026-12-05 | Naskah 003 versi 3: durasi ditambah lewat contoh dan humor kering tanpa konsep baru; suara memakai ElevenLabs eleven_v3 dengan audio tag per scene (opt-in di tts.mjs) | Permintaan kreator: VO monoton, tambah durasi dan humor | produksi/PIPELINE.md |
 
 ## Log
 
