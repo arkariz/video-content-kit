@@ -3,7 +3,7 @@
 **Judul kerja:** It Took Nuclear Bombs to Learn How Old Your Heart Cells Are  
 **Janji:** Setelah menonton, penonton bisa menjelaskan kenapa sebagian besar sel otot jantungnya seumur dengan dirinya, bagaimana karbon-14 dari uji bom nuklir menjadi cap tanggal di DNA sel itu, dan tiga cara satu sel bertahan: berpegangan pada tetangganya, jeda supaya tidak kram, dan makan di sela denyut. Penutupnya mengungkap bahwa denyut di lehermu dikerjakan sel yang sebagian besar sudah ada sejak kamu lahir.
 
-Status: draf versi 3 (in a nutshell + humor kering + arah emosi suara, revisi kreator 2026-12-05), menunggu persetujuan. 47 scene, 995 kata Inggris (sasaran sekitar 7 menit setelah TTS). `03-visual.json` dan gate anti-slop teks belum dijalankan.
+Status: draf versi 3 (in a nutshell + humor kering + arah emosi suara, revisi kreator 2026-12-05), **disetujui kreator 2026-12-05**. 47 scene, 995 kata Inggris (sasaran sekitar 7 menit setelah TTS). `03-visual.json` dan gate anti-slop teks belum dijalankan.
 
 Perubahan dari versi 2: 13 scene baru (contoh, logika detektif 1940, pembanding sel darah merah, ember cat, lelucon kering), "cramp" diganti "lock up", dan baris **Suara** per scene untuk ElevenLabs v3 (`tts.en`). Baris Suara hanya untuk TTS; caption memakai baris EN.
 

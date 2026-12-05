@@ -87,3 +87,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-05: Siklus 003: klaim C17-C22 (OpenStax kulit dan tulang, Bergmann 2009), brief, 03-script.json dan 03-naskah.md draf (41 scene, 979 kata). Urutan mengikuti aturan uji baru detik 20 sampai 60. Berikutnya: penilaian kreator, 03-visual.json, anti-slop.
 - 2026-12-05: Naskah 003 versi 2 gaya "in a nutshell" (arahan kreator): 34 scene, 725 kata, 4 angka, 6 konsep baru. Berikutnya: penilaian kreator, 03-visual.json, anti-slop.
 - 2026-12-05: Naskah 003 versi 3: 47 scene, sekitar 1.000 kata, humor kering, klaim C23, arah emosi suara (tts.en) untuk eleven_v3. tts.mjs mendukung voice/tts opt-in; uji satu kalimat v3 berhasil. Berikutnya: penilaian kreator, 03-visual.json, anti-slop.
+- 2026-12-05: Kreator menyetujui naskah 003 versi 3. Berikutnya: 03-visual.json, gate kesiapan visual, anti-slop teks, lalu produksi.
