@@ -9,7 +9,7 @@ bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa T
 jam_per_minggu: 7
 siklus_aktif: 003-sel-jantung
 langkah_berikutnya: "siklus 003: still hero s02, s10, s11, s25, s36, s46 putaran 4 menunggu persetujuan arah dari kreator (hasil/review/T07-003-hero/hero-16x9.jpg); sesudah itu 41 scene lain (TTS EN sisanya, kode, putaran still). Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
-menunggu_keputusan: "siklus 003: setujui arah visual still hero, atau sebutkan scene yang diubah (s10 dan s36 masih di bawah ambang gate menurut agen)"
+menunggu_keputusan: "siklus 003: setujui arah visual still hero, atau sebutkan scene yang diubah (s10, s25, s36, s46 masih di bawah ambang gate menurut agen)"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
