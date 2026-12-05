@@ -4,7 +4,9 @@
   "s02": {
    "still": [
     "produksi/render/T07/003/stills/s02-Master16x9-shot1.png",
-    "produksi/render/T07/003/stills/s02-Master16x9-shot2.png"
+    "produksi/render/T07/003/stills/s02-Master16x9-shot2.png",
+    "produksi/render/T07/003/stills/s02-Short9x16-shot1.png",
+    "produksi/render/T07/003/stills/s02-Short9x16-shot2.png"
    ],
    "skor": {
     "siluet": 4,
@@ -18,15 +20,8 @@
     "akurasi": 4,
     "polesan": 4
    },
-   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Protagonis menonjol, anyaman saling mengunci, bayangan jantung bayi terbaca sebagai penanda waktu.",
-   "kritik": [
-    {
-     "masalah": "9:16 bayangan jantung terpotong dan tertutup label",
-     "penyebab": "posisi tegak terlalu tinggi dan ke tepi",
-     "perbaikan": "diturunkan",
-     "hasil": "diterapkan sesudah penilaian, dicek di putaran 4"
-    }
-   ],
+   "catatan": "Putaran 4: isi sama dengan putaran 3 kecuali penempatan 9:16 (s02, s10) dan label s25. Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Protagonis menonjol, anyaman saling mengunci, bayangan jantung bayi terbaca sebagai penanda waktu.",
+   "kritik": [],
    "lulus": true,
    "riwayat": [
     {
@@ -106,13 +101,45 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 3,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-3/s02-Master16x9-shot1.jpg",
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-3/s02-Master16x9-shot2.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 4,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 4,
+      "kedalaman": 4,
+      "akurasi": 4,
+      "polesan": 4
+     },
+     "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Protagonis menonjol, anyaman saling mengunci, bayangan jantung bayi terbaca sebagai penanda waktu.",
+     "kritik": [
+      {
+       "masalah": "9:16 bayangan jantung terpotong dan tertutup label",
+       "penyebab": "posisi tegak terlalu tinggi dan ke tepi",
+       "perbaikan": "diturunkan",
+       "hasil": "diterapkan; terlihat di putaran 4"
+      }
+     ],
+     "lulus": true
     }
    ]
   },
   "s10": {
    "still": [
     "produksi/render/T07/003/stills/s10-Master16x9-shot1.png",
-    "produksi/render/T07/003/stills/s10-Master16x9-shot2.png"
+    "produksi/render/T07/003/stills/s10-Master16x9-shot2.png",
+    "produksi/render/T07/003/stills/s10-Short9x16-shot1.png",
+    "produksi/render/T07/003/stills/s10-Short9x16-shot2.png"
    ],
    "skor": {
     "siluet": 4,
@@ -126,15 +153,8 @@
     "akurasi": 4,
     "polesan": 3
    },
-   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Kalender sepanjang kurva dan tanah berlapis terbaca; sel membelah masih cenderung simetris dan polos.",
-   "kritik": [
-    {
-     "masalah": "9:16 angka tahun tertimpa caption",
-     "penyebab": "papan tahun di bawah garis tanah",
-     "perbaikan": "papan tahun dinaikkan pada tegak",
-     "hasil": "diterapkan sesudah penilaian, dicek di putaran 4"
-    }
-   ],
+   "catatan": "Putaran 4: isi sama dengan putaran 3 kecuali penempatan 9:16 (s02, s10) dan label s25. Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Kalender sepanjang kurva dan tanah berlapis terbaca; sel membelah masih cenderung simetris dan polos.",
+   "kritik": [],
    "lulus": false,
    "riwayat": [
     {
@@ -208,13 +228,45 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 3,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-3/s10-Master16x9-shot1.jpg",
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-3/s10-Master16x9-shot2.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 3,
+      "hierarki": 4,
+      "material": 3,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 4,
+      "kedalaman": 4,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Kalender sepanjang kurva dan tanah berlapis terbaca; sel membelah masih cenderung simetris dan polos.",
+     "kritik": [
+      {
+       "masalah": "9:16 angka tahun tertimpa caption",
+       "penyebab": "papan tahun di bawah garis tanah",
+       "perbaikan": "papan tahun dinaikkan pada tegak",
+       "hasil": "diterapkan; terlihat di putaran 4"
+      }
+     ],
+     "lulus": false
     }
    ]
   },
   "s11": {
    "still": [
     "produksi/render/T07/003/stills/s11-Master16x9-shot1.png",
-    "produksi/render/T07/003/stills/s11-Master16x9-shot2.png"
+    "produksi/render/T07/003/stills/s11-Master16x9-shot2.png",
+    "produksi/render/T07/003/stills/s11-Short9x16-shot1.png",
+    "produksi/render/T07/003/stills/s11-Short9x16-shot2.png"
    ],
    "skor": {
     "siluet": 4,
@@ -228,7 +280,7 @@
     "akurasi": 4,
     "polesan": 4
    },
-   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Potret sel dengan label pada bagiannya.",
+   "catatan": "Putaran 4: isi sama dengan putaran 3 kecuali penempatan 9:16 (s02, s10) dan label s25. Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Potret sel dengan label pada bagiannya.",
    "kritik": [],
    "lulus": true,
    "riwayat": [
@@ -297,12 +349,36 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 3,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-3/s11-Master16x9-shot1.jpg",
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-3/s11-Master16x9-shot2.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 4,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 4,
+      "kedalaman": 3,
+      "akurasi": 4,
+      "polesan": 4
+     },
+     "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Potret sel dengan label pada bagiannya.",
+     "kritik": [],
+     "lulus": true
     }
    ]
   },
   "s25": {
    "still": [
-    "produksi/render/T07/003/stills/s25-Master16x9-shot1.png"
+    "produksi/render/T07/003/stills/s25-Master16x9-shot1.png",
+    "produksi/render/T07/003/stills/s25-Short9x16-shot1.png"
    ],
    "skor": {
     "siluet": 4,
@@ -316,15 +392,8 @@
     "akurasi": 4,
     "polesan": 4
    },
-   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Paku keling berserat dan pintu kecil terbaca; sinyal kuning melompat. Lingkungan sengaja rapat karena pembesaran sambungan.",
-   "kritik": [
-    {
-     "masalah": "9:16 label saling menimpa",
-     "penyebab": "dua label pada y sama",
-     "perbaikan": "TINY DOORS diturunkan",
-     "hasil": "diterapkan sesudah penilaian, dicek di putaran 4"
-    }
-   ],
+   "catatan": "Putaran 4: isi sama dengan putaran 3 kecuali penempatan 9:16 (s02, s10) dan label s25. Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Paku keling berserat dan pintu kecil terbaca; sinyal kuning melompat. Lingkungan sengaja rapat karena pembesaran sambungan.",
+   "kritik": [],
    "lulus": false,
    "riwayat": [
     {
@@ -390,13 +459,44 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 3,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-3/s25-Master16x9-shot1.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 4,
+      "cahaya": 4,
+      "lingkungan": 3,
+      "komposisi": 4,
+      "kedalaman": 3,
+      "akurasi": 4,
+      "polesan": 4
+     },
+     "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Paku keling berserat dan pintu kecil terbaca; sinyal kuning melompat. Lingkungan sengaja rapat karena pembesaran sambungan.",
+     "kritik": [
+      {
+       "masalah": "9:16 label saling menimpa",
+       "penyebab": "dua label pada y sama",
+       "perbaikan": "TINY DOORS diturunkan",
+       "hasil": "diterapkan; terlihat di putaran 4"
+      }
+     ],
+     "lulus": false
     }
    ]
   },
   "s36": {
    "still": [
     "produksi/render/T07/003/stills/s36-Master16x9-shot1.png",
-    "produksi/render/T07/003/stills/s36-Master16x9-shot2.png"
+    "produksi/render/T07/003/stills/s36-Master16x9-shot2.png",
+    "produksi/render/T07/003/stills/s36-Short9x16-shot1.png",
+    "produksi/render/T07/003/stills/s36-Short9x16-shot2.png"
    ],
    "skor": {
     "siluet": 3,
@@ -410,7 +510,7 @@
     "akurasi": 4,
     "polesan": 3
    },
-   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Kapiler terjepit sangat jelas; jantung peta masih bergaya ikon dan pembuluhnya mirip garis hias.",
+   "catatan": "Putaran 4: isi sama dengan putaran 3 kecuali penempatan 9:16 (s02, s10) dan label s25. Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Kapiler terjepit sangat jelas; jantung peta masih bergaya ikon dan pembuluhnya mirip garis hias.",
    "kritik": [],
    "lulus": false,
    "riwayat": [
@@ -491,12 +591,36 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 3,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-3/s36-Master16x9-shot1.jpg",
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-3/s36-Master16x9-shot2.jpg"
+     ],
+     "skor": {
+      "siluet": 3,
+      "kompleksitas": 4,
+      "hierarki": 4,
+      "material": 3,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 4,
+      "kedalaman": 3,
+      "akurasi": 4,
+      "polesan": 3
+     },
+     "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Kapiler terjepit sangat jelas; jantung peta masih bergaya ikon dan pembuluhnya mirip garis hias.",
+     "kritik": [],
+     "lulus": false
     }
    ]
   },
   "s46": {
    "still": [
-    "produksi/render/T07/003/stills/s46-Master16x9-shot1.png"
+    "produksi/render/T07/003/stills/s46-Master16x9-shot1.png",
+    "produksi/render/T07/003/stills/s46-Short9x16-shot1.png"
    ],
    "skor": {
     "siluet": 4,
@@ -510,7 +634,7 @@
     "akurasi": 4,
     "polesan": 4
    },
-   "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Regu dan fajar terbaca; pendayung sederhana tanpa wajah.",
+   "catatan": "Putaran 4: isi sama dengan putaran 3 kecuali penempatan 9:16 (s02, s10) dan label s25. Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Regu dan fajar terbaca; pendayung sederhana tanpa wajah.",
    "kritik": [],
    "lulus": false,
    "riwayat": [
@@ -583,6 +707,28 @@
       }
      ],
      "lulus": false
+    },
+    {
+     "putaran": 3,
+     "tanggal": "2026-12-05",
+     "still": [
+      "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/04-still/putaran-3/s46-Master16x9-shot1.jpg"
+     ],
+     "skor": {
+      "siluet": 4,
+      "kompleksitas": 3,
+      "hierarki": 4,
+      "material": 3,
+      "cahaya": 4,
+      "lingkungan": 4,
+      "komposisi": 4,
+      "kedalaman": 4,
+      "akurasi": 4,
+      "polesan": 4
+     },
+     "catatan": "Putaran 3 (16:9 JPEG 760 px dan lembar 9:16; perkiraan agent, dinilai kreator). Regu dan fajar terbaca; pendayung sederhana tanpa wajah.",
+     "kritik": [],
+     "lulus": false
     }
    ]
   }
@@ -590,6 +736,6 @@
  "kreator": {
   "disetujui": false
  },
- "dirender": "2026-12-05T12:42:52.372Z",
- "putaran": 2
+ "dirender": "2026-12-05T12:45:35.096Z",
+ "putaran": 3
 }
