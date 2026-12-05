@@ -10,7 +10,7 @@ Bagian ini pengecualian atas syarat "terbukti di 2 track": dimasukkan atas permi
 
 Penilaian kreator atas hasil jadi: isi terlalu kompleks, penjelasan hampir hanya lewat audio dan caption, gambaran visual yang mudah dimengerti kurang, dan teori dasar tidak dijelaskan cukup. Bukti terukur ada di `tracks/T01-plumbing-of-money/learnings.md`.
 
-1. **Fondasi dulu:** dalam 60 sampai 90 detik pertama (Short: kalimat awal), jelaskan siapa pemainnya, tahapnya apa, dan satu analogi sehari-hari yang dipakai sampai akhir.
+1. **Fondasi dicicil, bukan diblok** (direvisi 2026-12-05, lihat "Aturan uji: detik 20 sampai 60 long-form"): pemain, tahap, dan analogi sehari-hari tetap dikenalkan di 2 sampai 3 menit pertama, tetapi satu per satu tepat saat cerita membutuhkannya, di dalam aksi. Short: kalimat awal.
 2. **Anggaran konsep:** maksimal 8 istilah atau konsep baru per video panjang dan 3 per Short, tidak lebih dari satu per 45 detik.
 3. **Definisikan saat pertama muncul** dengan bahasa awam, contoh, dan gambar. Yang tidak sempat didefinisikan dibuang.
 4. **Perlihatkan prosesnya:** setiap shot memperlihatkan benda bergerak atau berubah; tanpa papan teks.
@@ -60,6 +60,27 @@ Melengkapi, bukan menggantikan, aturan "Short menjawab janjinya sejak awal".
 **Data awal (sementara, 2026-12-03, bukan penilaian V2):** median Short uji-V2, tetap menonton T01 38,0% (2 Short, `viewed vs swiped` dari API) dan T02 44,1% (6 Short); rata-rata ditonton 45,0% dan 55,0%. Ambang lulus 65% dan 70%. Sumber: `analitik/2026-12-03.md` di kedua track. Topik, durasi, dan tanggal tayang berbeda-beda.
 
 **Cara mengukur:** tetap menonton per Short pada umur tayang 7 hari, dicatat di `learnings.md` track bersama apa yang tampil di detik pertama. Dinilai di review portfolio setelah minimal 2 Short yang memakai aturan ini per track; bila tidak didukung, dicabut.
+
+### Aturan uji: detik 20 sampai 60 long-form (2026-12-05)
+
+Diminta kreator ("retensi selalu turun tajam setelah 30 detik pertama"). **Aturan uji**, belum terbukti: buktinya baru satu long-form dengan sampel cukup.
+
+**Bukti:** T02 001 (3.431 view): retensi 95% di detik 5, 70% di detik 21, 60% di detik 32, 50% di detik 48, lalu landai (47% di detik 59, 40% di detik 103). Penurunan tercuram (detik 20 sampai 45) jatuh tepat di s03: daftar empat pemain dan peta jalan "We'll cover why…" selama 24 detik. T02 002 (106 view, sampel kecil) turun dari 85% ke 35% di detik 9 sampai 44, saat s02 sampai s03 berisi angka berlapis lalu analogi air. Pembacaan pembuka semua naskah (T01 001-005, T02 001-005, T07 001-002) menunjukkan pola yang sama di detik 20 sampai 45:
+- peta jalan atau janji isi: "By the end, you'll know", "We'll cover", "This video follows each one", "Here is the route we will follow";
+- daftar pemain: "Four players run this story", "Meet the players", "Three players matter too";
+- blok definisi dan analogi sebelum ada ketegangan baru: "That code is called a cryptogram", "That control center is called the nucleus…", "Speed is counted in megabits", "Think of the internet as water";
+- jawaban hook dibuka penuh terlalu cepat sehingga tidak ada lagi yang ditunggu: T02 003 s04 "The short answer is under your feet" (detik 20), T01 002 s03 seluruh pembagian biaya (detik 14 sampai 27).
+
+Penyebab yang ikut andil: aturan lama "fondasi dulu dalam 60 sampai 90 detik pertama" diterjemahkan menjadi satu blok penjelasan tepat setelah hook.
+
+**Aturan (berlaku untuk naskah long-form yang belum diproduksi):**
+1. Detik 0 sampai 60 tanpa peta jalan, daftar pemain, atau kalimat "in this video / by the end / we'll". Pemain dikenalkan saat ia pertama kali bertindak.
+2. Hook membuka satu pertanyaan. Sebelum detik 30 beri jawaban sebagian yang **memunculkan pertanyaan kedua yang lebih tajam**; jangan menutup pertanyaan utama sebelum menit 2.
+3. Di detik 20 sampai 60 setiap scene maksimal sekitar 10 detik dan menambah satu hal baru: kejadian, angka yang mengejutkan, atau pertanyaan. Definisi masuk sebagai anak kalimat di dalam kejadian, bukan scene sendiri.
+4. Analogi besar boleh muncul di menit pertama hanya bila dipakai langsung untuk menjelaskan kejadian yang sedang terjadi, bukan sebagai pengantar.
+5. Sesudah hook, langsung masuk ke kejadian yang dijanjikan judul (bukan ke latar).
+
+**Cara mengukur:** retensi absolut di detik 30 dan 60 serta kemiringan detik 20 sampai 60 dari CSV retensi YouTube, dibandingkan dengan T02 001 (60% dan 47%). Pertama diuji di T07 siklus 003. Dinilai di review portfolio setelah minimal 2 long-form yang memakai aturan ini dari 2 track; bila tidak membaik, dicabut.
 
 ### Efek suara ElevenLabs di semua konten (2026-11-27)
 
