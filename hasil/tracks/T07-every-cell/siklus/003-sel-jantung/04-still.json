@@ -170,17 +170,24 @@
         "siluet": 4,
         "kompleksitas": 3,
         "hierarki": 4,
-        "material": 3,
+        "material": 4,
         "cahaya": 4,
         "lingkungan": 4,
         "komposisi": 4,
         "kedalaman": 4,
         "akurasi": 4,
-        "polesan": 3
+        "polesan": 4
       },
-      "catatan": "Putaran 5 (lembar JPEG kecil, perkiraan agent, dinilai kreator). Kode hero direfaktor menjadi komponen bersama; skor mengikuti putaran 4, gambar tidak berubah.",
-      "kritik": [],
-      "lulus": false,
+      "catatan": "Putaran 5 (lembar JPEG kecil, perkiraan agent, dinilai kreator). Kode hero direfaktor menjadi komponen bersama; skor mengikuti putaran 4, gambar tidak berubah. Putaran 5c: dipoles dan dinilai ulang (lembar kecil).",
+      "kritik": [
+        {
+          "masalah": "nilai di bawah 4",
+          "penyebab": "lihat putaran 4",
+          "perbaikan": "lampu jalan dan pantulannya di air depan, vesikel mengilap di sitoplasma; kompleksitas tetap 3",
+          "hasil": "lampu jalan dan pantulannya di air depan, vesikel mengilap di sitoplasma; kompleksitas tetap 3"
+        }
+      ],
+      "lulus": true,
       "riwayat": [
         {
           "putaran": 1,
@@ -461,15 +468,22 @@
         "hierarki": 4,
         "material": 4,
         "cahaya": 4,
-        "lingkungan": 3,
+        "lingkungan": 4,
         "komposisi": 4,
         "kedalaman": 3,
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 5 (lembar JPEG kecil, perkiraan agent, dinilai kreator). Kode hero direfaktor menjadi komponen bersama; skor mengikuti putaran 4, gambar tidak berubah.",
-      "kritik": [],
-      "lulus": false,
+      "catatan": "Putaran 5 (lembar JPEG kecil, perkiraan agent, dinilai kreator). Kode hero direfaktor menjadi komponen bersama; skor mengikuti putaran 4, gambar tidak berubah. Putaran 5c: dipoles dan dinilai ulang (lembar kecil).",
+      "kritik": [
+        {
+          "masalah": "nilai di bawah 4",
+          "penyebab": "lihat putaran 4",
+          "perbaikan": "organel pembangkit tersebar di interior kedua sel sehingga celah tidak berdiri sendiri",
+          "hasil": "organel pembangkit tersebar di interior kedua sel sehingga celah tidak berdiri sendiri"
+        }
+      ],
+      "lulus": true,
       "riwayat": [
         {
           "putaran": 1,
@@ -749,7 +763,7 @@
         "siluet": 4,
         "kompleksitas": 3,
         "hierarki": 4,
-        "material": 3,
+        "material": 4,
         "cahaya": 4,
         "lingkungan": 4,
         "komposisi": 4,
@@ -757,9 +771,16 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 5 (lembar JPEG kecil, perkiraan agent, dinilai kreator). Kode hero direfaktor menjadi komponen bersama; skor mengikuti putaran 4, gambar tidak berubah.",
-      "kritik": [],
-      "lulus": false,
+      "catatan": "Putaran 5 (lembar JPEG kecil, perkiraan agent, dinilai kreator). Kode hero direfaktor menjadi komponen bersama; skor mengikuti putaran 4, gambar tidak berubah. Putaran 5c: dipoles dan dinilai ulang (lembar kecil).",
+      "kritik": [
+        {
+          "masalah": "nilai di bawah 4",
+          "penyebab": "lihat putaran 4",
+          "perbaikan": "papan lambung, tiang rusuk, dan buih di haluan; lambung tidak lagi datar",
+          "hasil": "papan lambung, tiang rusuk, dan buih di haluan; lambung tidak lagi datar"
+        }
+      ],
+      "lulus": true,
       "riwayat": [
         {
           "putaran": 1,

@@ -136,6 +136,7 @@ export const S10a: React.FC = () => {
           <path d="M-400 880C300 850 1300 900 2320 862L2320 1500L-400 1500Z" fill="#3a1450" />
           {Array.from({ length: 30 }, (_, i) => { const u = i / 29; return [0, 1].map((k) => <rect key={`${i}.${k}`} x={px(u) - 18 + Math.sin(i * 1.7 + t * 2 + k) * 12} y={894 + kadar(u) * 135 + k * 22} width={36 - k * 10} height={7 - k * 2} rx={3} fill={KARBON[2]} opacity={(0.55 - k * 0.22) * (R(i * 3 + k, 58) > 0.2 ? 1 : 0.25)} />); })}
           {Array.from({ length: 34 }, (_, i) => { const x = ((R(i, 55) * 2200 + t * 12) % 2200) - 100, y = 892 + R(i, 56) * 170; return <rect key={i} x={x} y={y} width={30 + R(i, 57) * 120} height={4} rx={2} fill={i % 3 ? "#c87aa0" : "#7ae8da"} opacity={0.45} />; })}
+          {[420, 1180, 1960].map((x, i) => <g key={x}><rect x={x - 4} y={tanah - 130} width={8} height={136} fill="#1c0834" /><Cahaya x={x} y={tanah - 138} r={90} c="#ffd27a" o={0.8} /><rect x={x - 12} y={tanah - 150} width={24} height={24} rx={7} fill="#ffe8a0" />{[0, 1, 2].map((k) => <rect key={k} x={x - 22 + k * 3 + Math.sin(t * 2 + k + i) * 6} y={tanah + 120 + k * 22} width={44 - k * 11} height={6} rx={3} fill="#ffd27a" opacity={0.6 - k * 0.15} />)}</g>)}
           {/* pengamat kecil dan pohon sebagai skala */}
           {(vertical ? [[1215, 862]] : [[1700, 858], [1752, 862]]).map(([x, y], i) => <g key={i} transform={`translate(${x} ${y}) scale(${i ? 0.78 : 1})`}><ellipse cx={0} cy={4} rx={30} ry={6} fill="#0e0420" opacity={0.7} /><path d="M-18 2L-14 -54C-12 -70 12 -70 14 -54L18 2L6 2L0 -26L-6 2Z" fill="#140628" /><circle cx={0} cy={-80} r={13} fill="#140628" /><path d="M2 -92C14 -90 16 -78 12 -70C12 -80 8 -88 2 -92Z" fill="#ff9a6a" /></g>)}
           {(vertical ? [[700, 850, 0.8]] : [[130, 856, 1.25], [215, 862, 0.85], [1900, 850, 1.1]]).map(([x, y, k], i) => <g key={i} transform={`translate(${x} ${y}) scale(${k})`}><rect x={-5} y={-46} width={10} height={50} fill="#14062a" /><path d={gp(0, -92 + Math.sin(t + i) * 2, 52, 60, 90 + i, 0.16, 10, t * 0.6)} fill="#1c0834" /><path d={sabit(0, -92, 46, 52, -80, 10, 0.1)} fill="#a8506e" /></g>)}
@@ -179,6 +180,7 @@ export const S10b: React.FC = () => {
             {Array.from({ length: 40 }, (_, i) => { const s = i % 2 ? 1 : -1; return <circle key={i} cx={cx + s * d + (R(i, 61) - 0.5) * rx * 1.4} cy={cy + (R(i, 62) - 0.5) * ry * 1.7} r={3 + R(i, 63) * 9} fill="#e0b0e8" opacity={0.25} />; })}
           </Organ>
           {Array.from({ length: 9 }, (_, i) => { const s = i % 2 ? 1 : -1, x = cx + s * (d + (R(i, 65) - 0.35) * rx * 0.75), y = cy + (i % 4 < 2 ? -1 : 1) * ry * (0.58 + R(i, 66) * 0.24), a = R(i, 67) * 180; return <g key={i} transform={`translate(${f(x)} ${f(y)}) rotate(${f(a + Math.sin(t * 0.7 + i) * 8)})`}><ellipse rx={36} ry={17} fill="#a8508e" /><ellipse rx={28} ry={11} fill="#e8809a" /><path d="M-20 0Q-12 -9 -4 0T12 0T24 0" stroke="#7a2a6a" strokeWidth={4} fill="none" strokeLinecap="round" /></g>; })}
+          {Array.from({ length: 8 }, (_, i) => { const s = i % 2 ? 1 : -1, x = cx + s * (d + (R(i, 85) - 0.3) * rx * 0.9), y = cy + (i % 3 - 1) * ry * 0.8 + (R(i, 86) - 0.5) * 60, r = 16 + R(i, 87) * 14; return <g key={`v${i}`}><circle cx={x} cy={y} r={r} fill="#5a3a9a" opacity={0.85} /><circle cx={x} cy={y} r={r * 0.82} fill="#8a64d0" /><circle cx={x - r * 0.3} cy={y - r * 0.35} r={r * 0.28} fill="#f4eaff" opacity={0.85} /></g>; })}
           {/* butir karbon dari makanan terus berdatangan dari luar sel */}
           {Array.from({ length: 16 }, (_, i) => { const u = (R(i, 75) + t * 0.16) % 1, s = i % 2 ? 1 : -1, x = mix(cx + (R(i, 76) - 0.5) * 1900, cx + (R(i, 77) - 0.5) * 500, u), y = mix(cy + s * 540, cy + s * 200, u), r = 11 + R(i, 78) * 5, toska = i % 5 === 0; return <g key={i} opacity={Math.sin(Math.PI * u)}>{toska && <Cahaya x={x} y={y} r={r * 3.4} c={KARBON[2]} o={0.8} />}<circle cx={x} cy={y} r={r} fill={toska ? KARBON[2] : ABU[3]} /></g>; })}
           <path d={sabit(cx + d, cy, rx * 0.72, ry * 0.9, -75, -15, 0.05)} fill="#ffe8d0" opacity={0.85} />
@@ -268,6 +270,7 @@ export const S25: React.FC = () => {
             <g transform={`translate(${f(-dx)} 0)`}>
               <Organ d={kiri} x={560} y={500} r={480} w={WK} S={[S[0] + dx, S[1]]}>
                 {lurik(-460, 1240)}
+                {Array.from({ length: 9 }, (_, i) => { const x = -300 + R(i, 91) * 1000, y = 250 + R(i, 92) * 640, w = 120 + R(i, 93) * 70; return <g key={`m${i}`} opacity={0.9}><rect x={x - w / 2} y={y - 24} width={w} height={48} rx={24} fill="#8a3a14" /><rect x={x - w / 2 + 4} y={y - 21} width={w - 8} height={22} rx={11} fill="#e08a30" /><path d={`M${x - w * 0.35} ${y + 4}l${w * 0.12} -14l${w * 0.12} 20l${w * 0.12} -20l${w * 0.12} 20l${w * 0.12} -14l${w * 0.12} 14`} stroke="#7a2e10" strokeWidth={5} fill="none" strokeLinejoin="round" /></g>; })}
                 {Array.from({ length: 60 }, (_, i) => <circle key={i} cx={R(i, 81) * 1500 - 400} cy={560 + R(i, 82) * 340} r={3 + R(i, 83) * 7} fill="#4a0c30" opacity={0.5} />)}
                 <IntiSel x={230} y={520} rx={190} ry={108} S={S} t={t} />
               </Organ>
@@ -277,6 +280,7 @@ export const S25: React.FC = () => {
             <g transform={`translate(${f(dx)} 0)`}>
               <Organ d={kananD} x={1560} y={470} r={480} w={WR} S={[S[0] - dx, S[1]]}>
                 {lurik(880, 2380)}
+                {Array.from({ length: 9 }, (_, i) => { const x = 1260 + R(i, 91) * 1000, y = 250 + R(i, 92) * 640, w = 120 + R(i, 93) * 70; return <g key={`n${i}`} opacity={0.9}><rect x={x - w / 2} y={y - 24} width={w} height={48} rx={24} fill="#8a3a14" /><rect x={x - w / 2 + 4} y={y - 21} width={w - 8} height={22} rx={11} fill="#e08a30" /><path d={`M${x - w * 0.35} ${y + 4}l${w * 0.12} -14l${w * 0.12} 20l${w * 0.12} -20l${w * 0.12} 20l${w * 0.12} -14l${w * 0.12} 14`} stroke="#7a2e10" strokeWidth={5} fill="none" strokeLinejoin="round" /></g>; })}
                 <IntiSel x={1800} y={430} rx={180} ry={100} S={S} t={t} />
                 <Cahaya x={1060} y={470} r={620} c="#ffe24a" o={0.55 * alir} />
               </Organ>
@@ -474,6 +478,10 @@ export const Perahu: React.FC<PropPerahu> = ({ t, fase, x: px, y: py, skala = 1,
             <path d="M-660 -26C-380 -6 340 -8 700 -34C640 14 500 46 300 52C0 60 -300 56 -470 44C-570 32 -630 6 -660 -26Z" fill="#3a1030" />
             <path d="M-660 -26C-380 -6 340 -8 700 -34C670 -8 610 12 520 22C200 38 -300 36 -570 16C-620 6 -650 -10 -660 -26Z" fill="#a8466a" />
             <path d="M-640 -22C-380 -2 340 -4 686 -30C400 8 -300 14 -640 -22Z" fill="#ffd098" />
+            {[8, 22, 36].map((o, k) => <path key={k} d={`M${-600 + k * 24} ${-14 + o * 0.7}C-300 ${-4 + o * 0.6} 300 ${-6 + o * 0.55} ${640 - k * 36} ${-24 + o * 0.5}`} stroke="#5a2040" strokeWidth={3.5} fill="none" opacity={0.55} />)}
+            {[-540, -300, -60, 180, 420].map((x) => <rect key={x} x={x} y={-6} width={6} height={44} rx={3} fill="#5a2040" opacity={0.4} />)}
+            <path d="M-640 24C-560 34 -480 42 -420 46L-460 34Z" fill="#fff4e8" opacity={0.8} />
+            {[0, 1, 2, 3].map((i) => <ellipse key={i} cx={690 + i * 40} cy={46 + i * 6} rx={40 - i * 6} ry={6} fill="#e8f6ff" opacity={0.7 - i * 0.15} />)}
             {/* dayung sisi dekat: serempak */}
             {Array.from({ length: 8 }, (_, i) => { const x = -462 + i * 128, ux = x - 40 - ayun * 108, uy = 78 + celup * 26 - (1 - celup) * 34;
               return <g key={i}><path d={`M${f(x + ayun * 14)} -42L${f(ux)} ${f(uy)}`} stroke="#ffe0b0" strokeWidth={8} strokeLinecap="round" />

@@ -8,7 +8,7 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 003-sel-jantung
-langkah_berikutnya: "siklus 003: still 47 scene sudah dirender dan dinilai agen (44 lulus; s10, s25, s46 masih di bawah 4 pada material atau lingkungan). Poles tiga scene itu atau minta pengecualian kreator, lalu persetujuan still penuh (kreator.disetujui belum). Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
+langkah_berikutnya: "siklus 003: still 47 scene dirender dan dinilai agen, semua lulus rubrik. Menunggu persetujuan still penuh dari kreator (kreator.disetujui belum). Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
 menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
