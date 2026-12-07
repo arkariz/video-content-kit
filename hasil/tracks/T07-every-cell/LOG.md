@@ -95,3 +95,5 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-07: Siklus 003: s10, s25, s46 dipoles; menurut agen ketiganya sekarang lulus (47 dari 47). Menunggu persetujuan still penuh dari kreator.
 - 2026-12-07: Kreator menyetujui still penuh siklus 003 (47 scene). Lanjut: lembar gerak, QA anti-slop, render.
 - 2026-12-07: Siklus 003: lembar gerak dibuat dan dilihat, tanpa kilat atau garis putih. Pipeline: visual dan kontrak lolos; QA pra-render GAGAL (kritis: durasi 7:23 < 8:00; sedang: re-hook terpanjang 159 dtk, jenis suara dan 04-audio.json belum ada). Menunggu keputusan kreator soal durasi.
+- 2026-12-07: Kreator memutuskan siklus 003 tetap 7:23 (pengecualian_qa S1). qa.mjs diperbaiki agar pengecualian_qa menurunkan temuan kritis ber-ID itu menjadi sedang.
+- 2026-12-07: Siklus 003: QA anti-slop LULUS (05-qa.md, tanpa temuan kritis; S1 dengan pengecualian kreator, stop-slop EN 39/50). Audio belum didengar. Menunggu arahan musik dan efek suara sebelum render.

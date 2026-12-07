@@ -8,8 +8,9 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 003-sel-jantung
-langkah_berikutnya: "siklus 003: lembar gerak dilihat (tanpa kilat atau garis putih di batas shot); QA pra-render GAGAL (durasi 7:23 < 8:00). Setelah keputusan kreator: perbaiki, tulis 04-audio.json dan catat jenis suara, QA anti-slop, lalu render. Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
-menunggu_keputusan: "Siklus 003: QA pra-render GAGAL, kritis: durasi 7:23 < 8:00 (syarat mid-roll). Opsi: (A) tambah sekitar 40-60 dtk scene isi, termasuk satu re-hook di rentang 0:18 sampai 2:57 (rekomendasi; butuh visual, still, TTS tambahan); (B) tetap 7:23 dengan pengecualian_qa dan kehilangan mid-roll; (C) kembali ke naskah untuk memperpanjang tanpa scene baru."
+pengecualian_qa: ["S1"]   # keputusan kreator 2026-12-07: siklus 003 tetap 7:23 (< 8:00), kehilangan mid-roll; QA tetap mencatat sebagai temuan sedang
+langkah_berikutnya: "siklus 003: QA anti-slop LULUS (05-qa.md, dengan pengecualian S1). Tulis 04-audio.json (musik dan efek suara) dan catat jenis suara, lalu render video lewat run.mjs. Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
+menunggu_keputusan: "Siklus 003: arahan musik dan efek suara untuk 04-audio.json (musik latar dramatis tapi tidak berlebihan seperti 002, atau tanpa musik), sebelum render"
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
@@ -86,6 +87,7 @@ Ide kreator dengan riset eksternal yang angkanya sudah diverifikasi (`00-riset-n
 | 2026-12-05 | Naskah 003 versi 3: durasi ditambah lewat contoh dan humor kering tanpa konsep baru; suara memakai ElevenLabs eleven_v3 dengan audio tag per scene (opt-in di tts.mjs) | Permintaan kreator: VO monoton, tambah durasi dan humor | produksi/PIPELINE.md |
 | 2026-12-05 | Naskah 003 versi 3 disetujui (narasi dan arah emosi suara) | Kreator menyetujui di sesi | siklus/003-sel-jantung/03-naskah.md |
 | 2026-12-05 | Arah visual still hero 003 disetujui; lanjut ke 41 scene lain (persetujuan still penuh menyusul) | Kreator menyetujui di sesi | siklus/003-sel-jantung/04-still.json |
+| 2026-12-07 | Still penuh 003 disetujui; durasi 7:23 (< 8:00) diterima dengan pengecualian_qa S1, tanpa mid-roll | Kreator ("Setuju, lanjut"; "Pengecualian, tetap 7:23") | scripts/pipeline/qa.mjs (pengecualian_qa kini menurunkan temuan kritis ber-ID itu menjadi sedang) |
 
 ## Log
 

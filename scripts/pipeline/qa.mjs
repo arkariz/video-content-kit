@@ -69,6 +69,8 @@ if (!pra && !fs.existsSync(path.join(ROOT, "produksi/render", o.track, o.siklus,
 for (const f of cekKemasan(script)) F.push(f);
 const manual = ["Dengarkan audio: nada, artefak TTS, pengucapan istilah (kemunculan pertama)", "Tonton master dan Shorts: irama, kecepatan animasi, bubble tidak menutup isi", "Periksa fakta tiap klaim terhadap sumber", "Setujui thumbnail dan judul"];
 
+// pengecualian_qa (TRACK.md): temuan kritis dengan ID itu turun menjadi sedang dan tetap tampil sebagai temuan
+for (const f of F) if (f.level === "kritis" && exceptions.includes(f.id)) { f.level = "sedang"; f.msg += " [pengecualian kreator]"; }
 const crit = F.filter((f) => f.level === "kritis"); const verdict = crit.length ? "GAGAL" : "LULUS-OTOMATIS (menunggu pemeriksaan manual)";
 const out = { track: o.track, siklus: o.siklus, tanggal: new Date().toISOString().slice(0, 10), durasi: mm(total), verdict, temuan: F, manual };
 fs.writeFileSync(path.join(dir, `05-qa.${akhiran}.json`), JSON.stringify(out, null, 2) + "\n");

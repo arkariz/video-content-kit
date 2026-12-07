@@ -3,13 +3,13 @@
   "siklus": "003",
   "tanggal": "2026-12-07",
   "durasi": "7:23",
-  "verdict": "GAGAL",
+  "verdict": "LULUS-OTOMATIS (menunggu pemeriksaan manual)",
   "temuan": [
     {
       "layer": "Struktur",
-      "level": "kritis",
+      "level": "sedang",
       "id": "S1",
-      "msg": "durasi 7:23 < 8:00 (syarat mid-roll)",
+      "msg": "durasi 7:23 < 8:00 (syarat mid-roll) [pengecualian kreator]",
       "fix": "tambah scene isi, bukan jeda"
     },
     {
