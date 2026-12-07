@@ -1,0 +1,119 @@
+{
+  "versi": 1,
+  "track": "T07",
+  "siklus": "003-sel-jantung",
+  "dibuat": "2026-12-07T12:50:01.293Z",
+  "kunci_manual": null,
+  "youtube": {
+    "kategori": "27",
+    "bahasa": "en",
+    "untuk_anak": false,
+    "promosi_berbayar": false
+  },
+  "items": [
+    {
+      "nama": "master",
+      "jadwal": "",
+      "subtitle": [
+        {
+          "bahasa": "en",
+          "file": "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/publish/master.en.srt"
+        },
+        {
+          "bahasa": "id",
+          "file": "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/publish/master.id.srt"
+        }
+      ],
+      "playlist": "",
+      "terjemahan": {
+        "judul": "",
+        "deskripsi": ""
+      },
+      "file": "produksi/render/T07/003/Master16x9-en.mp4",
+      "thumbnail": "produksi/render/T07/003/Thumbnail-A.png",
+      "judul": "It Took Nuclear Bombs to Learn How Old Your Heart Cells Are",
+      "deskripsi": "Setelah menonton, penonton bisa menjelaskan kenapa sebagian besar sel otot jantungnya seumur dengan dirinya, bagaimana karbon-14 dari uji bom nuklir menjadi cap tanggal di DNA sel itu, dan tiga cara satu sel bertahan: berpegangan pada tetangganya, jeda supaya tidak kram, dan makan di sela denyut. Penutupnya mengungkap bahwa denyut di lehermu dikerjakan sel yang sebagian besar sudah ada sejak kamu lahir.\n\n0:00 Old cells\n0:18 The bomb calendar\n2:57 A crew for life\n3:33 Three problems\n6:18 The honest part\n6:47 The same crew\n\nNarration uses a synthetic voice.\n\nSources:\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity\nhttps://pubmed.ncbi.nlm.nih.gov/26073943/\n\n#heartcell #cardiomyocyte #heartmuscle",
+      "tag": [
+        "heart cell",
+        "cardiomyocyte",
+        "heart muscle",
+        "carbon-14",
+        "bomb pulse",
+        "how your heart beats",
+        "human heart",
+        "Every Cell in Your Body",
+        "Microcosm",
+        "cell biology",
+        "human body",
+        "science animation",
+        "human cells",
+        "inside the human body",
+        "anatomy and physiology"
+      ],
+      "komentar": ""
+    },
+    {
+      "nama": "S1-bomb-dated",
+      "jadwal": "",
+      "subtitle": [
+        {
+          "bahasa": "en",
+          "file": "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/publish/S1-bomb-dated.en.srt"
+        },
+        {
+          "bahasa": "id",
+          "file": "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/publish/S1-bomb-dated.id.srt"
+        }
+      ],
+      "playlist": "",
+      "terjemahan": {
+        "judul": "",
+        "deskripsi": ""
+      },
+      "file": "produksi/render/T07/003/Short9x16-S1-bomb-dated-en.mp4",
+      "thumbnail": "produksi/render/T07/003/Thumbnail-Short-S1-bomb-dated.png",
+      "judul": "Nuclear bomb tests left a date stamp inside your heart cells.",
+      "deskripsi": "Nuclear bomb tests left a date stamp inside your heart cells.\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#heartcell #cardiomyocyte #heartmuscle #Shorts",
+      "tag": [
+        "heart cell",
+        "cardiomyocyte",
+        "heart muscle",
+        "shorts"
+      ],
+      "komentar": ""
+    },
+    {
+      "nama": "S2-eat-between-beats",
+      "jadwal": "",
+      "subtitle": [
+        {
+          "bahasa": "en",
+          "file": "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/publish/S2-eat-between-beats.en.srt"
+        },
+        {
+          "bahasa": "id",
+          "file": "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/publish/S2-eat-between-beats.id.srt"
+        }
+      ],
+      "playlist": "",
+      "terjemahan": {
+        "judul": "",
+        "deskripsi": ""
+      },
+      "file": "produksi/render/T07/003/Short9x16-S2-eat-between-beats-en.mp4",
+      "thumbnail": "produksi/render/T07/003/Thumbnail-Short-S2-eat-between-beats.png",
+      "judul": "Your heart muscle gets most of its blood between beats.",
+      "deskripsi": "Your heart muscle gets most of its blood between beats.\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#heartcell #cardiomyocyte #heartmuscle #Shorts",
+      "tag": [
+        "heart cell",
+        "cardiomyocyte",
+        "heart muscle",
+        "shorts"
+      ],
+      "komentar": ""
+    }
+  ],
+  "persetujuan": null,
+  "hasil": {},
+  "checklist": {}
+}

@@ -1,0 +1,113 @@
+{
+  "renders": [
+    {
+      "file": "render/T07/003/Master16x9-en.mp4",
+      "comp": "Master16x9",
+      "lang": "en",
+      "cut": null
+    },
+    {
+      "file": "render/T07/003/Short9x16-S1-bomb-dated-en.mp4",
+      "comp": "Short9x16",
+      "lang": "en",
+      "cut": "S1-bomb-dated"
+    },
+    {
+      "file": "render/T07/003/Short9x16-S2-eat-between-beats-en.mp4",
+      "comp": "Short9x16",
+      "lang": "en",
+      "cut": "S2-eat-between-beats"
+    },
+    {
+      "file": "render/T07/003/Thumbnail-A.png",
+      "comp": "Thumbnail"
+    },
+    {
+      "file": "render/T07/003/Thumbnail-B.png",
+      "comp": "Thumbnail"
+    },
+    {
+      "file": "render/T07/003/Thumbnail-Short-S1-bomb-dated.png",
+      "comp": "ThumbnailShort"
+    },
+    {
+      "file": "render/T07/003/Thumbnail-Short-S2-eat-between-beats.png",
+      "comp": "ThumbnailShort"
+    }
+  ],
+  "audio_extra": {
+    "sumber": "ElevenLabs (Music API, Sound Generation)",
+    "musik": "Restrained dramatic cinematic underscore for a story that runs from a 1950s shore to the inside of a beating heart: low cellos and violas, soft distant taiko heartbeat, glassy shimmering harmonics, occasional warm french horn phrase, quiet awe and endurance that breathes, moderate dynamics with no big hits or crescendo peaks, leaves plenty of room for narration, D minor, 72 bpm, instrumental, no vocals",
+    "musik_mood": [
+      {
+        "name": "bom",
+        "from": "s03",
+        "to": "s09",
+        "prompt": "Restrained dark-warm cinematic cue about nuclear-age history seen from a quiet shore at dusk: low brass drone, soft distant snare brushes, hollow wooden percussion, slow low strings, a sense of unease and wonder, calm not alarming, no explosions or impacts, D minor, 72 bpm, instrumental, no vocals"
+      },
+      {
+        "name": "kalender",
+        "from": "s10",
+        "to": "s17",
+        "prompt": "Curious investigative cinematic cue: light pizzicato strings and glassy harmonics, soft marimba pulse, warm clarinet-like motifs, the feeling of a clever discovery unfolding, steady and bright but quiet, no big hits, D minor turning toward D major, 80 bpm, instrumental, no vocals"
+      },
+      {
+        "name": "kru",
+        "from": "s19",
+        "to": "s28",
+        "prompt": "Steady rhythmic cinematic cue for a crew rowing together: soft taiko and frame drum pulse like a coxswain's beat, low cellos, gentle rising strings, unity and endurance, moderate intensity kept well under narration, no climax, D minor, 84 bpm, instrumental, no vocals"
+      },
+      {
+        "name": "kunci",
+        "from": "s29",
+        "to": "s33",
+        "prompt": "Tense then releasing cinematic cue: tightening held strings and a stuck low drone for the first half, then a gentle exhale on warm horns and soft taiko, restrained and dramatic, no impacts, D minor, 72 bpm, instrumental, no vocals"
+      },
+      {
+        "name": "makan",
+        "from": "s34",
+        "to": "s39",
+        "prompt": "Warm quiet cinematic cue about small power plants and a quick meal between beats: soft glowing synth-like glass pads, gentle low piano and plucked strings, calm and sincere with a slight playful lift, very gentle dynamics, D minor to D major, 70 bpm, instrumental, no vocals"
+      },
+      {
+        "name": "pulih",
+        "from": "s41",
+        "to": "s47",
+        "prompt": "Warm calm cinematic resolution: gentle sweeping strings and soft french horns, glassy harmonics, a quiet sense of endurance and tenderness, moves from D minor to D major with a modest peak, ends softly with a faint curious low pulse that hints at the next cell, 72 bpm, instrumental, no vocals"
+      }
+    ],
+    "tercampur": [
+      {
+        "file": "Master16x9-en.mp4",
+        "sfx": 32,
+        "mood": [
+          "bom 18-89",
+          "kalender 89-170",
+          "kru 178-288",
+          "kunci 288-330",
+          "makan 330-380",
+          "pulih 384-445"
+        ],
+        "lufs": -14.1
+      },
+      {
+        "file": "Short9x16-S1-bomb-dated-en.mp4",
+        "sfx": 2,
+        "mood": [
+          "bom 0-24",
+          "kalender 24-46"
+        ],
+        "lufs": -14.1
+      },
+      {
+        "file": "Short9x16-S2-eat-between-beats-en.mp4",
+        "sfx": 4,
+        "mood": [
+          "makan 0-32"
+        ],
+        "lufs": -14.1
+      }
+    ],
+    "sfx_belum_ada": []
+  }
+}

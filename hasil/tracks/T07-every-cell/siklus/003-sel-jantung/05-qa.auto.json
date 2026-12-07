@@ -1,0 +1,57 @@
+{
+  "track": "T07",
+  "siklus": "003",
+  "tanggal": "2026-12-07",
+  "durasi": "7:23",
+  "verdict": "LULUS-OTOMATIS (menunggu pemeriksaan manual)",
+  "temuan": [
+    {
+      "layer": "Struktur",
+      "level": "sedang",
+      "id": "S1",
+      "msg": "durasi 7:23 < 8:00 (syarat mid-roll) [pengecualian kreator]",
+      "fix": "tambah scene isi, bukan jeda"
+    },
+    {
+      "layer": "Struktur",
+      "level": "sedang",
+      "id": "S2",
+      "msg": "jarak re-hook terpanjang 159 dtk mulai 0:18 (target 60-90)",
+      "fix": "ubah satu scene di rentang itu jadi re-hook"
+    },
+    {
+      "layer": "Audio",
+      "level": "sedang",
+      "id": "A3",
+      "msg": "jenis/lisensi suara belum dicatat (assets.voice.type)",
+      "fix": "catat: clone milik kreator atau voice berlisensi komersial, paket berbayar"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P1",
+      "msg": "pasangan terbaik 94/100: \"Why Your Heart Can't Swap Out Its Cells\" + \"AS OLD AS YOU\" (no-number)",
+      "fix": "pakai pasangan ini atau perbaiki temuannya; skor adalah saran, bukan gate"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P2",
+      "msg": "judul \"It Took Nuclear Bombs to Learn How Old Your Heart Cells Are\": mobile (a mobile feed shows about \"It Took Nuclear Bombs to Learn How Old...\" - check the subject survives)",
+      "fix": "subjek harus terbaca di 40 karakter pertama (feed mobile)"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P2",
+      "msg": "judul \"Most of Your Heart Cells Are as Old as You\": mobile (a mobile feed shows about \"Most of Your Heart Cells Are as Old as...\" - check the subject survives)",
+      "fix": "subjek harus terbaca di 40 karakter pertama (feed mobile)"
+    }
+  ],
+  "manual": [
+    "Dengarkan audio: nada, artefak TTS, pengucapan istilah (kemunculan pertama)",
+    "Tonton master dan Shorts: irama, kecepatan animasi, bubble tidak menutup isi",
+    "Periksa fakta tiap klaim terhadap sumber",
+    "Setujui thumbnail dan judul"
+  ]
+}

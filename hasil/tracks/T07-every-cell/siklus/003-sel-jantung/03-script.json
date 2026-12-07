@@ -50,7 +50,12 @@
             "size": 150
           }
         ],
-        "gaya": "polos"
+        "gaya": "polos",
+        "stage": {
+          "engine": "r3",
+          "module": "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/thumbnail/04-shots.tsx",
+          "scene": "thumbS1"
+        }
       }
     },
     {
@@ -75,7 +80,12 @@
             "size": 130
           }
         ],
-        "gaya": "polos"
+        "gaya": "polos",
+        "stage": {
+          "engine": "r3",
+          "module": "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/thumbnail/04-shots.tsx",
+          "scene": "thumbS2"
+        }
       }
     }
   ],
@@ -93,7 +103,12 @@
           "size": 160
         }
       ],
-      "gaya": "polos"
+      "gaya": "polos",
+      "stage": {
+        "engine": "r3",
+        "module": "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/thumbnail/04-shots.tsx",
+        "scene": "thumbA"
+      }
     },
     {
       "lines": [
@@ -108,7 +123,12 @@
           "size": 140
         }
       ],
-      "gaya": "polos"
+      "gaya": "polos",
+      "stage": {
+        "engine": "r3",
+        "module": "hasil/tracks/T07-every-cell/siklus/003-sel-jantung/thumbnail/04-shots.tsx",
+        "scene": "thumbB"
+      }
     }
   ],
   "tags": [
