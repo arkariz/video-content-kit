@@ -149,6 +149,36 @@
       "kode": 3,
       "detik": 0,
       "waktu": "2026-12-07T12:50:18.636Z"
+    },
+    {
+      "tahap": "kontrak",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-07T12:53:23.093Z"
+    },
+    {
+      "tahap": "campur-audio",
+      "kode": 0,
+      "detik": 12,
+      "waktu": "2026-12-07T12:53:35.355Z"
+    },
+    {
+      "tahap": "qa",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-07T12:53:35.801Z"
+    },
+    {
+      "tahap": "paket-review",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-07T12:53:35.916Z"
+    },
+    {
+      "tahap": "rilis-teks",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-07T12:53:36.033Z"
     }
   ]
 }
