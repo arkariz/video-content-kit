@@ -1,0 +1,22 @@
+{
+  "log": [
+    {
+      "tahap": "visual",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-07T11:28:04.116Z"
+    },
+    {
+      "tahap": "kontrak",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-07T11:28:04.319Z"
+    },
+    {
+      "tahap": "qa-pra",
+      "kode": 2,
+      "detik": 1,
+      "waktu": "2026-12-07T11:28:05.153Z"
+    }
+  ]
+}

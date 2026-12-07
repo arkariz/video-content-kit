@@ -8,8 +8,8 @@ channel: "Microcosm - Every Cell in Your Body (@microcosmis)"
 bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa TTS ID; keputusan kreator 2026-12-04)"
 jam_per_minggu: 7
 siklus_aktif: 003-sel-jantung
-langkah_berikutnya: "siklus 003: still penuh disetujui kreator 2026-12-07. Lembar gerak (gerak.mjs), QA anti-slop sebelum render, lalu render video. Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
-menunggu_keputusan: null
+langkah_berikutnya: "siklus 003: lembar gerak dilihat (tanpa kilat atau garis putih di batas shot); QA pra-render GAGAL (durasi 7:23 < 8:00). Setelah keputusan kreator: perbaiki, tulis 04-audio.json dan catat jenis suara, QA anti-slop, lalu render. Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
+menunggu_keputusan: "Siklus 003: QA pra-render GAGAL, kritis: durasi 7:23 < 8:00 (syarat mid-roll). Opsi: (A) tambah sekitar 40-60 dtk scene isi, termasuk satu re-hook di rentang 0:18 sampai 2:57 (rekomendasi; butuh visual, still, TTS tambahan); (B) tetap 7:23 dengan pengecualian_qa dan kehilangan mid-roll; (C) kembali ke naskah untuk memperpanjang tanpa scene baru."
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---
