@@ -1,1 +1,318 @@
-{}
+{
+  "s05": [
+    {
+      "text": "Every",
+      "startMs": 200,
+      "endMs": 440
+    },
+    {
+      "text": "test",
+      "startMs": 540,
+      "endMs": 880
+    },
+    {
+      "text": "pumped",
+      "startMs": 1320,
+      "endMs": 1580
+    },
+    {
+      "text": "a",
+      "startMs": 1640,
+      "endMs": 1720
+    },
+    {
+      "text": "rare",
+      "startMs": 1820,
+      "endMs": 2140
+    },
+    {
+      "text": "kind",
+      "startMs": 2220,
+      "endMs": 2500
+    },
+    {
+      "text": "of",
+      "startMs": 2540,
+      "endMs": 2660
+    },
+    {
+      "text": "carbon",
+      "startMs": 2760,
+      "endMs": 3220
+    },
+    {
+      "text": "into",
+      "startMs": 3280,
+      "endMs": 3460
+    },
+    {
+      "text": "the",
+      "startMs": 3500,
+      "endMs": 3600
+    },
+    {
+      "text": "sky,",
+      "startMs": 3700,
+      "endMs": 4160
+    },
+    {
+      "text": "carbon-14.",
+      "startMs": 4860,
+      "endMs": 6200
+    },
+    {
+      "text": "Within",
+      "startMs": 7180,
+      "endMs": 7360
+    },
+    {
+      "text": "a",
+      "startMs": 7420,
+      "endMs": 7460
+    },
+    {
+      "text": "few",
+      "startMs": 7520,
+      "endMs": 7700
+    },
+    {
+      "text": "years,",
+      "startMs": 7780,
+      "endMs": 8140
+    },
+    {
+      "text": "the",
+      "startMs": 8680,
+      "endMs": 8740
+    },
+    {
+      "text": "whole",
+      "startMs": 8800,
+      "endMs": 9040
+    },
+    {
+      "text": "planet's",
+      "startMs": 9100,
+      "endMs": 9460
+    },
+    {
+      "text": "air",
+      "startMs": 9560,
+      "endMs": 10080
+    },
+    {
+      "text": "had",
+      "startMs": 10140,
+      "endMs": 10220
+    },
+    {
+      "text": "a",
+      "startMs": 10280,
+      "endMs": 10320
+    },
+    {
+      "text": "lot",
+      "startMs": 10360,
+      "endMs": 10560
+    },
+    {
+      "text": "more",
+      "startMs": 10620,
+      "endMs": 10800
+    },
+    {
+      "text": "of",
+      "startMs": 10840,
+      "endMs": 10920
+    },
+    {
+      "text": "it.",
+      "startMs": 10960,
+      "endMs": 11120
+    }
+  ],
+  "s09": [
+    {
+      "text": "In",
+      "startMs": 100,
+      "endMs": 180
+    },
+    {
+      "text": "1963,",
+      "startMs": 220,
+      "endMs": 1280
+    },
+    {
+      "text": "a",
+      "startMs": 1760,
+      "endMs": 1800
+    },
+    {
+      "text": "treaty",
+      "startMs": 1900,
+      "endMs": 2180
+    },
+    {
+      "text": "was",
+      "startMs": 2260,
+      "endMs": 2400
+    },
+    {
+      "text": "signed,",
+      "startMs": 2460,
+      "endMs": 2920
+    },
+    {
+      "text": "and",
+      "startMs": 3360,
+      "endMs": 3440
+    },
+    {
+      "text": "the",
+      "startMs": 3480,
+      "endMs": 3600
+    },
+    {
+      "text": "extra",
+      "startMs": 3660,
+      "endMs": 3960
+    },
+    {
+      "text": "carbon-14",
+      "startMs": 4019,
+      "endMs": 4940
+    },
+    {
+      "text": "in",
+      "startMs": 5000,
+      "endMs": 5060
+    },
+    {
+      "text": "the",
+      "startMs": 5100,
+      "endMs": 5200
+    },
+    {
+      "text": "air",
+      "startMs": 5300,
+      "endMs": 5520
+    },
+    {
+      "text": "started",
+      "startMs": 6020,
+      "endMs": 6320
+    },
+    {
+      "text": "to",
+      "startMs": 6360,
+      "endMs": 6480
+    },
+    {
+      "text": "fade",
+      "startMs": 6580,
+      "endMs": 7020
+    },
+    {
+      "text": "year",
+      "startMs": 7580,
+      "endMs": 7880
+    },
+    {
+      "text": "after",
+      "startMs": 8400,
+      "endMs": 8660
+    },
+    {
+      "text": "year.",
+      "startMs": 8760,
+      "endMs": 9020
+    }
+  ],
+  "s13": [
+    {
+      "text": "In",
+      "startMs": 100,
+      "endMs": 180
+    },
+    {
+      "text": "2009,",
+      "startMs": 240,
+      "endMs": 1080
+    },
+    {
+      "text": "a",
+      "startMs": 1580,
+      "endMs": 1620
+    },
+    {
+      "text": "team",
+      "startMs": 1720,
+      "endMs": 2040
+    },
+    {
+      "text": "measured",
+      "startMs": 2100,
+      "endMs": 2380
+    },
+    {
+      "text": "the",
+      "startMs": 2420,
+      "endMs": 2500
+    },
+    {
+      "text": "carbon-14",
+      "startMs": 2560,
+      "endMs": 3540
+    },
+    {
+      "text": "in",
+      "startMs": 3580,
+      "endMs": 3660
+    },
+    {
+      "text": "that",
+      "startMs": 3700,
+      "endMs": 3880
+    },
+    {
+      "text": "DNA,",
+      "startMs": 3940,
+      "endMs": 4540
+    },
+    {
+      "text": "and",
+      "startMs": 5320,
+      "endMs": 5400
+    },
+    {
+      "text": "the",
+      "startMs": 5420,
+      "endMs": 5500
+    },
+    {
+      "text": "calendar",
+      "startMs": 5580,
+      "endMs": 5980
+    },
+    {
+      "text": "gave",
+      "startMs": 6540,
+      "endMs": 6700
+    },
+    {
+      "text": "a",
+      "startMs": 6740,
+      "endMs": 6780
+    },
+    {
+      "text": "clear",
+      "startMs": 6840,
+      "endMs": 7080
+    },
+    {
+      "text": "answer.",
+      "startMs": 7180,
+      "endMs": 7560
+    }
+  ]
+}

@@ -1,7 +1,41 @@
 {
+  "s01": {
+    "audio": "1460c838a86264cc",
+    "narasi": "Your body rebuilds itself all the time. New skin on the outside every four weeks, and broken bones that heal without a trace."
+  },
   "s02": {
     "audio": "43f1b14e7a44fa15",
     "narasi": "But the muscle cells squeezing your heart right now? Most of them are about as old as you are."
+  },
+  "s03": {
+    "audio": "a09fcbd544617f9e",
+    "narasi": "We know this thanks to nuclear bombs. Which sounds like a terrible way to learn anything, but it worked."
+  },
+  "s04": {
+    "audio": "7d35d64cd0b6616c",
+    "narasi": "In the late 1950s, during the Cold War, countries tested nuclear weapons out in the open air. Over and over."
+  },
+  "s05": {
+    "audio": "8a67f47c175ad4be",
+    "narasi": "Every test pumped a rare kind of carbon into the sky: carbon-14. Within a few years, the whole planet's air had a lot more of it.",
+    "stt": "8a67f47c175ad4be"
+  },
+  "s06": {
+    "audio": "01555b6cdfc6926d",
+    "narasi": "The wind mixed it so well that the whole planet ended up with about the same amount. Global teamwork, completely by accident."
+  },
+  "s07": {
+    "audio": "fa3419c5c2a2b5c6",
+    "narasi": "Plants breathe that carbon in. You eat the plants, or the animals that ate them. So without anyone asking you, a bit of that bomb carbon ended up in you."
+  },
+  "s08": {
+    "audio": "24805a14a5fb811f",
+    "narasi": "Nobody planned it, but humanity had just put a date stamp on everything that eats. Including you."
+  },
+  "s09": {
+    "audio": "d2a7946762862e71",
+    "narasi": "In 1963, a treaty was signed, and the extra carbon-14 in the air started to fade, year after year.",
+    "stt": "d2a7946762862e71"
   },
   "s10": {
     "audio": "4a36f200558a1da6",
@@ -11,16 +45,149 @@
     "audio": "0f7ae25f8a9a72bd",
     "narasi": "So scientists looked inside the cells of your heart muscle. They're short, branched and striped, with one nucleus in the middle, where the DNA lives."
   },
+  "s12": {
+    "audio": "51552b85f345beda",
+    "narasi": "Which meant someone had to measure the carbon inside cells from human hearts. Not a job you put on a business card."
+  },
+  "s13": {
+    "audio": "65e0bffa24acda24",
+    "narasi": "In 2009, a team measured the carbon-14 in that DNA. And the calendar gave a clear answer.",
+    "stt": "65e0bffa24acda24"
+  },
+  "s14": {
+    "audio": "cf73c6a11e6db813",
+    "narasi": "Here's the clever part. Take someone born in 1940. If their heart muscle cells had never been replaced, their DNA would only hold old, pre-bomb carbon."
+  },
+  "s15": {
+    "audio": "e78d29692142cf7a",
+    "narasi": "It doesn't. There's bomb carbon in there. So some of those cells were made after the tests began."
+  },
+  "s16": {
+    "audio": "26ab6092e353124b",
+    "narasi": "So heart muscle cells do get replaced, but barely. Less than one percent a year once you're an adult."
+  },
+  "s17": {
+    "audio": "fa7560f828b86ae4",
+    "narasi": "By fifty, about sixty percent of them are still the ones you had around birth. Most will never be swapped out at all."
+  },
+  "s18": {
+    "audio": "56df067531fb8a80",
+    "narasi": "Compare that with your red blood cells, which we met in an earlier video. They last about four months before they're recycled."
+  },
+  "s19": {
+    "audio": "0d226ace0f3c1c3e",
+    "narasi": "So your heart is run by a crew with no reserves. Picture a rowing boat that never reaches shore, where nobody is waiting to take over."
+  },
+  "s20": {
+    "audio": "35d6910fa47652fc",
+    "narasi": "And the crew never stops. More than a hundred thousand beats a day, nearly three billion in a long life."
+  },
+  "s21": {
+    "audio": "ad128861d1910923",
+    "narasi": "And you don't have to remember to make it beat. Which is good, because you would absolutely forget."
+  },
+  "s22": {
+    "audio": "8caeddc614bfd929",
+    "narasi": "Our cell lives here, in the left side of your fist-sized heart, where the wall is thickest, because it pushes blood around your whole body."
+  },
+  "s23": {
+    "audio": "3796cde09b3893a0",
+    "narasi": "To last a lifetime with no replacement, one cell has to solve three problems. It can't work alone. It can't lock up. And it has to eat on the job."
+  },
+  "s24": {
+    "audio": "8a2846eeb03dbaa4",
+    "narasi": "One cell squeezing on its own is useless, like one person doing the wave in an empty stadium. So it holds on to its neighbors, end to end."
+  },
   "s25": {
     "audio": "9e32f3f8bdec2802",
     "narasi": "At each joint there are rivets, so the cells don't rip apart when they pull, and tiny doors, so the signal to squeeze can pass straight through."
+  },
+  "s26": {
+    "audio": "629cedc0ed42665b",
+    "narasi": "One cell squeezes, the next one gets the message, and the whole wall moves together. Like rowers with a hand on each other's shoulder."
+  },
+  "s27": {
+    "audio": "710cfa678465cb0c",
+    "narasi": "Cell after cell shortens, and the wall squeezes, pushing out about five liters of blood a minute at rest. Roughly a big bucket of paint, every sixty seconds."
+  },
+  "s28": {
+    "audio": "1abd36b1801340e4",
+    "narasi": "So who shouts row? Not your brain. A small patch of pacemaker cells in the heart fires all by itself. Your brain is more like a coach on the riverbank, yelling faster or slower."
+  },
+  "s29": {
+    "audio": "12326984ce79a42a",
+    "narasi": "Problem two. If a muscle gets signals too fast, it can lock into one long squeeze that won't let go. For a heart, that's not an option."
+  },
+  "s30": {
+    "audio": "0c3c2a08335a0b39",
+    "narasi": "A heart that can't let go can't fill back up with blood. A pump that only squeezes is just a very committed fist."
+  },
+  "s31": {
+    "audio": "ce3e690b484707b3",
+    "narasi": "So after every squeeze, the cell shuts the door for a moment and ignores new signals. It has to relax before it can go again."
+  },
+  "s32": {
+    "audio": "a43f7cabdc57f9c5",
+    "narasi": "The oar has to come out of the water. Every single stroke."
+  },
+  "s33": {
+    "audio": "2d3258a43a4c38c6",
+    "narasi": "And that little break solves problem three: lunch."
+  },
+  "s34": {
+    "audio": "2fc57053f1bb8a1e",
+    "narasi": "Heart muscle cells burn a lot of fuel, mostly fat and sugar, and they're packed with tiny power plants to do it."
+  },
+  "s35": {
+    "audio": "0cbcb306303150d2",
+    "narasi": "So it keeps snacks. Small stores of fat and sugar, tucked inside the cell for the moments in between."
   },
   "s36": {
     "audio": "161d962721cf29a8",
     "narasi": "The catch: the blood vessels that feed them run right through the muscle. Every squeeze pinches them nearly shut."
   },
+  "s37": {
+    "audio": "288c4ab7b449d933",
+    "narasi": "Imagine trying to eat lunch while someone pinches your straw a hundred thousand times a day."
+  },
+  "s38": {
+    "audio": "7ecb95d60276eae5",
+    "narasi": "So the blood rushes in when the muscle relaxes. Your heart muscle eats between beats."
+  },
+  "s39": {
+    "audio": "4702510a4b59d4a8",
+    "narasi": "People say the heart never rests. It actually rests every beat. That's when it eats."
+  },
+  "s40": {
+    "audio": "01f5ad7fac5a946e",
+    "narasi": "So is a heart made of old cells a bad idea?"
+  },
+  "s41": {
+    "audio": "0ff84c42e851c4dc",
+    "narasi": "Not really. The number of muscle cells stays steady your whole life, and the cells around them refresh quickly."
+  },
+  "s42": {
+    "audio": "b8a229eb5be03ae6",
+    "narasi": "The cost is repair. When these muscle cells are damaged, they're very bad at fixing themselves or making new ones."
+  },
+  "s43": {
+    "audio": "00a4e4d8f0e3e8b0",
+    "narasi": "Your crew is experienced. It just doesn't have a bench."
+  },
+  "s44": {
+    "audio": "4b7514ec341bec7d",
+    "narasi": "So put two fingers on your neck. Most of the cells making that pulse are as old as you are, and they still carry a little calendar from the year they were made."
+  },
+  "s45": {
+    "audio": "529a2ea7231aab25",
+    "narasi": "Statistically, you've known these cells longer than any friend, any phone, or any haircut."
+  },
   "s46": {
     "audio": "d474f2f314083f13",
     "narasi": "Same crew. Same boat. Since the very beginning."
+  },
+  "s47": {
+    "audio": "282dcba5da4a4d3a",
+    "narasi": "Which leaves one question: who is that little patch shouting row? That's the next cell we'll follow, the pacemaker."
   }
 }

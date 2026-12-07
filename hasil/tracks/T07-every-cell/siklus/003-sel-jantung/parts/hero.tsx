@@ -38,7 +38,7 @@ const JantungHantu: React.FC<{ x: number; y: number; r: number; t: number; o: nu
   </g>);
 
 /* ============================== DUNIA DINDING BILIK KIRI ============================== */
-const Dinding: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; peras: number; hantu?: number; kilap?: number }> = ({ S, t, cam, vertical, peras, hantu = 0 }) => {
+export const Dinding: React.FC<{ S: V2; t: number; cam: any; vertical: boolean; peras: number; hantu?: number; kilap?: number }> = ({ S, t, cam, vertical, peras, hantu = 0 }) => {
   const a = vertical ? -62 : -20, cx = vertical ? 940 : 830, cy = vertical ? 480 : 520, L = vertical ? 590 : 700;
   const ar = (-a * Math.PI) / 180, Sl: V2 = [(S[0] - cx) * Math.cos(ar) - (S[1] - cy) * Math.sin(ar), (S[0] - cx) * Math.sin(ar) + (S[1] - cy) * Math.cos(ar)];
   const sama = L * (1 - 0.14 * peras);
@@ -82,7 +82,7 @@ export const S02: React.FC = () => {
 
 /* ---------------- s10 ---------------- */
 /** kadar karbon-14 udara, skema (C19): naik curam, puncak di 1963 (u = 0,25), turun landai. Bukan data terukur. */
-const kadar = (u: number) => {
+export const kadar = (u: number) => {
   const naik = 0.1 + 0.9 * Math.pow(Math.max(0, Math.min(1, u / 0.27)), 1.7), turun = 0.1 + 0.9 * Math.exp(-Math.max(0, u - 0.23) * 3.2), k = 36;
   return Math.max(0, -Math.log(Math.exp(-k * naik) + Math.exp(-k * turun)) / k) + 0.018;
 };
@@ -335,17 +335,18 @@ const meruncing = ([a, m, u]: Cabang, w0: number, w1: number) => {
     const nx = -dy / l, ny = dx / l; kiri.push(`${(x + nx * (w + goyang)).toFixed(3)} ${(y + ny * (w + goyang)).toFixed(3)}`); kanan.unshift(`${(x - nx * (w - goyang)).toFixed(3)} ${(y - ny * (w - goyang)).toFixed(3)}`); }
   return `M${kiri.join("L")}L${kanan.join("L")}Z`;
 };
-const JantungBelah: React.FC<{ x: number; y: number; r: number; t: number; nyala: number; peras: number }> = ({ x, y, r, t, nyala, peras }) => {
+export const JantungBelah: React.FC<{ x: number; y: number; r: number; t: number; nyala: number; peras: number; titik?: number; dingin?: number; tebal?: number }> = ({ x, y, r, t, nyala, peras, titik = 1, dingin = 0, tebal = 0 }) => {
   const rongga = (d: string, key: string) => <g key={key}><path d={d} fill="#2a0414" /><path d={d} transform="translate(0.016 0.026)" fill="#5a0c24" /></g>;
-  const s = 1 - 0.035 * peras;
+  const s = 1 - 0.05 * peras - 0.05 * dingin;
   return (
     <g transform={`translate(${x} ${y}) scale(${r * s} ${r * (2 - s)})`}>
       <PangkalJantung w={WJ} />
-      <path d={JANTUNG} fill={WJ[1]} />
-      <path d={JANTUNG} transform="translate(0.015 -0.01) scale(0.95 0.955)" fill={WJ[2]} />
+      <Organ d={JANTUNG} x={0} y={0.1} r={0.95} w={WJ} S={[2.2, -1.6]} terang />
       <g transform="translate(0.03 0.1) scale(0.82 0.8)">
       {/* muka belahan: dinding otot lebih terang */}
       <path d="M-0.5 -0.44C-0.72 -0.4 -0.76 -0.26 -0.68 -0.14C-0.8 0.16 -0.66 0.44 -0.42 0.6C-0.14 0.78 0.16 0.78 0.52 0.96C0.78 0.76 0.98 0.34 0.88 -0.02C0.82 -0.18 0.74 -0.24 0.8 -0.38C0.76 -0.52 0.52 -0.52 0.3 -0.4C0.16 -0.46 0.0 -0.46 -0.12 -0.4C-0.22 -0.48 -0.38 -0.48 -0.5 -0.44Z" fill="#c24456" />
+      <path d="M-0.5 -0.44C-0.72 -0.4 -0.76 -0.26 -0.68 -0.14C-0.8 0.16 -0.66 0.44 -0.42 0.6C-0.6 0.3 -0.66 0.04 -0.58 -0.16C-0.62 -0.3 -0.58 -0.4 -0.5 -0.44Z" fill="#8e2640" />
+      {tebal > 0 && <path d="M0.5 0.08C0.55 0.3 0.5 0.5 0.42 0.68L0.52 0.96C0.78 0.76 0.98 0.34 0.88 -0.02C0.74 -0.12 0.6 -0.06 0.5 0.08Z" fill="#ffd27a" opacity={0.55 * tebal} />}
       {/* serat otot melingkar di dinding tebal kiri */}
       {[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${0.56 + i * 0.065} ${-0.04 + i * 0.015}Q${0.68 + i * 0.06} ${0.34} ${0.4 + i * 0.075} ${0.74 - i * 0.03}`} stroke="#9a2a44" strokeWidth={0.018} fill="none" strokeLinecap="round" />)}
       {/* empat ruang: kanan jantung di sisi kiri layar (dinding tipis), bilik kiri di kanan layar (dinding tebal) (C03) */}
@@ -359,20 +360,24 @@ const JantungBelah: React.FC<{ x: number; y: number; r: number; t: number; nyala
       {/* pembuluh jantung sendiri: bercabang dari pangkal aorta lalu menyusup ke dinding (C10) */}
       {PEMBULUH.map((c, i) => { const p = Math.min(1, Math.max(0, (nyala - c[5]) / 0.3));
         return <g key={i}>
-          <path d={meruncing(c, c[3] * 1.35, c[4] * 1.5)} fill="#5a0414" />
-          <path d={meruncing(c, c[3], c[4])} fill="#d81c30" />
-          {p > 0 && <g opacity={p}><path d={meruncing(c, c[3] * 2.6, c[4] * 3)} fill="#ff7a4a" opacity={0.2} /><path d={meruncing(c, c[3] * 0.7, c[4] * 0.7)} fill="#ff8a5a" /><path d={`M${c[0]}Q${c[1]} ${c[2]}`} stroke="#ffe0b0" strokeWidth={c[4] * 0.45} strokeDasharray="0.012 0.2" strokeDashoffset={-t * 0.22} fill="none" strokeLinecap="round" /></g>}
+          <path d={meruncing(c, c[3] * 1.15, c[4] * 1.3)} fill="#6a0a1c" />
+          <path d={meruncing(c, c[3] * 0.8, c[4] * 0.9)} fill="#e0283a" />
+          {p > 0 && <g opacity={p}><path d={meruncing(c, c[3] * 2.6, c[4] * 3)} fill="#ff7a4a" opacity={0.2} /><path d={meruncing(c, c[3] * 0.4, c[4] * 0.5)} fill="#ff8a5a" /><path d={`M${c[0]}Q${c[1]} ${c[2]}`} stroke="#ffe0b0" strokeWidth={c[4] * 0.45} strokeDasharray="0.012 0.2" strokeDashoffset={-t * 0.22} fill="none" strokeLinecap="round" /></g>}
         </g>; })}
+      {dingin > 0 && <path d={JANTUNG} fill="#5a78d8" opacity={0.34 * dingin} />}
       {/* titik protagonis di dinding bilik kiri */}
-      <circle cx={0.56} cy={0.3} r={0.14 + 0.015 * Math.sin(t * 4)} fill={RIM} opacity={0.32} />
-      <circle cx={0.56} cy={0.3} r={0.052} fill={RIM} />
+      {titik > 0 && <g opacity={titik}><circle cx={0.56} cy={0.3} r={0.14 + 0.015 * Math.sin(t * 4)} fill={RIM} opacity={0.32} />
+      <circle cx={0.56} cy={0.3} r={0.052} fill={RIM} /></g>}
     </g>);
 };
 
-export const S36a: React.FC = () => {
-  const { t, word, vertical, cam } = useShot();
-  const w = atau(word("vessels"), 1.2), S: V2 = [960, 900];
-  const x = 920, y = vertical ? 445 : 430, r = vertical ? 205 : 295, alas = vertical ? 760 : 800, pr = vertical ? 280 : 520;
+export type PropAula = { t: number; cam: any; vertical: boolean; nyala?: number; peras?: number; titik?: number; dingin?: number; tebal?: number; geser?: number; skala?: number; children?: React.ReactNode; depan?: React.ReactNode };
+/** posisi jantung di aula (anak digambar relatif terhadap ini) */
+export const posAula = (vertical: boolean, geser = 0, skala = 1) => ({ x: 920 + geser, y: vertical ? 445 : 430, r: (vertical ? 205 : 295) * skala, alas: vertical ? 760 : 800, pr: vertical ? 280 : 520 });
+/** peta tetap: jantung terbelah di atas alas bercahaya (jangkar visual) */
+export const Aula: React.FC<PropAula> = ({ t, cam, vertical, nyala = 0.9, peras, titik = 1, dingin = 0, tebal = 0, geser = 0, skala = 1, children, depan }) => {
+  const S: V2 = [960, 900];
+  const { x, y, r, alas, pr } = posAula(vertical, geser, skala);
   return (
     <Palet p={LANGIT_PLUM}>
       <Frame vignette={0.5}>
@@ -389,13 +394,21 @@ export const S36a: React.FC = () => {
           {[0, 1, 2].map((i) => { const u = (t * 0.35 + i / 3) % 1; return <ellipse key={i} cx={x} cy={alas - 2} rx={pr * (0.3 + u * 0.95)} ry={pr * (0.3 + u * 0.95) * 0.17} fill="none" stroke="#ffd27a" strokeWidth={5 * (1 - u)} opacity={0.55 * (1 - u)} />; })}
           <Buram b={14} o={0.55}><ellipse cx={x + 60} cy={alas - 2} rx={r * 0.62} ry={r * 0.07} fill="#8a2a30" /></Buram>
           <Cahaya x={x} y={y} r={r * 1.8} c="#ff6a6a" o={0.32} />
-          <JantungBelah x={x} y={y + Math.sin(t * 1.2) * 6} r={r} t={t} nyala={seg(t, w - 0.4, w + 1.4)} peras={denyut(t)} />
+          <JantungBelah x={x} y={y + Math.sin(t * 1.2) * 6} r={r} t={t} nyala={nyala} peras={peras ?? denyut(t)} titik={titik} dingin={dingin} tebal={tebal} />
+          {children}
         </Lapis>
         <Lapis cam={cam} d={1.15}>{Array.from({ length: 30 }, (_, i) => { const u = (R(i, 91) + t * (0.05 + R(i, 92) * 0.08)) % 1; return <circle key={i} cx={x + (R(i, 93) - 0.5) * pr * 2.3 + Math.sin(t + i) * 12} cy={alas + 20 - u * 640} r={2 + R(i, 94) * 5} fill="#ffe08a" opacity={Math.sin(Math.PI * u) * 0.75} />; })}</Lapis>
         <Lapis cam={cam} d={1.45}><Buram b={9}>{[[-60, -40, 330, 210], [1990, -30, 320, 230], [-90, 1110, 380, 220], [2000, 1100, 360, 240]].map(([a, b, c, d], i) => <path key={i} d={gp(vertical ? mix(a, 960, 0.58) : a, b, vertical ? c * 0.6 : c, d, 30 + i, 0.14, 10, t * 0.5)} fill="#14062a" />)}</Buram></Lapis>
+        {depan}
         <Gelap S={S} o={0.55} />
       </Frame>
     </Palet>);
+};
+
+export const S36a: React.FC = () => {
+  const { t, word, vertical, cam } = useShot();
+  const w = atau(word("vessels"), 1.2);
+  return <Aula t={t} cam={cam} vertical={vertical} nyala={seg(t, w - 0.4, w + 1.4)} />;
 };
 
 export const S36b: React.FC = () => {
@@ -426,12 +439,55 @@ export const S36b: React.FC = () => {
 };
 
 /* ---------------- s46 ---------------- */
-/** metafora: perahu dayung saat fajar, regu yang sama sejak awal, jauh dari dermaga mana pun (C02, C21) */
-export const S46: React.FC = () => {
-  const { t, vertical, cam } = useShot();
-  const hz = 500, sx = vertical ? 1010 : 760, S: V2 = [sx, hz - 10];
-  const fase = t * 2.6, ayun = Math.sin(fase), celup = Math.max(0, Math.cos(fase)), condong = ayun * 11;
-  const skala = vertical ? 0.62 : 1;
+export type PropPerahu = { t: number; fase: number; x: number; y: number; skala?: number; bahu?: boolean; sip?: number; teguk?: number; rimTampak?: boolean; haluan?: number };
+/** perahu ramping delapan pendayung berjaket koral; (x,y) tengah lambung. Metafora regu (C02, C21). */
+export const Perahu: React.FC<PropPerahu> = ({ t, fase, x: px, y: py, skala = 1, bahu = false, sip = -1, teguk = 0, haluan = 0 }) => {
+  const ayun = Math.sin(fase), celup = Math.max(0, Math.cos(fase)), condong = ayun * 11;
+  return (
+    <g transform={`translate(${f(px)} ${f(py)}) scale(${skala}) rotate(-3)`}>
+            {/* bayangan dan riak perahu */}
+            <Buram b={9} o={0.65}><ellipse cx={10} cy={62} rx={650} ry={22} fill="#081028" /></Buram>
+            {[0, 1, 2].map((i) => <path key={i} d={`M${-600 - i * 120} ${46 + i * 9}Q${-760 - i * 130} ${58 + i * 14} ${-900 - i * 150} ${52 + i * 26}`} stroke="#a8d8f0" strokeWidth={6 - i} fill="none" strokeLinecap="round" opacity={0.55 - i * 0.14} />)}
+            {/* dayung sisi jauh */}
+            {Array.from({ length: 8 }, (_, i) => { const x = -470 + i * 128, ux = x - 30 - ayun * 62; return <path key={i} d={`M${x} -44L${f(ux)} ${f(-64 - (1 - celup) * 22)}`} stroke="#7a4a5a" strokeWidth={7} strokeLinecap="round" />; })}
+            {/* delapan pendayung berjaket koral, tanpa wajah */}
+            {Array.from({ length: 8 }, (_, i) => { const x = -490 + i * 128, rim = i === 4, minum = i === sip ? teguk : 0;
+              return <g key={i} transform={`translate(${x} 0) rotate(${f(condong)})`}>
+                {rim && <Cahaya x={0} y={-78} r={132} c={RIM} o={0.6} />}
+                <path d="M-30 0C-34 -52 -24 -96 2 -100C28 -96 34 -50 28 0Z" fill={rim ? "#f2647a" : "#d8486a"} />
+                <path d="M-30 0C-34 -52 -24 -96 2 -100C-10 -70 -12 -36 -8 0Z" fill="#8e2a56" />
+                <path d="M6 -98C26 -92 32 -56 28 -10C22 -48 18 -76 6 -98Z" fill={rim ? RIM : "#ffc878"} />
+                <path d="M-14 -6C6 -30 34 -42 52 -26L48 -6Z" fill="#3a1438" />
+                <circle cx={4} cy={-122 - R(i, 7) * 6} r={21 + R(i, 8) * 3} fill="#5a2a40" />
+                <path d={sabit(4, -122, 21, 21, -80, 40, 0.14)} fill={rim ? RIM : "#ffc878"} />
+                <path d={`M6 -76Q22 -42 ${f(52 - ayun * 6)} -44`} stroke={rim ? "#ff8a90" : "#e8607a"} strokeWidth={15} fill="none" strokeLinecap="round" /><circle cx={52 - ayun * 6} cy={-44} r={8} fill="#7a3a48" />
+                {rim && <path d="M-27 -4C-32 -52 -22 -96 2 -103" stroke={RIM} strokeWidth={7} fill="none" strokeLinecap="round" />}
+                {bahu && i < 7 && <path d="M12 -84Q58 -104 104 -78" stroke={rim ? "#ff8a90" : "#e8607a"} strokeWidth={13} fill="none" strokeLinecap="round" />}
+                {minum > 0 && <g transform={`translate(${f(46 - minum * 24)} ${f(-50 - minum * 66)}) rotate(${f(-55 * minum)})`}><rect x={-10} y={-18} width={20} height={36} rx={7} fill="#c8fff4" /><rect x={-5} y={-28} width={10} height={12} rx={4} fill="#13897f" /></g>}
+              </g>; })}
+            {/* pantulan lambung dan jaket di air */}
+            <g opacity={0.5}>
+              <path d="M-620 56C-380 74 320 74 640 42C560 86 300 100 0 102C-320 102 -520 94 -620 56Z" fill="#5a2a62" />
+              {Array.from({ length: 8 }, (_, i) => [0, 1, 2, 3].map((j) => <rect key={`${i}.${j}`} x={-514 + i * 128 + Math.sin(t * 2.4 + j * 1.9 + i) * 9 + j * 3} y={104 + j * 24} width={48 - j * 9} height={9} rx={4.5} fill={i === 4 ? RIM : "#e8668a"} opacity={0.95 - j * 0.22} />))}
+            </g>
+            {/* lambung panjang ramping */}
+            <path d="M-660 -26C-380 -6 340 -8 700 -34C640 14 500 46 300 52C0 60 -300 56 -470 44C-570 32 -630 6 -660 -26Z" fill="#3a1030" />
+            <path d="M-660 -26C-380 -6 340 -8 700 -34C670 -8 610 12 520 22C200 38 -300 36 -570 16C-620 6 -650 -10 -660 -26Z" fill="#a8466a" />
+            <path d="M-640 -22C-380 -2 340 -4 686 -30C400 8 -300 14 -640 -22Z" fill="#ffd098" />
+            {/* dayung sisi dekat: serempak */}
+            {Array.from({ length: 8 }, (_, i) => { const x = -462 + i * 128, ux = x - 40 - ayun * 108, uy = 78 + celup * 26 - (1 - celup) * 34;
+              return <g key={i}><path d={`M${f(x + ayun * 14)} -42L${f(ux)} ${f(uy)}`} stroke="#ffe0b0" strokeWidth={8} strokeLinecap="round" />
+                <g transform={`translate(${f(ux)} ${f(uy)}) rotate(${f(38 + ayun * 14)})`}><ellipse cx={0} cy={14} rx={10} ry={30} fill="#e8566e" /><ellipse cx={-3} cy={10} rx={4} ry={22} fill="#ffb3b8" /></g>
+                {celup > 0.55 && <ellipse cx={ux - 14} cy={uy + 34} rx={24 + celup * 22} ry={6} fill="#c8e8ff" opacity={(celup - 0.55) * 1.7} />}
+              </g>; })}
+      {haluan > 0 && <g opacity={haluan}><Cahaya x={612} y={-40} r={120} c={RIM} o={0.9} /><rect x={590} y={-36} width={46} height={10} rx={4} fill="#fff0a0" /></g>}
+    </g>);
+};
+
+export type PropLaut = { t: number; cam: any; vertical: boolean; sx?: number; fajar?: number; dermaga?: number; children?: React.ReactNode };
+/** dunia metafora: sungai lebar senja sampai fajar, dermaga kosong di pantai jauh */
+export const Laut: React.FC<PropLaut> = ({ t, cam, vertical, sx: sx0, dermaga = 1680, children }) => {
+  const hz = 500, sx = sx0 ?? (vertical ? 1010 : 760), S: V2 = [sx, hz - 10];
   const air = (y: number, seed: number, c: string, o: number) => <g>{Array.from({ length: 22 }, (_, i) => { const x = ((R(seed + i, 2) * 2600 - t * (14 + (y - hz) * 0.08)) % 2600 + 2600) % 2600 - 340, yy = y + R(seed + i, 3) * 60, l = 40 + R(seed + i, 4) * (y - hz) * 0.7; return <path key={i} d={`M${f(x)} ${f(yy)}Q${f(x + l / 2)} ${f(yy - 5)} ${f(x + l)} ${f(yy)}Q${f(x + l / 2)} ${f(yy + 3)} ${f(x)} ${f(yy)}Z`} fill={c} opacity={o} />; })}</g>;
   return (
     <Palet p={{ stops: ["#fffbe0", "#ffd878", "#f09060", "#8a4a7a", "#3a3a78", "#1c2458", "#0a1030"], sinar: "#ffe0a0", gelap: ["#101a48", "#0c123a", "#060820"] }}>
@@ -454,56 +510,27 @@ export const S46: React.FC = () => {
           {Array.from({ length: 28 }, (_, i) => { const y = hz + 8 + i * 15, w = (60 + R(i, 5) * 90) * (1 - i / 40) * (0.75 + 0.25 * Math.sin(t * 3 + i * 1.7)); return <rect key={i} x={sx - w / 2 + Math.sin(t * 1.4 + i) * 14} y={y} width={w} height={5} rx={2.5} fill="#ffe0a0" opacity={0.9 - i * 0.026} />; })}
           {air(hz + 40, 100, "#e8a890", 0.45)}{air(hz + 150, 200, "#5a8ab8", 0.55)}{air(hz + 250, 250, "#c87aa0", 0.35)}{air(hz + 330, 300, "#5a9ad0", 0.6)}{air(hz + 450, 350, "#3e7ab0", 0.55)}
           {/* dermaga kosong berlentera, jauh */}
-          <g transform={`translate(${vertical ? 1170 : 1680} ${hz + 22}) scale(${vertical ? 0.7 : 1})`}>
+          <g transform={`translate(${vertical ? 1170 : dermaga} ${hz + 22}) scale(${vertical ? 0.7 : 1})`}>
             <rect x={-130} y={-4} width={250} height={13} rx={3} fill="#1c1030" />
             {[-118, -64, -8, 48, 104].map((x) => <rect key={x} x={x} y={4} width={8} height={30} fill="#1c1030" />)}
             {[-100, 80].map((x) => <g key={x}><rect x={x} y={-52} width={6} height={52} fill="#1c1030" /><Cahaya x={x + 3 + Math.sin(t * 2 + x) * 3} y={-54} r={52} c="#ffc23a" o={0.9} /><rect x={x - 4 + Math.sin(t * 2 + x) * 3} y={-62} width={14} height={16} rx={4} fill="#ffe8a0" /></g>)}
           </g>
           {[[300, hz + 90], [1400, hz + 130]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${y + Math.sin(t * 2 + i) * 4})`}><path d="M-13 0C-13 -26 13 -26 13 0Z" fill="#e8566e" /><rect x={-15} y={-2} width={30} height={6} rx={3} fill="#fff0dc" /><ellipse cx={0} cy={8} rx={30} ry={4} fill="#a8d8f0" opacity={0.5} /></g>)}
         </Lapis>
-        <Lapis cam={cam} d={1}>
-          <g transform={`translate(960 ${vertical ? 610 : 640}) scale(${skala * 1.08}) rotate(-3) translate(${f(t * 14)} ${f(Math.sin(fase + 1) * 3)})`}>
-            {/* bayangan dan riak perahu */}
-            <Buram b={9} o={0.65}><ellipse cx={10} cy={62} rx={650} ry={22} fill="#081028" /></Buram>
-            {[0, 1, 2].map((i) => <path key={i} d={`M${-600 - i * 120} ${46 + i * 9}Q${-760 - i * 130} ${58 + i * 14} ${-900 - i * 150} ${52 + i * 26}`} stroke="#a8d8f0" strokeWidth={6 - i} fill="none" strokeLinecap="round" opacity={0.55 - i * 0.14} />)}
-            {/* dayung sisi jauh */}
-            {Array.from({ length: 8 }, (_, i) => { const x = -470 + i * 128, ux = x - 30 - ayun * 62; return <path key={i} d={`M${x} -44L${f(ux)} ${f(-64 - (1 - celup) * 22)}`} stroke="#7a4a5a" strokeWidth={7} strokeLinecap="round" />; })}
-            {/* delapan pendayung berjaket koral, tanpa wajah */}
-            {Array.from({ length: 8 }, (_, i) => { const x = -490 + i * 128, rim = i === 4;
-              return <g key={i} transform={`translate(${x} 0) rotate(${f(condong)})`}>
-                {rim && <Cahaya x={0} y={-78} r={132} c={RIM} o={0.6} />}
-                <path d="M-30 0C-34 -52 -24 -96 2 -100C28 -96 34 -50 28 0Z" fill={rim ? "#f2647a" : "#d8486a"} />
-                <path d="M-30 0C-34 -52 -24 -96 2 -100C-10 -70 -12 -36 -8 0Z" fill="#8e2a56" />
-                <path d="M6 -98C26 -92 32 -56 28 -10C22 -48 18 -76 6 -98Z" fill={rim ? RIM : "#ffc878"} />
-                <path d="M-14 -6C6 -30 34 -42 52 -26L48 -6Z" fill="#3a1438" />
-                <circle cx={4} cy={-122 - R(i, 7) * 6} r={21 + R(i, 8) * 3} fill="#5a2a40" />
-                <path d={sabit(4, -122, 21, 21, -80, 40, 0.14)} fill={rim ? RIM : "#ffc878"} />
-                <path d={`M6 -76Q22 -42 ${f(52 - ayun * 6)} -44`} stroke={rim ? "#ff8a90" : "#e8607a"} strokeWidth={15} fill="none" strokeLinecap="round" /><circle cx={52 - ayun * 6} cy={-44} r={8} fill="#7a3a48" />
-                {rim && <path d="M-27 -4C-32 -52 -22 -96 2 -103" stroke={RIM} strokeWidth={7} fill="none" strokeLinecap="round" />}
-              </g>; })}
-            {/* pantulan lambung dan jaket di air */}
-            <g opacity={0.5}>
-              <path d="M-620 56C-380 74 320 74 640 42C560 86 300 100 0 102C-320 102 -520 94 -620 56Z" fill="#5a2a62" />
-              {Array.from({ length: 8 }, (_, i) => [0, 1, 2, 3].map((j) => <rect key={`${i}.${j}`} x={-514 + i * 128 + Math.sin(t * 2.4 + j * 1.9 + i) * 9 + j * 3} y={104 + j * 24} width={48 - j * 9} height={9} rx={4.5} fill={i === 4 ? RIM : "#e8668a"} opacity={0.95 - j * 0.22} />))}
-            </g>
-            {/* lambung panjang ramping */}
-            <path d="M-660 -26C-380 -6 340 -8 700 -34C640 14 500 46 300 52C0 60 -300 56 -470 44C-570 32 -630 6 -660 -26Z" fill="#3a1030" />
-            <path d="M-660 -26C-380 -6 340 -8 700 -34C670 -8 610 12 520 22C200 38 -300 36 -570 16C-620 6 -650 -10 -660 -26Z" fill="#a8466a" />
-            <path d="M-640 -22C-380 -2 340 -4 686 -30C400 8 -300 14 -640 -22Z" fill="#ffd098" />
-            {/* dayung sisi dekat: serempak */}
-            {Array.from({ length: 8 }, (_, i) => { const x = -462 + i * 128, ux = x - 40 - ayun * 108, uy = 78 + celup * 26 - (1 - celup) * 34;
-              return <g key={i}><path d={`M${f(x + ayun * 14)} -42L${f(ux)} ${f(uy)}`} stroke="#ffe0b0" strokeWidth={8} strokeLinecap="round" />
-                <g transform={`translate(${f(ux)} ${f(uy)}) rotate(${f(38 + ayun * 14)})`}><ellipse cx={0} cy={14} rx={10} ry={30} fill="#e8566e" /><ellipse cx={-3} cy={10} rx={4} ry={22} fill="#ffb3b8" /></g>
-                {celup > 0.55 && <ellipse cx={ux - 14} cy={uy + 34} rx={24 + celup * 22} ry={6} fill="#c8e8ff" opacity={(celup - 0.55) * 1.7} />}
-              </g>; })}
-          </g>
-        </Lapis>
+        <Lapis cam={cam} d={1}>{children}</Lapis>
         <Lapis cam={cam} d={1.35}>{air(900, 400, "#c8e8ff", 0.45)}{air(960, 450, "#ffd8b8", 0.5)}
           <Buram b={7}><path d={`M-400 ${1010 + Math.sin(t * 1.7) * 10}C-120 930 180 1060 520 1010C840 962 1100 1080 1440 1030C1760 984 2000 1060 2320 980V1300H-400Z`} fill="#0a1638" /></Buram>
         </Lapis>
         <Gelap S={S} o={0.45} />
       </Frame>
     </Palet>);
+};
+
+/** metafora: perahu dayung saat fajar, regu yang sama sejak awal, jauh dari dermaga mana pun */
+export const S46: React.FC = () => {
+  const { t, vertical, cam } = useShot();
+  const fase = t * 2.6;
+  return <Laut t={t} cam={cam} vertical={vertical}><Perahu t={t} fase={fase} x={960 + t * 14} y={(vertical ? 610 : 640) + Math.sin(fase + 1) * 3} skala={(vertical ? 0.62 : 1) * 1.08} /></Laut>;
 };
 
 export { OTOT, pudar };

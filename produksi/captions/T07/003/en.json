@@ -1,4 +1,121 @@
 {
+  "s01": [
+    {
+      "text": "Your",
+      "startMs": 96,
+      "endMs": 160
+    },
+    {
+      "text": "body",
+      "startMs": 224,
+      "endMs": 480
+    },
+    {
+      "text": "rebuilds",
+      "startMs": 540,
+      "endMs": 1280
+    },
+    {
+      "text": "itself",
+      "startMs": 1326,
+      "endMs": 1600
+    },
+    {
+      "text": "all",
+      "startMs": 1660,
+      "endMs": 1840
+    },
+    {
+      "text": "the",
+      "startMs": 1880,
+      "endMs": 2000
+    },
+    {
+      "text": "time.",
+      "startMs": 2096,
+      "endMs": 2480
+    },
+    {
+      "text": "New",
+      "startMs": 3490,
+      "endMs": 3520
+    },
+    {
+      "text": "skin",
+      "startMs": 3584,
+      "endMs": 3840
+    },
+    {
+      "text": "on",
+      "startMs": 3893,
+      "endMs": 4000
+    },
+    {
+      "text": "the",
+      "startMs": 4020,
+      "endMs": 4080
+    },
+    {
+      "text": "outside",
+      "startMs": 4160,
+      "endMs": 4720
+    },
+    {
+      "text": "every",
+      "startMs": 4760,
+      "endMs": 4960
+    },
+    {
+      "text": "four",
+      "startMs": 5024,
+      "endMs": 5280
+    },
+    {
+      "text": "weeks,",
+      "startMs": 5347,
+      "endMs": 5680
+    },
+    {
+      "text": "and",
+      "startMs": 5900,
+      "endMs": 6320
+    },
+    {
+      "text": "broken",
+      "startMs": 6377,
+      "endMs": 6720
+    },
+    {
+      "text": "bones",
+      "startMs": 6813,
+      "endMs": 7280
+    },
+    {
+      "text": "that",
+      "startMs": 7392,
+      "endMs": 7840
+    },
+    {
+      "text": "heal",
+      "startMs": 7920,
+      "endMs": 8240
+    },
+    {
+      "text": "without",
+      "startMs": 8290,
+      "endMs": 8640
+    },
+    {
+      "text": "a",
+      "startMs": 8820,
+      "endMs": 9000
+    },
+    {
+      "text": "trace.",
+      "startMs": 9060,
+      "endMs": 9360
+    }
+  ],
   "s02": [
     {
       "text": "But",
@@ -94,6 +211,785 @@
       "text": "are.",
       "startMs": 5680,
       "endMs": 5920
+    }
+  ],
+  "s03": [
+    {
+      "text": "We",
+      "startMs": 69,
+      "endMs": 80
+    },
+    {
+      "text": "know",
+      "startMs": 128,
+      "endMs": 320
+    },
+    {
+      "text": "this",
+      "startMs": 368,
+      "endMs": 560
+    },
+    {
+      "text": "thanks",
+      "startMs": 606,
+      "endMs": 880
+    },
+    {
+      "text": "to",
+      "startMs": 933,
+      "endMs": 1040
+    },
+    {
+      "text": "nuclear",
+      "startMs": 1090,
+      "endMs": 1440
+    },
+    {
+      "text": "bombs.",
+      "startMs": 1560,
+      "endMs": 2160
+    },
+    {
+      "text": "Which",
+      "startMs": 3267,
+      "endMs": 3280
+    },
+    {
+      "text": "sounds",
+      "startMs": 3326,
+      "endMs": 3600
+    },
+    {
+      "text": "like",
+      "startMs": 3632,
+      "endMs": 3760
+    },
+    {
+      "text": "a",
+      "startMs": 3800,
+      "endMs": 3840
+    },
+    {
+      "text": "terrible",
+      "startMs": 3876,
+      "endMs": 4160
+    },
+    {
+      "text": "way",
+      "startMs": 4220,
+      "endMs": 4400
+    },
+    {
+      "text": "to",
+      "startMs": 4427,
+      "endMs": 4480
+    },
+    {
+      "text": "learn",
+      "startMs": 4520,
+      "endMs": 4720
+    },
+    {
+      "text": "anything,",
+      "startMs": 4764,
+      "endMs": 5120
+    },
+    {
+      "text": "but",
+      "startMs": 5220,
+      "endMs": 5280
+    },
+    {
+      "text": "it",
+      "startMs": 5307,
+      "endMs": 5360
+    },
+    {
+      "text": "worked.",
+      "startMs": 5440,
+      "endMs": 5920
+    }
+  ],
+  "s04": [
+    {
+      "text": "In",
+      "startMs": 67,
+      "endMs": 80
+    },
+    {
+      "text": "the",
+      "startMs": 100,
+      "endMs": 160
+    },
+    {
+      "text": "late",
+      "startMs": 192,
+      "endMs": 320
+    },
+    {
+      "text": "1950s,",
+      "startMs": 400,
+      "endMs": 1200
+    },
+    {
+      "text": "during",
+      "startMs": 1314,
+      "endMs": 1520
+    },
+    {
+      "text": "the",
+      "startMs": 1540,
+      "endMs": 1600
+    },
+    {
+      "text": "Cold",
+      "startMs": 1664,
+      "endMs": 1920
+    },
+    {
+      "text": "War,",
+      "startMs": 2000,
+      "endMs": 2240
+    },
+    {
+      "text": "countries",
+      "startMs": 2928,
+      "endMs": 3360
+    },
+    {
+      "text": "tested",
+      "startMs": 3417,
+      "endMs": 3760
+    },
+    {
+      "text": "nuclear",
+      "startMs": 3810,
+      "endMs": 4160
+    },
+    {
+      "text": "weapons",
+      "startMs": 4230,
+      "endMs": 4720
+    },
+    {
+      "text": "out",
+      "startMs": 4860,
+      "endMs": 5280
+    },
+    {
+      "text": "in",
+      "startMs": 5333,
+      "endMs": 5440
+    },
+    {
+      "text": "the",
+      "startMs": 5460,
+      "endMs": 5520
+    },
+    {
+      "text": "open",
+      "startMs": 5600,
+      "endMs": 5920
+    },
+    {
+      "text": "air.",
+      "startMs": 6040,
+      "endMs": 6400
+    },
+    {
+      "text": "Over",
+      "startMs": 7600,
+      "endMs": 7680
+    },
+    {
+      "text": "and",
+      "startMs": 7820,
+      "endMs": 8240
+    },
+    {
+      "text": "over.",
+      "startMs": 8368,
+      "endMs": 8880
+    }
+  ],
+  "s05": [
+    {
+      "text": "Every",
+      "startMs": 311,
+      "endMs": 400
+    },
+    {
+      "text": "test",
+      "startMs": 480,
+      "endMs": 800
+    },
+    {
+      "text": "pumped",
+      "startMs": 903,
+      "endMs": 1520
+    },
+    {
+      "text": "a",
+      "startMs": 1560,
+      "endMs": 1600
+    },
+    {
+      "text": "rare",
+      "startMs": 1680,
+      "endMs": 2000
+    },
+    {
+      "text": "kind",
+      "startMs": 2080,
+      "endMs": 2400
+    },
+    {
+      "text": "of",
+      "startMs": 2427,
+      "endMs": 2480
+    },
+    {
+      "text": "carbon",
+      "startMs": 2571,
+      "endMs": 3120
+    },
+    {
+      "text": "into",
+      "startMs": 3168,
+      "endMs": 3360
+    },
+    {
+      "text": "the",
+      "startMs": 3380,
+      "endMs": 3440
+    },
+    {
+      "text": "sky:",
+      "startMs": 3600,
+      "endMs": 4080
+    },
+    {
+      "text": "carbon-14.",
+      "startMs": 4789,
+      "endMs": 6160
+    },
+    {
+      "text": "Within",
+      "startMs": 7234,
+      "endMs": 7280
+    },
+    {
+      "text": "a",
+      "startMs": 7320,
+      "endMs": 7360
+    },
+    {
+      "text": "few",
+      "startMs": 7420,
+      "endMs": 7600
+    },
+    {
+      "text": "years,",
+      "startMs": 7680,
+      "endMs": 8080
+    },
+    {
+      "text": "the",
+      "startMs": 8580,
+      "endMs": 8640
+    },
+    {
+      "text": "whole",
+      "startMs": 8680,
+      "endMs": 8880
+    },
+    {
+      "text": "planet's",
+      "startMs": 8937,
+      "endMs": 9360
+    },
+    {
+      "text": "air",
+      "startMs": 9440,
+      "endMs": 9680
+    },
+    {
+      "text": "had",
+      "startMs": 9800,
+      "endMs": 10160
+    },
+    {
+      "text": "a",
+      "startMs": 10220,
+      "endMs": 10280
+    },
+    {
+      "text": "lot",
+      "startMs": 10310,
+      "endMs": 10400
+    },
+    {
+      "text": "more",
+      "startMs": 10464,
+      "endMs": 10720
+    },
+    {
+      "text": "of",
+      "startMs": 10747,
+      "endMs": 10800
+    },
+    {
+      "text": "it.",
+      "startMs": 10880,
+      "endMs": 11040
+    }
+  ],
+  "s06": [
+    {
+      "text": "The",
+      "startMs": 0,
+      "endMs": 80
+    },
+    {
+      "text": "wind",
+      "startMs": 160,
+      "endMs": 480
+    },
+    {
+      "text": "mixed",
+      "startMs": 547,
+      "endMs": 880
+    },
+    {
+      "text": "it",
+      "startMs": 933,
+      "endMs": 1040
+    },
+    {
+      "text": "so",
+      "startMs": 1120,
+      "endMs": 1280
+    },
+    {
+      "text": "well",
+      "startMs": 1344,
+      "endMs": 1600
+    },
+    {
+      "text": "that",
+      "startMs": 1744,
+      "endMs": 2320
+    },
+    {
+      "text": "the",
+      "startMs": 2360,
+      "endMs": 2480
+    },
+    {
+      "text": "whole",
+      "startMs": 2520,
+      "endMs": 2720
+    },
+    {
+      "text": "planet",
+      "startMs": 2811,
+      "endMs": 3360
+    },
+    {
+      "text": "ended",
+      "startMs": 3493,
+      "endMs": 4160
+    },
+    {
+      "text": "up",
+      "startMs": 4213,
+      "endMs": 4320
+    },
+    {
+      "text": "with",
+      "startMs": 4352,
+      "endMs": 4480
+    },
+    {
+      "text": "about",
+      "startMs": 4520,
+      "endMs": 4720
+    },
+    {
+      "text": "the",
+      "startMs": 4760,
+      "endMs": 4880
+    },
+    {
+      "text": "same",
+      "startMs": 4928,
+      "endMs": 5120
+    },
+    {
+      "text": "amount.",
+      "startMs": 5189,
+      "endMs": 5600
+    },
+    {
+      "text": "Global",
+      "startMs": 7131,
+      "endMs": 7200
+    },
+    {
+      "text": "teamwork,",
+      "startMs": 7271,
+      "endMs": 7840
+    },
+    {
+      "text": "completely",
+      "startMs": 8364,
+      "endMs": 8800
+    },
+    {
+      "text": "by",
+      "startMs": 8853,
+      "endMs": 8960
+    },
+    {
+      "text": "accident.",
+      "startMs": 9022,
+      "endMs": 9520
+    }
+  ],
+  "s07": [
+    {
+      "text": "Plants",
+      "startMs": 343,
+      "endMs": 400
+    },
+    {
+      "text": "breathe",
+      "startMs": 480,
+      "endMs": 1040
+    },
+    {
+      "text": "that",
+      "startMs": 1088,
+      "endMs": 1280
+    },
+    {
+      "text": "carbon",
+      "startMs": 1349,
+      "endMs": 1760
+    },
+    {
+      "text": "in.",
+      "startMs": 1920,
+      "endMs": 2240
+    },
+    {
+      "text": "You",
+      "startMs": 2590,
+      "endMs": 2800
+    },
+    {
+      "text": "eat",
+      "startMs": 2860,
+      "endMs": 3040
+    },
+    {
+      "text": "the",
+      "startMs": 3060,
+      "endMs": 3120
+    },
+    {
+      "text": "plants,",
+      "startMs": 3211,
+      "endMs": 3760
+    },
+    {
+      "text": "or",
+      "startMs": 4133,
+      "endMs": 4320
+    },
+    {
+      "text": "the",
+      "startMs": 4360,
+      "endMs": 4480
+    },
+    {
+      "text": "animals",
+      "startMs": 4550,
+      "endMs": 5040
+    },
+    {
+      "text": "that",
+      "startMs": 5072,
+      "endMs": 5200
+    },
+    {
+      "text": "ate",
+      "startMs": 5260,
+      "endMs": 5440
+    },
+    {
+      "text": "them.",
+      "startMs": 5504,
+      "endMs": 5760
+    },
+    {
+      "text": "So",
+      "startMs": 6871,
+      "endMs": 6880
+    },
+    {
+      "text": "without",
+      "startMs": 6920,
+      "endMs": 7200
+    },
+    {
+      "text": "anyone",
+      "startMs": 7246,
+      "endMs": 7520
+    },
+    {
+      "text": "asking",
+      "startMs": 7577,
+      "endMs": 7920
+    },
+    {
+      "text": "you,",
+      "startMs": 7960,
+      "endMs": 8080
+    },
+    {
+      "text": "a",
+      "startMs": 8600,
+      "endMs": 8640
+    },
+    {
+      "text": "bit",
+      "startMs": 8680,
+      "endMs": 8800
+    },
+    {
+      "text": "of",
+      "startMs": 8827,
+      "endMs": 8880
+    },
+    {
+      "text": "that",
+      "startMs": 8912,
+      "endMs": 9040
+    },
+    {
+      "text": "bomb",
+      "startMs": 9120,
+      "endMs": 9440
+    },
+    {
+      "text": "carbon",
+      "startMs": 9509,
+      "endMs": 9920
+    },
+    {
+      "text": "ended",
+      "startMs": 9973,
+      "endMs": 10240
+    },
+    {
+      "text": "up",
+      "startMs": 10293,
+      "endMs": 10400
+    },
+    {
+      "text": "in",
+      "startMs": 10453,
+      "endMs": 10560
+    },
+    {
+      "text": "you.",
+      "startMs": 10640,
+      "endMs": 10880
+    }
+  ],
+  "s08": [
+    {
+      "text": "Nobody",
+      "startMs": 265,
+      "endMs": 320
+    },
+    {
+      "text": "planned",
+      "startMs": 360,
+      "endMs": 640
+    },
+    {
+      "text": "it,",
+      "startMs": 693,
+      "endMs": 800
+    },
+    {
+      "text": "but",
+      "startMs": 1300,
+      "endMs": 1360
+    },
+    {
+      "text": "humanity",
+      "startMs": 1431,
+      "endMs": 2000
+    },
+    {
+      "text": "had",
+      "startMs": 2120,
+      "endMs": 2480
+    },
+    {
+      "text": "just",
+      "startMs": 2528,
+      "endMs": 2720
+    },
+    {
+      "text": "put",
+      "startMs": 2760,
+      "endMs": 2880
+    },
+    {
+      "text": "a",
+      "startMs": 2960,
+      "endMs": 3040
+    },
+    {
+      "text": "date",
+      "startMs": 3088,
+      "endMs": 3280
+    },
+    {
+      "text": "stamp",
+      "startMs": 3347,
+      "endMs": 3680
+    },
+    {
+      "text": "on",
+      "startMs": 3840,
+      "endMs": 4160
+    },
+    {
+      "text": "everything",
+      "startMs": 4240,
+      "endMs": 5040
+    },
+    {
+      "text": "that",
+      "startMs": 5104,
+      "endMs": 5360
+    },
+    {
+      "text": "eats.",
+      "startMs": 5488,
+      "endMs": 6000
+    },
+    {
+      "text": "Including",
+      "startMs": 7696,
+      "endMs": 7840
+    },
+    {
+      "text": "you.",
+      "startMs": 7960,
+      "endMs": 8320
+    }
+  ],
+  "s09": [
+    {
+      "text": "In",
+      "startMs": 69,
+      "endMs": 80
+    },
+    {
+      "text": "1963,",
+      "startMs": 160,
+      "endMs": 1200
+    },
+    {
+      "text": "a",
+      "startMs": 1680,
+      "endMs": 1760
+    },
+    {
+      "text": "treaty",
+      "startMs": 1817,
+      "endMs": 2160
+    },
+    {
+      "text": "was",
+      "startMs": 2200,
+      "endMs": 2320
+    },
+    {
+      "text": "signed,",
+      "startMs": 2389,
+      "endMs": 2800
+    },
+    {
+      "text": "and",
+      "startMs": 3240,
+      "endMs": 3360
+    },
+    {
+      "text": "the",
+      "startMs": 3400,
+      "endMs": 3520
+    },
+    {
+      "text": "extra",
+      "startMs": 3573,
+      "endMs": 3840
+    },
+    {
+      "text": "carbon-14",
+      "startMs": 3897,
+      "endMs": 4800
+    },
+    {
+      "text": "in",
+      "startMs": 4853,
+      "endMs": 4960
+    },
+    {
+      "text": "the",
+      "startMs": 4980,
+      "endMs": 5040
+    },
+    {
+      "text": "air",
+      "startMs": 5140,
+      "endMs": 5440
+    },
+    {
+      "text": "started",
+      "startMs": 5540,
+      "endMs": 6240
+    },
+    {
+      "text": "to",
+      "startMs": 6320,
+      "endMs": 6480
+    },
+    {
+      "text": "fade,",
+      "startMs": 6576,
+      "endMs": 6960
+    },
+    {
+      "text": "year",
+      "startMs": 7456,
+      "endMs": 7840
+    },
+    {
+      "text": "after",
+      "startMs": 7960,
+      "endMs": 8560
+    },
+    {
+      "text": "year.",
+      "startMs": 8640,
+      "endMs": 8960
     }
   ],
   "s10": [
@@ -370,6 +1266,1502 @@
       "endMs": 10880
     }
   ],
+  "s12": [
+    {
+      "text": "Which",
+      "startMs": 141,
+      "endMs": 160
+    },
+    {
+      "text": "meant",
+      "startMs": 200,
+      "endMs": 400
+    },
+    {
+      "text": "someone",
+      "startMs": 500,
+      "endMs": 1200
+    },
+    {
+      "text": "had",
+      "startMs": 1260,
+      "endMs": 1440
+    },
+    {
+      "text": "to",
+      "startMs": 1467,
+      "endMs": 1520
+    },
+    {
+      "text": "measure",
+      "startMs": 1560,
+      "endMs": 1840
+    },
+    {
+      "text": "the",
+      "startMs": 1860,
+      "endMs": 1920
+    },
+    {
+      "text": "carbon",
+      "startMs": 1989,
+      "endMs": 2400
+    },
+    {
+      "text": "inside",
+      "startMs": 2560,
+      "endMs": 3520
+    },
+    {
+      "text": "cells",
+      "startMs": 3613,
+      "endMs": 4080
+    },
+    {
+      "text": "from",
+      "startMs": 4176,
+      "endMs": 4560
+    },
+    {
+      "text": "human",
+      "startMs": 4653,
+      "endMs": 5120
+    },
+    {
+      "text": "hearts.",
+      "startMs": 5223,
+      "endMs": 5840
+    },
+    {
+      "text": "Not",
+      "startMs": 7025,
+      "endMs": 7040
+    },
+    {
+      "text": "a",
+      "startMs": 7080,
+      "endMs": 7120
+    },
+    {
+      "text": "job",
+      "startMs": 7200,
+      "endMs": 7440
+    },
+    {
+      "text": "you",
+      "startMs": 7460,
+      "endMs": 7520
+    },
+    {
+      "text": "put",
+      "startMs": 7560,
+      "endMs": 7680
+    },
+    {
+      "text": "on",
+      "startMs": 7707,
+      "endMs": 7760
+    },
+    {
+      "text": "a",
+      "startMs": 7800,
+      "endMs": 7840
+    },
+    {
+      "text": "business",
+      "startMs": 7884,
+      "endMs": 8240
+    },
+    {
+      "text": "card.",
+      "startMs": 8320,
+      "endMs": 8640
+    }
+  ],
+  "s13": [
+    {
+      "text": "In",
+      "startMs": 67,
+      "endMs": 80
+    },
+    {
+      "text": "2009,",
+      "startMs": 160,
+      "endMs": 960
+    },
+    {
+      "text": "a",
+      "startMs": 1520,
+      "endMs": 1600
+    },
+    {
+      "text": "team",
+      "startMs": 1664,
+      "endMs": 1920
+    },
+    {
+      "text": "measured",
+      "startMs": 1964,
+      "endMs": 2320
+    },
+    {
+      "text": "the",
+      "startMs": 2340,
+      "endMs": 2400
+    },
+    {
+      "text": "carbon-14",
+      "startMs": 2457,
+      "endMs": 3360
+    },
+    {
+      "text": "in",
+      "startMs": 3440,
+      "endMs": 3600
+    },
+    {
+      "text": "that",
+      "startMs": 3632,
+      "endMs": 3760
+    },
+    {
+      "text": "DNA.",
+      "startMs": 3940,
+      "endMs": 4480
+    },
+    {
+      "text": "And",
+      "startMs": 5280,
+      "endMs": 5283
+    },
+    {
+      "text": "the",
+      "startMs": 5302,
+      "endMs": 5362
+    },
+    {
+      "text": "calendar",
+      "startMs": 5424,
+      "endMs": 5922
+    },
+    {
+      "text": "gave",
+      "startMs": 6066,
+      "endMs": 6642
+    },
+    {
+      "text": "a",
+      "startMs": 6682,
+      "endMs": 6722
+    },
+    {
+      "text": "clear",
+      "startMs": 6775,
+      "endMs": 7042
+    },
+    {
+      "text": "answer.",
+      "startMs": 7099,
+      "endMs": 7442
+    }
+  ],
+  "s14": [
+    {
+      "text": "Here's",
+      "startMs": 134,
+      "endMs": 240
+    },
+    {
+      "text": "the",
+      "startMs": 260,
+      "endMs": 320
+    },
+    {
+      "text": "clever",
+      "startMs": 354,
+      "endMs": 560
+    },
+    {
+      "text": "part.",
+      "startMs": 640,
+      "endMs": 960
+    },
+    {
+      "text": "Take",
+      "startMs": 2209,
+      "endMs": 2241
+    },
+    {
+      "text": "someone",
+      "startMs": 2291,
+      "endMs": 2641
+    },
+    {
+      "text": "born",
+      "startMs": 2721,
+      "endMs": 3041
+    },
+    {
+      "text": "in",
+      "startMs": 3148,
+      "endMs": 3361
+    },
+    {
+      "text": "1940.",
+      "startMs": 3441,
+      "endMs": 4561
+    },
+    {
+      "text": "If",
+      "startMs": 5308,
+      "endMs": 5681
+    },
+    {
+      "text": "their",
+      "startMs": 5708,
+      "endMs": 5841
+    },
+    {
+      "text": "heart",
+      "startMs": 5881,
+      "endMs": 6081
+    },
+    {
+      "text": "muscle",
+      "startMs": 6127,
+      "endMs": 6401
+    },
+    {
+      "text": "cells",
+      "startMs": 6481,
+      "endMs": 6881
+    },
+    {
+      "text": "had",
+      "startMs": 7021,
+      "endMs": 7441
+    },
+    {
+      "text": "never",
+      "startMs": 7481,
+      "endMs": 7681
+    },
+    {
+      "text": "been",
+      "startMs": 7713,
+      "endMs": 7841
+    },
+    {
+      "text": "replaced,",
+      "startMs": 7903,
+      "endMs": 8401
+    },
+    {
+      "text": "their",
+      "startMs": 8841,
+      "endMs": 9041
+    },
+    {
+      "text": "DNA",
+      "startMs": 9181,
+      "endMs": 9601
+    },
+    {
+      "text": "would",
+      "startMs": 9694,
+      "endMs": 10161
+    },
+    {
+      "text": "only",
+      "startMs": 10225,
+      "endMs": 10481
+    },
+    {
+      "text": "hold",
+      "startMs": 10561,
+      "endMs": 10881
+    },
+    {
+      "text": "old,",
+      "startMs": 11021,
+      "endMs": 11441
+    },
+    {
+      "text": "pre-bomb",
+      "startMs": 11891,
+      "endMs": 12641
+    },
+    {
+      "text": "carbon.",
+      "startMs": 12732,
+      "endMs": 13281
+    }
+  ],
+  "s15": [
+    {
+      "text": "It",
+      "startMs": 142,
+      "endMs": 160
+    },
+    {
+      "text": "doesn't.",
+      "startMs": 200,
+      "endMs": 640
+    },
+    {
+      "text": "There's",
+      "startMs": 1200,
+      "endMs": 1680
+    },
+    {
+      "text": "bomb",
+      "startMs": 1744,
+      "endMs": 2000
+    },
+    {
+      "text": "carbon",
+      "startMs": 2069,
+      "endMs": 2480
+    },
+    {
+      "text": "in",
+      "startMs": 2533,
+      "endMs": 2640
+    },
+    {
+      "text": "there.",
+      "startMs": 2693,
+      "endMs": 2960
+    },
+    {
+      "text": "So",
+      "startMs": 3707,
+      "endMs": 4080
+    },
+    {
+      "text": "some",
+      "startMs": 4112,
+      "endMs": 4240
+    },
+    {
+      "text": "of",
+      "startMs": 4267,
+      "endMs": 4320
+    },
+    {
+      "text": "those",
+      "startMs": 4347,
+      "endMs": 4480
+    },
+    {
+      "text": "cells",
+      "startMs": 4573,
+      "endMs": 5040
+    },
+    {
+      "text": "were",
+      "startMs": 5152,
+      "endMs": 5600
+    },
+    {
+      "text": "made",
+      "startMs": 5664,
+      "endMs": 5920
+    },
+    {
+      "text": "after",
+      "startMs": 5987,
+      "endMs": 6320
+    },
+    {
+      "text": "the",
+      "startMs": 6340,
+      "endMs": 6400
+    },
+    {
+      "text": "tests",
+      "startMs": 6467,
+      "endMs": 6800
+    },
+    {
+      "text": "began.",
+      "startMs": 6907,
+      "endMs": 7440
+    }
+  ],
+  "s16": [
+    {
+      "text": "So",
+      "startMs": 72,
+      "endMs": 80
+    },
+    {
+      "text": "heart",
+      "startMs": 120,
+      "endMs": 320
+    },
+    {
+      "text": "muscle",
+      "startMs": 366,
+      "endMs": 640
+    },
+    {
+      "text": "cells",
+      "startMs": 693,
+      "endMs": 960
+    },
+    {
+      "text": "do",
+      "startMs": 1013,
+      "endMs": 1120
+    },
+    {
+      "text": "get",
+      "startMs": 1180,
+      "endMs": 1360
+    },
+    {
+      "text": "replaced,",
+      "startMs": 1404,
+      "endMs": 1760
+    },
+    {
+      "text": "but",
+      "startMs": 1880,
+      "endMs": 2000
+    },
+    {
+      "text": "barely.",
+      "startMs": 2069,
+      "endMs": 2480
+    },
+    {
+      "text": "Less",
+      "startMs": 3872,
+      "endMs": 4000
+    },
+    {
+      "text": "than",
+      "startMs": 4048,
+      "endMs": 4240
+    },
+    {
+      "text": "one",
+      "startMs": 4260,
+      "endMs": 4320
+    },
+    {
+      "text": "percent",
+      "startMs": 4370,
+      "endMs": 4720
+    },
+    {
+      "text": "a",
+      "startMs": 4760,
+      "endMs": 4800
+    },
+    {
+      "text": "year",
+      "startMs": 4848,
+      "endMs": 5040
+    },
+    {
+      "text": "once",
+      "startMs": 5104,
+      "endMs": 5360
+    },
+    {
+      "text": "you're",
+      "startMs": 5380,
+      "endMs": 5520
+    },
+    {
+      "text": "an",
+      "startMs": 5573,
+      "endMs": 5680
+    },
+    {
+      "text": "adult.",
+      "startMs": 5760,
+      "endMs": 6160
+    }
+  ],
+  "s17": [
+    {
+      "text": "By",
+      "startMs": 139,
+      "endMs": 160
+    },
+    {
+      "text": "fifty,",
+      "startMs": 240,
+      "endMs": 640
+    },
+    {
+      "text": "about",
+      "startMs": 1093,
+      "endMs": 1360
+    },
+    {
+      "text": "sixty",
+      "startMs": 1413,
+      "endMs": 1680
+    },
+    {
+      "text": "percent",
+      "startMs": 1730,
+      "endMs": 2080
+    },
+    {
+      "text": "of",
+      "startMs": 2107,
+      "endMs": 2160
+    },
+    {
+      "text": "them",
+      "startMs": 2192,
+      "endMs": 2320
+    },
+    {
+      "text": "are",
+      "startMs": 2480,
+      "endMs": 2960
+    },
+    {
+      "text": "still",
+      "startMs": 3013,
+      "endMs": 3280
+    },
+    {
+      "text": "the",
+      "startMs": 3300,
+      "endMs": 3360
+    },
+    {
+      "text": "ones",
+      "startMs": 3424,
+      "endMs": 3680
+    },
+    {
+      "text": "you",
+      "startMs": 3700,
+      "endMs": 3760
+    },
+    {
+      "text": "had",
+      "startMs": 3820,
+      "endMs": 4000
+    },
+    {
+      "text": "around",
+      "startMs": 4046,
+      "endMs": 4320
+    },
+    {
+      "text": "birth.",
+      "startMs": 4427,
+      "endMs": 4960
+    },
+    {
+      "text": "Most",
+      "startMs": 6400,
+      "endMs": 6480
+    },
+    {
+      "text": "will",
+      "startMs": 6592,
+      "endMs": 7040
+    },
+    {
+      "text": "never",
+      "startMs": 7080,
+      "endMs": 7280
+    },
+    {
+      "text": "be",
+      "startMs": 7333,
+      "endMs": 7440
+    },
+    {
+      "text": "swapped",
+      "startMs": 7490,
+      "endMs": 7840
+    },
+    {
+      "text": "out",
+      "startMs": 7900,
+      "endMs": 8080
+    },
+    {
+      "text": "at",
+      "startMs": 8107,
+      "endMs": 8160
+    },
+    {
+      "text": "all.",
+      "startMs": 8280,
+      "endMs": 8640
+    }
+  ],
+  "s18": [
+    {
+      "text": "Compare",
+      "startMs": 353,
+      "endMs": 400
+    },
+    {
+      "text": "that",
+      "startMs": 432,
+      "endMs": 560
+    },
+    {
+      "text": "with",
+      "startMs": 576,
+      "endMs": 640
+    },
+    {
+      "text": "your",
+      "startMs": 688,
+      "endMs": 880
+    },
+    {
+      "text": "red",
+      "startMs": 920,
+      "endMs": 1040
+    },
+    {
+      "text": "blood",
+      "startMs": 1080,
+      "endMs": 1280
+    },
+    {
+      "text": "cells,",
+      "startMs": 1347,
+      "endMs": 1680
+    },
+    {
+      "text": "which",
+      "startMs": 1773,
+      "endMs": 1840
+    },
+    {
+      "text": "we",
+      "startMs": 1893,
+      "endMs": 2000
+    },
+    {
+      "text": "met",
+      "startMs": 2040,
+      "endMs": 2160
+    },
+    {
+      "text": "in",
+      "startMs": 2187,
+      "endMs": 2240
+    },
+    {
+      "text": "an",
+      "startMs": 2293,
+      "endMs": 2400
+    },
+    {
+      "text": "earlier",
+      "startMs": 2440,
+      "endMs": 2720
+    },
+    {
+      "text": "video.",
+      "startMs": 2813,
+      "endMs": 3280
+    },
+    {
+      "text": "They",
+      "startMs": 3488,
+      "endMs": 4000
+    },
+    {
+      "text": "last",
+      "startMs": 4048,
+      "endMs": 4240
+    },
+    {
+      "text": "about",
+      "startMs": 4280,
+      "endMs": 4480
+    },
+    {
+      "text": "four",
+      "startMs": 4544,
+      "endMs": 4800
+    },
+    {
+      "text": "months",
+      "startMs": 4846,
+      "endMs": 5120
+    },
+    {
+      "text": "before",
+      "startMs": 5166,
+      "endMs": 5440
+    },
+    {
+      "text": "they're",
+      "startMs": 5456,
+      "endMs": 5600
+    },
+    {
+      "text": "recycled.",
+      "startMs": 5680,
+      "endMs": 6320
+    }
+  ],
+  "s19": [
+    {
+      "text": "So",
+      "startMs": 139,
+      "endMs": 160
+    },
+    {
+      "text": "your",
+      "startMs": 208,
+      "endMs": 400
+    },
+    {
+      "text": "heart",
+      "startMs": 440,
+      "endMs": 640
+    },
+    {
+      "text": "is",
+      "startMs": 667,
+      "endMs": 720
+    },
+    {
+      "text": "run",
+      "startMs": 780,
+      "endMs": 960
+    },
+    {
+      "text": "by",
+      "startMs": 1013,
+      "endMs": 1120
+    },
+    {
+      "text": "a",
+      "startMs": 1200,
+      "endMs": 1280
+    },
+    {
+      "text": "crew",
+      "startMs": 1328,
+      "endMs": 1520
+    },
+    {
+      "text": "with",
+      "startMs": 1568,
+      "endMs": 1760
+    },
+    {
+      "text": "no",
+      "startMs": 1840,
+      "endMs": 2000
+    },
+    {
+      "text": "reserves.",
+      "startMs": 2089,
+      "endMs": 2800
+    },
+    {
+      "text": "Picture",
+      "startMs": 3430,
+      "endMs": 3920
+    },
+    {
+      "text": "a",
+      "startMs": 4000,
+      "endMs": 4080
+    },
+    {
+      "text": "rowing",
+      "startMs": 4120,
+      "endMs": 4320
+    },
+    {
+      "text": "boat",
+      "startMs": 4384,
+      "endMs": 4640
+    },
+    {
+      "text": "that",
+      "startMs": 4720,
+      "endMs": 5040
+    },
+    {
+      "text": "never",
+      "startMs": 5093,
+      "endMs": 5360
+    },
+    {
+      "text": "reaches",
+      "startMs": 5430,
+      "endMs": 5920
+    },
+    {
+      "text": "shore,",
+      "startMs": 6000,
+      "endMs": 6400
+    },
+    {
+      "text": "where",
+      "startMs": 6907,
+      "endMs": 7040
+    },
+    {
+      "text": "nobody",
+      "startMs": 7097,
+      "endMs": 7440
+    },
+    {
+      "text": "is",
+      "startMs": 7493,
+      "endMs": 7600
+    },
+    {
+      "text": "waiting",
+      "startMs": 7640,
+      "endMs": 7920
+    },
+    {
+      "text": "to",
+      "startMs": 7973,
+      "endMs": 8080
+    },
+    {
+      "text": "take",
+      "startMs": 8128,
+      "endMs": 8320
+    },
+    {
+      "text": "over.",
+      "startMs": 8384,
+      "endMs": 8640
+    }
+  ],
+  "s20": [
+    {
+      "text": "And",
+      "startMs": 68,
+      "endMs": 80
+    },
+    {
+      "text": "the",
+      "startMs": 100,
+      "endMs": 160
+    },
+    {
+      "text": "crew",
+      "startMs": 224,
+      "endMs": 480
+    },
+    {
+      "text": "never",
+      "startMs": 520,
+      "endMs": 720
+    },
+    {
+      "text": "stops.",
+      "startMs": 813,
+      "endMs": 1280
+    },
+    {
+      "text": "More",
+      "startMs": 1760,
+      "endMs": 2080
+    },
+    {
+      "text": "than",
+      "startMs": 2096,
+      "endMs": 2160
+    },
+    {
+      "text": "a",
+      "startMs": 2240,
+      "endMs": 2320
+    },
+    {
+      "text": "hundred",
+      "startMs": 2350,
+      "endMs": 2560
+    },
+    {
+      "text": "thousand",
+      "startMs": 2622,
+      "endMs": 3120
+    },
+    {
+      "text": "beats",
+      "startMs": 3187,
+      "endMs": 3520
+    },
+    {
+      "text": "a",
+      "startMs": 3560,
+      "endMs": 3600
+    },
+    {
+      "text": "day,",
+      "startMs": 3700,
+      "endMs": 4000
+    },
+    {
+      "text": "nearly",
+      "startMs": 4606,
+      "endMs": 4880
+    },
+    {
+      "text": "three",
+      "startMs": 4947,
+      "endMs": 5280
+    },
+    {
+      "text": "billion",
+      "startMs": 5370,
+      "endMs": 6000
+    },
+    {
+      "text": "in",
+      "startMs": 6160,
+      "endMs": 6480
+    },
+    {
+      "text": "a",
+      "startMs": 6560,
+      "endMs": 6640
+    },
+    {
+      "text": "long",
+      "startMs": 6720,
+      "endMs": 7040
+    },
+    {
+      "text": "life.",
+      "startMs": 7152,
+      "endMs": 7600
+    }
+  ],
+  "s21": [
+    {
+      "text": "And",
+      "startMs": 68,
+      "endMs": 80
+    },
+    {
+      "text": "you",
+      "startMs": 100,
+      "endMs": 160
+    },
+    {
+      "text": "don't",
+      "startMs": 200,
+      "endMs": 400
+    },
+    {
+      "text": "have",
+      "startMs": 432,
+      "endMs": 560
+    },
+    {
+      "text": "to",
+      "startMs": 587,
+      "endMs": 640
+    },
+    {
+      "text": "remember",
+      "startMs": 676,
+      "endMs": 960
+    },
+    {
+      "text": "to",
+      "startMs": 1013,
+      "endMs": 1120
+    },
+    {
+      "text": "make",
+      "startMs": 1152,
+      "endMs": 1280
+    },
+    {
+      "text": "it",
+      "startMs": 1307,
+      "endMs": 1360
+    },
+    {
+      "text": "beat.",
+      "startMs": 1456,
+      "endMs": 1840
+    },
+    {
+      "text": "Which",
+      "startMs": 3060,
+      "endMs": 3127
+    },
+    {
+      "text": "is",
+      "startMs": 3180,
+      "endMs": 3287
+    },
+    {
+      "text": "good,",
+      "startMs": 3351,
+      "endMs": 3607
+    },
+    {
+      "text": "because",
+      "startMs": 3777,
+      "endMs": 4407
+    },
+    {
+      "text": "you",
+      "startMs": 4427,
+      "endMs": 4487
+    },
+    {
+      "text": "would",
+      "startMs": 4527,
+      "endMs": 4727
+    },
+    {
+      "text": "absolutely",
+      "startMs": 4785,
+      "endMs": 5367
+    },
+    {
+      "text": "forget.",
+      "startMs": 5447,
+      "endMs": 5927
+    }
+  ],
+  "s22": [
+    {
+      "text": "Our",
+      "startMs": 140,
+      "endMs": 160
+    },
+    {
+      "text": "cell",
+      "startMs": 224,
+      "endMs": 480
+    },
+    {
+      "text": "lives",
+      "startMs": 520,
+      "endMs": 720
+    },
+    {
+      "text": "here,",
+      "startMs": 784,
+      "endMs": 1040
+    },
+    {
+      "text": "in",
+      "startMs": 1493,
+      "endMs": 1600
+    },
+    {
+      "text": "the",
+      "startMs": 1640,
+      "endMs": 1760
+    },
+    {
+      "text": "left",
+      "startMs": 1808,
+      "endMs": 2000
+    },
+    {
+      "text": "side",
+      "startMs": 2080,
+      "endMs": 2400
+    },
+    {
+      "text": "of",
+      "startMs": 2453,
+      "endMs": 2560
+    },
+    {
+      "text": "your",
+      "startMs": 2592,
+      "endMs": 2720
+    },
+    {
+      "text": "fist-sized",
+      "startMs": 2800,
+      "endMs": 3680
+    },
+    {
+      "text": "heart,",
+      "startMs": 3747,
+      "endMs": 4080
+    },
+    {
+      "text": "where",
+      "startMs": 4507,
+      "endMs": 4640
+    },
+    {
+      "text": "the",
+      "startMs": 4660,
+      "endMs": 4720
+    },
+    {
+      "text": "wall",
+      "startMs": 4800,
+      "endMs": 5120
+    },
+    {
+      "text": "is",
+      "startMs": 5200,
+      "endMs": 5360
+    },
+    {
+      "text": "thickest,",
+      "startMs": 5413,
+      "endMs": 5920
+    },
+    {
+      "text": "because",
+      "startMs": 6430,
+      "endMs": 6640
+    },
+    {
+      "text": "it",
+      "startMs": 6693,
+      "endMs": 6800
+    },
+    {
+      "text": "pushes",
+      "startMs": 6846,
+      "endMs": 7120
+    },
+    {
+      "text": "blood",
+      "startMs": 7173,
+      "endMs": 7440
+    },
+    {
+      "text": "around",
+      "startMs": 7543,
+      "endMs": 8160
+    },
+    {
+      "text": "your",
+      "startMs": 8208,
+      "endMs": 8400
+    },
+    {
+      "text": "whole",
+      "startMs": 8453,
+      "endMs": 8720
+    },
+    {
+      "text": "body.",
+      "startMs": 8800,
+      "endMs": 9120
+    }
+  ],
+  "s23": [
+    {
+      "text": "To",
+      "startMs": 67,
+      "endMs": 80
+    },
+    {
+      "text": "last",
+      "startMs": 160,
+      "endMs": 480
+    },
+    {
+      "text": "a",
+      "startMs": 520,
+      "endMs": 560
+    },
+    {
+      "text": "lifetime",
+      "startMs": 631,
+      "endMs": 1200
+    },
+    {
+      "text": "with",
+      "startMs": 1232,
+      "endMs": 1360
+    },
+    {
+      "text": "no",
+      "startMs": 1413,
+      "endMs": 1520
+    },
+    {
+      "text": "replacement,",
+      "startMs": 1573,
+      "endMs": 2160
+    },
+    {
+      "text": "one",
+      "startMs": 2780,
+      "endMs": 2960
+    },
+    {
+      "text": "cell",
+      "startMs": 3056,
+      "endMs": 3440
+    },
+    {
+      "text": "has",
+      "startMs": 3600,
+      "endMs": 4080
+    },
+    {
+      "text": "to",
+      "startMs": 4107,
+      "endMs": 4160
+    },
+    {
+      "text": "solve",
+      "startMs": 4253,
+      "endMs": 4720
+    },
+    {
+      "text": "three",
+      "startMs": 4827,
+      "endMs": 5360
+    },
+    {
+      "text": "problems.",
+      "startMs": 5458,
+      "endMs": 6240
+    },
+    {
+      "text": "It",
+      "startMs": 7267,
+      "endMs": 7280
+    },
+    {
+      "text": "can't",
+      "startMs": 7340,
+      "endMs": 7600
+    },
+    {
+      "text": "work",
+      "startMs": 7648,
+      "endMs": 7840
+    },
+    {
+      "text": "alone.",
+      "startMs": 7920,
+      "endMs": 8320
+    },
+    {
+      "text": "It",
+      "startMs": 8693,
+      "endMs": 8880
+    },
+    {
+      "text": "can't",
+      "startMs": 8940,
+      "endMs": 9200
+    },
+    {
+      "text": "lock",
+      "startMs": 9248,
+      "endMs": 9440
+    },
+    {
+      "text": "up.",
+      "startMs": 9520,
+      "endMs": 9680
+    },
+    {
+      "text": "And",
+      "startMs": 9900,
+      "endMs": 10320
+    },
+    {
+      "text": "it",
+      "startMs": 10347,
+      "endMs": 10400
+    },
+    {
+      "text": "has",
+      "startMs": 10440,
+      "endMs": 10560
+    },
+    {
+      "text": "to",
+      "startMs": 10587,
+      "endMs": 10640
+    },
+    {
+      "text": "eat",
+      "startMs": 10740,
+      "endMs": 11040
+    },
+    {
+      "text": "on",
+      "startMs": 11067,
+      "endMs": 11120
+    },
+    {
+      "text": "the",
+      "startMs": 11160,
+      "endMs": 11280
+    },
+    {
+      "text": "job.",
+      "startMs": 11400,
+      "endMs": 11760
+    }
+  ],
+  "s24": [
+    {
+      "text": "One",
+      "startMs": 216,
+      "endMs": 240
+    },
+    {
+      "text": "cell",
+      "startMs": 320,
+      "endMs": 640
+    },
+    {
+      "text": "squeezing",
+      "startMs": 688,
+      "endMs": 1120
+    },
+    {
+      "text": "on",
+      "startMs": 1147,
+      "endMs": 1200
+    },
+    {
+      "text": "its",
+      "startMs": 1260,
+      "endMs": 1440
+    },
+    {
+      "text": "own",
+      "startMs": 1480,
+      "endMs": 1600
+    },
+    {
+      "text": "is",
+      "startMs": 1653,
+      "endMs": 1760
+    },
+    {
+      "text": "useless,",
+      "startMs": 1840,
+      "endMs": 2400
+    },
+    {
+      "text": "like",
+      "startMs": 2928,
+      "endMs": 3120
+    },
+    {
+      "text": "one",
+      "startMs": 3160,
+      "endMs": 3280
+    },
+    {
+      "text": "person",
+      "startMs": 3337,
+      "endMs": 3680
+    },
+    {
+      "text": "doing",
+      "startMs": 3720,
+      "endMs": 3920
+    },
+    {
+      "text": "the",
+      "startMs": 3940,
+      "endMs": 4000
+    },
+    {
+      "text": "wave",
+      "startMs": 4080,
+      "endMs": 4400
+    },
+    {
+      "text": "in",
+      "startMs": 4427,
+      "endMs": 4480
+    },
+    {
+      "text": "an",
+      "startMs": 4533,
+      "endMs": 4640
+    },
+    {
+      "text": "empty",
+      "startMs": 4693,
+      "endMs": 4960
+    },
+    {
+      "text": "stadium.",
+      "startMs": 5050,
+      "endMs": 5680
+    },
+    {
+      "text": "So",
+      "startMs": 6320,
+      "endMs": 6640
+    },
+    {
+      "text": "it",
+      "startMs": 6693,
+      "endMs": 6800
+    },
+    {
+      "text": "holds",
+      "startMs": 6840,
+      "endMs": 7040
+    },
+    {
+      "text": "on",
+      "startMs": 7093,
+      "endMs": 7200
+    },
+    {
+      "text": "to",
+      "startMs": 7253,
+      "endMs": 7360
+    },
+    {
+      "text": "its",
+      "startMs": 7400,
+      "endMs": 7520
+    },
+    {
+      "text": "neighbors,",
+      "startMs": 7568,
+      "endMs": 8000
+    },
+    {
+      "text": "end",
+      "startMs": 8580,
+      "endMs": 8880
+    },
+    {
+      "text": "to",
+      "startMs": 9013,
+      "endMs": 9280
+    },
+    {
+      "text": "end.",
+      "startMs": 9440,
+      "endMs": 9920
+    }
+  ],
   "s25": [
     {
       "text": "At",
@@ -507,6 +2899,1136 @@
       "endMs": 9519
     }
   ],
+  "s26": [
+    {
+      "text": "One",
+      "startMs": 136,
+      "endMs": 160
+    },
+    {
+      "text": "cell",
+      "startMs": 224,
+      "endMs": 480
+    },
+    {
+      "text": "squeezes,",
+      "startMs": 537,
+      "endMs": 1040
+    },
+    {
+      "text": "the",
+      "startMs": 1540,
+      "endMs": 1600
+    },
+    {
+      "text": "next",
+      "startMs": 1648,
+      "endMs": 1840
+    },
+    {
+      "text": "one",
+      "startMs": 1880,
+      "endMs": 2000
+    },
+    {
+      "text": "gets",
+      "startMs": 2064,
+      "endMs": 2320
+    },
+    {
+      "text": "the",
+      "startMs": 2340,
+      "endMs": 2400
+    },
+    {
+      "text": "message,",
+      "startMs": 2450,
+      "endMs": 2800
+    },
+    {
+      "text": "and",
+      "startMs": 3300,
+      "endMs": 3360
+    },
+    {
+      "text": "the",
+      "startMs": 3400,
+      "endMs": 3520
+    },
+    {
+      "text": "whole",
+      "startMs": 3573,
+      "endMs": 3840
+    },
+    {
+      "text": "wall",
+      "startMs": 3936,
+      "endMs": 4320
+    },
+    {
+      "text": "moves",
+      "startMs": 4400,
+      "endMs": 4800
+    },
+    {
+      "text": "together.",
+      "startMs": 4853,
+      "endMs": 5280
+    },
+    {
+      "text": "Like",
+      "startMs": 5584,
+      "endMs": 6480
+    },
+    {
+      "text": "rowers",
+      "startMs": 6540,
+      "endMs": 6880
+    },
+    {
+      "text": "with",
+      "startMs": 6896,
+      "endMs": 6960
+    },
+    {
+      "text": "a",
+      "startMs": 7000,
+      "endMs": 7040
+    },
+    {
+      "text": "hand",
+      "startMs": 7136,
+      "endMs": 7520
+    },
+    {
+      "text": "on",
+      "startMs": 7680,
+      "endMs": 8000
+    },
+    {
+      "text": "each",
+      "startMs": 8032,
+      "endMs": 8160
+    },
+    {
+      "text": "other's",
+      "startMs": 8200,
+      "endMs": 8480
+    },
+    {
+      "text": "shoulder.",
+      "startMs": 8524,
+      "endMs": 8880
+    }
+  ],
+  "s27": [
+    {
+      "text": "Cell",
+      "startMs": 336,
+      "endMs": 400
+    },
+    {
+      "text": "after",
+      "startMs": 467,
+      "endMs": 800
+    },
+    {
+      "text": "cell",
+      "startMs": 880,
+      "endMs": 1200
+    },
+    {
+      "text": "shortens,",
+      "startMs": 1267,
+      "endMs": 2000
+    },
+    {
+      "text": "and",
+      "startMs": 2420,
+      "endMs": 2480
+    },
+    {
+      "text": "the",
+      "startMs": 2500,
+      "endMs": 2560
+    },
+    {
+      "text": "wall",
+      "startMs": 2640,
+      "endMs": 2960
+    },
+    {
+      "text": "squeezes,",
+      "startMs": 3051,
+      "endMs": 3920
+    },
+    {
+      "text": "pushing",
+      "startMs": 4360,
+      "endMs": 4640
+    },
+    {
+      "text": "out",
+      "startMs": 4680,
+      "endMs": 4800
+    },
+    {
+      "text": "about",
+      "startMs": 4840,
+      "endMs": 5040
+    },
+    {
+      "text": "five",
+      "startMs": 5136,
+      "endMs": 5520
+    },
+    {
+      "text": "liters",
+      "startMs": 5577,
+      "endMs": 5920
+    },
+    {
+      "text": "of",
+      "startMs": 5947,
+      "endMs": 6000
+    },
+    {
+      "text": "blood",
+      "startMs": 6053,
+      "endMs": 6320
+    },
+    {
+      "text": "a",
+      "startMs": 6360,
+      "endMs": 6400
+    },
+    {
+      "text": "minute",
+      "startMs": 6457,
+      "endMs": 6800
+    },
+    {
+      "text": "at",
+      "startMs": 6960,
+      "endMs": 7280
+    },
+    {
+      "text": "rest.",
+      "startMs": 7376,
+      "endMs": 7760
+    },
+    {
+      "text": "Roughly",
+      "startMs": 9134,
+      "endMs": 9601
+    },
+    {
+      "text": "a",
+      "startMs": 9721,
+      "endMs": 9841
+    },
+    {
+      "text": "big",
+      "startMs": 9941,
+      "endMs": 10241
+    },
+    {
+      "text": "bucket",
+      "startMs": 10298,
+      "endMs": 10641
+    },
+    {
+      "text": "of",
+      "startMs": 10694,
+      "endMs": 10801
+    },
+    {
+      "text": "paint,",
+      "startMs": 10881,
+      "endMs": 11281
+    },
+    {
+      "text": "every",
+      "startMs": 11561,
+      "endMs": 12561
+    },
+    {
+      "text": "sixty",
+      "startMs": 12641,
+      "endMs": 13041
+    },
+    {
+      "text": "seconds.",
+      "startMs": 13131,
+      "endMs": 13761
+    }
+  ],
+  "s28": [
+    {
+      "text": "So",
+      "startMs": 133,
+      "endMs": 160
+    },
+    {
+      "text": "who",
+      "startMs": 200,
+      "endMs": 320
+    },
+    {
+      "text": "shouts",
+      "startMs": 389,
+      "endMs": 800
+    },
+    {
+      "text": "row?",
+      "startMs": 980,
+      "endMs": 1520
+    },
+    {
+      "text": "Not",
+      "startMs": 2602,
+      "endMs": 2642
+    },
+    {
+      "text": "your",
+      "startMs": 2674,
+      "endMs": 2802
+    },
+    {
+      "text": "brain.",
+      "startMs": 2895,
+      "endMs": 3362
+    },
+    {
+      "text": "A",
+      "startMs": 3882,
+      "endMs": 4322
+    },
+    {
+      "text": "small",
+      "startMs": 4375,
+      "endMs": 4642
+    },
+    {
+      "text": "patch",
+      "startMs": 4695,
+      "endMs": 4962
+    },
+    {
+      "text": "of",
+      "startMs": 4989,
+      "endMs": 5042
+    },
+    {
+      "text": "pacemaker",
+      "startMs": 5122,
+      "endMs": 5682
+    },
+    {
+      "text": "cells",
+      "startMs": 5735,
+      "endMs": 6002
+    },
+    {
+      "text": "in",
+      "startMs": 6029,
+      "endMs": 6082
+    },
+    {
+      "text": "the",
+      "startMs": 6102,
+      "endMs": 6162
+    },
+    {
+      "text": "heart",
+      "startMs": 6242,
+      "endMs": 6642
+    },
+    {
+      "text": "fires",
+      "startMs": 6802,
+      "endMs": 7602
+    },
+    {
+      "text": "all",
+      "startMs": 7722,
+      "endMs": 8082
+    },
+    {
+      "text": "by",
+      "startMs": 8189,
+      "endMs": 8402
+    },
+    {
+      "text": "itself.",
+      "startMs": 8516,
+      "endMs": 9202
+    },
+    {
+      "text": "Your",
+      "startMs": 10306,
+      "endMs": 10322
+    },
+    {
+      "text": "brain",
+      "startMs": 10389,
+      "endMs": 10722
+    },
+    {
+      "text": "is",
+      "startMs": 10749,
+      "endMs": 10802
+    },
+    {
+      "text": "more",
+      "startMs": 10850,
+      "endMs": 11042
+    },
+    {
+      "text": "like",
+      "startMs": 11074,
+      "endMs": 11202
+    },
+    {
+      "text": "a",
+      "startMs": 11242,
+      "endMs": 11282
+    },
+    {
+      "text": "coach",
+      "startMs": 11349,
+      "endMs": 11682
+    },
+    {
+      "text": "on",
+      "startMs": 11709,
+      "endMs": 11762
+    },
+    {
+      "text": "the",
+      "startMs": 11782,
+      "endMs": 11842
+    },
+    {
+      "text": "riverbank,",
+      "startMs": 11895,
+      "endMs": 12402
+    },
+    {
+      "text": "yelling",
+      "startMs": 12842,
+      "endMs": 13122
+    },
+    {
+      "text": "faster",
+      "startMs": 13225,
+      "endMs": 13842
+    },
+    {
+      "text": "or",
+      "startMs": 13922,
+      "endMs": 14082
+    },
+    {
+      "text": "slower.",
+      "startMs": 14173,
+      "endMs": 14722
+    }
+  ],
+  "s29": [
+    {
+      "text": "Problem",
+      "startMs": 188,
+      "endMs": 240
+    },
+    {
+      "text": "two.",
+      "startMs": 360,
+      "endMs": 720
+    },
+    {
+      "text": "If",
+      "startMs": 1307,
+      "endMs": 1600
+    },
+    {
+      "text": "a",
+      "startMs": 1640,
+      "endMs": 1680
+    },
+    {
+      "text": "muscle",
+      "startMs": 1714,
+      "endMs": 1920
+    },
+    {
+      "text": "gets",
+      "startMs": 1968,
+      "endMs": 2160
+    },
+    {
+      "text": "signals",
+      "startMs": 2210,
+      "endMs": 2560
+    },
+    {
+      "text": "too",
+      "startMs": 2600,
+      "endMs": 2720
+    },
+    {
+      "text": "fast,",
+      "startMs": 2848,
+      "endMs": 3360
+    },
+    {
+      "text": "it",
+      "startMs": 3867,
+      "endMs": 3920
+    },
+    {
+      "text": "can",
+      "startMs": 3980,
+      "endMs": 4160
+    },
+    {
+      "text": "lock",
+      "startMs": 4208,
+      "endMs": 4400
+    },
+    {
+      "text": "into",
+      "startMs": 4464,
+      "endMs": 4720
+    },
+    {
+      "text": "one",
+      "startMs": 4800,
+      "endMs": 5040
+    },
+    {
+      "text": "long",
+      "startMs": 5136,
+      "endMs": 5520
+    },
+    {
+      "text": "squeeze",
+      "startMs": 5630,
+      "endMs": 6400
+    },
+    {
+      "text": "that",
+      "startMs": 6496,
+      "endMs": 6880
+    },
+    {
+      "text": "won't",
+      "startMs": 6920,
+      "endMs": 7120
+    },
+    {
+      "text": "let",
+      "startMs": 7180,
+      "endMs": 7360
+    },
+    {
+      "text": "go.",
+      "startMs": 7493,
+      "endMs": 7760
+    },
+    {
+      "text": "For",
+      "startMs": 8060,
+      "endMs": 8720
+    },
+    {
+      "text": "a",
+      "startMs": 8760,
+      "endMs": 8800
+    },
+    {
+      "text": "heart,",
+      "startMs": 8867,
+      "endMs": 9200
+    },
+    {
+      "text": "that's",
+      "startMs": 9792,
+      "endMs": 10000
+    },
+    {
+      "text": "not",
+      "startMs": 10040,
+      "endMs": 10160
+    },
+    {
+      "text": "an",
+      "startMs": 10187,
+      "endMs": 10240
+    },
+    {
+      "text": "option.",
+      "startMs": 10309,
+      "endMs": 10720
+    }
+  ],
+  "s30": [
+    {
+      "text": "A",
+      "startMs": 70,
+      "endMs": 80
+    },
+    {
+      "text": "heart",
+      "startMs": 120,
+      "endMs": 320
+    },
+    {
+      "text": "that",
+      "startMs": 352,
+      "endMs": 480
+    },
+    {
+      "text": "can't",
+      "startMs": 540,
+      "endMs": 840
+    },
+    {
+      "text": "let",
+      "startMs": 870,
+      "endMs": 960
+    },
+    {
+      "text": "go",
+      "startMs": 1067,
+      "endMs": 1280
+    },
+    {
+      "text": "can't",
+      "startMs": 1480,
+      "endMs": 2160
+    },
+    {
+      "text": "fill",
+      "startMs": 2224,
+      "endMs": 2480
+    },
+    {
+      "text": "back",
+      "startMs": 2528,
+      "endMs": 2720
+    },
+    {
+      "text": "up",
+      "startMs": 2800,
+      "endMs": 2960
+    },
+    {
+      "text": "with",
+      "startMs": 2992,
+      "endMs": 3120
+    },
+    {
+      "text": "blood.",
+      "startMs": 3227,
+      "endMs": 3760
+    },
+    {
+      "text": "A",
+      "startMs": 5109,
+      "endMs": 5122
+    },
+    {
+      "text": "pump",
+      "startMs": 5186,
+      "endMs": 5442
+    },
+    {
+      "text": "that",
+      "startMs": 5474,
+      "endMs": 5602
+    },
+    {
+      "text": "only",
+      "startMs": 5650,
+      "endMs": 5842
+    },
+    {
+      "text": "squeezes",
+      "startMs": 5911,
+      "endMs": 6642
+    },
+    {
+      "text": "is",
+      "startMs": 6882,
+      "endMs": 7362
+    },
+    {
+      "text": "just",
+      "startMs": 7410,
+      "endMs": 7602
+    },
+    {
+      "text": "a",
+      "startMs": 7682,
+      "endMs": 7762
+    },
+    {
+      "text": "very",
+      "startMs": 7826,
+      "endMs": 8082
+    },
+    {
+      "text": "committed",
+      "startMs": 8138,
+      "endMs": 8642
+    },
+    {
+      "text": "fist.",
+      "startMs": 8754,
+      "endMs": 9202
+    }
+  ],
+  "s31": [
+    {
+      "text": "So",
+      "startMs": 139,
+      "endMs": 160
+    },
+    {
+      "text": "after",
+      "startMs": 200,
+      "endMs": 400
+    },
+    {
+      "text": "every",
+      "startMs": 440,
+      "endMs": 640
+    },
+    {
+      "text": "squeeze,",
+      "startMs": 710,
+      "endMs": 1200
+    },
+    {
+      "text": "the",
+      "startMs": 1620,
+      "endMs": 1680
+    },
+    {
+      "text": "cell",
+      "startMs": 1760,
+      "endMs": 2080
+    },
+    {
+      "text": "shuts",
+      "startMs": 2147,
+      "endMs": 2480
+    },
+    {
+      "text": "the",
+      "startMs": 2500,
+      "endMs": 2560
+    },
+    {
+      "text": "door",
+      "startMs": 2608,
+      "endMs": 2800
+    },
+    {
+      "text": "for",
+      "startMs": 2840,
+      "endMs": 2960
+    },
+    {
+      "text": "a",
+      "startMs": 3000,
+      "endMs": 3040
+    },
+    {
+      "text": "moment",
+      "startMs": 3097,
+      "endMs": 3440
+    },
+    {
+      "text": "and",
+      "startMs": 3600,
+      "endMs": 4080
+    },
+    {
+      "text": "ignores",
+      "startMs": 4150,
+      "endMs": 4640
+    },
+    {
+      "text": "new",
+      "startMs": 4720,
+      "endMs": 4960
+    },
+    {
+      "text": "signals.",
+      "startMs": 5050,
+      "endMs": 5680
+    },
+    {
+      "text": "It",
+      "startMs": 6267,
+      "endMs": 6560
+    },
+    {
+      "text": "has",
+      "startMs": 6620,
+      "endMs": 6800
+    },
+    {
+      "text": "to",
+      "startMs": 6827,
+      "endMs": 6880
+    },
+    {
+      "text": "relax",
+      "startMs": 6973,
+      "endMs": 7440
+    },
+    {
+      "text": "before",
+      "startMs": 7486,
+      "endMs": 7760
+    },
+    {
+      "text": "it",
+      "startMs": 7787,
+      "endMs": 7840
+    },
+    {
+      "text": "can",
+      "startMs": 7900,
+      "endMs": 8080
+    },
+    {
+      "text": "go",
+      "startMs": 8133,
+      "endMs": 8240
+    },
+    {
+      "text": "again.",
+      "startMs": 8320,
+      "endMs": 8720
+    }
+  ],
+  "s32": [
+    {
+      "text": "The",
+      "startMs": 68,
+      "endMs": 80
+    },
+    {
+      "text": "oar",
+      "startMs": 200,
+      "endMs": 480
+    },
+    {
+      "text": "has",
+      "startMs": 520,
+      "endMs": 640
+    },
+    {
+      "text": "to",
+      "startMs": 693,
+      "endMs": 800
+    },
+    {
+      "text": "come",
+      "startMs": 832,
+      "endMs": 960
+    },
+    {
+      "text": "out",
+      "startMs": 1000,
+      "endMs": 1120
+    },
+    {
+      "text": "of",
+      "startMs": 1147,
+      "endMs": 1200
+    },
+    {
+      "text": "the",
+      "startMs": 1220,
+      "endMs": 1280
+    },
+    {
+      "text": "water.",
+      "startMs": 1373,
+      "endMs": 1840
+    },
+    {
+      "text": "Every",
+      "startMs": 2633,
+      "endMs": 3200
+    },
+    {
+      "text": "single",
+      "startMs": 3280,
+      "endMs": 3760
+    },
+    {
+      "text": "stroke.",
+      "startMs": 3863,
+      "endMs": 4480
+    }
+  ],
+  "s33": [
+    {
+      "text": "And",
+      "startMs": 71,
+      "endMs": 80
+    },
+    {
+      "text": "that",
+      "startMs": 112,
+      "endMs": 240
+    },
+    {
+      "text": "little",
+      "startMs": 263,
+      "endMs": 400
+    },
+    {
+      "text": "break",
+      "startMs": 480,
+      "endMs": 880
+    },
+    {
+      "text": "solves",
+      "startMs": 1006,
+      "endMs": 1760
+    },
+    {
+      "text": "problem",
+      "startMs": 1820,
+      "endMs": 2240
+    },
+    {
+      "text": "three:",
+      "startMs": 2320,
+      "endMs": 2720
+    },
+    {
+      "text": "lunch.",
+      "startMs": 3453,
+      "endMs": 3920
+    }
+  ],
+  "s34": [
+    {
+      "text": "Heart",
+      "startMs": 287,
+      "endMs": 320
+    },
+    {
+      "text": "muscle",
+      "startMs": 366,
+      "endMs": 640
+    },
+    {
+      "text": "cells",
+      "startMs": 707,
+      "endMs": 1040
+    },
+    {
+      "text": "burn",
+      "startMs": 1104,
+      "endMs": 1360
+    },
+    {
+      "text": "a",
+      "startMs": 1400,
+      "endMs": 1440
+    },
+    {
+      "text": "lot",
+      "startMs": 1480,
+      "endMs": 1600
+    },
+    {
+      "text": "of",
+      "startMs": 1653,
+      "endMs": 1760
+    },
+    {
+      "text": "fuel,",
+      "startMs": 1840,
+      "endMs": 2160
+    },
+    {
+      "text": "mostly",
+      "startMs": 2777,
+      "endMs": 3120
+    },
+    {
+      "text": "fat",
+      "startMs": 3220,
+      "endMs": 3520
+    },
+    {
+      "text": "and",
+      "startMs": 3600,
+      "endMs": 3840
+    },
+    {
+      "text": "sugar,",
+      "startMs": 3920,
+      "endMs": 4320
+    },
+    {
+      "text": "and",
+      "startMs": 4900,
+      "endMs": 4960
+    },
+    {
+      "text": "they're",
+      "startMs": 4992,
+      "endMs": 5200
+    },
+    {
+      "text": "packed",
+      "startMs": 5246,
+      "endMs": 5520
+    },
+    {
+      "text": "with",
+      "startMs": 5632,
+      "endMs": 6080
+    },
+    {
+      "text": "tiny",
+      "startMs": 6208,
+      "endMs": 6720
+    },
+    {
+      "text": "power",
+      "startMs": 6787,
+      "endMs": 7120
+    },
+    {
+      "text": "plants",
+      "startMs": 7189,
+      "endMs": 7600
+    },
+    {
+      "text": "to",
+      "startMs": 7653,
+      "endMs": 7760
+    },
+    {
+      "text": "do",
+      "startMs": 7813,
+      "endMs": 7920
+    },
+    {
+      "text": "it.",
+      "startMs": 8000,
+      "endMs": 8160
+    }
+  ],
+  "s35": [
+    {
+      "text": "So",
+      "startMs": 139,
+      "endMs": 160
+    },
+    {
+      "text": "it",
+      "startMs": 187,
+      "endMs": 240
+    },
+    {
+      "text": "keeps",
+      "startMs": 293,
+      "endMs": 560
+    },
+    {
+      "text": "snacks.",
+      "startMs": 640,
+      "endMs": 1120
+    },
+    {
+      "text": "Small",
+      "startMs": 1373,
+      "endMs": 2240
+    },
+    {
+      "text": "stores",
+      "startMs": 2297,
+      "endMs": 2640
+    },
+    {
+      "text": "of",
+      "startMs": 2693,
+      "endMs": 2800
+    },
+    {
+      "text": "fat",
+      "startMs": 2880,
+      "endMs": 3120
+    },
+    {
+      "text": "and",
+      "startMs": 3140,
+      "endMs": 3200
+    },
+    {
+      "text": "sugar,",
+      "startMs": 3267,
+      "endMs": 3600
+    },
+    {
+      "text": "tucked",
+      "startMs": 4046,
+      "endMs": 4320
+    },
+    {
+      "text": "inside",
+      "startMs": 4389,
+      "endMs": 4800
+    },
+    {
+      "text": "the",
+      "startMs": 4820,
+      "endMs": 4880
+    },
+    {
+      "text": "cell",
+      "startMs": 4960,
+      "endMs": 5280
+    },
+    {
+      "text": "for",
+      "startMs": 5420,
+      "endMs": 5840
+    },
+    {
+      "text": "the",
+      "startMs": 5900,
+      "endMs": 6080
+    },
+    {
+      "text": "moments",
+      "startMs": 6110,
+      "endMs": 6320
+    },
+    {
+      "text": "in",
+      "startMs": 6373,
+      "endMs": 6480
+    },
+    {
+      "text": "between.",
+      "startMs": 6560,
+      "endMs": 7120
+    }
+  ],
   "s36": [
     {
       "text": "The",
@@ -604,6 +4126,789 @@
       "endMs": 9040
     }
   ],
+  "s37": [
+    {
+      "text": "Imagine",
+      "startMs": 342,
+      "endMs": 400
+    },
+    {
+      "text": "trying",
+      "startMs": 434,
+      "endMs": 640
+    },
+    {
+      "text": "to",
+      "startMs": 693,
+      "endMs": 800
+    },
+    {
+      "text": "eat",
+      "startMs": 840,
+      "endMs": 960
+    },
+    {
+      "text": "lunch",
+      "startMs": 1040,
+      "endMs": 1440
+    },
+    {
+      "text": "while",
+      "startMs": 1547,
+      "endMs": 2080
+    },
+    {
+      "text": "someone",
+      "startMs": 2150,
+      "endMs": 2640
+    },
+    {
+      "text": "pinches",
+      "startMs": 2680,
+      "endMs": 3040
+    },
+    {
+      "text": "your",
+      "startMs": 3072,
+      "endMs": 3200
+    },
+    {
+      "text": "straw",
+      "startMs": 3320,
+      "endMs": 3920
+    },
+    {
+      "text": "a",
+      "startMs": 4240,
+      "endMs": 4560
+    },
+    {
+      "text": "hundred",
+      "startMs": 4610,
+      "endMs": 4960
+    },
+    {
+      "text": "thousand",
+      "startMs": 5013,
+      "endMs": 5440
+    },
+    {
+      "text": "times",
+      "startMs": 5507,
+      "endMs": 5840
+    },
+    {
+      "text": "a",
+      "startMs": 5920,
+      "endMs": 6000
+    },
+    {
+      "text": "day.",
+      "startMs": 6120,
+      "endMs": 6480
+    }
+  ],
+  "s38": [
+    {
+      "text": "So",
+      "startMs": 69,
+      "endMs": 80
+    },
+    {
+      "text": "the",
+      "startMs": 120,
+      "endMs": 240
+    },
+    {
+      "text": "blood",
+      "startMs": 280,
+      "endMs": 480
+    },
+    {
+      "text": "rushes",
+      "startMs": 526,
+      "endMs": 800
+    },
+    {
+      "text": "in",
+      "startMs": 907,
+      "endMs": 1120
+    },
+    {
+      "text": "when",
+      "startMs": 1264,
+      "endMs": 1840
+    },
+    {
+      "text": "the",
+      "startMs": 1860,
+      "endMs": 1920
+    },
+    {
+      "text": "muscle",
+      "startMs": 1977,
+      "endMs": 2320
+    },
+    {
+      "text": "relaxes.",
+      "startMs": 2400,
+      "endMs": 3120
+    },
+    {
+      "text": "Your",
+      "startMs": 4048,
+      "endMs": 4080
+    },
+    {
+      "text": "heart",
+      "startMs": 4133,
+      "endMs": 4400
+    },
+    {
+      "text": "muscle",
+      "startMs": 4446,
+      "endMs": 4720
+    },
+    {
+      "text": "eats",
+      "startMs": 4784,
+      "endMs": 5040
+    },
+    {
+      "text": "between",
+      "startMs": 5100,
+      "endMs": 5520
+    },
+    {
+      "text": "beats.",
+      "startMs": 5613,
+      "endMs": 6080
+    }
+  ],
+  "s39": [
+    {
+      "text": "People",
+      "startMs": 206,
+      "endMs": 240
+    },
+    {
+      "text": "say",
+      "startMs": 300,
+      "endMs": 480
+    },
+    {
+      "text": "the",
+      "startMs": 520,
+      "endMs": 640
+    },
+    {
+      "text": "heart",
+      "startMs": 693,
+      "endMs": 960
+    },
+    {
+      "text": "never",
+      "startMs": 1000,
+      "endMs": 1200
+    },
+    {
+      "text": "rests.",
+      "startMs": 1293,
+      "endMs": 1760
+    },
+    {
+      "text": "It",
+      "startMs": 2240,
+      "endMs": 2480
+    },
+    {
+      "text": "actually",
+      "startMs": 2516,
+      "endMs": 2800
+    },
+    {
+      "text": "rests",
+      "startMs": 2880,
+      "endMs": 3280
+    },
+    {
+      "text": "every",
+      "startMs": 3333,
+      "endMs": 3600
+    },
+    {
+      "text": "beat.",
+      "startMs": 3680,
+      "endMs": 4000
+    },
+    {
+      "text": "That's",
+      "startMs": 4933,
+      "endMs": 5045
+    },
+    {
+      "text": "when",
+      "startMs": 5077,
+      "endMs": 5205
+    },
+    {
+      "text": "it",
+      "startMs": 5232,
+      "endMs": 5285
+    },
+    {
+      "text": "eats.",
+      "startMs": 5381,
+      "endMs": 5765
+    }
+  ],
+  "s40": [
+    {
+      "text": "So",
+      "startMs": 67,
+      "endMs": 80
+    },
+    {
+      "text": "is",
+      "startMs": 107,
+      "endMs": 160
+    },
+    {
+      "text": "a",
+      "startMs": 200,
+      "endMs": 240
+    },
+    {
+      "text": "heart",
+      "startMs": 293,
+      "endMs": 560
+    },
+    {
+      "text": "made",
+      "startMs": 608,
+      "endMs": 800
+    },
+    {
+      "text": "of",
+      "startMs": 827,
+      "endMs": 880
+    },
+    {
+      "text": "old",
+      "startMs": 980,
+      "endMs": 1280
+    },
+    {
+      "text": "cells",
+      "startMs": 1387,
+      "endMs": 1920
+    },
+    {
+      "text": "a",
+      "startMs": 1960,
+      "endMs": 2000
+    },
+    {
+      "text": "bad",
+      "startMs": 2080,
+      "endMs": 2320
+    },
+    {
+      "text": "idea?",
+      "startMs": 2432,
+      "endMs": 2880
+    }
+  ],
+  "s41": [
+    {
+      "text": "Not",
+      "startMs": 140,
+      "endMs": 160
+    },
+    {
+      "text": "really.",
+      "startMs": 217,
+      "endMs": 559
+    },
+    {
+      "text": "The",
+      "startMs": 760,
+      "endMs": 1360
+    },
+    {
+      "text": "number",
+      "startMs": 1394,
+      "endMs": 1600
+    },
+    {
+      "text": "of",
+      "startMs": 1627,
+      "endMs": 1680
+    },
+    {
+      "text": "muscle",
+      "startMs": 1726,
+      "endMs": 2000
+    },
+    {
+      "text": "cells",
+      "startMs": 2067,
+      "endMs": 2400
+    },
+    {
+      "text": "stays",
+      "startMs": 2533,
+      "endMs": 3200
+    },
+    {
+      "text": "steady",
+      "startMs": 3257,
+      "endMs": 3600
+    },
+    {
+      "text": "your",
+      "startMs": 3648,
+      "endMs": 3840
+    },
+    {
+      "text": "whole",
+      "startMs": 3880,
+      "endMs": 4080
+    },
+    {
+      "text": "life,",
+      "startMs": 4160,
+      "endMs": 4480
+    },
+    {
+      "text": "and",
+      "startMs": 4980,
+      "endMs": 5040
+    },
+    {
+      "text": "the",
+      "startMs": 5060,
+      "endMs": 5120
+    },
+    {
+      "text": "cells",
+      "startMs": 5187,
+      "endMs": 5520
+    },
+    {
+      "text": "around",
+      "startMs": 5566,
+      "endMs": 5840
+    },
+    {
+      "text": "them",
+      "startMs": 5920,
+      "endMs": 6240
+    },
+    {
+      "text": "refresh",
+      "startMs": 6340,
+      "endMs": 7040
+    },
+    {
+      "text": "quickly.",
+      "startMs": 7130,
+      "endMs": 7760
+    }
+  ],
+  "s42": [
+    {
+      "text": "The",
+      "startMs": 520,
+      "endMs": 640
+    },
+    {
+      "text": "cost",
+      "startMs": 720,
+      "endMs": 1040
+    },
+    {
+      "text": "is",
+      "startMs": 1120,
+      "endMs": 1280
+    },
+    {
+      "text": "repair.",
+      "startMs": 1371,
+      "endMs": 1919
+    },
+    {
+      "text": "When",
+      "startMs": 2128,
+      "endMs": 2960
+    },
+    {
+      "text": "these",
+      "startMs": 2987,
+      "endMs": 3120
+    },
+    {
+      "text": "muscle",
+      "startMs": 3166,
+      "endMs": 3440
+    },
+    {
+      "text": "cells",
+      "startMs": 3493,
+      "endMs": 3760
+    },
+    {
+      "text": "are",
+      "startMs": 3780,
+      "endMs": 3840
+    },
+    {
+      "text": "damaged,",
+      "startMs": 3900,
+      "endMs": 4320
+    },
+    {
+      "text": "they're",
+      "startMs": 4752,
+      "endMs": 4960
+    },
+    {
+      "text": "very",
+      "startMs": 5008,
+      "endMs": 5200
+    },
+    {
+      "text": "bad",
+      "startMs": 5240,
+      "endMs": 5360
+    },
+    {
+      "text": "at",
+      "startMs": 5387,
+      "endMs": 5440
+    },
+    {
+      "text": "fixing",
+      "startMs": 5497,
+      "endMs": 5840
+    },
+    {
+      "text": "themselves",
+      "startMs": 5891,
+      "endMs": 6400
+    },
+    {
+      "text": "or",
+      "startMs": 6453,
+      "endMs": 6560
+    },
+    {
+      "text": "making",
+      "startMs": 6606,
+      "endMs": 6880
+    },
+    {
+      "text": "new",
+      "startMs": 6960,
+      "endMs": 7200
+    },
+    {
+      "text": "ones.",
+      "startMs": 7296,
+      "endMs": 7680
+    }
+  ],
+  "s43": [
+    {
+      "text": "Your",
+      "startMs": 134,
+      "endMs": 160
+    },
+    {
+      "text": "crew",
+      "startMs": 224,
+      "endMs": 480
+    },
+    {
+      "text": "is",
+      "startMs": 533,
+      "endMs": 640
+    },
+    {
+      "text": "experienced.",
+      "startMs": 713,
+      "endMs": 1520
+    },
+    {
+      "text": "It",
+      "startMs": 2696,
+      "endMs": 2723
+    },
+    {
+      "text": "just",
+      "startMs": 2803,
+      "endMs": 3123
+    },
+    {
+      "text": "doesn't",
+      "startMs": 3310,
+      "endMs": 4323
+    },
+    {
+      "text": "have",
+      "startMs": 4339,
+      "endMs": 4403
+    },
+    {
+      "text": "a",
+      "startMs": 4483,
+      "endMs": 4563
+    },
+    {
+      "text": "bench.",
+      "startMs": 4630,
+      "endMs": 4963
+    }
+  ],
+  "s44": [
+    {
+      "text": "So",
+      "startMs": 69,
+      "endMs": 80
+    },
+    {
+      "text": "put",
+      "startMs": 140,
+      "endMs": 320
+    },
+    {
+      "text": "two",
+      "startMs": 360,
+      "endMs": 480
+    },
+    {
+      "text": "fingers",
+      "startMs": 530,
+      "endMs": 880
+    },
+    {
+      "text": "on",
+      "startMs": 933,
+      "endMs": 1040
+    },
+    {
+      "text": "your",
+      "startMs": 1056,
+      "endMs": 1120
+    },
+    {
+      "text": "neck.",
+      "startMs": 1200,
+      "endMs": 1520
+    },
+    {
+      "text": "Most",
+      "startMs": 2832,
+      "endMs": 2880
+    },
+    {
+      "text": "of",
+      "startMs": 2907,
+      "endMs": 2960
+    },
+    {
+      "text": "the",
+      "startMs": 2980,
+      "endMs": 3040
+    },
+    {
+      "text": "cells",
+      "startMs": 3107,
+      "endMs": 3440
+    },
+    {
+      "text": "making",
+      "startMs": 3497,
+      "endMs": 3840
+    },
+    {
+      "text": "that",
+      "startMs": 3856,
+      "endMs": 3920
+    },
+    {
+      "text": "pulse",
+      "startMs": 4000,
+      "endMs": 4400
+    },
+    {
+      "text": "are",
+      "startMs": 4540,
+      "endMs": 4960
+    },
+    {
+      "text": "as",
+      "startMs": 4987,
+      "endMs": 5040
+    },
+    {
+      "text": "old",
+      "startMs": 5140,
+      "endMs": 5440
+    },
+    {
+      "text": "as",
+      "startMs": 5493,
+      "endMs": 5600
+    },
+    {
+      "text": "you",
+      "startMs": 5660,
+      "endMs": 5840
+    },
+    {
+      "text": "are,",
+      "startMs": 5920,
+      "endMs": 6160
+    },
+    {
+      "text": "and",
+      "startMs": 6740,
+      "endMs": 6800
+    },
+    {
+      "text": "they",
+      "startMs": 6832,
+      "endMs": 6960
+    },
+    {
+      "text": "still",
+      "startMs": 7013,
+      "endMs": 7280
+    },
+    {
+      "text": "carry",
+      "startMs": 7347,
+      "endMs": 7680
+    },
+    {
+      "text": "a",
+      "startMs": 7720,
+      "endMs": 7760
+    },
+    {
+      "text": "little",
+      "startMs": 7783,
+      "endMs": 7920
+    },
+    {
+      "text": "calendar",
+      "startMs": 8027,
+      "endMs": 8880
+    },
+    {
+      "text": "from",
+      "startMs": 8928,
+      "endMs": 9120
+    },
+    {
+      "text": "the",
+      "startMs": 9140,
+      "endMs": 9200
+    },
+    {
+      "text": "year",
+      "startMs": 9296,
+      "endMs": 9680
+    },
+    {
+      "text": "they",
+      "startMs": 9792,
+      "endMs": 10240
+    },
+    {
+      "text": "were",
+      "startMs": 10272,
+      "endMs": 10400
+    },
+    {
+      "text": "made.",
+      "startMs": 10512,
+      "endMs": 10960
+    }
+  ],
+  "s45": [
+    {
+      "text": "Statistically,",
+      "startMs": 202,
+      "endMs": 640
+    },
+    {
+      "text": "you've",
+      "startMs": 1160,
+      "endMs": 1360
+    },
+    {
+      "text": "known",
+      "startMs": 1413,
+      "endMs": 1680
+    },
+    {
+      "text": "these",
+      "startMs": 1707,
+      "endMs": 1840
+    },
+    {
+      "text": "cells",
+      "startMs": 1920,
+      "endMs": 2320
+    },
+    {
+      "text": "longer",
+      "startMs": 2366,
+      "endMs": 2640
+    },
+    {
+      "text": "than",
+      "startMs": 2688,
+      "endMs": 2880
+    },
+    {
+      "text": "any",
+      "startMs": 2920,
+      "endMs": 3040
+    },
+    {
+      "text": "friend,",
+      "startMs": 3120,
+      "endMs": 3600
+    },
+    {
+      "text": "any",
+      "startMs": 4040,
+      "endMs": 4160
+    },
+    {
+      "text": "phone,",
+      "startMs": 4267,
+      "endMs": 4800
+    },
+    {
+      "text": "or",
+      "startMs": 5333,
+      "endMs": 5440
+    },
+    {
+      "text": "any",
+      "startMs": 5500,
+      "endMs": 5680
+    },
+    {
+      "text": "haircut.",
+      "startMs": 5760,
+      "endMs": 6320
+    }
+  ],
   "s46": [
     {
       "text": "Same",
@@ -644,6 +4949,103 @@
       "text": "beginning.",
       "startMs": 4216,
       "endMs": 4720
+    }
+  ],
+  "s47": [
+    {
+      "text": "Which",
+      "startMs": 127,
+      "endMs": 160
+    },
+    {
+      "text": "leaves",
+      "startMs": 194,
+      "endMs": 400
+    },
+    {
+      "text": "one",
+      "startMs": 440,
+      "endMs": 560
+    },
+    {
+      "text": "question:",
+      "startMs": 622,
+      "endMs": 1120
+    },
+    {
+      "text": "who",
+      "startMs": 1940,
+      "endMs": 2000
+    },
+    {
+      "text": "is",
+      "startMs": 2080,
+      "endMs": 2240
+    },
+    {
+      "text": "that",
+      "startMs": 2256,
+      "endMs": 2320
+    },
+    {
+      "text": "little",
+      "startMs": 2354,
+      "endMs": 2560
+    },
+    {
+      "text": "patch",
+      "startMs": 2627,
+      "endMs": 2960
+    },
+    {
+      "text": "shouting",
+      "startMs": 3013,
+      "endMs": 3440
+    },
+    {
+      "text": "row?",
+      "startMs": 3560,
+      "endMs": 3920
+    },
+    {
+      "text": "That's",
+      "startMs": 4662,
+      "endMs": 4806
+    },
+    {
+      "text": "the",
+      "startMs": 4826,
+      "endMs": 4886
+    },
+    {
+      "text": "next",
+      "startMs": 4934,
+      "endMs": 5126
+    },
+    {
+      "text": "cell",
+      "startMs": 5174,
+      "endMs": 5366
+    },
+    {
+      "text": "we'll",
+      "startMs": 5393,
+      "endMs": 5606
+    },
+    {
+      "text": "follow,",
+      "startMs": 5663,
+      "endMs": 6006
+    },
+    {
+      "text": "the",
+      "startMs": 6356,
+      "endMs": 6566
+    },
+    {
+      "text": "pacemaker.",
+      "startMs": 6666,
+      "endMs": 7366
     }
   ]
 }

@@ -203,6 +203,9 @@
       ],
       "tts": {
         "en": "[warmly] Your body rebuilds itself all the time. [curious] New skin on the outside every four weeks, and broken bones that heal without a trace."
+      },
+      "duration_ms": {
+        "en": 9440
       }
     },
     {
@@ -293,6 +296,9 @@
       ],
       "tts": {
         "en": "[deadpan] We know this thanks to nuclear bombs. [sarcastic] Which sounds like a terrible way to learn anything, but it worked."
+      },
+      "duration_ms": {
+        "en": 6000
       }
     },
     {
@@ -344,6 +350,9 @@
       ],
       "tts": {
         "en": "[serious] In the late 1950s, during the Cold War, countries tested nuclear weapons out in the open air. [dryly] Over and over."
+      },
+      "duration_ms": {
+        "en": 9520
       }
     },
     {
@@ -391,6 +400,9 @@
       ],
       "tts": {
         "en": "[curious] Every test pumped a rare kind of carbon into the sky: carbon-14. [amazed] Within a few years, the whole planet's air had a lot more of it."
+      },
+      "duration_ms": {
+        "en": 11760
       }
     },
     {
@@ -432,6 +444,9 @@
       ],
       "tts": {
         "en": "The wind mixed it so well that the whole planet ended up with about the same amount. [deadpan] Global teamwork, completely by accident."
+      },
+      "duration_ms": {
+        "en": 9680
       }
     },
     {
@@ -480,6 +495,9 @@
       ],
       "tts": {
         "en": "[storytelling] Plants breathe that carbon in. You eat the plants, or the animals that ate them. [mischievously] So without anyone asking you, a bit of that bomb carbon ended up in you."
+      },
+      "duration_ms": {
+        "en": 10960
       }
     },
     {
@@ -514,6 +532,9 @@
       ],
       "tts": {
         "en": "[thoughtful] Nobody planned it, but humanity had just put a date stamp on everything that eats. [whispers] Including you."
+      },
+      "duration_ms": {
+        "en": 8400
       }
     },
     {
@@ -556,6 +577,9 @@
       ],
       "tts": {
         "en": "[calm] In 1963, a treaty was signed, and the extra carbon-14 in the air started to fade, year after year."
+      },
+      "duration_ms": {
+        "en": 9040
       }
     },
     {
@@ -715,6 +739,9 @@
       ],
       "tts": {
         "en": "[matter-of-fact] Which meant someone had to measure the carbon inside cells from human hearts. [dryly] Not a job you put on a business card."
+      },
+      "duration_ms": {
+        "en": 9440
       }
     },
     {
@@ -762,6 +789,9 @@
       ],
       "tts": {
         "en": "[serious] In 2009, a team measured the carbon-14 in that DNA. ... And the calendar gave a clear answer."
+      },
+      "duration_ms": {
+        "en": 7600
       }
     },
     {
@@ -827,6 +857,9 @@
       ],
       "tts": {
         "en": "[excited] Here's the clever part. [curious] Take someone born in 1940. If their heart muscle cells had never been replaced, their DNA would only hold old, pre-bomb carbon."
+      },
+      "duration_ms": {
+        "en": 13360
       }
     },
     {
@@ -886,6 +919,9 @@
       ],
       "tts": {
         "en": "[triumphant] It doesn't. There's bomb carbon in there. So some of those cells were made after the tests began."
+      },
+      "duration_ms": {
+        "en": 7520
       }
     },
     {
@@ -937,6 +973,9 @@
       ],
       "tts": {
         "en": "[matter-of-fact] So heart muscle cells do get replaced, but barely. ... Less than one percent a year once you're an adult."
+      },
+      "duration_ms": {
+        "en": 6800
       }
     },
     {
@@ -988,6 +1027,9 @@
       ],
       "tts": {
         "en": "[amazed] By fifty, about sixty percent of them are still the ones you had around birth. [softly] Most will never be swapped out at all."
+      },
+      "duration_ms": {
+        "en": 8640
       }
     },
     {
@@ -1039,6 +1081,9 @@
       ],
       "tts": {
         "en": "[matter-of-fact] Compare that with your red blood cells, which we met in an earlier video. They last about four months before they're recycled."
+      },
+      "duration_ms": {
+        "en": 6480
       }
     },
     {
@@ -1080,6 +1125,9 @@
       ],
       "tts": {
         "en": "[thoughtful] So your heart is run by a crew with no reserves. Picture a rowing boat that never reaches shore, where nobody is waiting to take over."
+      },
+      "duration_ms": {
+        "en": 8720
       }
     },
     {
@@ -1129,6 +1177,9 @@
       ],
       "tts": {
         "en": "[impressed] And the crew never stops. More than a hundred thousand beats a day, nearly three billion in a long life."
+      },
+      "duration_ms": {
+        "en": 7760
       }
     },
     {
@@ -1170,6 +1221,9 @@
       ],
       "tts": {
         "en": "[warmly] And you don't have to remember to make it beat. [sarcastic] Which is good, because you would absolutely forget."
+      },
+      "duration_ms": {
+        "en": 6000
       }
     },
     {
@@ -1217,6 +1271,9 @@
       ],
       "tts": {
         "en": "[storytelling] Our cell lives here, in the left side of your fist-sized heart, where the wall is thickest, because it pushes blood around your whole body."
+      },
+      "duration_ms": {
+        "en": 10080
       }
     },
     {
@@ -1300,6 +1357,9 @@
       ],
       "tts": {
         "en": "[serious] To last a lifetime with no replacement, one cell has to solve three problems. [counting] It can't work alone. It can't lock up. And it has to eat on the job."
+      },
+      "duration_ms": {
+        "en": 11840
       }
     },
     {
@@ -1347,6 +1407,9 @@
       ],
       "tts": {
         "en": "[dryly] One cell squeezing on its own is useless, like one person doing the wave in an empty stadium. So it holds on to its neighbors, end to end."
+      },
+      "duration_ms": {
+        "en": 10080
       }
     },
     {
@@ -1434,6 +1497,9 @@
       ],
       "tts": {
         "en": "[excited] One cell squeezes, the next one gets the message, and the whole wall moves together. Like rowers with a hand on each other's shoulder."
+      },
+      "duration_ms": {
+        "en": 9440
       }
     },
     {
@@ -1481,6 +1547,9 @@
       ],
       "tts": {
         "en": "[impressed] Cell after cell shortens, and the wall squeezes, pushing out about five liters of blood a minute at rest. [dryly] Roughly a big bucket of paint, every sixty seconds."
+      },
+      "duration_ms": {
+        "en": 13920
       }
     },
     {
@@ -1548,6 +1617,9 @@
       ],
       "tts": {
         "en": "[curious] So who shouts row? [firmly] Not your brain. A small patch of pacemaker cells in the heart fires all by itself. [amused] Your brain is more like a coach on the riverbank, yelling faster or slower."
+      },
+      "duration_ms": {
+        "en": 14800
       }
     },
     {
@@ -1596,6 +1668,9 @@
       ],
       "tts": {
         "en": "[serious] Problem two. If a muscle gets signals too fast, it can lock into one long squeeze that won't let go. For a heart, that's not an option."
+      },
+      "duration_ms": {
+        "en": 10800
       }
     },
     {
@@ -1637,6 +1712,9 @@
       ],
       "tts": {
         "en": "[serious] A heart that can't let go can't fill back up with blood. [deadpan] A pump that only squeezes is just a very committed fist."
+      },
+      "duration_ms": {
+        "en": 9280
       }
     },
     {
@@ -1684,6 +1762,9 @@
       ],
       "tts": {
         "en": "[calm] So after every squeeze, the cell shuts the door for a moment and ignores new signals. It has to relax before it can go again."
+      },
+      "duration_ms": {
+        "en": 8800
       }
     },
     {
@@ -1712,6 +1793,9 @@
       ],
       "tts": {
         "en": "[calm] The oar has to come out of the water. Every single stroke."
+      },
+      "duration_ms": {
+        "en": 4560
       }
     },
     {
@@ -1746,6 +1830,9 @@
       ],
       "tts": {
         "en": "[mischievously] And that little break solves problem three: lunch."
+      },
+      "duration_ms": {
+        "en": 4000
       }
     },
     {
@@ -1789,6 +1876,9 @@
       ],
       "tts": {
         "en": "[matter-of-fact] Heart muscle cells burn a lot of fuel, mostly fat and sugar, and they're packed with tiny power plants to do it."
+      },
+      "duration_ms": {
+        "en": 8240
       }
     },
     {
@@ -1836,6 +1926,9 @@
       ],
       "tts": {
         "en": "[amused] So it keeps snacks. Small stores of fat and sugar, tucked inside the cell for the moments in between."
+      },
+      "duration_ms": {
+        "en": 8240
       }
     },
     {
@@ -1925,6 +2018,9 @@
       ],
       "tts": {
         "en": "[sarcastic] Imagine trying to eat lunch while someone pinches your straw a hundred thousand times a day."
+      },
+      "duration_ms": {
+        "en": 6560
       }
     },
     {
@@ -1972,6 +2068,9 @@
       ],
       "tts": {
         "en": "[relieved] So the blood rushes in when the muscle relaxes. [excited] Your heart muscle eats between beats."
+      },
+      "duration_ms": {
+        "en": 6720
       }
     },
     {
@@ -2031,6 +2130,9 @@
       ],
       "tts": {
         "en": "[playfully] People say the heart never rests. It actually rests every beat. [warmly] That's when it eats."
+      },
+      "duration_ms": {
+        "en": 6480
       }
     },
     {
@@ -2059,6 +2161,9 @@
       ],
       "tts": {
         "en": "[curious] So is a heart made of old cells a bad idea?"
+      },
+      "duration_ms": {
+        "en": 3040
       }
     },
     {
@@ -2109,6 +2214,9 @@
       ],
       "tts": {
         "en": "[reassuring] Not really. The number of muscle cells stays steady your whole life, and the cells around them refresh quickly."
+      },
+      "duration_ms": {
+        "en": 7920
       }
     },
     {
@@ -2150,6 +2258,9 @@
       ],
       "tts": {
         "en": "[sighs] The cost is repair. When these muscle cells are damaged, they're very bad at fixing themselves or making new ones."
+      },
+      "duration_ms": {
+        "en": 8080
       }
     },
     {
@@ -2202,6 +2313,9 @@
       ],
       "tts": {
         "en": "[warmly] Your crew is experienced. [dryly] It just doesn't have a bench."
+      },
+      "duration_ms": {
+        "en": 5840
       }
     },
     {
@@ -2252,6 +2366,9 @@
       ],
       "tts": {
         "en": "[softly] So put two fingers on your neck. [warmly] Most of the cells making that pulse are as old as you are, and they still carry a little calendar from the year they were made."
+      },
+      "duration_ms": {
+        "en": 11120
       }
     },
     {
@@ -2286,6 +2403,9 @@
       ],
       "tts": {
         "en": "[amused] Statistically, you've known these cells longer than any friend, any phone, or any haircut."
+      },
+      "duration_ms": {
+        "en": 7440
       }
     },
     {
@@ -2364,6 +2484,9 @@
       ],
       "tts": {
         "en": "[curious] Which leaves one question: who is that little patch shouting row? [excited] That's the next cell we'll follow, the pacemaker."
+      },
+      "duration_ms": {
+        "en": 7440
       }
     }
   ],
