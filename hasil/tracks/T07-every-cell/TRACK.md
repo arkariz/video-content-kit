@@ -9,8 +9,8 @@ bahasa_konten: "master-en (audio Indonesia dibuat otomatis oleh YouTube, tanpa T
 jam_per_minggu: 7
 siklus_aktif: 003-sel-jantung
 pengecualian_qa: ["S1"]   # keputusan kreator 2026-12-07: siklus 003 tetap 7:23 (< 8:00), kehilangan mid-roll; QA tetap mencatat sebagai temuan sedang
-langkah_berikutnya: "siklus 003: QA anti-slop LULUS (05-qa.md, dengan pengecualian S1). Tulis 04-audio.json (musik dan efek suara) dan catat jenis suara, lalu render video lewat run.mjs. Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
-menunggu_keputusan: "Siklus 003: arahan musik dan efek suara untuk 04-audio.json (musik latar dramatis tapi tidak berlebihan seperti 002, atau tanpa musik), sebelum render"
+langkah_berikutnya: "siklus 003: 04-audio.json ditulis (arahan 'seperti 002') dan musik serta efek suara sudah dibuat. Render video lewat run.mjs (latar belakang), lalu catat jenis suara (A3) di 04-assets.json. Dua Short V2 variasi C masih harus dibuat. Analitik 001 dan 002 menunggu data minimal 7 hari"
+menunggu_keputusan: null
 dibuat: 2026-12-03
 asal: "ide-kreator"
 ---

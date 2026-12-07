@@ -1,0 +1,361 @@
+{
+ "_catatan": "Arahan kreator 2026-12-07: 'Seperti 002'. Musik latar dramatis tetapi intensitasnya tidak berlebihan, efek suara sesuai musik. Semua musik di D minor (pulih ke D mayor) dengan palet 002: senar rendah, taiko lembut, harmonik kaca, horn hangat; efek memakai palet dan nada yang sama (tonal di D, gema ruang sama, tanpa ledakan besar). Volume musik rendah dan tanpa klimaks impact. Rentang mood mengikuti ritme brief 003: sejarah bom (tenang, janggal), kalender (penasaran), regu perahu (stabil), kunci (tegang lalu lepas), makan (hangat), pulih (ketahanan). pop dan whoosh otomatis. Efek denyut, cengkeram, dalam, peras memakai prompt yang sama dengan 002.",
+ "target_lufs": -14,
+ "sfx": {
+  "denyut": {
+   "seconds": 2.0,
+   "prompt": "two soft deep cinematic heartbeat pulses like muffled low taiko tuned to D, warm and restrained, gentle room reverb, no music"
+  },
+  "cengkeram": {
+   "seconds": 0.8,
+   "prompt": "soft firm organic grip and stop, a muted low taiko tap in D with a short sticky catch, restrained, no music"
+  },
+  "dalam": {
+   "seconds": 6.0,
+   "prompt": "calm microscopic underwater cellular ambience, slow low fluid flow with faint soft drifting particles, quiet and wide, no voices, no music",
+   "loop": true
+  },
+  "peras": {
+   "seconds": 1.6,
+   "prompt": "clear close-up rubbery wet squeeze of a soft blob pushed through a narrow gap, audible strained squelch and stretch, then a soft slip release, organic, no music"
+  },
+  "kikis": {
+   "seconds": 1.6,
+   "prompt": "soft dry crackle of tiny skin flakes lifting and drifting off an arm, delicate papery rustle, very quiet and close, low D undertone, no music"
+  },
+  "guruh": {
+   "seconds": 3.0,
+   "prompt": "very distant muffled low rumble of a far-off explosion heard across the sea, calm and long, soft deep bass, no crackle, not loud, low D undertone, no music"
+  },
+  "angin": {
+   "seconds": 6.0,
+   "prompt": "gentle warm breeze moving through a wheat field, soft leaves rustling, calm and wide, quiet, no music",
+   "loop": true
+  },
+  "kertas": {
+   "seconds": 0.8,
+   "prompt": "single soft flip of a paper calendar page, crisp light paper rustle, close, quiet, no music"
+  },
+  "tabung": {
+   "seconds": 1.2,
+   "prompt": "glass test tube sliding gently into a wooden rack with a soft clink, quiet lab room tone, careful and close, no music"
+  },
+  "jarum": {
+   "seconds": 1.6,
+   "prompt": "analog instrument needle swinging with a soft mechanical whirr and settling with one faint tick, lab, quiet, no music"
+  },
+  "kilau": {
+   "seconds": 2.0,
+   "prompt": "soft glassy shimmer of small glowing beads lighting up one after another, gentle chime-like harmonics in D, delicate, no music"
+  },
+  "kayuh": {
+   "seconds": 2.5,
+   "prompt": "rowing crew's oars dipping and pulling in unison on calm water, soft rhythmic wooden creak and water swish, steady, restrained, no music"
+  },
+  "laut": {
+   "seconds": 6.0,
+   "prompt": "calm open river at dusk, slow gentle lapping water and a faint distant breeze, quiet and wide, no music",
+   "loop": true
+  },
+  "ember": {
+   "seconds": 2.0,
+   "prompt": "thick liquid being poured into a big bucket, soft heavy glug and slosh, close, restrained, no music"
+  },
+  "ketuk": {
+   "seconds": 0.8,
+   "prompt": "one small soft tick like a tiny clock tap with a faint warm glassy overtone in D, clean, quiet, no music"
+  },
+  "klik": {
+   "seconds": 0.8,
+   "prompt": "two tiny soft metallic clicks of rivets locking into place, close, restrained, muted, no music"
+  },
+  "tirai": {
+   "seconds": 1.2,
+   "prompt": "a translucent shutter sliding down smoothly with a soft airy glide and a muted soft latch, quiet, no music"
+  },
+  "cipratan": {
+   "seconds": 2.0,
+   "prompt": "a rowing oar lifting out of water with a soft stream of droplets falling and gentle ripples, close, calm, no music"
+  },
+  "dengung": {
+   "seconds": 2.0,
+   "prompt": "soft warm electric hum of many tiny power plants switching on, gentle low pulsing glow, calm, low D undertone, no music"
+  },
+  "aliran": {
+   "seconds": 1.8,
+   "prompt": "soft rush of fluid flowing into narrow channels, gentle liquid surge that settles, organic, quiet, no music"
+  }
+ },
+ "music": {
+  "prompt": "Restrained dramatic cinematic underscore for a story that runs from a 1950s shore to the inside of a beating heart: low cellos and violas, soft distant taiko heartbeat, glassy shimmering harmonics, occasional warm french horn phrase, quiet awe and endurance that breathes, moderate dynamics with no big hits or crescendo peaks, leaves plenty of room for narration, D minor, 72 bpm, instrumental, no vocals",
+  "length_ms": 120000,
+  "volume": 0.17
+ },
+ "mood_music": [
+  {
+   "name": "bom",
+   "from": "s03",
+   "to": "s09",
+   "volume": 0.17,
+   "prompt": "Restrained dark-warm cinematic cue about nuclear-age history seen from a quiet shore at dusk: low brass drone, soft distant snare brushes, hollow wooden percussion, slow low strings, a sense of unease and wonder, calm not alarming, no explosions or impacts, D minor, 72 bpm, instrumental, no vocals",
+   "length_ms": 70000
+  },
+  {
+   "name": "kalender",
+   "from": "s10",
+   "to": "s17",
+   "volume": 0.17,
+   "prompt": "Curious investigative cinematic cue: light pizzicato strings and glassy harmonics, soft marimba pulse, warm clarinet-like motifs, the feeling of a clever discovery unfolding, steady and bright but quiet, no big hits, D minor turning toward D major, 80 bpm, instrumental, no vocals",
+   "length_ms": 80000
+  },
+  {
+   "name": "kru",
+   "from": "s19",
+   "to": "s28",
+   "volume": 0.17,
+   "prompt": "Steady rhythmic cinematic cue for a crew rowing together: soft taiko and frame drum pulse like a coxswain's beat, low cellos, gentle rising strings, unity and endurance, moderate intensity kept well under narration, no climax, D minor, 84 bpm, instrumental, no vocals",
+   "length_ms": 106000
+  },
+  {
+   "name": "kunci",
+   "from": "s29",
+   "to": "s33",
+   "volume": 0.16,
+   "prompt": "Tense then releasing cinematic cue: tightening held strings and a stuck low drone for the first half, then a gentle exhale on warm horns and soft taiko, restrained and dramatic, no impacts, D minor, 72 bpm, instrumental, no vocals",
+   "length_ms": 42000
+  },
+  {
+   "name": "makan",
+   "from": "s34",
+   "to": "s39",
+   "volume": 0.15,
+   "prompt": "Warm quiet cinematic cue about small power plants and a quick meal between beats: soft glowing synth-like glass pads, gentle low piano and plucked strings, calm and sincere with a slight playful lift, very gentle dynamics, D minor to D major, 70 bpm, instrumental, no vocals",
+   "length_ms": 50000
+  },
+  {
+   "name": "pulih",
+   "from": "s41",
+   "to": "s47",
+   "volume": 0.17,
+   "prompt": "Warm calm cinematic resolution: gentle sweeping strings and soft french horns, glassy harmonics, a quiet sense of endurance and tenderness, moves from D minor to D major with a modest peak, ends softly with a faint curious low pulse that hints at the next cell, 72 bpm, instrumental, no vocals",
+   "length_ms": 58000
+  }
+ ],
+ "cues": [
+  {
+   "scene": "s01",
+   "offset": 0.2,
+   "sfx": "kikis",
+   "vol": 0.3
+  },
+  {
+   "scene": "s02",
+   "word": "muscle",
+   "offset": 0,
+   "sfx": "denyut",
+   "vol": 0.3
+  },
+  {
+   "scene": "s03",
+   "word": "bombs",
+   "offset": -0.1,
+   "sfx": "guruh",
+   "vol": 0.26
+  },
+  {
+   "scene": "s07",
+   "offset": 0,
+   "sfx": "angin",
+   "vol": 0.14
+  },
+  {
+   "scene": "s10",
+   "word": "calendar",
+   "offset": 0,
+   "sfx": "kertas",
+   "vol": 0.3
+  },
+  {
+   "scene": "s12",
+   "offset": 0.4,
+   "sfx": "tabung",
+   "vol": 0.34
+  },
+  {
+   "scene": "s13",
+   "word": "2009",
+   "offset": -0.1,
+   "sfx": "jarum",
+   "vol": 0.3
+  },
+  {
+   "scene": "s15",
+   "word": "bomb",
+   "offset": 0,
+   "sfx": "kilau",
+   "vol": 0.3
+  },
+  {
+   "scene": "s16",
+   "word": "replaced",
+   "offset": 0,
+   "sfx": "kilau",
+   "vol": 0.24
+  },
+  {
+   "scene": "s19",
+   "offset": 0,
+   "sfx": "laut",
+   "vol": 0.13
+  },
+  {
+   "scene": "s19",
+   "offset": 0.6,
+   "sfx": "kayuh",
+   "vol": 0.26
+  },
+  {
+   "scene": "s20",
+   "offset": 0,
+   "sfx": "denyut",
+   "vol": 0.3
+  },
+  {
+   "scene": "s22",
+   "offset": 0,
+   "sfx": "dalam",
+   "vol": 0.14
+  },
+  {
+   "scene": "s24",
+   "word": "end",
+   "offset": 0,
+   "sfx": "klik",
+   "vol": 0.3
+  },
+  {
+   "scene": "s25",
+   "word": "rivets",
+   "offset": 0,
+   "sfx": "klik",
+   "vol": 0.32
+  },
+  {
+   "scene": "s25",
+   "word": "doors",
+   "offset": 0,
+   "sfx": "ketuk",
+   "vol": 0.26
+  },
+  {
+   "scene": "s26",
+   "word": "together",
+   "offset": 0,
+   "sfx": "kayuh",
+   "vol": 0.28
+  },
+  {
+   "scene": "s27",
+   "word": "five",
+   "offset": 0,
+   "sfx": "denyut",
+   "vol": 0.3
+  },
+  {
+   "scene": "s27",
+   "word": "bucket",
+   "offset": 0,
+   "sfx": "ember",
+   "vol": 0.32
+  },
+  {
+   "scene": "s28",
+   "word": "pacemaker",
+   "offset": 0,
+   "sfx": "ketuk",
+   "vol": 0.3
+  },
+  {
+   "scene": "s29",
+   "word": "lock",
+   "offset": 0,
+   "sfx": "cengkeram",
+   "vol": 0.36
+  },
+  {
+   "scene": "s30",
+   "word": "fist",
+   "offset": 0,
+   "sfx": "denyut",
+   "vol": 0.26
+  },
+  {
+   "scene": "s31",
+   "word": "ignores",
+   "offset": 0,
+   "sfx": "tirai",
+   "vol": 0.32
+  },
+  {
+   "scene": "s32",
+   "offset": 0.2,
+   "sfx": "cipratan",
+   "vol": 0.3
+  },
+  {
+   "scene": "s34",
+   "word": "power",
+   "offset": 0,
+   "sfx": "dengung",
+   "vol": 0.3
+  },
+  {
+   "scene": "s36",
+   "word": "pinches",
+   "offset": 0,
+   "sfx": "peras",
+   "vol": 0.34
+  },
+  {
+   "scene": "s37",
+   "word": "pinches",
+   "offset": 0,
+   "sfx": "peras",
+   "vol": 0.34
+  },
+  {
+   "scene": "s38",
+   "word": "rushes",
+   "offset": 0,
+   "sfx": "aliran",
+   "vol": 0.3
+  },
+  {
+   "scene": "s39",
+   "word": "rests",
+   "offset": 0,
+   "sfx": "denyut",
+   "vol": 0.28
+  },
+  {
+   "scene": "s43",
+   "offset": 0,
+   "sfx": "kayuh",
+   "vol": 0.24
+  },
+  {
+   "scene": "s44",
+   "word": "fingers",
+   "offset": 0,
+   "sfx": "denyut",
+   "vol": 0.3
+  },
+  {
+   "scene": "s47",
+   "word": "patch",
+   "offset": 0,
+   "sfx": "ketuk",
+   "vol": 0.28
+  }
+ ]
+}
