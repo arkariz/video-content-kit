@@ -597,7 +597,7 @@
         "produksi/render/T07/003/stills/s36-Short9x16-shot2.png"
       ],
       "skor": {
-        "siluet": 3,
+        "siluet": 4,
         "kompleksitas": 4,
         "hierarki": 4,
         "material": 4,
@@ -610,7 +610,7 @@
       },
       "catatan": "Putaran 5 (lembar JPEG kecil, perkiraan agent, dinilai kreator). Kode hero direfaktor menjadi komponen bersama; jantung s36 dipoles (siluet anatomi, dinding tebal menyala) sehingga skor naik.",
       "kritik": [],
-      "lulus": false,
+      "lulus": true,
       "riwayat": [
         {
           "putaran": 1,
@@ -1033,7 +1033,7 @@
         "siluet": 4,
         "kompleksitas": 4,
         "hierarki": 4,
-        "material": 3,
+        "material": 4,
         "cahaya": 4,
         "lingkungan": 4,
         "komposisi": 4,
@@ -1041,16 +1041,16 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator).",
+      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator). Perbaikan putaran 5b dirender ulang dan dinilai ulang (lembar kecil).",
       "kritik": [
         {
           "masalah": "siluet sapi, ikan, anak menyatu dengan gandum gelap",
           "penyebab": "warna siluet dekat warna latar tanpa rim light",
           "perbaikan": "tambah rim light hangat di tepi atas dan pisahkan dari gandum",
-          "hasil": ""
+          "hasil": "rim light hangat dan warna siluet diterangkan; terpisah dari gandum"
         }
       ],
-      "lulus": false,
+      "lulus": true,
       "riwayat": []
     },
     "s09": {
@@ -1599,21 +1599,21 @@
         "material": 4,
         "cahaya": 4,
         "lingkungan": 4,
-        "komposisi": 3,
-        "kedalaman": 3,
+        "komposisi": 4,
+        "kedalaman": 4,
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator).",
+      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator). Perbaikan putaran 5b dirender ulang dan dinilai ulang (lembar kecil).",
       "kritik": [
         {
           "masalah": "pembangkit berderet seragam seperti kisi, tidak ada titik fokus",
           "penyebab": "semua kapsul satu ukuran dan satu baris lurus",
           "perbaikan": "variasikan ukuran dan jarak, dua lapis kedalaman, satu pembangkit besar menyala sebagai fokus saat POWER PLANTS",
-          "hasil": ""
+          "hasil": "pembangkit divariasikan ukurannya, satu pembangkit besar menyala jadi fokus"
         }
       ],
-      "lulus": false,
+      "lulus": true,
       "riwayat": []
     },
     "s35": {
@@ -1630,21 +1630,21 @@
         "material": 4,
         "cahaya": 4,
         "lingkungan": 4,
-        "komposisi": 3,
-        "kedalaman": 3,
+        "komposisi": 4,
+        "kedalaman": 4,
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator).",
+      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator). Perbaikan putaran 5b dirender ulang dan dinilai ulang (lembar kecil).",
       "kritik": [
         {
           "masalah": "simpanan lemak dan gula tersebar rata, pembangkit mengulang pola s34",
           "penyebab": "DalamSel dipakai bersama tanpa variasi",
           "perbaikan": "dekatkan kamera ke satu celah dengan simpanan menonjol, redupkan baris lain",
-          "hasil": ""
+          "hasil": "ukuran bervariasi, satu pembangkit besar redup sebagai jangkar, simpanan lebih menonjol"
         }
       ],
-      "lulus": false,
+      "lulus": true,
       "riwayat": []
     },
     "s37": {
@@ -1653,7 +1653,7 @@
         "produksi/render/T07/003/stills/s37-Short9x16-shot1.png"
       ],
       "skor": {
-        "siluet": 3,
+        "siluet": 4,
         "kompleksitas": 4,
         "hierarki": 4,
         "material": 4,
@@ -1664,16 +1664,16 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator).",
+      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator). Perbaikan putaran 5b dirender ulang dan dinilai ulang (lembar kecil).",
       "kritik": [
         {
           "masalah": "jari raksasa terbaca sebagai dua lengan panjang",
           "penyebab": "bentuk jari memanjang 900 px tanpa buku jari",
           "perbaikan": "pendekkan, bentuk ujung jari dengan kuku dan buku jari, tampak lebih dekat ke sedotan",
-          "hasil": ""
+          "hasil": "jari dipendekkan 40%, ada buku jari dan kuku; terbaca sebagai jari"
         }
       ],
-      "lulus": false,
+      "lulus": true,
       "riwayat": []
     },
     "s38": {
@@ -1804,7 +1804,7 @@
         "produksi/render/T07/003/stills/s43-Short9x16-shot2.png"
       ],
       "skor": {
-        "siluet": 3,
+        "siluet": 4,
         "kompleksitas": 4,
         "hierarki": 4,
         "material": 4,
@@ -1815,16 +1815,16 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator).",
+      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator). Perbaikan putaran 5b dirender ulang dan dinilai ulang (lembar kecil).",
       "kritik": [
         {
           "masalah": "bangku kosong terbaca sebagai tumpukan papan",
           "penyebab": "tidak ada sandaran jelas dan kaki tertutup tepian",
           "perbaikan": "naikkan bangku, perjelas sandaran dan kaki, beri jarak dari tepian",
-          "hasil": ""
+          "hasil": "bangku diperbesar, kaki dan sandaran terlihat, terbaca sebagai bangku"
         }
       ],
-      "lulus": false,
+      "lulus": true,
       "riwayat": []
     },
     "s44": {
@@ -1835,7 +1835,7 @@
         "produksi/render/T07/003/stills/s44-Short9x16-shot2.png"
       ],
       "skor": {
-        "siluet": 3,
+        "siluet": 4,
         "kompleksitas": 4,
         "hierarki": 4,
         "material": 4,
@@ -1846,16 +1846,16 @@
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator).",
+      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator). Perbaikan putaran 5b dirender ulang dan dinilai ulang (lembar kecil).",
       "kritik": [
         {
           "masalah": "kepala dan telinga janggal, profil leher kaku",
           "penyebab": "path kepala digambar satu kurva panjang",
           "perbaikan": "gambar ulang profil dagu, leher, dan telinga lebih jelas, dua jari lebih menonjol",
-          "hasil": ""
+          "hasil": "telinga, otot leher, dan garis rahang ditambah; profil lebih terbaca"
         }
       ],
-      "lulus": false,
+      "lulus": true,
       "riwayat": []
     },
     "s45": {
@@ -1870,21 +1870,21 @@
         "material": 4,
         "cahaya": 4,
         "lingkungan": 4,
-        "komposisi": 3,
+        "komposisi": 4,
         "kedalaman": 3,
         "akurasi": 4,
         "polesan": 4
       },
-      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator).",
+      "catatan": "Putaran 1 untuk scene ini (16:9 JPEG kecil, 9:16 lembar kecil; perkiraan agent, dinilai kreator). Perbaikan putaran 5b dirender ulang dan dinilai ulang (lembar kecil).",
       "kritik": [
         {
           "masalah": "tiga kenangan kecil dan datar, jantung terlalu dominan",
           "penyebab": "skala item 0,94 sampai 1 di bidang yang sama",
           "perbaikan": "perbesar item, susun segitiga dengan jantung di tengah, tambah bayangan dan lapis depan",
-          "hasil": ""
+          "hasil": "item diperbesar dan disusun segitiga dengan jantung di bawah"
         }
       ],
-      "lulus": false,
+      "lulus": true,
       "riwayat": []
     },
     "s47": {

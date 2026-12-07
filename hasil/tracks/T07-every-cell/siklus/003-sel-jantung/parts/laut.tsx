@@ -101,7 +101,7 @@ const Bangku: React.FC<{ x: number; y: number; s: number; t: number }> = ({ x, y
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <Cahaya x={0} y={-80} r={280} c="#ffc878" o={0.5} />
     <ellipse cx={0} cy={6} rx={250} ry={22} fill="#12061e" opacity={0.6} />
-    {[-196, 176].map((a) => <g key={a}><rect x={a} y={-74} width={22} height={100} rx={5} fill="#5a2a3a" /><rect x={a} y={-176} width={18} height={110} rx={5} fill="#5a2a3a" /></g>)}
+    {[-196, 176].map((a) => <g key={a}><rect x={a} y={-74} width={22} height={100} rx={5} fill="#b4607a" /><rect x={a} y={-176} width={18} height={110} rx={5} fill="#b4607a" /></g>)}
     {[-176, -134].map((b) => <g key={b}><rect x={-220} y={b} width={440} height={28} rx={9} fill="#c87a5a" /><rect x={-220} y={b} width={440} height={8} rx={4} fill="#ffd8a0" /></g>)}
     <path d="M-226 -82H226L240 -58H-240Z" fill="#e0986a" /><rect x={-240} y={-58} width={480} height={17} rx={6} fill="#8a4a4a" /><path d="M-226 -82H226L230 -75H-230Z" fill="#fff0c8" />
     {/* handuk terlipat yang tidak dipakai */}
@@ -112,12 +112,12 @@ export const S43: React.FC = () => {
   const wb = atau(word("bench"), 4), fase = t * 2.5, d = dasar(vertical);
   const g = seg(t, wb - 1.9, wb - 0.2, Easing.inOut(Easing.sin));
   // kamera bergeser mengikuti perahu: tepian dengan bangku masuk dari kanan
-  const bx = mix(vertical ? 1800 : 2600, vertical ? 1000 : 1330, g), bs = vertical ? 0.72 : 1.1;
+  const bx = mix(vertical ? 1800 : 2600, vertical ? 1000 : 1330, g), bs = vertical ? 0.72 : 1.45;
   return <Laut t={t} cam={cam} vertical={vertical} dermaga={2600}>
     <Perahu t={t} fase={fase} x={mix(960, vertical ? 880 : 760, g) + t * 8} y={d.y - 40 * g + apung(fase)} skala={d.skala * mix(1, 0.82, g)} />
     <path d={`M${bx - 520} 1300C${bx - 470} 960 ${bx - 380} 850 ${bx - 200} 828C${bx + 120} 800 ${bx + 520} 836 ${bx + 1200} 800V1300Z`} fill="#241040" />
     <path d={`M${bx - 400} 905C${bx - 340} 850 ${bx - 260} 835 ${bx - 200} 828C${bx + 120} 800 ${bx + 520} 836 ${bx + 1200} 800V836C${bx + 520} 866 ${bx + 120} 836 ${bx - 180} 862C${bx - 260} 870 ${bx - 340} 885 ${bx - 400} 905Z`} fill="#c86a7a" />
-    <Bangku x={bx} y={812} s={bs} t={t} />
+    <Bangku x={bx} y={vertical ? 812 : 800} s={bs} t={t} />
     <Buram b={5}>{Array.from({ length: 16 }, (_, i) => { const x = bx + 270 + i * 34, h = 70 + R(i, 81) * 90, a = Math.sin(t * 1.6 + i) * 9; return <path key={i} d={`M${f(x)} 890Q${f(x + a * 0.4)} ${f(890 - h * 0.6)} ${f(x + a)} ${f(890 - h)}Q${f(x + a * 0.4 + 12)} ${f(890 - h * 0.5)} ${f(x + 16)} 890Z`} fill="#160a2a" />; })}</Buram>
   </Laut>;
 };

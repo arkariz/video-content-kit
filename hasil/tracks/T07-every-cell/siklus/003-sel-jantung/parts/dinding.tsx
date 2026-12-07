@@ -358,14 +358,15 @@ export const Pembangkit: React.FC<{ x: number; y: number; w: number; h: number; 
 export const Lemak: React.FC<{ x: number; y: number; r: number; S: V2 }> = ({ x, y, r, S }) => (<g><Cahaya x={x} y={y} r={r * 2.4} c="#ffd040" o={0.5} /><Organ d={bulat(x, y, r)} x={x} y={y} r={r} w={["#6a4a00", "#c89008", "#ffd23a", "#fff8c0"]} S={S} terang /><circle cx={x - r * 0.34} cy={y - r * 0.38} r={r * 0.24} fill="#fffef0" /></g>);
 export const Gula: React.FC<{ x: number; y: number; r: number; rot: number }> = ({ x, y, r, rot }) => (<g transform={`translate(${f(x)} ${f(y)}) rotate(${f(rot)})`}><Cahaya x={0} y={0} r={r * 2.2} c="#d8f0ff" o={0.45} /><path d={`M${-r} ${-r * 0.5}L0 ${-r}L${r} ${-r * 0.5}L${r} ${r * 0.5}L0 ${r}L${-r} ${r * 0.5}Z`} fill="#c8d8f0" /><path d={`M${-r} ${-r * 0.5}L0 ${-r}L${r} ${-r * 0.5}L0 0Z`} fill="#ffffff" /><path d={`M0 0L0 ${r}L${-r} ${r * 0.5}L${-r} ${-r * 0.5}Z`} fill="#8aa0c8" /></g>);
 /** irisan dalam sel: lurik tegak, baris pembangkit di antaranya, simpanan lemak dan gula (C11, C12) */
-const DalamSel: React.FC<{ t: number; S: V2; vertical: boolean; nyala: number; peras: number; masuk: number; simpanan: number }> = ({ t, S, vertical, nyala, peras, masuk, simpanan }) => {
+const DalamSel: React.FC<{ t: number; S: V2; vertical: boolean; nyala: number; peras: number; masuk: number; simpanan: number; fokus?: number }> = ({ t, S, vertical, nyala, peras, masuk, simpanan, fokus = 0 }) => {
   const k = 1 - 0.12 * peras, baris = [215, 420, 625, 830];
   return (<g transform={`translate(960 540) scale(${f(k)} ${f(1 + 0.08 * peras)}) translate(-960 -540)`}>
     <Organ d="M-500 70C200 20 900 110 1400 60C1800 20 2100 90 2420 60L2420 1020C1900 1060 1500 980 900 1030C400 1070 0 990 -500 1030Z" x={960} y={500} r={600} w={["#3a0a2a", "#7a1a42", "#b83a5e", "#ff9aa0"]} S={S}>
       {Array.from({ length: 26 }, (_, i) => { const x = -460 + i * 118; return <g key={i}><path d={`M${x} 0Q${x + 26} 540 ${x} 1100`} stroke="#4a0a30" strokeWidth={34} fill="none" opacity={0.5} /><path d={`M${x + 26} 0Q${x + 52} 540 ${x + 26} 1100`} stroke="#ffb3b8" strokeWidth={7} fill="none" opacity={0.28} /></g>; })}
     </Organ>
     <path d="M-500 82C200 32 900 122 1400 72C1800 32 2100 102 2420 72L2420 96C2100 126 1800 56 1400 96C900 146 200 56 -500 106Z" fill="#ffd8c8" opacity={0.7} />
-    {baris.map((y, b) => Array.from({ length: 7 }, (_, i) => { const x = -120 + i * 355 + (b % 2) * 170 + Math.sin(t * 0.6 + b + i) * 7; if (vertical ? x < 520 || x > 1400 : x < -200 || x > 2150) return null; return <Pembangkit key={`${b}${i}`} x={x} y={y + Math.sin(i * 2 + b) * 12} w={300} h={104} S={S} nyala={nyala * (0.55 + 0.45 * Math.sin(t * 3.4 + i + b * 2) ** 2)} seed={b * 9 + i} t={t} />; }))}
+    {baris.map((y, b) => Array.from({ length: 7 }, (_, i) => { const x = -120 + i * 355 + (b % 2) * 170 + Math.sin(t * 0.6 + b + i) * 7; if (vertical ? x < 520 || x > 1400 : x < -200 || x > 2150) return null; const v = 0.72 + 0.5 * R(b * 9 + i, 6), dim = b === 0 || b === 3 ? 0.7 : 1; return <g key={`${b}${i}`} opacity={dim * (1 - 0.6 * fokus)}><Pembangkit x={x + (R(b * 9 + i, 7) - 0.5) * 60} y={y + Math.sin(i * 2 + b) * 12} w={300 * v} h={104 * v} S={S} nyala={nyala * (0.55 + 0.45 * Math.sin(t * 3.4 + i + b * 2) ** 2)} seed={b * 9 + i} t={t} /></g>; }))}
+    {fokus > 0 && <g opacity={fokus}><Pembangkit x={vertical ? 960 : 940} y={560} w={vertical ? 520 : 760} h={vertical ? 190 : 270} S={S} nyala={0.5 + 0.5 * Math.sin(t * 3) ** 2} seed={3} t={t} /></g>}
     {/* simpanan terselip di antara lurik dan pembangkit */}
     {simpanan > 0 && baris.slice(0, 3).map((y, b) => Array.from({ length: 11 }, (_, i) => { const x = -60 + i * 205 + (b % 2) * 90, yy = y + 102 + Math.sin(i * 3 + b) * 8, j = Math.sin(t * 5 + i * 2 + b) * 4 * (0.3 + peras); return (i + b) % 3 === 0 ? <g key={`s${b}${i}`} opacity={simpanan}><Gula x={x} y={yy + j} r={14} rot={t * 12 + i * 30} /><Gula x={x + 30} y={yy + 8 - j} r={11} rot={-t * 9 + i * 50} /></g> : <g key={`s${b}${i}`} opacity={simpanan}><Lemak x={x} y={yy + j} r={20 + R(i + b * 20, 3) * 9} S={S} /></g>; }))}
     {/* bahan bakar masuk dari tepi atas dan bawah */}
@@ -375,12 +376,12 @@ const DalamSel: React.FC<{ t: number; S: V2; vertical: boolean; nyala: number; p
 export const S34: React.FC = () => {
   const { t, word, vertical, cam } = useShot();
   const wf = atau(word("fat"), 2.6), wp = atau(word("power"), 5), S: V2 = [vertical ? 1120 : 1460, 190];
-  return <Ruang t={t} cam={cam} vertical={vertical} S={S} palet={LANGIT_PLUM} bingkai={false}><DalamSel t={t} S={S} vertical={vertical} peras={denyut(t, 1.5) * 0.5} masuk={seg(t, wf - 1, wf)} nyala={0.25 + 0.75 * seg(t, wp - 0.4, wp + 0.4)} simpanan={0} /></Ruang>;
+  return <Ruang t={t} cam={cam} vertical={vertical} S={S} palet={LANGIT_PLUM} bingkai={false}><DalamSel t={t} S={S} vertical={vertical} peras={denyut(t, 1.5) * 0.5} masuk={seg(t, wf - 1, wf)} nyala={0.25 + 0.75 * seg(t, wp - 0.4, wp + 0.4)} simpanan={0} fokus={seg(t, wp - 0.6, wp + 0.3)} /></Ruang>;
 };
 export const S35: React.FC = () => {
   const { t, word, vertical, cam } = useShot();
   const ws = atau(word("snacks"), 1.2), S: V2 = [vertical ? 1120 : 1460, 190];
-  return <Ruang t={t} cam={cam} vertical={vertical} S={S} palet={LANGIT_PLUM} bingkai={false}><DalamSel t={t} S={S} vertical={vertical} peras={denyut(t, 1.15)} masuk={0} nyala={0.35} simpanan={0.35 + 0.65 * seg(t, ws - 0.5, ws + 0.3)} /></Ruang>;
+  return <Ruang t={t} cam={cam} vertical={vertical} S={S} palet={LANGIT_PLUM} bingkai={false}><DalamSel t={t} S={S} vertical={vertical} peras={denyut(t, 1.15)} masuk={0} nyala={0.2} simpanan={0.5 + 0.5 * seg(t, ws - 0.5, ws + 0.3)} fokus={0.35} /></Ruang>;
 };
 
 /* ---------------- s38 ---------------- */

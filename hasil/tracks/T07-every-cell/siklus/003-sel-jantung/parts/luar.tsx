@@ -248,24 +248,24 @@ export const S07c: React.FC = () => {
 /* ---------------- s08 ---------------- */
 const Sapi: React.FC<{ x: number; y: number; s: number; t: number }> = ({ x, y, s, t }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
-    {[-130, -76, 66, 122].map((a, i) => <path key={a} d={`M${a} -130L${a + Math.sin(t * 4 + i * 1.7) * 18} 0H${a + 30 + Math.sin(t * 4 + i * 1.7) * 18}L${a + 36} -130Z`} fill={i % 2 ? "#142a34" : "#24424c"} />)}
-    <path d="M-166 -240C-130 -292 60 -280 140 -262C180 -250 188 -170 160 -120C60 -84 -100 -92 -152 -118C-184 -150 -188 -206 -166 -240Z" fill="#24424c" />
-    <path d="M118 -250C150 -320 196 -330 232 -306C268 -288 296 -236 282 -210C262 -186 222 -196 204 -206C184 -170 150 -160 130 -176Z" fill="#24424c" />
-    <path d="M178 -316L160 -358L196 -326ZM222 -310L248 -348L242 -302Z" fill="#d8c890" /><path d="M-162 -230C-196 -200 -200 -150 -190 -112" stroke="#24424c" strokeWidth={11} fill="none" strokeLinecap="round" />
+    {[-130, -76, 66, 122].map((a, i) => <path key={a} d={`M${a} -130L${a + Math.sin(t * 4 + i * 1.7) * 18} 0H${a + 30 + Math.sin(t * 4 + i * 1.7) * 18}L${a + 36} -130Z`} fill={i % 2 ? "#264a54" : "#3a6a74"} />)}
+    <path d="M-166 -240C-130 -292 60 -280 140 -262C180 -250 188 -170 160 -120C60 -84 -100 -92 -152 -118C-184 -150 -188 -206 -166 -240Z" fill="#ffd8a0" transform="translate(-6 -9)" /><path d="M-166 -240C-130 -292 60 -280 140 -262C180 -250 188 -170 160 -120C60 -84 -100 -92 -152 -118C-184 -150 -188 -206 -166 -240Z" fill="#3a6a74" />
+    <path d="M118 -250C150 -320 196 -330 232 -306C268 -288 296 -236 282 -210C262 -186 222 -196 204 -206C184 -170 150 -160 130 -176Z" fill="#3a6a74" />
+    <path d="M178 -316L160 -358L196 -326ZM222 -310L248 -348L242 -302Z" fill="#d8c890" /><path d="M-162 -230C-196 -200 -200 -150 -190 -112" stroke="#3a6a74" strokeWidth={11} fill="none" strokeLinecap="round" />
     <path d="M-166 -240C-130 -292 60 -280 140 -262C150 -258 158 -250 164 -238C60 -268 -90 -270 -166 -240Z" fill="#ffd8a0" />
   </g>);
 const Ikan: React.FC<{ x: number; y: number; s: number; t: number }> = ({ x, y, s, t }) => (
   <g transform={`translate(${x} ${y + Math.sin(t * 2.4) * 10}) scale(${s})`}>
-    <path d={`M-130 0C-190 ${-50 + Math.sin(t * 6) * 14} -206 ${-60 + Math.sin(t * 6) * 16} -214 -66C-196 -20 -196 20 -214 66C-196 ${54 + Math.sin(t * 6) * 14} -176 40 -130 0Z`} fill="#24424c" />
-    <path d="M-150 0C-90 -104 70 -104 170 0C70 100 -90 100 -150 0Z" fill="#2e545e" /><path d="M-40 -74L30 -130L56 -70Z" fill="#24424c" />
+    <path d={`M-130 0C-190 ${-50 + Math.sin(t * 6) * 14} -206 ${-60 + Math.sin(t * 6) * 16} -214 -66C-196 -20 -196 20 -214 66C-196 ${54 + Math.sin(t * 6) * 14} -176 40 -130 0Z`} fill="#3a6a74" />
+    <path d="M-150 0C-90 -104 70 -104 170 0C70 100 -90 100 -150 0Z" fill="#ffd8a0" transform="translate(-5 -9)" /><path d="M-150 0C-90 -104 70 -104 170 0C70 100 -90 100 -150 0Z" fill="#4a8088" /><path d="M-40 -74L30 -130L56 -70Z" fill="#3a6a74" />
     <path d="M-150 0C-90 -104 70 -104 170 0C70 -76 -80 -80 -150 0Z" fill="#ffd8a0" /><circle cx={112} cy={-16} r={11} fill="#fff4d8" /><circle cx={115} cy={-16} r={5} fill="#102028" />
   </g>);
 const Anak: React.FC<{ x: number; y: number; s: number; t: number }> = ({ x, y, s, t }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
-    {[-1, 1].map((k) => <path key={k} d={`M${k * 16} -110L${k * 26 + Math.sin(t * 4 + k) * 20} 0`} stroke="#24424c" strokeWidth={34} strokeLinecap="round" />)}
-    <path d="M-52 -96C-58 -200 -30 -230 0 -232C30 -230 58 -200 52 -96Z" fill="#2e545e" />
-    <circle cx={6} cy={-282} r={52} fill="#24424c" /><path d="M-44 -296C-30 -348 40 -352 58 -296C30 -316 -10 -318 -44 -296ZM-52 -190C-50 -214 -30 -232 0 -232C-26 -210 -34 -180 -34 -150Z" fill="#ffd8a0" />
-    <path d="M20 -184Q64 -150 94 -206" stroke="#2e545e" strokeWidth={22} fill="none" strokeLinecap="round" />
+    {[-1, 1].map((k) => <path key={k} d={`M${k * 16} -110L${k * 26 + Math.sin(t * 4 + k) * 20} 0`} stroke="#3a6a74" strokeWidth={34} strokeLinecap="round" />)}
+    <path d="M-52 -96C-58 -200 -30 -230 0 -232C30 -230 58 -200 52 -96Z" fill="#ffd8a0" transform="translate(-5 -8)" /><path d="M-52 -96C-58 -200 -30 -230 0 -232C30 -230 58 -200 52 -96Z" fill="#4a8088" />
+    <circle cx={6} cy={-282} r={52} fill="#3a6a74" /><path d="M-44 -296C-30 -348 40 -352 58 -296C30 -316 -10 -318 -44 -296ZM-52 -190C-50 -214 -30 -232 0 -232C-26 -210 -34 -180 -34 -150Z" fill="#ffd8a0" />
+    <path d="M20 -184Q64 -150 94 -206" stroke="#4a8088" strokeWidth={22} fill="none" strokeLinecap="round" />
     <g transform="translate(102 -222) rotate(-18)"><path d="M-38 24L0 -34L38 24Z" fill="#f6dca0" /><path d="M-38 24H38V36H-38Z" fill="#7ab04a" /><path d="M-38 36H38V46H-38Z" fill="#c88a3a" /></g>
   </g>);
 export const S08: React.FC = () => {
@@ -561,7 +561,7 @@ export const S37: React.FC = () => {
   const gx = vertical ? 900 : 880, xj = gx + 96, yj = 340, jus = (t * (1 - j * 0.98) * 1.3) % 1;
   const lebar = 46 * (1 - 0.82 * j);
   const sedot = `M${gx - 40} 800L${xj - 36} ${yj + 150}C${xj - 24} ${yj + 80} ${xj - lebar / 2} ${yj + 40} ${xj - lebar / 2} ${yj}C${xj - lebar / 2} ${yj - 40} ${xj - 23} ${yj - 70} ${xj - 12} ${yj - 110}Q${xj + 4} ${yj - 170} ${xj + 80} ${yj - 190}L${xj + 250} ${yj - 200}L${xj + 252} ${yj - 154}L${xj + 90} ${yj - 144}Q${xj + 42} ${yj - 134} ${xj + 34} ${yj - 98}C${xj + 25} ${yj - 70} ${xj + lebar / 2} ${yj - 40} ${xj + lebar / 2} ${yj}C${xj + lebar / 2} ${yj + 40} ${xj + 22} ${yj + 80} ${xj + 10} ${yj + 156}L${gx + 6} 806Z`;
-  const Jari: React.FC<{ s: number }> = ({ s }) => (<g transform={`translate(${f(xj + s * (lebar / 2 + 4 + (1 - j) * (S[0] > 1300 ? 96 : 36)))} ${yj}) scale(${s} 1)`}><Organ d="M0 0C4 -46 60 -66 140 -64C300 -70 520 -150 900 -250L900 40C560 60 320 66 160 62C70 66 -2 48 0 0Z" x={260} y={-20} r={220} w={KULIT} S={[s * (S[0] - xj), S[1] - yj]} terang /><path d="M16 -26C34 -50 76 -52 100 -46C82 -30 46 -22 16 -26Z" fill="#ffe0d0" /></g>);
+  const Jari: React.FC<{ s: number }> = ({ s }) => (<g transform={`translate(${f(xj + s * (lebar / 2 + 4 + (1 - j) * (S[0] > 1300 ? 96 : 36)))} ${yj}) scale(${s * 0.6} 1)`}><Organ d="M0 0C4 -46 60 -66 140 -64C300 -70 520 -150 900 -250L900 40C560 60 320 66 160 62C70 66 -2 48 0 0Z" x={260} y={-20} r={220} w={KULIT} S={[s * (S[0] - xj), S[1] - yj]} terang /><path d="M16 -26C34 -50 76 -52 100 -46C82 -30 46 -22 16 -26Z" fill="#ffe0d0" />{[300, 430, 560].map((q) => <path key={q} d={`M${q} -96Q${q + 18} -52 ${q} -14`} stroke={KULIT[0]} strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.7} />)}</g>);
   return <Pagi t={t} cam={cam} S={S}>
     <path d="M-600 842H2520V1300H-600Z" fill="#6a3a5a" /><path d="M-600 842H2520V864H-600Z" fill="#e8a0a0" />
     <ellipse cx={gx} cy={852} rx={230} ry={26} fill="#2a1028" opacity={0.55} />
@@ -594,7 +594,7 @@ export const S44a: React.FC = () => {
     <Organ d={`M420 1300C440 1080 520 1000 640 940C720 890 748 800 730 700C600 640 540 520 556 390C580 220 730 130 900 140C1060 150 1160 250 1170 370C1172 400 1196 430 1226 470C1240 494 1216 506 1186 510C1196 540 1180 554 1166 560C1182 584 1168 606 1146 608C1164 660 1130 704 1060 702C1010 700 980 690 960 680C948 780 970 870 1040 930C1160 990 1300 1030 1360 1300Z`} x={880} y={620} r={460} w={KULIT} S={S} terang />
     <path d="M556 390C580 220 730 130 900 140C1030 148 1124 220 1158 318C1060 262 980 300 940 250C900 320 820 306 790 372C760 440 790 520 760 600C730 660 690 660 660 640C590 580 546 490 556 390Z" fill="#4a2434" />
     <path d="M900 140C1030 148 1124 220 1158 318C1090 230 1000 180 900 140Z" fill="#c8785a" />
-    <path d="M766 470C800 444 840 466 834 510C828 550 790 562 772 540" stroke="#8a3c42" strokeWidth={14} fill="none" strokeLinecap="round" />
+    <path d="M760 470C806 436 860 468 850 520C842 566 792 580 768 548" stroke="#8a3c42" strokeWidth={16} fill="none" strokeLinecap="round" /><path d="M790 492C814 484 826 500 820 520" stroke="#8a3c42" strokeWidth={9} fill="none" strokeLinecap="round" /><path d="M700 640C800 760 900 880 1020 930" stroke="#b05a52" strokeWidth={22} fill="none" strokeLinecap="round" opacity={0.6} /><path d="M1130 664C1090 700 1050 706 1010 702" stroke="#ffe0c8" strokeWidth={10} fill="none" strokeLinecap="round" opacity={0.8} />
     <path d="M730 700C790 730 870 720 960 680C910 750 820 770 735 745Z" fill="#7a3440" opacity={0.55} />
     {/* denyut mengangkat kulit */}
     {[0, 0.5].map((g) => { const u = (t / 0.95 + g) % 1; return <ellipse key={g} cx={tx} cy={ty + 150} rx={30 + u * 130} ry={22 + u * 96} fill="none" stroke="#fff4c8" strokeWidth={9 * (1 - u) + 1} opacity={(1 - u) * 0.85} />; })}
@@ -642,8 +642,8 @@ export const S45: React.FC = () => {
   const wl = atau(word("longer"), 2), S: V2 = [vertical ? 1130 : 1480, 220], p = denyut(t, 1.05);
   const mulai = [wl + 1.2, wl + 2.2, wl + 3.2].map((v) => Math.min(v, dur - 0.5));
   const item = [Foto, Ponsel, Rambut];
-  const pos: [number, number, number][] = vertical ? [[780, 250, 0.58], [1100, 250, 0.62], [940, 660, 0.58]] : [[390, 430, 1], [960, 330, 0.94], [1530, 440, 0.96]];
-  const hx = 940, hy = vertical ? 465 : 710;
+  const pos: [number, number, number][] = vertical ? [[780, 250, 0.58], [1100, 250, 0.62], [940, 660, 0.58]] : [[400, 400, 1.4], [1520, 400, 1.4], [960, 250, 1.2]];
+  const hx = 940, hy = vertical ? 465 : 760;
   return <Senja t={t} cam={cam} S={S}>
     <path d={`M-200 ${vertical ? 205 : 300}Q960 ${vertical ? 270 : 150} 2120 ${vertical ? 205 : 320}`} stroke="#f6d6a0" strokeWidth={6} fill="none" opacity={vertical ? 0 : 0.6} />
     {item.map((C, i) => { const muncul = seg(t, 0.1 + i * 0.45, 0.55 + i * 0.45, Easing.out(Easing.back(1.5))), pergi = seg(t, mulai[i], mulai[i] + 0.8), [x, y, s] = pos[i];
