@@ -49,6 +49,15 @@ export const Background: React.FC<{ bg: Bg; t: number }> = ({ bg, t }) => {
 };
 
 /** Pembungkus adegan: latar, kamera pelan, dan tata ulang untuk 9:16. */
+const Fore: React.FC<{ bg: Bg }> = ({ bg }) => {
+  const c = bg === "dusk" ? "#1a0a30" : bg === "room" || bg === "office" ? "#3a2418" : bg === "soil" ? "#4a321c" : "#3d5a3c";
+  return (
+    <g opacity={0.55}>
+      {Array.from({ length: 10 }, (_, i) => <ellipse key={i} cx={-60 + i * 230 + R(i, 1) * 60} cy={1030} rx={120 + R(i, 2) * 90} ry={46 + R(i, 3) * 40} fill={c} />)}
+      <rect x={-300} y={1040} width={2600} height={200} fill={c} opacity={0.5} />
+    </g>
+  );
+};
 export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; children: (c: Ctx) => React.ReactNode; motes?: boolean }> = ({ bg, zoom = [1.0, 1.06], children, motes = true }) => {
   const { t, word, vertical, dur } = useShot();
   const cam = { x: 960, y: 540, z: mix(zoom[0], zoom[1], seg(t, 0, dur + 0.5, Easing.inOut(Easing.sin))) };
@@ -58,6 +67,7 @@ export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; chi
       <Layer cam={cam} d={1}>
         <g transform={vertical ? "translate(960 540) scale(0.62) translate(-960 -540)" : undefined}>{children({ t, word, vertical, dur })}</g>
       </Layer>
+      {!vertical && bg !== "city" && bg !== "room" && bg !== "office" && <Layer cam={cam} d={2.2}><Fore bg={bg} /></Layer>}
       {motes && <Layer cam={cam} d={1}><Motes t={t} n={22} seed={5} y0={80} y1={760} /></Layer>}
     </Frame>
   );
