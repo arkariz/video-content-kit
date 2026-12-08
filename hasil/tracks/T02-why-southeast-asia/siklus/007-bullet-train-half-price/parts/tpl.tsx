@@ -103,7 +103,17 @@ export const Flag: React.FC<{ x: number; y: number; kind: "cn" | "id" | "eu" | "
 export const Slice: React.FC<{ x: number; base: number; w?: number; flag?: "cn" | "id" | "eu" | "jp"; t?: number; glow?: number; load?: number }> = ({ x, base, w = 520, flag, t = 0, glow = 0, load = 0 }) => (
   <g>
     <ellipse cx={x + w / 2} cy={base + 6} rx={w * 0.62} ry={14} fill="#1d1230" opacity={0.35} />
-    {[0.12, 0.5, 0.88].map((k, i) => <Shade key={i} d={rr(x + w * k - 22, base - 200, 44, 200, 6, 2)} tones={["#3f382f", "#5e5446", "#8c8070", "#c9bba0"]} L={LIGHT} s={[2, 4, 3]} />)}
+    {[0.12, 0.5, 0.88].map((k, i) => <g key={i}>
+      <rect x={x + w * k - 40} y={base - 14} width={80} height={16} rx={4} fill="#4a4136" />
+      <Shade d={rr(x + w * k - 22, base - 200, 44, 200, 6, 2)} tones={["#3f382f", "#5e5446", "#8c8070", "#c9bba0"]} L={LIGHT} s={[2, 4, 3]} />
+      <rect x={x + w * k - 22} y={base - 200} width={7} height={200} fill="#ffffff" opacity={0.14} />
+      <path d={`M${x + w * k - 34} ${base - 200}h68l-10 -16h-48z`} fill="#6b6050" />
+    </g>)}
+    <rect x={x - 10} y={base - 204} width={w + 20} height={12} fill="#2a241c" opacity={0.45} />
+    {Array.from({ length: Math.floor(w / 20) }, (_, i) => <rect key={i} x={x + 6 + i * 20} y={base - 296} width={10} height={6} fill="#4a3a28" />)}
+    <rect x={x} y={base - 302} width={w} height={5} fill="#c9ced6" /><rect x={x} y={base - 292} width={w} height={4} fill="#c9ced6" />
+    {[0.2, 0.8].map((k, i) => <g key={i}><rect x={x + w * k - 3} y={base - 360} width={6} height={64} fill="#4a5562" /><path d={`M${x + w * k - 24} ${base - 352}H${x + w * k + 24}`} stroke="#4a5562" strokeWidth={4} /></g>)}
+    <path d={`M${x} ${base - 350}Q${x + w / 2} ${base - 330} ${x + w} ${base - 350}`} stroke="#4a5562" strokeWidth={2} fill="none" />
     <Shade d={rr(x - 10, base - 262, w + 20, 62, 10, 6)} tones={["#5e5446", "#85796a", "#b9ab95", "#fff1d6"]} L={LIGHT} s={[4, 8, 6]} />
     <path d={`M${x} ${base - 270}H${x + w}M${x} ${base - 280}H${x + w}`} stroke="#3a3f4a" strokeWidth={4} />
     {Array.from({ length: 22 }, (_, i) => <path key={i} d={`M${x + 12 + i * (w / 22)} ${base - 280}V${base - 268}`} stroke="#5e5446" strokeWidth={5} />)}

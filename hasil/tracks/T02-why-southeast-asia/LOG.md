@@ -124,3 +124,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 putaran 2 massal: FloorTex (gradien dan garis perspektif) di lantai room/office/platform/dusk; lingkungan 3 pada scene terkait, lainnya tetap 2-3, belum ada yang lulus gate.
 - 2026-12-08: 007 putaran 3 otomatis: lapisan semak latar depan (Fore) di scene luar ruang; kedalaman 3 pada scene terkait; belum ada scene baru yang lulus gate (skor maks 3).
 - 2026-12-08: 007 batch 1 putaran (scene peta s06, s17, s18): latar peta baru dan penanda pin; skor 3 pada kompleksitas, material, lingkungan. Batch berikut: B2 s03 s08 s09 s02 (viaduk dusk), B3 s19-s23 s41-s43 (kantor), B4 s24-s40 (peron, timbangan, ember), B5 s01 s04 s16 s48 (enggang).
+- 2026-12-08: 007 batch 2 (Slice viaduk): rel, bantalan, catenary, kepala pilar; material dan polesan 3 pada scene berviaduk; belum ada yang lulus gate.
