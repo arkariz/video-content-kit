@@ -8,7 +8,7 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
-langkah_berikutnya: "siklus 007 (long-form 1 dari 3, pilar 1 infrastruktur dan transportasi): cek data 7 hari 005 sekitar 2026-12-10, lalu riset viral dan pilih sudut dari backlog pilar 1; Shorts dari topik yang sama. 006 (Short setir kiri, branch T02-006) ditunda"
+langkah_berikutnya: "siklus 007 (long-form 1 dari 3, pilar 1): riset viral dan riset fakta untuk topik Whoosh (biaya per km, mekanisme fisik), judul kerja A di analitik/2026-12-08.md; cek data 7 hari 005 sekitar 2026-12-10 tetap dicatat. 006 (Short setir kiri, branch T02-006) ditunda"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 menunggu_keputusan: null
 dibuat: 2026-11-24
