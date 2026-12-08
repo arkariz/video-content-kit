@@ -111,6 +111,18 @@ const Extras: React.FC<{ bg: Bg; t: number }> = ({ bg, t }) => {
   if (bg === "map") return <g>{[[420, 800], [1500, 220], [1180, 940]].map(([x, y], i) => <g key={i} transform={`translate(${x + Math.sin(t + i) * 12} ${y})`}><path d="M-40 0h80l-14 22h-52z" fill="#fffaf0" /><path d="M0 0V-46l30 40z" fill="#e2482f" /><path d="M-60 24q60 14 120 0" stroke="#ffffff" strokeWidth={4} fill="none" opacity={0.7} /></g>)}<g transform="translate(1700 860)"><circle r={54} fill="#fffaf0" stroke="#6a7a82" strokeWidth={6} /><path d="M0 -46L12 0L0 46L-12 0Z" fill="#e2482f" /><path d="M-46 0L0 -12L46 0L0 12Z" fill="#2c2456" opacity={0.7} /></g>{[[300, 160, 120], [900, 100, 160]].map(([x, y, w], i) => <ellipse key={i} cx={x + t * 6} cy={y} rx={w} ry={26} fill="#ffffff" opacity={0.35} />)}</g>;
   return <g>{[[300, 600, 0.8], [1600, 580, 1]].map(([x, y, k], i) => <g key={i} transform={`translate(${x} ${y}) scale(${k})`}><rect x={-4} y={-90} width={8} height={90} fill="#7a5a38" /><circle cy={-120} r={46} fill="#5a8a5e" /><circle cx={-24} cy={-100} r={32} fill="#6a9a6a" /></g>)}{Array.from({ length: 4 }, (_, i) => <path key={i} d={`M${200 + i * 480} ${210 + (i % 2) * 40}q16 -14 32 0q16 -14 32 0`} stroke="#6a5a4a" strokeWidth={4} fill="none" opacity={0.6} />)}</g>;
 };
+const Haze: React.FC<{ bg: Bg }> = ({ bg }) => {
+  const c = bg === "dusk" ? "#c26a9a" : bg === "map" ? "#d6f0f0" : "#fff3d0";
+  return (
+    <g pointerEvents="none">
+      <defs>
+        <linearGradient id="hz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={c} stopOpacity={0} /><stop offset="0.5" stopColor={c} stopOpacity={0.38} /><stop offset="1" stopColor={c} stopOpacity={0} /></linearGradient>
+        <filter id="dof" x="-5%" y="-20%" width="110%" height="160%"><feGaussianBlur stdDeviation="5" /></filter>
+      </defs>
+      {bg !== "room" && bg !== "office" && <rect x={-300} y={470} width={2520} height={360} fill="url(#hz)" />}
+    </g>
+  );
+};
 export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; children: (c: Ctx) => React.ReactNode; motes?: boolean }> = ({ bg, zoom = [1.0, 1.06], children, motes = true }) => {
   const { t, word, vertical, dur } = useShot();
   const cam = { x: 960, y: 540, z: mix(zoom[0], zoom[1], seg(t, 0, dur + 0.5, Easing.inOut(Easing.sin))) };
@@ -123,8 +135,9 @@ export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; chi
           <g filter="url(#sil)">{children({ t, word, vertical, dur })}</g>
         </g>
       </Layer>
-      {!vertical && bg !== "city" && bg !== "room" && bg !== "office" && <Layer cam={cam} d={2.2}><Fore bg={bg} /></Layer>}
+      {!vertical && bg !== "city" && bg !== "room" && bg !== "office" && <Layer cam={cam} d={3}><g filter="url(#dof)"><Fore bg={bg} /></g></Layer>}
       <Layer cam={cam} d={0.6}><Extras bg={bg} t={t} /></Layer>
+      <Layer cam={cam} d={0.8}><Haze bg={bg} /></Layer>
       <Layer cam={cam} d={0}><Finish bg={bg} /></Layer>
       {motes && <Layer cam={cam} d={1}><Motes t={t} n={22} seed={5} y0={80} y1={760} /></Layer>}
     </Frame>

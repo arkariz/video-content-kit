@@ -132,3 +132,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 putaran dimensi material: tekstur beton (Slice), serat kayu meja, panel kereta; material +1 pada scene terkait (maks 4).
 - 2026-12-08: 007 putaran dimensi siluet: filter kontur dan bayangan jatuh pada lapisan utama scene baru (tpl.tsx Sc); siluet +1 (maks 4). Sisa dimensi: kompleksitas, kedalaman, akurasi, polesan. Render ulang semua still belum dilakukan setelah filter.
 - 2026-12-08: 007 putaran dimensi kompleksitas: lapisan Extras per latar; kompleksitas +1 (maks 4). Sisa: kedalaman, akurasi, polesan.
+- 2026-12-08: 007 putaran dimensi kedalaman: kabut horizon, blur kedalaman latar depan, paralaks lapisan; kedalaman +1 (maks 4). Sisa: akurasi, polesan.
