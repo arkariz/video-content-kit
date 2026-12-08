@@ -156,7 +156,13 @@ export const Stack: React.FC<{ x: number; base: number; n: number; unit?: number
 };
 
 export const Hornbill: React.FC<{ x: number; y: number; s?: number; t: number; expr?: "neutral" | "happy" | "shock" | "sad" | "confused" | "smug" | "calm" | "stern" | "idea"; flip?: boolean; pose?: "idle" | "cheer" | "walk" }> = ({ x, y, s = 1.2, t, expr = "neutral", flip, pose }) => (
-  <g><ellipse cx={x} cy={y + 8} rx={110 * s} ry={14 * s} fill="#1d1230" opacity={0.3} /><Enggang x={x} y={y} s={s} t={t} expr={expr} flip={flip} pose={pose} /></g>
+  <g>
+    <defs><radialGradient id={`hh${Math.round(x)}`}><stop offset="0" stopColor="#fff3c4" stopOpacity={0.5} /><stop offset="1" stopColor="#fff3c4" stopOpacity={0} /></radialGradient></defs>
+    <ellipse cx={x} cy={y - 150 * s} rx={230 * s} ry={230 * s} fill={`url(#hh${Math.round(x)})`} />
+    <ellipse cx={x + 6 * s} cy={y + 8} rx={120 * s} ry={16 * s} fill="#1d1230" opacity={0.22} /><ellipse cx={x} cy={y + 6} rx={78 * s} ry={9 * s} fill="#1d1230" opacity={0.35} />
+    {[-90, -60, 70, 100].map((o, i) => <path key={i} d={`M${x + o * s} ${y + 10}l-6 -${18 + (i % 2) * 8}l8 ${10}l4 -${22}l4 ${22}l8 -${10}l-6 ${18 + (i % 2) * 8}z`} fill="#5a8a5e" opacity={0.8} />)}
+    <Enggang x={x} y={y} s={s} t={t} expr={expr} flip={flip} pose={pose} />
+  </g>
 );
 
 export const Cake: React.FC<{ x: number; base: number; s?: number }> = ({ x, base, s = 1 }) => (

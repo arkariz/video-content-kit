@@ -127,3 +127,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 batch 2 (Slice viaduk): rel, bantalan, catenary, kepala pilar; material dan polesan 3 pada scene berviaduk; belum ada yang lulus gate.
 - 2026-12-08: 007 batch 3 (kantor): jendela, rak buku, jam, lukisan di latar office; map dokumen berkertas; pita celengan diperbaiki; lingkungan 4 pada s09 s19 s20 s28 s33 s41 s42 s43 (dimensi lain masih 3 atau kurang, belum lulus).
 - 2026-12-08: 007 batch 4 (peron): kanopi, tiang, garis keselamatan, bangku, papan jalur; lingkungan 4 pada scene berlatar peron; dimensi lain 3 atau kurang, belum lulus. Sisa: batch 5 enggang (s01 s04 s16 s48).
+- 2026-12-08: 007 batch 5 (enggang): halo, bayangan dua lapis, rumput; cahaya dan polesan 3. Semua 5 batch selesai; tidak ada scene baru yang lulus gate (skor maks 3-4 per dimensi). Menunggu keputusan kreator: pengecualian untuk scene baru atau putaran per scene.
