@@ -1383,17 +1383,17 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
         "cahaya": 2,
-        "lingkungan": 3,
+        "lingkungan": 4,
         "komposisi": 3,
-        "kedalaman": 2,
+        "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s09: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s09: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1711,13 +1711,13 @@
         "hierarki": 3,
         "material": 2,
         "cahaya": 2,
-        "lingkungan": 3,
+        "lingkungan": 4,
         "komposisi": 3,
-        "kedalaman": 2,
+        "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s19: Dua kotak karton berbendera Jepang dan Tiongkok: terlalu sederhana, tanpa isi atau detail kotak, lantai kosong. Putaran 2: map diberi kertas menyembul, tab, garis jilid; masih lengang di latar dan lantai. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3.",
+      "catatan": "Putaran 1 s19: Dua kotak karton berbendera Jepang dan Tiongkok: terlalu sederhana, tanpa isi atau detail kotak, lantai kosong. Putaran 2: map diberi kertas menyembul, tab, garis jilid; masih lengang di latar dan lantai. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1761,17 +1761,17 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
         "cahaya": 2,
-        "lingkungan": 3,
+        "lingkungan": 4,
         "komposisi": 3,
-        "kedalaman": 2,
+        "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s20: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3.",
+      "catatan": "Putaran 1 s20: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2193,17 +2193,17 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
         "cahaya": 2,
-        "lingkungan": 3,
+        "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s28: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s28: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2463,17 +2463,17 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
         "cahaya": 2,
-        "lingkungan": 3,
+        "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s33: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s33: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2895,17 +2895,17 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
         "cahaya": 2,
-        "lingkungan": 3,
+        "lingkungan": 4,
         "komposisi": 3,
-        "kedalaman": 2,
+        "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s41: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3.",
+      "catatan": "Putaran 1 s41: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2949,17 +2949,17 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
         "cahaya": 2,
-        "lingkungan": 3,
+        "lingkungan": 4,
         "komposisi": 3,
-        "kedalaman": 2,
+        "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s42: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3.",
+      "catatan": "Putaran 1 s42: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -3003,17 +3003,17 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
         "cahaya": 2,
-        "lingkungan": 3,
+        "lingkungan": 4,
         "komposisi": 3,
-        "kedalaman": 2,
+        "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s43: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3.",
+      "catatan": "Putaran 1 s43: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",

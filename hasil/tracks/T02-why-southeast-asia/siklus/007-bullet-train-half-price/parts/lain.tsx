@@ -42,7 +42,7 @@ const Piggy: React.FC<{ x: number; y: number; s?: number; ribbon?: boolean }> = 
     <Shade d="M-130 -60C-130 -150 130 -150 130 -60C130 0 70 10 60 10H-60C-100 10 -130 0 -130 -60Z" tones={["#a8426a", "#d9708f", "#f4a0b8", "#ffd9e4"]} L={LIGHT} s={[4, 9, 7]} />
     <circle cx={100} cy={-80} r={10} fill="#4a2a30" /><rect x={-40} y={-135} width={80} height={10} rx={5} fill="#4a2a30" /><path d="M-110 -120l-6-30 28 14z" fill="#d9708f" />
     {[-90, 70].map((lx) => <rect key={lx} x={lx} y={6} width={26} height={30} rx={8} fill="#a8426a" />)}
-    {ribbon && <g><rect x={-140} y={-80} width={280} height={24} fill="#e2482f" /><path d="M0 -100l-40 -34l40 20l40 -20z" fill="#e2482f" /></g>}
+    {ribbon && <g><path d="M-26 -134Q-34 -60 -24 8H24Q34 -60 26 -134Z" fill="#e2482f" /><path d="M0 -138l-46 -30l8 40zM0 -138l46 -30l-8 40z" fill="#c2392c" /><circle cx={0} cy={-138} r={9} fill="#e2482f" /></g>}
   </g>
 );
 const Map2: React.FC<{ routes: { d: string; c: string; dash?: string; p?: number }[]; dots?: [number, number][] }> = ({ routes, dots = [] }) => (

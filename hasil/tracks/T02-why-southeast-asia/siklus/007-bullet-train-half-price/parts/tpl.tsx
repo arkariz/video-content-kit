@@ -27,6 +27,15 @@ const FloorTex: React.FC<{ y0: number; dark?: string }> = ({ y0, dark = "#000" }
     {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={-300} y={y0 + 30 + i * i * 14 + i * 20} width={2600} height={3 + i} fill={dark} opacity={0.1} />)}
   </g>
 );
+const OfficeDecor: React.FC = () => (
+  <g>
+    <rect x={150} y={150} width={420} height={340} rx={10} fill="#8aa0ac" /><rect x={166} y={166} width={388} height={308} fill="#cfe6f0" /><rect x={166} y={166} width={388} height={150} fill="#f7e2b8" opacity={0.7} />
+    <path d="M360 166V474M166 320H554" stroke="#8aa0ac" strokeWidth={8} /><path d="M166 474l388 -120v120z" fill="#ffffff" opacity={0.18} />
+    <circle cx={1500} cy={250} r={72} fill="#fffaf0" stroke="#6a7a82" strokeWidth={10} /><path d="M1500 250V204M1500 250l34 18" stroke="#2c2456" strokeWidth={7} strokeLinecap="round" />
+    <rect x={1000} y={170} width={300} height={200} fill="#fffaf0" stroke="#8a6a48" strokeWidth={10} /><path d="M1030 330l70 -90l50 60l50 -40l60 70z" fill="#8fb58a" />
+    <rect x={680} y={200} width={200} height={280} fill="#7a5a38" />{[0, 1, 2].map((i) => <g key={i}><rect x={690} y={210 + i * 90} width={180} height={8} fill="#4a321c" />{Array.from({ length: 6 }, (_, j) => <rect key={j} x={696 + j * 28} y={150 + 70 + i * 90 - 20 + 10} width={20} height={60} fill={["#c2392c", "#2c8c86", "#e9b949", "#6a5fb8"][(i + j) % 4]} />)}</g>)}
+  </g>
+);
 const Room: React.FC<{ wall: string; floor: string; stripe?: string; split?: number }> = ({ wall, floor, stripe = "#00000012", split = 760 }) => (
   <g>
     <rect x={-300} y={-300} width={2600} height={1800} fill={wall} />
@@ -41,7 +50,7 @@ export const Background: React.FC<{ bg: Bg; t: number }> = ({ bg, t }) => {
   if (bg === "dusk") return <g><Sky t={t} /><FarCity x0={-500} x1={2500} base={800} seed={21} fill="#4c3a86" hi="#e0868a" t={t} gap={[930, 1180]} /><rect x={-300} y={800} width={2600} height={600} fill="#3b1f5e" /><rect x={-300} y={800} width={2600} height={10} fill="#f3a15f" opacity={0.6} /><FloorTex y0={800} dark="#1a0a30" /></g>;
   if (bg === "day") return <Plain t={t} horizon={430} />;
   if (bg === "room") return <Room wall="#f3d9a8" floor="#b9845a" stripe="#e8c88e88" />;
-  if (bg === "office") return <Room wall="#cfd8dc" floor="#8a7358" stripe="#b8c4ca88" split={780} />;
+  if (bg === "office") return <g><Room wall="#cfd8dc" floor="#8a7358" stripe="#b8c4ca88" split={780} /><OfficeDecor /></g>;
   if (bg === "platform") return <g><Plain t={t} horizon={500} /><rect x={-300} y={720} width={2600} height={700} fill="#cdb488" /><rect x={-300} y={720} width={2600} height={26} fill="#fff6dc" /><rect x={-300} y={746} width={2600} height={10} fill="#a8895c" /><FloorTex y0={756} dark="#6a4a20" /></g>;
   if (bg === "city") return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#e6edf0" /><rect x={-300} y={-300} width={2600} height={760} fill="#d6e3ea" />{Array.from({ length: 16 }, (_, i) => <rect key={i} x={i * 130 - 60} y={300 + R(i, 3) * 220} width={110} height={700} fill={i % 2 ? "#a9b6c0" : "#8d97a6"} opacity={0.8} />)}<rect x={-300} y={800} width={2600} height={600} fill="#b9b3a8" /></g>;
   if (bg === "soil") return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#a8815a" />{Array.from({ length: 36 }, (_, i) => <ellipse key={i} cx={R(i, 1) * 2400 - 200} cy={R(i, 2) * 1400 - 200} rx={30 + R(i, 3) * 90} ry={10 + R(i, 4) * 30} fill={i % 2 ? "#946c46" : "#b8946a"} opacity={0.5} />)}</g>;
