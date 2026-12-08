@@ -8,7 +8,7 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "007-bullet-train-half-price"
-langkah_berikutnya: "siklus 007-bullet-train-half-price: still hero s11 dan s12 disetujui kreator dengan pengecualian skor 3 (2026-12-08). Sesi produksi berikutnya: baca EVALUASI.md P01b dan gambar target, tulis 04-shots.tsx untuk scene lain (s01-s10, s13-s48 dan thumbS1, thumbS2), putaran still per kelompok scene memakai pustaka parts/pabrik.tsx dan parts/via.tsx; TTS penuh EN+ID dan audio-extra sebelum render; cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
+langkah_berikutnya: "siklus 007-bullet-train-half-price: semua 48 scene dan 2 thumbnail sudah punya kode R3 dan still (parts/tpl.tsx, parts/lain.tsx, 04-shots.tsx); hero s11 dan s12 disetujui kreator dengan pengecualian (2026-12-08). Scene lain sudah melewati putaran per dimensi (cahaya, material, siluet, kompleksitas, kedalaman, akurasi, polesan, hierarki, komposisi) tetapi belum ada yang punya semua dimensi di 4; lihat 04-still.json dan LOG.md. Berikutnya: kreator melihat stills lalu memutuskan pengecualian untuk scene baru atau putaran lagi per scene (sisa: kompleksitas, lingkungan, material, cahaya); lalu TTS ID dan audio-extra, QA anti-slop (05-qa.md LULUS), render lewat run.mjs. Belum diperiksa: 9:16 setelah zoom baru, gambar target 16:9. Cek data 7 hari video 005 sekitar 2026-12-10; 006 ditunda."
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 menunggu_keputusan: null
 dibuat: 2026-11-24
