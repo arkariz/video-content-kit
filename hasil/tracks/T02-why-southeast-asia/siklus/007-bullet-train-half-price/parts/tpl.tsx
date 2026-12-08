@@ -45,7 +45,17 @@ export const Background: React.FC<{ bg: Bg; t: number }> = ({ bg, t }) => {
   if (bg === "platform") return <g><Plain t={t} horizon={500} /><rect x={-300} y={720} width={2600} height={700} fill="#cdb488" /><rect x={-300} y={720} width={2600} height={26} fill="#fff6dc" /><rect x={-300} y={746} width={2600} height={10} fill="#a8895c" /><FloorTex y0={756} dark="#6a4a20" /></g>;
   if (bg === "city") return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#e6edf0" /><rect x={-300} y={-300} width={2600} height={760} fill="#d6e3ea" />{Array.from({ length: 16 }, (_, i) => <rect key={i} x={i * 130 - 60} y={300 + R(i, 3) * 220} width={110} height={700} fill={i % 2 ? "#a9b6c0" : "#8d97a6"} opacity={0.8} />)}<rect x={-300} y={800} width={2600} height={600} fill="#b9b3a8" /></g>;
   if (bg === "soil") return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#a8815a" />{Array.from({ length: 36 }, (_, i) => <ellipse key={i} cx={R(i, 1) * 2400 - 200} cy={R(i, 2) * 1400 - 200} rx={30 + R(i, 3) * 90} ry={10 + R(i, 4) * 30} fill={i % 2 ? "#946c46" : "#b8946a"} opacity={0.5} />)}</g>;
-  return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#f3e6c4" />{[[300, 260, 520, 180], [1300, 700, 480, 200], [900, 120, 400, 120]].map(([x, y, w, h], i) => <ellipse key={i} cx={x} cy={y} rx={w} ry={h} fill="#e8d3a8" opacity={0.7} />)}<path d="M-100 820C300 700 700 900 1100 780S1700 700 2100 820V1200H-100Z" fill="#bfe0d6" opacity={0.7} /></g>;
+  return (
+    <g>
+      <rect x={-300} y={-300} width={2600} height={1800} fill="#9fd0d4" />
+      {Array.from({ length: 14 }, (_, i) => <path key={i} d={`M-300 ${-100 + i * 110}q300 -30 600 0t600 0t600 0t600 0`} stroke="#ffffff" strokeWidth={3} fill="none" opacity={0.25} />)}
+      <path d="M-200 520C100 330 420 360 700 300C980 240 1200 330 1500 290C1760 260 2000 360 2200 420V640C1900 700 1700 620 1400 700C1100 780 800 700 500 760C250 810 0 740 -200 800Z" fill="#7a5a34" opacity={0.35} transform="translate(8 14)" />
+      <path d="M-200 520C100 330 420 360 700 300C980 240 1200 330 1500 290C1760 260 2000 360 2200 420V640C1900 700 1700 620 1400 700C1100 780 800 700 500 760C250 810 0 740 -200 800Z" fill="#d9c58a" stroke="#b49a5c" strokeWidth={6} />
+      <path d="M-120 560C200 430 500 470 760 400C1000 340 1250 420 1520 380C1760 350 1960 440 2120 490V560C1880 600 1700 540 1420 600C1120 670 820 600 520 660C260 700 40 650 -120 700Z" fill="#8fb58a" opacity={0.75} />
+      {Array.from({ length: 22 }, (_, i) => <path key={i} d={`M${-60 + i * 100} ${520 + (i % 3) * 18}l22 -40l22 40z`} fill="#6a8f66" opacity={0.7} />)}
+      {[[1500, 840, 90, 40], [300, 900, 120, 46], [1000, 960, 70, 30], [1700, 180, 100, 40]].map(([x, y, rx, ry], i) => <g key={i}><ellipse cx={x + 6} cy={y + 8} rx={rx} ry={ry} fill="#5a8a8e" opacity={0.5} /><ellipse cx={x} cy={y} rx={rx} ry={ry} fill="#d9c58a" /><ellipse cx={x} cy={y - 6} rx={rx * 0.6} ry={ry * 0.5} fill="#8fb58a" /></g>)}
+    </g>
+  );
 };
 
 /** Pembungkus adegan: latar, kamera pelan, dan tata ulang untuk 9:16. */

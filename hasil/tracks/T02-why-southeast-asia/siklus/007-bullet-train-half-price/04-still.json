@@ -1221,23 +1221,23 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
-        "material": 2,
+        "material": 3,
         "cahaya": 2,
-        "lingkungan": 2,
+        "lingkungan": 3,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s06: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3.",
+      "catatan": "Putaran 1 s06: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 1 (peta): latar peta baru berisi laut, pulau berbukit, pohon, pulau kecil, bayangan; penanda berbentuk pin. Dimensi lain tetap 3 atau kurang.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
           "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
           "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
-          "hasil": "belum"
+          "hasil": "sebagian"
         }
       ],
       "lulus": false,
@@ -1599,23 +1599,23 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
-        "material": 2,
+        "material": 3,
         "cahaya": 2,
-        "lingkungan": 2,
+        "lingkungan": 3,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s17: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3.",
+      "catatan": "Putaran 1 s17: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 1 (peta): latar peta baru berisi laut, pulau berbukit, pohon, pulau kecil, bayangan; penanda berbentuk pin. Dimensi lain tetap 3 atau kurang.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
           "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
           "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
-          "hasil": "belum"
+          "hasil": "sebagian"
         }
       ],
       "lulus": false,
@@ -1653,23 +1653,23 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
-        "material": 2,
+        "material": 3,
         "cahaya": 2,
-        "lingkungan": 2,
+        "lingkungan": 3,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s18: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3.",
+      "catatan": "Putaran 1 s18: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 1 (peta): latar peta baru berisi laut, pulau berbukit, pohon, pulau kecil, bayangan; penanda berbentuk pin. Dimensi lain tetap 3 atau kurang.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
           "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
           "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
-          "hasil": "belum"
+          "hasil": "sebagian"
         }
       ],
       "lulus": false,
