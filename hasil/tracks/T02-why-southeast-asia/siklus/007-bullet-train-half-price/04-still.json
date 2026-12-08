@@ -1,0 +1,126 @@
+{
+  "_catatan": "Gate still (PIPELINE.md Mesin R3 10). Agent mengisi skor 1-5 per dimensi dan lulus; kreator mengisi kreator.disetujui setelah melihat still.",
+  "scenes": {
+    "s11": {
+      "still": [
+        "produksi/render/T02/007/stills/s11-Master16x9-shot1.png",
+        "produksi/render/T02/007/stills/s11-Master16x9-t1.0.png",
+        "produksi/render/T02/007/stills/s11-Master16x9-t3.0.png",
+        "produksi/render/T02/007/stills/s11-Master16x9-t3.6.png",
+        "produksi/render/T02/007/stills/s11-Master16x9-t6.8.png",
+        "produksi/render/T02/007/stills/s11-Master16x9-t7.0.png"
+      ],
+      "skor": {
+        "siluet": 2,
+        "kompleksitas": 2,
+        "hierarki": 2,
+        "material": 3,
+        "cahaya": 2,
+        "lingkungan": 3,
+        "komposisi": 2,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 (kode awal, belum ada bandingan target yang dibuka berdampingan di sesi ini selain P01b putaran 7 9:16 dan 16:9 yang dibaca). Gambar target P01b 16:9 tidak terbuka lewat Read (hook), jadi dinilai dari catatan EVALUASI.md; hanya 9:16 yang benar-benar dilihat. 16:9 terbaca sebagai mekanisme, tetapi masih jauh dari target; 9:16 rusak.",
+      "kritik": [
+        {
+          "masalah": "Gelagar terbaca papan datar, bukan balok kotak; sayap, badan miring, dan dua sel hanya terlihat sebagai garis kecil di ujung kanan",
+          "penyebab": "proyeksi kabinet dengan skala 26 px/m membuat tinggi gelagar hanya 78 px dari panjang 830 px, dan badan miring tersembunyi di bawah sayap",
+          "perbaikan": "perbesar skala dan dekatkan kamera (z 1,4), naikkan sudut pandang supaya deck dan ujung lebih lebar, beri bayangan bawah sayap yang jelas",
+          "hasil": "belum diperbaiki"
+        },
+        {
+          "masalah": "Dinding cetakan yang terbuka menjadi pita gelap rata di depan gelagar; rusuk dan baut tidak terbaca, dan ia tampak sebagai tutup, bukan cangkang yang membuka",
+          "penyebab": "sudut 72 derajat membuat panel hampir rebah sehingga rusuk terpendek menjadi garis; panel depan tetap menutup web gelagar",
+          "perbaikan": "sudut 50 derajat dengan engsel di dasar dan lantai cetakan lebih tinggi (plinth 0,9 m) supaya gelagar terangkat di atas tepi panel; rusuk diberi tebal dan warna terang",
+          "hasil": "belum diperbaiki"
+        },
+        {
+          "masalah": "Bagian bawah setengah gambar kosong dan datar; hierarki: bus dan truk sama menonjol dengan gelagar",
+          "penyebab": "subjek diletakkan di y 500-700 sedangkan lantai memanjang sampai 1080; kendaraan diberi warna jenuh sama",
+          "perbaikan": "gelagar di tengah kerangka (y 450-760), lantai dipersingkat dengan kaki dinding, kendaraan dibuat lebih pucat dan tepi bawah dipotong bingkai",
+          "hasil": "belum diperbaiki"
+        },
+        {
+          "masalah": "9:16: gelagar dan kendaraan terpotong, bus tidak terlihat, subjek di tepi bawah, caption menutup lantai",
+          "penyebab": "komposisi vertikal hanya mengganti kamera, tidak menyusun ulang posisi dan skala",
+          "perbaikan": "susun ulang lewat vertical: gelagar diagonal bawah ke atas, skala 0,6, bus di bawah sesuai 03-visual",
+          "hasil": "belum diperbaiki"
+        },
+        {
+          "masalah": "Rantai latar depan buram terbaca sebagai bentuk tidak jelas dan menimpa ujung gelagar di 16:9",
+          "penyebab": "posisi x 1850 jatuh tepat di atas ujung gelagar saat kamera mundur",
+          "perbaikan": "pindahkan ke sudut kanan atas dan kecilkan, kontras rendah",
+          "hasil": "belum diperbaiki"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 1,
+          "tanggal": "2026-12-08",
+          "still": [
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-1/s11-Master16x9-shot1.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-1/s11-Master16x9-t1.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-1/s11-Master16x9-t3.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-1/s11-Master16x9-t3.6.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-1/s11-Master16x9-t6.8.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-1/s11-Master16x9-t7.0.jpg"
+          ],
+          "skor": {
+            "siluet": 2,
+            "kompleksitas": 2,
+            "hierarki": 2,
+            "material": 3,
+            "cahaya": 2,
+            "lingkungan": 3,
+            "komposisi": 2,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 (kode awal, belum ada bandingan target yang dibuka berdampingan di sesi ini selain P01b putaran 7 9:16 dan 16:9 yang dibaca). Gambar target P01b 16:9 tidak terbuka lewat Read (hook), jadi dinilai dari catatan EVALUASI.md; hanya 9:16 yang benar-benar dilihat. 16:9 terbaca sebagai mekanisme, tetapi masih jauh dari target; 9:16 rusak.",
+          "kritik": [
+            {
+              "masalah": "Gelagar terbaca papan datar, bukan balok kotak; sayap, badan miring, dan dua sel hanya terlihat sebagai garis kecil di ujung kanan",
+              "penyebab": "proyeksi kabinet dengan skala 26 px/m membuat tinggi gelagar hanya 78 px dari panjang 830 px, dan badan miring tersembunyi di bawah sayap",
+              "perbaikan": "perbesar skala dan dekatkan kamera (z 1,4), naikkan sudut pandang supaya deck dan ujung lebih lebar, beri bayangan bawah sayap yang jelas",
+              "hasil": "belum diperbaiki"
+            },
+            {
+              "masalah": "Dinding cetakan yang terbuka menjadi pita gelap rata di depan gelagar; rusuk dan baut tidak terbaca, dan ia tampak sebagai tutup, bukan cangkang yang membuka",
+              "penyebab": "sudut 72 derajat membuat panel hampir rebah sehingga rusuk terpendek menjadi garis; panel depan tetap menutup web gelagar",
+              "perbaikan": "sudut 50 derajat dengan engsel di dasar dan lantai cetakan lebih tinggi (plinth 0,9 m) supaya gelagar terangkat di atas tepi panel; rusuk diberi tebal dan warna terang",
+              "hasil": "belum diperbaiki"
+            },
+            {
+              "masalah": "Bagian bawah setengah gambar kosong dan datar; hierarki: bus dan truk sama menonjol dengan gelagar",
+              "penyebab": "subjek diletakkan di y 500-700 sedangkan lantai memanjang sampai 1080; kendaraan diberi warna jenuh sama",
+              "perbaikan": "gelagar di tengah kerangka (y 450-760), lantai dipersingkat dengan kaki dinding, kendaraan dibuat lebih pucat dan tepi bawah dipotong bingkai",
+              "hasil": "belum diperbaiki"
+            },
+            {
+              "masalah": "9:16: gelagar dan kendaraan terpotong, bus tidak terlihat, subjek di tepi bawah, caption menutup lantai",
+              "penyebab": "komposisi vertikal hanya mengganti kamera, tidak menyusun ulang posisi dan skala",
+              "perbaikan": "susun ulang lewat vertical: gelagar diagonal bawah ke atas, skala 0,6, bus di bawah sesuai 03-visual",
+              "hasil": "belum diperbaiki"
+            },
+            {
+              "masalah": "Rantai latar depan buram terbaca sebagai bentuk tidak jelas dan menimpa ujung gelagar di 16:9",
+              "penyebab": "posisi x 1850 jatuh tepat di atas ujung gelagar saat kamera mundur",
+              "perbaikan": "pindahkan ke sudut kanan atas dan kecilkan, kontras rendah",
+              "hasil": "belum diperbaiki"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    }
+  },
+  "kreator": {
+    "disetujui": false
+  },
+  "dirender": "2026-12-08T02:28:07.082Z",
+  "putaran": 1
+}

@@ -620,6 +620,9 @@
       "tts": {
         "en": "[impressed] Right beside the line, a temporary factory casts concrete beams, each 32 metres long and weighing 750 to 800 tonnes.",
         "id": "[impressed] Tepat di samping jalur, pabrik sementara mencetak gelagar beton, masing-masing 32 meter dan beratnya 750 sampai 800 ton."
+      },
+      "duration_ms": {
+        "en": 11600
       }
     },
     {
@@ -682,6 +685,9 @@
       "tts": {
         "en": "[excited] A carrier with up to 18 axles rolls each beam along the finished bridge. [impressed] A launching machine sets it onto the next columns. [satisfied] The line grows one beam at a time.",
         "id": "[excited] Kendaraan pengangkut dengan sampai 18 gandar membawa tiap gelagar di atas jembatan yang sudah jadi. [satisfied] Mesin peluncur memasangnya di atas pilar berikutnya, dan jalur bertambah satu gelagar demi satu gelagar."
+      },
+      "duration_ms": {
+        "en": 13760
       }
     },
     {
