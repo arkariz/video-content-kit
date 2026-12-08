@@ -10,7 +10,7 @@ jam_per_minggu: 6
 siklus_aktif: "007-bullet-train-half-price"
 langkah_berikutnya: "siklus 007-bullet-train-half-price: setelah naskah disetujui, tulis 03-visual.json versi 2 (2b', hero s07-s08 pabrik gelagar) dan riset visual Whoosh; cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
-menunggu_keputusan: "Siklus 007, persetujuan naskah (03-naskah.md: 32 scene, 581 kata EN, sekitar 4,5-5,5 menit; anti-slop teks EN 39, ID 38). Durasi di bawah target brief 8-9 menit. Opsi: 1 setujui apa adanya, video pendek demi retensi (rekomendasi agent); 2 tambah contoh dan analogi tanpa konsep baru sampai sekitar 7-8 menit; 3 kreator memberi koreksi isi dulu"
+menunggu_keputusan: "Siklus 007, persetujuan naskah versi 2 (03-naskah.md: 48 scene, 924 kata EN, sekitar 7-7,5 menit; 16 scene contoh dan analogi ditambah tanpa konsep baru; anti-slop teks EN 39, ID 38). Opsi: 1 setujui, lanjut 03-visual.json (rekomendasi agent); 2 koreksi isi atau angka dulu"
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---

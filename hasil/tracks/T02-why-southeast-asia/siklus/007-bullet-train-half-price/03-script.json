@@ -170,6 +170,45 @@
       "id": "s03",
       "role": "body",
       "narration": {
+        "en": "That gap is about 25 million dollars for every kilometre, and Whoosh runs for 142 of them.",
+        "id": "Selisihnya sekitar 25 juta dolar untuk tiap kilometer, dan Whoosh punya 142 kilometer."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "di antara dua potongan, selisih tumpukan dipotong dan diletakkan di jalur panjang; 142 potongan selisih berjajar menuju Bandung",
+          "scale": "object",
+          "motion": "potongan selisih berlipat ganda berjajar sampai cakrawala",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "142 KILOMETRES",
+              "word": "142"
+            }
+          ],
+          "count": {
+            "value": 142,
+            "as": "items"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+          "claim": "Total-ke-total: China 350 km/jam rata-rata RMB 129 jt/km (~US$20,5 jt, ~US$26 jt setelah inflasi AS ke 2023) vs Whoosh ~US$51 jt: sekitar 2x",
+          "id": "C05"
+        },
+        {
+          "url": "https://www.railjournal.com/financial/china-and-indonesia-agree-to-meet-us-1-2bn-jakarta-bandung-overspend/",
+          "claim": "Whoosh sekitar 142,3 km, kereta cepat pertama Indonesia, dibuka 2 Oktober 2023",
+          "id": "C01"
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "role": "body",
+      "narration": {
         "en": "The obvious guess is the mountains. This line tunnels through hills and rides on bridges for most of its length.",
         "id": "Tebakan paling gampang: gunungnya. Jalur ini menembus bukit dan berjalan di atas jembatan hampir di sepanjang rutenya."
       },
@@ -219,7 +258,54 @@
       ]
     },
     {
-      "id": "s04",
+      "id": "s05",
+      "role": "body",
+      "narration": {
+        "en": "Whoosh digs 13 tunnels, about 17 kilometres in all. Another 83 kilometres or so run up in the air on bridges.",
+        "id": "Whoosh menggali 13 terowongan, totalnya sekitar 17 kilometer. Sekitar 83 kilometer lagi berjalan di udara, di atas jembatan."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "potongan melintang bukit: 13 lubang terowongan menyala berurutan sepanjang rute",
+          "scale": "map",
+          "motion": "lubang terowongan menyala satu per satu dari barat ke timur",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "13 TUNNELS",
+              "word": "tunnels"
+            }
+          ],
+          "count": {
+            "value": 13,
+            "as": "items"
+          }
+        },
+        {
+          "sentence": 2,
+          "show": "jalur layang panjang berdiri di atas sawah dan jalan tol, kereta melintas di atasnya",
+          "scale": "place",
+          "motion": "kamera menyusuri jalur layang, pilar lewat berirama",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "83 KM UP",
+              "word": "air"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ekonomi.bisnis.com/read/20201215/98/1331388/kereta-cepat-jakarta-bandung-sudah-64-persen-tembus-tol-jakarta-cikampek",
+          "claim": "Whoosh: 13 terowongan 16,8 km (11,8%), jalur layang 82,7 km (58,1%)",
+          "id": "C08"
+        }
+      ]
+    },
+    {
+      "id": "s06",
       "role": "body",
       "narration": {
         "en": "But so does China's comparison line. About 69 percent of it is bridges and tunnels. Whoosh: about 70.",
@@ -274,7 +360,51 @@
       ]
     },
     {
-      "id": "s05",
+      "id": "s07",
+      "role": "body",
+      "narration": {
+        "en": "China built that comparison line between 2008 and 2012, mostly across flat farmland. It still went up on bridges, to take less fertile land and move fewer people.",
+        "id": "China membangun jalur pembanding itu antara 2008 dan 2012, sebagian besar melintasi lahan pertanian yang datar. Jalurnya tetap dinaikkan ke atas jembatan, supaya lahan subur yang terpakai lebih sedikit dan warga yang dipindah lebih sedikit."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "dataran pertanian China utara yang rata, petak gandum hijau sampai cakrawala, satu garis jalur layang memotongnya",
+          "scale": "place",
+          "motion": "angin menyapu gandum, kamera terbang di samping jalur",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "FLAT FARMLAND",
+              "word": "farmland"
+            }
+          ],
+          "mood": "day"
+        },
+        {
+          "sentence": 2,
+          "show": "di bawah jalur layang, petani tetap menggarap sawah dan desa kecil tetap di tempatnya",
+          "scale": "place",
+          "motion": "traktor kecil lewat di bawah pilar, asap tipis dari desa",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "LESS LAND",
+              "word": "land"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+          "claim": "Shijiazhuang-Zhengzhou 350 km/jam, 69% jembatan, jalur layang, dan terowongan, RMB 123 jt/km total",
+          "id": "C06"
+        }
+      ]
+    },
+    {
+      "id": "s08",
       "role": "rehook",
       "narration": {
         "en": "Same kind of track, same kind of ground, twice the bill. So where did the other half go?",
@@ -308,7 +438,58 @@
       ]
     },
     {
-      "id": "s06",
+      "id": "s09",
+      "role": "context",
+      "narration": {
+        "en": "China's prices aren't what everyone pays. The World Bank put Europe's track alone, before land and trains, at 25 to 39 million dollars a kilometre. China's track alone: 17 to 21.",
+        "id": "Harga China bukan harga yang dibayar semua negara. Bank Dunia menaksir rel Eropa saja, belum termasuk lahan dan kereta, 25 sampai 39 juta dolar per kilometer. Rel China saja: 17 sampai 21."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "tiga potongan jalur 1 km tanpa tanah dan tanpa kereta, hanya pilar dan rel, berdiri di atas meja bengkel kayu",
+          "scale": "object",
+          "motion": "lampu bengkel menyala satu per satu di atas tiap potongan",
+          "transition": "cut",
+          "mood": "day"
+        },
+        {
+          "sentence": 2,
+          "show": "potongan berbendera Uni Eropa dengan tumpukan kotak biaya 25 sampai 39",
+          "scale": "object",
+          "motion": "tumpukan naik ke 25 lalu bergetar sampai 39",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "EUROPE $25-39M",
+              "word": "Europe"
+            }
+          ]
+        },
+        {
+          "sentence": 3,
+          "show": "potongan berbendera China dengan tumpukan jauh lebih rendah, 17 sampai 21",
+          "scale": "object",
+          "motion": "tumpukan naik pendek lalu berhenti",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "CHINA $17-21M",
+              "word": "China's"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+          "claim": "Biaya infrastruktur saja (tanpa lahan, kereta, bunga): China 350 km/jam US$17-21 jt/km; Eropa >=300 km/jam US$25-39 jt/km",
+          "id": "C04"
+        }
+      ]
+    },
+    {
+      "id": "s10",
       "role": "body",
       "narration": {
         "en": "Start with how China makes a kilometre cheap. It doesn't build each bridge from scratch.",
@@ -346,7 +527,7 @@
       ]
     },
     {
-      "id": "s07",
+      "id": "s11",
       "role": "body",
       "narration": {
         "en": "Right beside the line, a temporary factory casts concrete beams, each 32 metres long and weighing 750 to 800 tonnes.",
@@ -382,7 +563,7 @@
       ]
     },
     {
-      "id": "s08",
+      "id": "s12",
       "role": "body",
       "narration": {
         "en": "A carrier with up to 18 axles rolls each beam along the finished bridge. A launching machine sets it onto the next columns. The line grows one beam at a time.",
@@ -440,7 +621,97 @@
       ]
     },
     {
-      "id": "s09",
+      "id": "s13",
+      "role": "body",
+      "narration": {
+        "en": "A kilometre of bridge is about 31 of these beams. Same crew, same machines, same moves, 31 times, then again on the next kilometre.",
+        "id": "Satu kilometer jembatan kira-kira 31 gelagar seperti ini. Kru yang sama, mesin yang sama, gerakan yang sama, 31 kali, lalu diulang di kilometer berikutnya."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "tampak atas satu kilometer jalur layang, terbagi 31 bentang gelagar yang diberi garis sambungan",
+          "scale": "map",
+          "motion": "sambungan menyala satu per satu dari ujung ke ujung",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "31 BEAMS",
+              "word": "31"
+            }
+          ],
+          "count": {
+            "value": 31,
+            "as": "items"
+          }
+        },
+        {
+          "sentence": 2,
+          "show": "pengangkut dan mesin peluncur bergerak bolak-balik memasang bentang demi bentang dengan irama tetap",
+          "scale": "place",
+          "motion": "gerakan berulang dipercepat seperti mesin jam",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "SAME MOVES",
+              "word": "moves"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+          "claim": "Gelagar standar 24 dan 32 m (750-800 t) dicetak di samping jalur, diangkut kendaraan sampai 18 gandar hingga 8 km, dipasang mesin peluncur; skala jaringan dan upah lebih rendah menekan biaya",
+          "id": "C07"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "role": "body",
+      "narration": {
+        "en": "Tunnels got the same treatment. The World Bank puts China's tunnels at about 10 to 15 million dollars a kilometre, dug at 5 to 10 metres a day.",
+        "id": "Terowongan juga diperlakukan sama. Menurut Bank Dunia, terowongan kereta cepat di China sekitar 10 sampai 15 juta dolar per kilometer, digali 5 sampai 10 meter per hari."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "mulut terowongan di lereng bukit China, rel masuk ke dalam",
+          "scale": "place",
+          "motion": "lampu di dalam terowongan menyala berurutan ke dalam",
+          "transition": "cut",
+          "mood": "day"
+        },
+        {
+          "sentence": 2,
+          "show": "potongan melintang terowongan: mesin gali maju, di belakangnya cincin dinding dipasang rapi, penanda jarak harian berderet",
+          "scale": "inside",
+          "motion": "mesin maju selangkah, penanda meter bertambah",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "$10-15M PER KM",
+              "word": "million"
+            },
+            {
+              "text": "5-10 M DAILY",
+              "word": "day"
+            }
+          ],
+          "three_d": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+          "claim": "Terowongan kereta cepat China sekitar US$10-15 jt/km, digali 5-10 m per hari",
+          "id": "C21"
+        }
+      ]
+    },
+    {
+      "id": "s15",
       "role": "body",
       "narration": {
         "en": "Think of a bakery. The same mould, used thousands of times, makes every loaf cheap.",
@@ -475,7 +746,49 @@
       ]
     },
     {
-      "id": "s10",
+      "id": "s16",
+      "role": "body",
+      "narration": {
+        "en": "Now picture baking one wedding cake. You'd pay for the whole mould, and the oven, for just one cake.",
+        "id": "Sekarang bayangkan memanggang satu kue pengantin. Kamu membayar seluruh cetakan, dan ovennya, hanya untuk satu kue."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "Enggang di dapur kecil di depan satu kue pengantin bertingkat",
+          "scale": "place",
+          "motion": "Enggang menaruh hiasan terakhir di puncak kue",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "ONE CAKE",
+              "word": "cake"
+            }
+          ],
+          "faces": {
+            "enggang": "neutral"
+          }
+        },
+        {
+          "sentence": 2,
+          "show": "di samping kue, cetakan besar dan oven baru dengan label harga panjang yang menjuntai ke lantai",
+          "scale": "object",
+          "motion": "label harga terus menjulur ke lantai, Enggang menatapnya",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "WHOLE MOULD",
+              "word": "mould"
+            }
+          ],
+          "faces": {
+            "enggang": "shock"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s17",
       "role": "body",
       "narration": {
         "en": "By the end of 2013, China had about 10,000 kilometres of high-speed line to spread those moulds across. The World Bank also points to lower wages.",
@@ -524,7 +837,7 @@
       ]
     },
     {
-      "id": "s11",
+      "id": "s18",
       "role": "rehook",
       "narration": {
         "en": "Indonesia had one line, 142 kilometres long. Whatever it cost to set up, one line had to carry it.",
@@ -573,7 +886,7 @@
       ]
     },
     {
-      "id": "s12",
+      "id": "s19",
       "role": "context",
       "narration": {
         "en": "That line almost went to Japan. In 2015, Japan's offer needed a guarantee from Indonesia's government.",
@@ -611,11 +924,11 @@
       ]
     },
     {
-      "id": "s13",
+      "id": "s20",
       "role": "body",
       "narration": {
-        "en": "China's offer didn't. No guarantee, and no money from the state budget. Indonesia picked China.",
-        "id": "Tawaran China tidak. Tanpa jaminan, dan tanpa uang dari APBN. Indonesia memilih China."
+        "en": "China's offer didn't. No guarantee, and no money from the state budget. In September 2015, Indonesia picked China.",
+        "id": "Tawaran China tidak. Tanpa jaminan, dan tanpa uang dari APBN. Pada September 2015, Indonesia memilih China."
       },
       "shots": [
         {
@@ -661,7 +974,7 @@
       ]
     },
     {
-      "id": "s14",
+      "id": "s21",
       "role": "body",
       "narration": {
         "en": "A deal where the state pays nothing is easy to pick. Indonesian reporting later called the first budget optimistic.",
@@ -701,7 +1014,7 @@
       ]
     },
     {
-      "id": "s15",
+      "id": "s22",
       "role": "rehook",
       "narration": {
         "en": "Then the line met the ground of West Java.",
@@ -719,7 +1032,7 @@
       ]
     },
     {
-      "id": "s16",
+      "id": "s23",
       "role": "body",
       "narration": {
         "en": "The route cut through industrial and commercial land, and those businesses had to be moved.",
@@ -753,7 +1066,7 @@
       ]
     },
     {
-      "id": "s17",
+      "id": "s24",
       "role": "body",
       "narration": {
         "en": "Underground pipes and cables had to move too, along with public and social buildings.",
@@ -787,7 +1100,50 @@
       ]
     },
     {
-      "id": "s18",
+      "id": "s25",
+      "role": "body",
+      "narration": {
+        "en": "Along the way, a link to Jakarta's LRT at Halim station was added to the plan. That added cost too.",
+        "id": "Di tengah jalan, sambungan ke LRT Jakarta di stasiun Halim ditambahkan ke rencana. Itu juga menambah biaya."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "di ujung Jakarta, jalur kereta cepat bertemu jalur LRT layang yang lebih kecil; satu bangunan penghubung tumbuh di antara keduanya",
+          "scale": "place",
+          "motion": "bangunan penghubung naik lantai demi lantai",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "LRT LINK",
+              "word": "LRT"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "satu kotak biaya lagi ditumpuk di potongan jalur Indonesia",
+          "scale": "object",
+          "motion": "kotak jatuh ke atas tumpukan",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "ADDED COST",
+              "word": "cost"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.inews.id/finance/bisnis/kai-ungkap-penyebab-bengkaknya-biaya-proyek-kereta-cepat-jakarta-bandung",
+          "claim": "Pembengkakan: lahan di kawasan industri dan komersial, relokasi utilitas dan fasilitas umum/sosial, clayshale di Tunnel 2, pandemi, PPN 10 ke 11 persen",
+          "id": "C09"
+        }
+      ]
+    },
+    {
+      "id": "s26",
       "role": "body",
       "narration": {
         "en": "In one tunnel, builders hit clay shale, a clay-rich rock layer that slowed the digging.",
@@ -819,7 +1175,7 @@
       ]
     },
     {
-      "id": "s19",
+      "id": "s27",
       "role": "body",
       "narration": {
         "en": "Then came the pandemic. Then a tax rise, from 10 to 11 percent.",
@@ -856,7 +1212,7 @@
       ]
     },
     {
-      "id": "s20",
+      "id": "s28",
       "role": "body",
       "narration": {
         "en": "Every month of delay added interest on loans already taken. Delays alone added about 200 million dollars.",
@@ -899,15 +1255,29 @@
       ]
     },
     {
-      "id": "s21",
+      "id": "s29",
       "role": "payoff",
       "narration": {
-        "en": "By the end, the overrun alone was about 1.2 billion dollars.",
-        "id": "Pada akhirnya, pembengkakannya saja sekitar 1,2 miliar dolar."
+        "en": "The line finally opened to the public in October 2023. By then, the overrun alone was about 1.2 billion dollars.",
+        "id": "Jalur itu akhirnya dibuka untuk umum pada Oktober 2023. Saat itu, pembengkakannya saja sekitar 1,2 miliar dolar."
       },
       "shots": [
         {
           "sentence": 1,
+          "show": "peresmian sederhana di peron: kereta putih pertama berangkat dengan penumpang, pita lepas di angin",
+          "scale": "place",
+          "motion": "kereta berangkat, pita melayang",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "OCTOBER 2023",
+              "word": "October"
+            }
+          ],
+          "mood": "day"
+        },
+        {
+          "sentence": 2,
           "show": "potongan jalur Indonesia kini memanggul tumpukan lahan, pipa, lapisan lempung, keping pajak, dan koin bunga; tumpukan teratas berpendar",
           "scale": "object",
           "motion": "kamera naik menyusuri tumpukan dari bawah ke atas, tumpukan teratas menyala",
@@ -927,6 +1297,11 @@
       ],
       "sources": [
         {
+          "url": "https://www.railjournal.com/financial/china-and-indonesia-agree-to-meet-us-1-2bn-jakarta-bandung-overspend/",
+          "claim": "Whoosh sekitar 142,3 km, kereta cepat pertama Indonesia, dibuka 2 Oktober 2023",
+          "id": "C01"
+        },
+        {
           "url": "https://ekbis.sindonews.com/read/1780691/34/ahy-sudah-rapat-bareng-menkeu-danantara-bahas-utang-whoosh-apa-hasilnya-1796649176",
           "claim": "Total biaya sekitar US$7,26 miliar termasuk overrun sekitar US$1,2 miliar; 75% pinjaman China Development Bank; KCIC 60% BUMN Indonesia, 40% konsorsium China",
           "id": "C02"
@@ -934,7 +1309,7 @@
       ]
     },
     {
-      "id": "s22",
+      "id": "s30",
       "role": "body",
       "narration": {
         "en": "To be fair, China pays more on crowded ground too. Its line from Shanghai to Hangzhou crosses dense, expensive land, and it cost about a third more than China's average.",
@@ -981,7 +1356,80 @@
       ]
     },
     {
-      "id": "s23",
+      "id": "s31",
+      "role": "body",
+      "narration": {
+        "en": "Even the line from Beijing to Tianjin cost about 40 percent more than China's average, because it paid for two giant stations.",
+        "id": "Bahkan jalur Beijing ke Tianjin biayanya sekitar 40 persen di atas rata-rata China, karena ikut membiayai dua stasiun raksasa."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "dua stasiun raksasa beratap lengkung di kedua ujung jalur pendek, potongan jalur di antaranya memanggul tumpukan biaya tinggi",
+          "scale": "place",
+          "motion": "kamera bergerak dari satu stasiun ke stasiun lain, tumpukan biaya naik",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "TWO GIANT STATIONS",
+              "word": "stations"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+          "claim": "Rata-rata total China 350 km/jam RMB 129 jt/km; Shanghai-Hangzhou RMB 177 jt/km karena lahan padat dan mahal",
+          "id": "C18"
+        }
+      ]
+    },
+    {
+      "id": "s32",
+      "role": "body",
+      "narration": {
+        "en": "A small Chinese station cost about 40 million yuan. The giant ones could run up to 13 billion.",
+        "id": "Stasiun kecil di China sekitar 40 juta yuan. Yang raksasa bisa sampai 13 miliar."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "stasiun kecil sederhana beratap datar di kota kecil",
+          "scale": "place",
+          "motion": "satu kereta berhenti sebentar lalu jalan",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "SMALL STATION",
+              "word": "small"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "kamera mundur: di sebelahnya stasiun raksasa seperti terminal bandara, jauh lebih besar",
+          "scale": "place",
+          "motion": "kamera terus mundur sampai stasiun kecil tampak seperti mainan",
+          "transition": "push",
+          "labels": [
+            {
+              "text": "13 BILLION YUAN",
+              "word": "billion"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+          "claim": "Rata-rata total China 350 km/jam RMB 129 jt/km; Shanghai-Hangzhou RMB 177 jt/km karena lahan padat dan mahal",
+          "id": "C18"
+        }
+      ]
+    },
+    {
+      "id": "s33",
       "role": "body",
       "narration": {
         "en": "And Indonesia was building its first high-speed line. A first line anywhere pays for learning.",
@@ -1018,7 +1466,7 @@
       ]
     },
     {
-      "id": "s24",
+      "id": "s34",
       "role": "rehook",
       "narration": {
         "en": "So the kilometres cost twice as much. Then the trains started running.",
@@ -1043,7 +1491,7 @@
       ]
     },
     {
-      "id": "s25",
+      "id": "s35",
       "role": "body",
       "narration": {
         "en": "On a weekday, about 17 to 18 thousand people ride it. That's not an empty train.",
@@ -1091,7 +1539,51 @@
       ]
     },
     {
-      "id": "s26",
+      "id": "s36",
+      "role": "body",
+      "narration": {
+        "en": "By April 2026, Whoosh had carried about 15 million passengers. On weekends, it carries around 18 to 20 thousand a day.",
+        "id": "Sampai April 2026, Whoosh sudah mengangkut sekitar 15 juta penumpang. Di akhir pekan, sekitar 18 sampai 20 ribu orang per hari."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "di peron, penghitung penumpang besar berputar sampai 15 juta sementara arus orang terus lewat",
+          "scale": "place",
+          "motion": "angka berputar, orang mengalir",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "15 MILLION",
+              "word": "million"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "peron akhir pekan lebih ramai, keluarga dengan koper",
+          "scale": "place",
+          "motion": "penumpang naik, kereta penuh lebih rapat",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "WEEKENDS",
+              "word": "weekends"
+            }
+          ],
+          "mood": "day"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ekonomi.bisnis.com/read/20260428/98/1969951/dirut-kcic-whoosh-angkut-15-juta-penumpang-dalam-3-tahun",
+          "claim": "Penumpang 17-18 ribu per hari kerja; target 30 ribu per hari sesuai kajian awal, kini 2028",
+          "id": "C14"
+        }
+      ]
+    },
+    {
+      "id": "s37",
       "role": "body",
       "narration": {
         "en": "But the plan called for about 30 thousand a day. That target has now been pushed to 2028.",
@@ -1138,7 +1630,38 @@
       ]
     },
     {
-      "id": "s27",
+      "id": "s38",
+      "role": "body",
+      "narration": {
+        "en": "Getting there depends on access, including a planned road to Padalarang station.",
+        "id": "Untuk mencapainya, akses jadi kunci, termasuk rencana jalan menuju Stasiun Padalarang."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "stasiun Padalarang di lembah perbukitan, satu jalan baru bergaris putus-putus digambar menuju gerbangnya",
+          "scale": "place",
+          "motion": "garis jalan rencana tergambar perlahan menuju stasiun",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "PADALARANG",
+              "word": "Padalarang"
+            }
+          ],
+          "mood": "day"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ekonomi.bisnis.com/read/20260428/98/1969951/dirut-kcic-whoosh-angkut-15-juta-penumpang-dalam-3-tahun",
+          "claim": "Penumpang 17-18 ribu per hari kerja; target 30 ribu per hari sesuai kajian awal, kini 2028",
+          "id": "C14"
+        }
+      ]
+    },
+    {
+      "id": "s39",
       "role": "body",
       "narration": {
         "en": "Fewer tickets than planned, and a large loan to repay. In 2024, the Indonesian side of the company lost about 4.2 trillion rupiah.",
@@ -1157,8 +1680,8 @@
               "word": "tickets"
             },
             {
-              "text": "LOANS",
-              "word": "loans"
+              "text": "LOAN",
+              "word": "loan"
             }
           ]
         },
@@ -1185,7 +1708,44 @@
       ]
     },
     {
-      "id": "s28",
+      "id": "s40",
+      "role": "body",
+      "narration": {
+        "en": "The losses kept coming. In the first half of 2025 alone, that side lost about 1.6 trillion rupiah more.",
+        "id": "Kerugiannya berlanjut. Pada paruh pertama 2025 saja, pihak itu rugi lagi sekitar 1,6 triliun rupiah."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "ember neraca bocor kembali di bawah timbangan, kalender bergeser ke 2025",
+          "scale": "object",
+          "motion": "kalender membalik, tetesan bocor bertambah",
+          "transition": "cut"
+        },
+        {
+          "sentence": 2,
+          "show": "genangan di lantai melebar",
+          "scale": "object",
+          "motion": "genangan menyebar perlahan",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "RP1.6T MORE",
+              "word": "more"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://money.kompas.com/read/2025/08/15/114437726/konsorsium-bumn-ri-rugi-rp-162-triliun-gara-gara-kereta-cepat-di-2025",
+          "claim": "Konsorsium BUMN (PSBI) rugi Rp4,195 triliun pada 2024",
+          "id": "C15"
+        }
+      ]
+    },
+    {
+      "id": "s41",
       "role": "rehook",
       "narration": {
         "en": "Remember the promise of no money from the state? The debt is now being handed to Indonesia's Ministry of Finance.",
@@ -1233,7 +1793,7 @@
       ]
     },
     {
-      "id": "s29",
+      "id": "s42",
       "role": "body",
       "narration": {
         "en": "A repayment plan stretching up to 80 years is being finalised.",
@@ -1267,7 +1827,37 @@
       ]
     },
     {
-      "id": "s30",
+      "id": "s43",
+      "role": "body",
+      "narration": {
+        "en": "That works out to roughly one trillion rupiah a year, for decades.",
+        "id": "Kira-kira satu triliun rupiah per tahun, selama puluhan tahun."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "di pita kalender panjang, satu keping koin besar jatuh di tiap tanda tahun",
+          "scale": "object",
+          "motion": "koin jatuh berirama di tiap tahun sampai pita hilang di cakrawala",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "RP1T A YEAR",
+              "word": "year"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.tempo.co/read/2119185/whoosh-debt-repayment-rp1-trillion-a-year-over-an-80-year-term",
+          "claim": "Pengelolaan utang dipindah ke Kementerian Keuangan; skema cicilan sekitar Rp1 triliun per tahun sampai 80 tahun sedang difinalkan",
+          "id": "C12"
+        }
+      ]
+    },
+    {
+      "id": "s44",
       "role": "payoff",
       "narration": {
         "en": "Here are the two kilometres again. China's got cheap because the next one was already planned, and the one after that.",
@@ -1310,7 +1900,103 @@
       ]
     },
     {
-      "id": "s31",
+      "id": "s45",
+      "role": "payoff",
+      "narration": {
+        "en": "China's 10,000 kilometres let each mould pay for itself again and again. Indonesia's 142 had to pay for theirs in one go.",
+        "id": "Sepuluh ribu kilometer milik China membuat tiap cetakan balik modal berulang kali. Seratus empat puluh dua kilometer milik Indonesia harus menanggungnya sekaligus."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "cetakan gelagar China dipakai berulang, gelagar mengalir keluar ke jaringan panjang",
+          "scale": "object",
+          "motion": "gelagar keluar berirama, jaringan memanjang",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "AGAIN AND AGAIN",
+              "word": "again"
+            }
+          ]
+        },
+        {
+          "sentence": 2,
+          "show": "satu cetakan Indonesia di samping satu jalur pendek, label harga utuh menempel di cetakan",
+          "scale": "object",
+          "motion": "label harga berayun pelan",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "IN ONE GO",
+              "word": "go"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+          "claim": "Akhir 2013 China punya sekitar 10.000 km rute kereta cepat",
+          "id": "C19"
+        },
+        {
+          "url": "https://www.railjournal.com/financial/china-and-indonesia-agree-to-meet-us-1-2bn-jakarta-bandung-overspend/",
+          "claim": "Whoosh sekitar 142,3 km, kereta cepat pertama Indonesia, dibuka 2 Oktober 2023",
+          "id": "C01"
+        },
+        {
+          "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+          "claim": "Gelagar standar 24 dan 32 m (750-800 t) dicetak di samping jalur, diangkut kendaraan sampai 18 gandar hingga 8 km, dipasang mesin peluncur; skala jaringan dan upah lebih rendah menekan biaya",
+          "id": "C07"
+        }
+      ]
+    },
+    {
+      "id": "s46",
+      "role": "payoff",
+      "narration": {
+        "en": "So the honest answer has no single villain: land, delays, and one short line carrying everything alone.",
+        "id": "Jadi jawaban jujurnya tidak punya satu penjahat: lahan, keterlambatan, dan satu jalur pendek yang menanggung semuanya sendirian."
+      },
+      "shots": [
+        {
+          "sentence": 1,
+          "show": "potongan jalur Indonesia memanggul tumpukan benda penyebab: petak lahan, kalender sobek, dan cetakan; Enggang di sampingnya menunjuk satu per satu",
+          "scale": "object",
+          "motion": "Enggang menunjuk tiap benda, benda itu menyala bergantian",
+          "transition": "cut",
+          "labels": [
+            {
+              "text": "NO SINGLE VILLAIN",
+              "word": "villain"
+            }
+          ],
+          "faces": {
+            "enggang": "neutral"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.inews.id/finance/bisnis/kai-ungkap-penyebab-bengkaknya-biaya-proyek-kereta-cepat-jakarta-bandung",
+          "claim": "Pembengkakan: lahan di kawasan industri dan komersial, relokasi utilitas dan fasilitas umum/sosial, clayshale di Tunnel 2, pandemi, PPN 10 ke 11 persen",
+          "id": "C09"
+        },
+        {
+          "url": "https://www.inews.id/finance/bisnis/kai-ungkap-penyebab-bengkaknya-biaya-proyek-kereta-cepat-jakarta-bandung",
+          "claim": "Keterlambatan menaikkan biaya bunga sekitar US$200 juta (menurut KAI)",
+          "id": "C10"
+        },
+        {
+          "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+          "claim": "Gelagar standar 24 dan 32 m (750-800 t) dicetak di samping jalur, diangkut kendaraan sampai 18 gandar hingga 8 km, dipasang mesin peluncur; skala jaringan dan upah lebih rendah menekan biaya",
+          "id": "C07"
+        }
+      ]
+    },
+    {
+      "id": "s47",
       "role": "cta",
       "narration": {
         "en": "Indonesia's next kilometre, toward Surabaya, is still being studied, and it waits on the debt. The cheapest offer didn't buy the cheapest kilometre.",
@@ -1357,7 +2043,7 @@
       ]
     },
     {
-      "id": "s32",
+      "id": "s48",
       "role": "cta",
       "narration": {
         "en": "To see what Jakarta's commuter trains cost, and who pays, watch our video on the new ones next.",
@@ -1385,7 +2071,8 @@
         "s02",
         "s03",
         "s04",
-        "s05"
+        "s06",
+        "s08"
       ],
       "hook_override": "Indonesia's bullet train cost twice China's, per kilometre.",
       "thumbnail": {
@@ -1411,9 +2098,10 @@
     {
       "name": "S2-bridges-like-bread",
       "scene_ids": [
-        "s07",
-        "s08",
-        "s09"
+        "s11",
+        "s12",
+        "s13",
+        "s15"
       ],
       "hook_override": "China doesn't build bullet-train bridges. It casts them.",
       "thumbnail": {
@@ -1483,31 +2171,31 @@
       "title": "Twice the price"
     },
     {
-      "scene": "s03",
+      "scene": "s04",
       "title": "Is it the mountains?"
     },
     {
-      "scene": "s06",
+      "scene": "s10",
       "title": "How China makes a kilometre cheap"
     },
     {
-      "scene": "s12",
+      "scene": "s19",
       "title": "The 2015 choice"
     },
     {
-      "scene": "s15",
+      "scene": "s22",
       "title": "Where the extra money went"
     },
     {
-      "scene": "s22",
+      "scene": "s30",
       "title": "To be fair"
     },
     {
-      "scene": "s24",
+      "scene": "s34",
       "title": "The trains start running"
     },
     {
-      "scene": "s30",
+      "scene": "s44",
       "title": "The next kilometre"
     }
   ],
