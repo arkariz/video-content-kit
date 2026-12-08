@@ -361,7 +361,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still hero s11 dengan skor di bawah ambang (siluet, material, cahaya, lingkungan, komposisi, akurasi, polesan di skor 3 (hierarki 4)); keputusan 2026-12-08 setelah melihat still, mengikuti preseden P01b. Sudut dinding cetakan 50 derajat (spesifikasi 35) diterima."
     },
     "s12": {
       "still": [
@@ -571,11 +572,14 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still hero s12 dengan skor di bawah ambang (siluet, material, cahaya, komposisi, akurasi, polesan di skor 3 (lingkungan 4)); keputusan 2026-12-08 setelah melihat still, mengikuti preseden P01b. Sudut dinding cetakan 50 derajat (spesifikasi 35) diterima."
     }
   },
   "kreator": {
-    "disetujui": false
+    "disetujui": true,
+    "tanggal": "2026-12-08",
+    "catatan": "Disetujui dengan pengecualian untuk s11 dan s12 (hero). Scene lain belum digambar."
   },
   "dirender": "2026-12-08T02:30:25.921Z",
   "putaran": 7

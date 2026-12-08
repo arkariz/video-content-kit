@@ -117,3 +117,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 putaran still 5 (s11) dan 2 (s12) ditutup: skor 3 semua dimensi, lulus false. Ditambah berkas cahaya, pita sejuk dan bayangan dek, pekerja, debu. Belum 4; berikut: sorot hangat pada permukaan, isi dataran, detail dekat pengangkut dan peluncur.
 - 2026-12-08: 007 putaran still 6 (s11) dan 3 (s12) ditutup: skor 3 (s12 lingkungan 4), lulus false. Plateau di skor 3; disarankan kreator melihat still dan memberi arahan sebelum putaran berikut.
 - 2026-12-08: 007 putaran still 7 (s11) dan 4 (s12) ditutup: skor 3 (s11 hierarki 4, s12 lingkungan 4), lulus false; menunggu arahan kreator setelah melihat still.
+- 2026-12-08: Kreator menyetujui still hero s11 dan s12 dengan pengecualian skor 3 (pengecualian_kreator di 04-still.json); sudut dinding 50 derajat diterima. Scene lain (s01-s10, s13-s48) belum punya 04-shots.tsx.
