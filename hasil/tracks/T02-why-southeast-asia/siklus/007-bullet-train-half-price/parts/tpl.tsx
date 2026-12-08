@@ -109,6 +109,8 @@ const Extras: React.FC<{ bg: Bg; t: number }> = ({ bg, t }) => {
   if (bg === "office") return <g><rect x={1620} y={560} width={150} height={200} rx={6} fill="#6a7a82" /><rect x={1620} y={560} width={150} height={10} fill="#ffffff" opacity={0.25} />{[0, 1, 2].map((i) => <rect key={i} x={1636} y={580 + i * 58} width={118} height={42} rx={4} fill="#8a9aa4" stroke="#4a5562" strokeWidth={3} />)}<path d="M1560 760q-30 -100 -10 -170M1560 760q20 -90 50 -140M1560 760q-6 -120 0 -190" stroke="#4a8a5a" strokeWidth={12} strokeLinecap="round" fill="none" /><path d="M1520 760h80l-10 -40h-60z" fill="#a5421f" /><rect x={90} y={640} width={70} height={90} fill="#fffaf0" stroke="#c9bba0" strokeWidth={3} /></g>;
   if (bg === "platform") return <g>{[300, 560, 1360, 1780].map((x, i) => <g key={i} transform={`translate(${x} 716)`}><ellipse cy={4} rx={26} ry={5} fill="#1d1230" opacity={0.3} /><rect x={-14} y={-70} width={28} height={64} rx={12} fill={["#6a5fb8", "#2c8c86", "#e2482f", "#e9b949"][i]} /><circle cy={-86} r={14} fill={["#d9a07a", "#b9794e", "#e8b896", "#a5694a"][i]} />{i % 2 === 0 && <rect x={22} y={-34} width={26} height={30} rx={4} fill="#8a6a48" />}</g>)}</g>;
   if (bg === "map") return <g>{[[420, 800], [1500, 220], [1180, 940]].map(([x, y], i) => <g key={i} transform={`translate(${x + Math.sin(t + i) * 12} ${y})`}><path d="M-40 0h80l-14 22h-52z" fill="#fffaf0" /><path d="M0 0V-46l30 40z" fill="#e2482f" /><path d="M-60 24q60 14 120 0" stroke="#ffffff" strokeWidth={4} fill="none" opacity={0.7} /></g>)}<g transform="translate(1700 860)"><circle r={54} fill="#fffaf0" stroke="#6a7a82" strokeWidth={6} /><path d="M0 -46L12 0L0 46L-12 0Z" fill="#e2482f" /><path d="M-46 0L0 -12L46 0L0 12Z" fill="#2c2456" opacity={0.7} /></g>{[[300, 160, 120], [900, 100, 160]].map(([x, y, w], i) => <ellipse key={i} cx={x + t * 6} cy={y} rx={w} ry={26} fill="#ffffff" opacity={0.35} />)}</g>;
+  if (bg === "soil") return <g>{Array.from({ length: 14 }, (_, i) => <path key={i} d={`M${R(i, 1) * 2000 - 50} ${420 + R(i, 2) * 700}q30 ${-20 - R(i, 3) * 30} 70 ${10 + R(i, 4) * 30}`} stroke="#6a4a2a" strokeWidth={4} fill="none" opacity={0.5} />)}{Array.from({ length: 9 }, (_, i) => <ellipse key={i} cx={R(i, 5) * 2000} cy={520 + R(i, 6) * 600} rx={16 + R(i, 7) * 28} ry={10 + R(i, 7) * 14} fill="#8a6a4a" stroke="#5a3a1c" strokeWidth={3} />)}<path d="M120 1060q-40 -140 20 -240M180 1060q60 -120 -10 -230" stroke="#6a4a2a" strokeWidth={10} strokeLinecap="round" fill="none" opacity={0.55} /></g>;
+  if (bg === "city") return <g>{[160, 620, 1080, 1540].map((x, i) => <g key={i}><rect x={x} y={560} width={10} height={220} fill="#6a7a82" /><path d={`M${x + 5} 560q50 -10 50 30`} stroke="#6a7a82" strokeWidth={8} fill="none" /><circle cx={x + 55} cy={600} r={14} fill="#fff1b0" opacity={0.9} /></g>)}{[0, 1, 2].map((i) => <g key={i} transform={`translate(${((t * 70 + i * 650) % 2300) - 250} 860)`}><rect width={96} height={34} rx={9} fill={["#e2482f", "#2c8c86", "#e9b949"][i]} /><rect x={18} y={-16} width={52} height={20} rx={7} fill={["#e2482f", "#2c8c86", "#e9b949"][i]} /><circle cx={20} cy={36} r={9} fill="#23232c" /><circle cx={76} cy={36} r={9} fill="#23232c" /></g>)}</g>;
   return <g>{[[300, 600, 0.8], [1600, 580, 1]].map(([x, y, k], i) => <g key={i} transform={`translate(${x} ${y}) scale(${k})`}><rect x={-4} y={-90} width={8} height={90} fill="#7a5a38" /><circle cy={-120} r={46} fill="#5a8a5e" /><circle cx={-24} cy={-100} r={32} fill="#6a9a6a" /></g>)}{Array.from({ length: 4 }, (_, i) => <path key={i} d={`M${200 + i * 480} ${210 + (i % 2) * 40}q16 -14 32 0q16 -14 32 0`} stroke="#6a5a4a" strokeWidth={4} fill="none" opacity={0.6} />)}</g>;
 };
 const Haze: React.FC<{ bg: Bg }> = ({ bg }) => {
@@ -123,7 +125,13 @@ const Haze: React.FC<{ bg: Bg }> = ({ bg }) => {
     </g>
   );
 };
-export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; children: (c: Ctx) => React.ReactNode; motes?: boolean }> = ({ bg, zoom = [1.0, 1.06], children, motes = true }) => {
+const Spot: React.FC = () => (
+  <g pointerEvents="none">
+    <defs><radialGradient id="spot" cx="0.5" cy="0.52" r="0.5"><stop offset="0" stopColor="#fff6dc" stopOpacity={0.22} /><stop offset="0.6" stopColor="#fff6dc" stopOpacity={0.05} /><stop offset="1" stopColor="#1d1230" stopOpacity={0.14} /></radialGradient></defs>
+    <rect x={-100} y={-100} width={2120} height={1280} fill="url(#spot)" />
+  </g>
+);
+export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; children: (c: Ctx) => React.ReactNode; motes?: boolean }> = ({ bg, zoom = [1.05, 1.12], children, motes = true }) => {
   const { t, word, vertical, dur } = useShot();
   const cam = { x: 960, y: 540, z: mix(zoom[0], zoom[1], seg(t, 0, dur + 0.5, Easing.inOut(Easing.sin))) };
   return (
@@ -139,6 +147,7 @@ export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; chi
       <Layer cam={cam} d={0.6}><Extras bg={bg} t={t} /></Layer>
       <Layer cam={cam} d={0.8}><Haze bg={bg} /></Layer>
       <Layer cam={cam} d={0}><Finish bg={bg} /></Layer>
+      <Layer cam={cam} d={1.05}><Spot /></Layer>
       {motes && <Layer cam={cam} d={1}><Motes t={t} n={22} seed={5} y0={80} y1={760} /></Layer>}
     </Frame>
   );
