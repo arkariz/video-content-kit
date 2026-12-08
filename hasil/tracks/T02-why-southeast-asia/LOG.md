@@ -129,3 +129,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 batch 4 (peron): kanopi, tiang, garis keselamatan, bangku, papan jalur; lingkungan 4 pada scene berlatar peron; dimensi lain 3 atau kurang, belum lulus. Sisa: batch 5 enggang (s01 s04 s16 s48).
 - 2026-12-08: 007 batch 5 (enggang): halo, bayangan dua lapis, rumput; cahaya dan polesan 3. Semua 5 batch selesai; tidak ada scene baru yang lulus gate (skor maks 3-4 per dimensi). Menunggu keputusan kreator: pengecualian untuk scene baru atau putaran per scene.
 - 2026-12-08: 007 putaran dimensi cahaya: lapisan Finish (gradien arah, berkas, grain, vinyet) di semua scene baru; cahaya +1 (maks 4). Dimensi berikutnya: material, siluet, kompleksitas, kedalaman, akurasi, polesan.
+- 2026-12-08: 007 putaran dimensi material: tekstur beton (Slice), serat kayu meja, panel kereta; material +1 pada scene terkait (maks 4).

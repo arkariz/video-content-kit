@@ -152,6 +152,9 @@ export const Slice: React.FC<{ x: number; base: number; w?: number; flag?: "cn" 
     {[0.2, 0.8].map((k, i) => <g key={i}><rect x={x + w * k - 3} y={base - 360} width={6} height={64} fill="#4a5562" /><path d={`M${x + w * k - 24} ${base - 352}H${x + w * k + 24}`} stroke="#4a5562" strokeWidth={4} /></g>)}
     <path d={`M${x} ${base - 350}Q${x + w / 2} ${base - 330} ${x + w} ${base - 350}`} stroke="#4a5562" strokeWidth={2} fill="none" />
     <Shade d={rr(x - 10, base - 262, w + 20, 62, 10, 6)} tones={["#5e5446", "#85796a", "#b9ab95", "#fff1d6"]} L={LIGHT} s={[4, 8, 6]} />
+    {Array.from({ length: Math.floor(w / 110) }, (_, i) => <path key={i} d={`M${x + 110 * (i + 1)} ${base - 262}v62`} stroke="#3f382f" strokeWidth={2.5} opacity={0.45} />)}
+    {Array.from({ length: Math.floor(w / 14) }, (_, i) => <circle key={i} cx={x + 8 + R(i, 7) * (w - 16)} cy={base - 256 + R(i, 8) * 50} r={1.5 + R(i, 9) * 2} fill={i % 3 ? "#3f382f" : "#fff1d6"} opacity={0.35} />)}
+    {[0.12, 0.5, 0.88].map((k, i) => <g key={i}>{[0, 1, 2, 3].map((j) => <path key={j} d={`M${x + w * k - 22} ${base - 170 + j * 42}h44`} stroke="#3f382f" strokeWidth={2} opacity={0.4} />)}<path d={`M${x + w * k + 4} ${base - 200}l6 90`} stroke="#2a241c" strokeWidth={2} opacity={0.3} /></g>)}
     <path d={`M${x} ${base - 270}H${x + w}M${x} ${base - 280}H${x + w}`} stroke="#3a3f4a" strokeWidth={4} />
     {Array.from({ length: 22 }, (_, i) => <path key={i} d={`M${x + 12 + i * (w / 22)} ${base - 280}V${base - 268}`} stroke="#5e5446" strokeWidth={5} />)}
     {glow > 0 && <rect x={x - 10} y={base - 262} width={w + 20} height={62} rx={10} fill="#7fd0c8" opacity={0.35 * glow} />}
@@ -240,6 +243,9 @@ export const Train: React.FC<{ x: number; base: number; len?: number; s?: number
       <rect x={0} y={-80} width={len} height={24} fill="#e2482f" /><rect x={0} y={-56} width={len} height={8} fill="#a8231c" />
       {Array.from({ length: Math.floor((len - 200) / 90) }, (_, i) => <rect key={i} x={50 + i * 90} y={-138} width={60} height={34} rx={8} fill="#2b3a52" />)}
       <path d={`M${len - 150} -146Q${len - 40} -140 ${len - 10} -76L${len - 150} -90Z`} fill="#2b3a52" />
+      {Array.from({ length: Math.floor((len - 200) / 90) }, (_, i) => <path key={i} d={`M${54 + i * 90} -134l22 -0`} stroke="#ffffff" strokeWidth={3} opacity={0.35} />)}
+      {Array.from({ length: Math.floor(len / 90) }, (_, i) => <path key={i} d={`M${90 + i * 90} -154V0`} stroke="#8d97a6" strokeWidth={2} opacity={0.5} />)}
+      <rect x={0} y={-30} width={len} height={6} fill="#6f7e8c" opacity={0.6} />
     </Shade>
     <path d={`M0 -154H${len - 180}`} stroke="#fff" strokeWidth={4} opacity={0.8} />
     {[0.12, 0.3, 0.7, 0.88].map((k, i) => <circle key={i} cx={len * k} cy={-4} r={14} fill="#23232c" />)}
