@@ -1,7 +1,7 @@
 # Naskah: siklus 007 (T02)
 
 **Judul (terkunci):** China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia?  
-**Status:** draf naskah versi 2 (diperpanjang atas keputusan kreator 2026-12-08), menunggu persetujuan kreator. Sumber utama: `03-script.json`; klaim di `01-riset-viral.md` (C01-C20).
+**Status:** naskah versi 2 disetujui kreator 2026-12-08 (narasi terkunci). Sumber utama: `03-script.json`; klaim di `01-riset-viral.md` (C01-C20).
 
 **Janji:** After watching, you can explain why a kilometre of Indonesia's bullet train cost about twice a similar line in China, even though China helped build it, and what that means today.
 
@@ -119,4 +119,4 @@ Lapisan visual, audio, dan channel: tidak diperiksa (belum ada render). QA pra-r
 
 ## Keputusan kreator
 
-- 2026-12-08: naskah diperpanjang ke 7-8 menit lewat contoh dan analogi (versi 2). Persetujuan naskah versi 2 menunggu kreator.
+- 2026-12-08: naskah diperpanjang ke 7-8 menit lewat contoh dan analogi (versi 2). Naskah versi 2 disetujui kreator 2026-12-08; narasi terkunci.

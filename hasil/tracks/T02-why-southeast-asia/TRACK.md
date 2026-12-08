@@ -8,9 +8,9 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "007-bullet-train-half-price"
-langkah_berikutnya: "siklus 007-bullet-train-half-price: setelah naskah disetujui, tulis 03-visual.json versi 2 (2b', hero s07-s08 pabrik gelagar) dan riset visual Whoosh; cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
+langkah_berikutnya: "siklus 007-bullet-train-half-price: narasi terkunci; tulis 03-visual.json versi 2 (2b', hero s11-s12 pabrik gelagar) dan riset visual Whoosh (bentuk dan livery rangkaian, pilar, terowongan), lalu gate kesiapan visual; cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
-menunggu_keputusan: "Siklus 007, persetujuan naskah versi 2 (03-naskah.md: 48 scene, 924 kata EN, sekitar 7-7,5 menit; 16 scene contoh dan analogi ditambah tanpa konsep baru; anti-slop teks EN 39, ID 38). Opsi: 1 setujui, lanjut 03-visual.json (rekomendasi agent); 2 koreksi isi atau angka dulu"
+menunggu_keputusan: null
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---
@@ -99,6 +99,7 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 | 2026-12-04 | Fokus 3 long-form berikutnya hanya pilar 1 (infrastruktur dan transportasi Indonesia); Shorts mengikuti topik yang sama; Short C1 setir kiri (branch T02-006) dan C2 bahasa ditunda; data 7 hari 005 dipakai memilih sudut long-form pertama; siklus baru memakai nomor 007 karena 006 sudah dipakai draf di branch | 5 long-form dengan 4 topik dalam 8 hari; 002 sampai 004 CTR 1,6 sampai 2,4% vs 001 5,2%; penilaian feedback luar di learnings.md | Kreator memilih opsi 1, sesi 2026-12-04 |
 | 2026-12-08 | Siklus 007: topik Whoosh, judul A "China Builds Bullet Trains for a Third of the Price. Why Couldn't Indonesia?"; dipakai hanya bila riset fakta membenarkan rasio biaya per km sekitar 1:3, bila tidak judul diganti lewat gate | Long-form hidup dari beranda (91-98%); topik kereta satu-satunya di atas 1.000 impresi; retensi 005 runtuh di bab aliran dana; permintaan Whoosh 90 hari (The Odd Decision 656K, Tempo 252K) dan momen restrukturisasi Desember 2026 | Kreator memilih judul A, analitik/2026-12-08.md |
 | 2026-12-08 | Judul siklus 007 diganti ke A1 "China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia?"; folder menjadi 007-bullet-train-half-price | Riset fakta: Whoosh ~US$51 jt/km vs patokan China US$17-21 jt/km (harga 2014), 2,4-3,0x nominal dan 1,9-2,3x setelah inflasi; "a third" tidak memenuhi syarat keputusan sebelumnya | Kreator memilih A1, siklus/007-bullet-train-half-price/01-riset-viral.md |
+| 2026-12-08 | Naskah 007 versi 2 disetujui (48 scene, ~7-7,5 menit); narasi terkunci, lanjut arah visual | Perpanjangan lewat contoh dan analogi tanpa konsep baru; anti-slop teks EN 39, ID 38 | Kreator menyetujui, siklus/007-bullet-train-half-price/03-naskah.md |
 
 
 ## Log
