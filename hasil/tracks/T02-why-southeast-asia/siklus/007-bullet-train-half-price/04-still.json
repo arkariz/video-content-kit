@@ -15,7 +15,7 @@
       "skor": {
         "siluet": 3,
         "kompleksitas": 3,
-        "hierarki": 3,
+        "hierarki": 4,
         "material": 3,
         "cahaya": 3,
         "lingkungan": 3,
@@ -24,12 +24,12 @@
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 6 s11: sorot hangat tipis pada dek gelagar dan bayangan rusuk dinding di lantai. Perubahan halus; belum ada dimensi 4.",
+      "catatan": "Putaran 7 s11: kabut krem menurunkan kontras latar sehingga gelagar lebih menonjol; garis oranye pada dasar cetakan sebagai aksen jenuh. Dimensi wajib masih 3.",
       "kritik": [
         {
-          "masalah": "Gambar masih datar dan rapi, tanpa kejadian hidup besar dan tanpa fokus warna jenuh",
-          "penyebab": "palet krem merata, gelagar abu-hangat tidak lebih jenuh dari latar",
-          "perbaikan": "beri satu aksen jenuh pada subjek (misalnya uap curing hangat dan cat kuning pada rel, sambungan baut berkilau), kecilkan kontras latar lagi",
+          "masalah": "Siluet gelagar, material, dan polesan masih datar dibanding target",
+          "penyebab": "bentuk geometris sederhana tanpa tekstur permukaan, tanpa bayangan kecil pada baut dan rusuk",
+          "perbaikan": "tambah tekstur bekisting, noda beton, kilap baja pada rusuk, dan tetes uap",
           "hasil": "belum"
         }
       ],
@@ -324,6 +324,42 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 7,
+          "tanggal": "2026-12-08",
+          "still": [
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s11-Master16x9-shot1.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s11-Master16x9-t1.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s11-Master16x9-t3.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s11-Master16x9-t3.2.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s11-Master16x9-t3.6.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s11-Master16x9-t6.8.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s11-Master16x9-t7.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s11-Short9x16-t7.0.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 3,
+            "komposisi": 3,
+            "kedalaman": 3,
+            "akurasi": 3,
+            "polesan": 3
+          },
+          "catatan": "Putaran 7 s11: kabut krem menurunkan kontras latar sehingga gelagar lebih menonjol; garis oranye pada dasar cetakan sebagai aksen jenuh. Dimensi wajib masih 3.",
+          "kritik": [
+            {
+              "masalah": "Siluet gelagar, material, dan polesan masih datar dibanding target",
+              "penyebab": "bentuk geometris sederhana tanpa tekstur permukaan, tanpa bayangan kecil pada baut dan rusuk",
+              "perbaikan": "tambah tekstur bekisting, noda beton, kilap baja pada rusuk, dan tetes uap",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
         }
       ]
     },
@@ -350,18 +386,12 @@
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 3 s12: jalan proyek, truk kecil, kerucut, dua gelagar cadangan, tangga, pagar atas, dan lampu putar di peluncur. Gelagar cadangan terbaca melayang di bawah dek (kontak tanah ambigu); shot 3 masih sedikit bentang.",
+      "catatan": "Putaran 4 s12: gelagar cadangan kini bertumpu di tanah (bayangan dan balok kayu), dataran lebih pucat, shot 3 punya 4 sampai 7 bentang. Dimensi wajib masih 3.",
       "kritik": [
         {
-          "masalah": "Gelagar cadangan tampak melayang di bawah dek",
-          "penyebab": "depth y bergeser tanpa bayangan kontak di tanah",
-          "perbaikan": "bayangan kontak dan tumpuan kayu di bawahnya, atau pindahkan ke sisi kanan bawah",
-          "hasil": "belum"
-        },
-        {
-          "masalah": "Hierarki dan kedalaman: gelagar tidak lebih jenuh dari dataran",
-          "penyebab": "dataran emas dan beton hangat berdekatan",
-          "perbaikan": "kurangi kejenuhan dataran jauh, naikkan kontras gelagar",
+          "masalah": "Bentuk dan material gelagar dan peluncur datar; shot 3 masih lengang",
+          "penyebab": "detail permukaan terbatas dan komposisi shot 3 hanya satu garis jalur",
+          "perbaikan": "tekstur dan noda, derek kecil dan pekerja di shot 3, jalur dengan lengkung ringan",
           "hasil": "belum"
         }
       ],
@@ -504,6 +534,42 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 7,
+          "tanggal": "2026-12-08",
+          "still": [
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s12-Master16x9-t11.3.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s12-Master16x9-t12.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s12-Master16x9-t13.4.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s12-Master16x9-t3.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s12-Master16x9-t6.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s12-Master16x9-t7.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s12-Master16x9-t9.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-7/s12-Short9x16-t7.5.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 3,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 4,
+            "komposisi": 3,
+            "kedalaman": 3,
+            "akurasi": 3,
+            "polesan": 3
+          },
+          "catatan": "Putaran 4 s12: gelagar cadangan kini bertumpu di tanah (bayangan dan balok kayu), dataran lebih pucat, shot 3 punya 4 sampai 7 bentang. Dimensi wajib masih 3.",
+          "kritik": [
+            {
+              "masalah": "Bentuk dan material gelagar dan peluncur datar; shot 3 masih lengang",
+              "penyebab": "detail permukaan terbatas dan komposisi shot 3 hanya satu garis jalur",
+              "perbaikan": "tekstur dan noda, derek kecil dan pekerja di shot 3, jalur dengan lengkung ringan",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
         }
       ]
     }
@@ -512,5 +578,5 @@
     "disetujui": false
   },
   "dirender": "2026-12-08T02:30:25.921Z",
-  "putaran": 6
+  "putaran": 7
 }

@@ -36,6 +36,7 @@ const FactoryShot: React.FC = () => {
     <Frame vignette={0.4}>
       <Layer cam={cam} d={0}><HallBack t={t} /></Layer>
       <Layer cam={cam} d={0.35}><HallFar t={t} /></Layer>
+      <Layer cam={cam} d={0.36}><rect x={-700} y={170} width={3400} height={560} fill="#fff6dc" opacity={0.38} /></Layer>
       <Layer cam={cam} d={0.45}><OverheadCrane t={t} trolley={trolley} hook={150 + Math.sin(t * 0.8) * 8} /></Layer>
       <Layer cam={cam} d={1}>
         <Floor t={t} />
@@ -49,6 +50,7 @@ const FactoryShot: React.FC = () => {
         <g transform={vertical ? "translate(900 560) rotate(-58) scale(0.6) translate(-1000 -560)" : undefined}>
         <RailBed ox={ox} oy={oy} u={u} />
         {Array.from({ length: 10 }, (_, i) => <path key={i} d={poly([[ox + (i * 3.3 + 1) * u, oy + 60], [ox + (i * 3.3 + 1.6) * u, oy + 60], [ox + (i * 3.3 + 3.2) * u, oy + 128], [ox + (i * 3.3 + 2.2) * u, oy + 128]])} fill="#5a4630" opacity={0.16 * open} />)}
+        <path d={poly([[ox - 30, oy + 16], [ox + 34 * u, oy + 16], [ox + 34 * u, oy + 26], [ox - 30, oy + 26]])} fill="#ff9f43" opacity={0.95} />
         <MouldBack ox={ox} oy={oy} u={u} open={open} />
         <path d={poly([[380, 120], [520, 120], [900, 760], [560, 760]])} fill="#fff6dc" opacity={0.22 + 0.04 * Math.sin(t * 0.7)} />
         <path d={poly([[700, 120], [780, 120], [1180, 760], [1000, 760]])} fill="#fff6dc" opacity={0.15} />
@@ -91,6 +93,8 @@ const Ground: React.FC<{ ox: number; oy: number; u: number }> = ({ ox, oy, u }) 
   <g>
     <path d={poly([[-100, 800], [2100, 740], [2100, 790], [-100, 860]])} fill="#a8815a" opacity={0.55} />
     <path d={poly([[-100, 826], [2100, 764]])} stroke="#f3e2ae" strokeWidth={3} strokeDasharray="40 36" opacity={0.7} />
+    <ellipse cx={ox + (-44 + 10) * u} cy={oy + 6.4 * u} rx={17 * u} ry={14} fill="#3a2a18" opacity={0.4} />
+    {[-58, -44, -30].map((x) => <rect key={x} x={ox + (x + 10) * u} y={oy + 5.5 * u} width={26} height={0.55 * u} fill="#5e4a30" />)}
     <Girder ox={ox + (-60 + 10) * u} oy={oy + 6 * u} u={u} ends={false} rim={0.6} />
     <Girder ox={ox + (-60 + 10) * u} oy={oy + 6 * u - 3.4 * u} u={u} ends={false} rim={0.6} />
     <Vehicle x={1560} base={810} len={150} hgt={64} kind="truk" />
@@ -174,8 +178,8 @@ const RhythmShot: React.FC = () => {
   const { t, word, vertical, dur } = useShot();
   const tB = tw(word("beam"), 0.5);
   const u = 9, ox = 60, oy = 600;
-  const nSp = 2 + (t > tB ? 1 : 0) + Math.floor(Math.max(0, t - tB) / 0.8);
-  const n = Math.min(6, nSp);
+  const nSp = 3 + (t > tB ? 1 : 0) + Math.floor(Math.max(0, t - tB) / 0.8);
+  const n = Math.min(7, nSp);
   const spans = Array.from({ length: n }, (_, i) => i * 32), piers = Array.from({ length: n + 1 }, (_, i) => i * 32);
   const xf = n * 32;
   const land = (i: number) => seg(t, tB + (i - 2) * 0.8 - 0.4, tB + (i - 2) * 0.8, Easing.out(Easing.back(1.3)));

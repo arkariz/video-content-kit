@@ -91,7 +91,7 @@ export const Plain: React.FC<{ t: number; horizon: number }> = ({ t, horizon }) 
   <g>
     <defs>
       <linearGradient id="sky12" gradientUnits="userSpaceOnUse" x1={0} y1={-300} x2={0} y2={horizon}><stop offset={0} stopColor="#ffe9b8" /><stop offset={0.6} stopColor="#fff1c9" /><stop offset={1} stopColor="#fff6dc" /></linearGradient>
-      <linearGradient id="gnd12" gradientUnits="userSpaceOnUse" x1={0} y1={horizon} x2={0} y2={horizon + 700}><stop offset={0} stopColor="#e9d49b" /><stop offset={1} stopColor="#c99f55" /></linearGradient>
+      <linearGradient id="gnd12" gradientUnits="userSpaceOnUse" x1={0} y1={horizon} x2={0} y2={horizon + 700}><stop offset={0} stopColor="#efe0b8" /><stop offset={1} stopColor="#d8bb80" /></linearGradient>
     </defs>
     <rect x={-800} y={-700} width={3600} height={horizon + 700} fill="url(#sky12)" />
     <circle cx={260} cy={120} r={90} fill="#fffaf0" opacity={0.85} /><circle cx={260} cy={120} r={180} fill="#fff6dc" opacity={0.3} />
