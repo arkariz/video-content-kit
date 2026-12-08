@@ -580,6 +580,9 @@
       "tts": {
         "en": "[intrigued] Start with how China makes a kilometre cheap. [matter-of-fact] It doesn't build each bridge from scratch.",
         "id": "[intrigued] Mulai dari cara China membuat satu kilometer jadi murah. [matter-of-fact] China tidak membangun tiap jembatan dari nol."
+      },
+      "duration_ms": {
+        "en": 6960
       }
     },
     {
@@ -739,6 +742,9 @@
       "tts": {
         "en": "[matter-of-fact] A kilometre of bridge is about 31 of these beams. [rhythmically] Same crew, same machines, same moves, 31 times, then again on the next kilometre.",
         "id": "[matter-of-fact] Satu kilometer jembatan kira-kira 31 gelagar seperti ini. [rhythmically] Kru yang sama, mesin yang sama, gerakan yang sama, 31 kali, lalu diulang di kilometer berikutnya."
+      },
+      "duration_ms": {
+        "en": 12080
       }
     },
     {

@@ -201,7 +201,145 @@ const RhythmShot: React.FC = () => {
   );
 };
 
+/* ---------------- s10: cara China, pabrik gelagar sementara ---------------- */
+const FlyShot: React.FC = () => {
+  const { t, dur, vertical } = useShot();
+  const p = seg(t, 0, dur + 0.5, Easing.inOut(Easing.sin));
+  const u = 9, ox = -260, oy = 560;
+  const cam = { x: mix(vertical ? 900 : 560, vertical ? 900 : 1180, p), y: mix(600, 560, p), z: vertical ? 1.0 : mix(1.5, 1.2, p) };
+  const spans = Array.from({ length: 10 }, (_, i) => i * 32), piers = Array.from({ length: 11 }, (_, i) => i * 32);
+  return (
+    <Frame vignette={0.4}>
+      <Layer cam={cam} d={0}><Plain t={t} horizon={330} /></Layer>
+      <Layer cam={cam} d={1}>
+        <g transform={vertical ? "translate(900 560) rotate(-20) scale(0.7) translate(-900 -560)" : undefined}>
+          <Shadow3 ox={ox} oy={oy} u={u} x0={-4} x1={320} />
+          <Viaduct ox={ox} oy={oy} u={u} spans={spans} piers={piers} />
+        </g>
+      </Layer>
+      <Layer cam={cam} d={1.0}><Motes t={t} n={24} seed={21} y0={80} y1={700} /></Layer>
+      <Layer cam={cam} d={1.4} blur={8}>{Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${1500 + i * 70} 1100V${940 + (i % 2) * 12}`} stroke="#4a4036" strokeWidth={18} opacity={0.85} />)}</Layer>
+    </Frame>
+  );
+};
+
+const YardShot: React.FC = () => {
+  const { t, word, vertical, dur } = useShot();
+  const tS = tw(word("scratch"), 2.0);
+  const out = seg(t, tS - 0.2, tS + 1.8, Easing.inOut(Easing.cubic));
+  const u = 11, trolley = 600 + t * 26;
+  const cam = { x: mix(960, 1000, out), y: 560, z: vertical ? 1.0 : mix(1.05, 1.18, seg(t, 0, dur + 0.4)) };
+  return (
+    <Frame vignette={0.4}>
+      <Layer cam={cam} d={0}><Plain t={t} horizon={300} /></Layer>
+      <Layer cam={cam} d={0.7}>
+        {/* pabrik seng beratap gergaji di belakang */}
+        <rect x={80} y={290} width={1500} height={250} fill="#cdb488" /><rect x={80} y={290} width={1500} height={20} fill="#a8895c" />
+        {Array.from({ length: 78 }, (_, i) => <rect key={i} x={80 + i * 19.2} y={310} width={9} height={230} fill="#b89f70" opacity={0.5} />)}
+        {Array.from({ length: 5 }, (_, i) => <path key={i} d={poly([[80 + i * 300, 290], [380 + i * 300, 290], [380 + i * 300, 200], [300 + i * 300, 290]])} fill="#6f7e8c" />)}
+        {Array.from({ length: 5 }, (_, i) => <path key={i} d={poly([[300 + i * 300, 290], [380 + i * 300, 200], [380 + i * 300, 290]])} fill="#fffdf0" opacity={0.9} />)}
+        <rect x={1200} y={400} width={300} height={140} fill="#3a3f4a" opacity={0.8} />
+      </Layer>
+      <Layer cam={cam} d={1}>
+        <rect x={-800} y={540} width={3600} height={900} fill="#c8b48c" opacity={0.9} />
+        <g>
+          <Shadow3 ox={0} oy={0} u={1} x0={0} x1={0} />
+          {[0, 1, 2, 3].map((k) => {
+            const lead = k === 3 ? out * 10 : 0;
+            const ox = 210 + k * 120 + lead * u * 3, oy = 640 + k * 70 - lead * 4;
+            return <g key={k}><ellipse cx={ox + 16 * u} cy={oy + 6} rx={17 * u} ry={9} fill="#4a3822" opacity={0.3} /><Girder ox={ox} oy={oy} u={u} ends={k === 3} rim={0.8} /></g>;
+          })}
+        </g>
+        <RebarStack x={1330} base={700} s={0.9} />
+        <Worker x={1250} base={850} h={64} t={t} seed={3} /><Worker x={1330} base={870} h={64} t={t} seed={5} wave />
+        <Cone x={1120} base={900} s={1.0} /><Cone x={1170} base={914} s={1.0} />
+      </Layer>
+      <Layer cam={cam} d={0.8}><OverheadCrane t={t} trolley={trolley} hook={170} /></Layer>
+      <Layer cam={cam} d={1.0}><Steam t={t} x0={300} x1={1000} y={760} n={10} op={0.3} seed={4} scale={0.7} /><Motes t={t} n={24} seed={23} y0={80} y1={700} /></Layer>
+    </Frame>
+  );
+};
+
+/* ---------------- s13: satu km, 31 bentang, gerakan sama ---------------- */
+const KmShot: React.FC = () => {
+  const { t, word, vertical } = useShot();
+  const t0 = tw(word("31"), 0.8);
+  const N = 31, x0 = 80, w = 1760 / N;
+  const lit = Math.min(N, Math.max(0, Math.floor((t - t0) / 0.1)));
+  const cam = { x: 960, y: 540, z: 1 + 0.04 * seg(t, 0, 8) };
+  const field = (x: number, y: number, ww: number, hh: number, c: string, k: number) => <g key={k}><rect x={x} y={y} width={ww} height={hh} fill={c} />{Array.from({ length: Math.floor(hh / 14) }, (_, i) => <path key={i} d={`M${x} ${y + i * 14}h${ww}`} stroke="#fff6dc" strokeWidth={2} opacity={0.18} />)}</g>;
+  const fields: [number, number, number, number, string][] = [[0, 0, 330, 250, "#e0c27a"], [340, 0, 260, 250, "#cfae62"], [610, 0, 420, 250, "#e8d08a"], [1040, 0, 280, 250, "#d6b86d"], [1330, 0, 590, 250, "#e0c27a"], [0, 830, 420, 250, "#d6b86d"], [430, 830, 360, 250, "#e8d08a"], [800, 830, 500, 250, "#cfae62"], [1310, 830, 610, 250, "#e0c27a"], [0, 260, 260, 240, "#d6b86d"], [1560, 260, 360, 240, "#e8d08a"], [0, 580, 300, 240, "#e8d08a"], [1600, 580, 320, 240, "#cfae62"]];
+  return (
+    <Frame vignette={0.35}>
+      <Layer cam={cam} d={1}>
+        <g transform={vertical ? "rotate(90 960 540) translate(0 0)" : undefined}>
+          <rect x={-200} y={-200} width={2400} height={1500} fill="#ecdca8" />
+          {fields.map((f, i) => field(f[0], f[1], f[2], f[3], f[4], i))}
+          <path d="M0 470H1920M0 612H1920" stroke="#9c7a4a" strokeWidth={0} />
+          {[[360, 420], [820, 640], [1220, 410], [1480, 650]].map(([x, y], i) => <g key={i}><polygon points={`${x},${y} ${x + 70},${y} ${x + 70},${y + 40} ${x},${y + 40}`} fill="#b08a62" /><polygon points={`${x - 8},${y} ${x + 35},${y - 36} ${x + 78},${y}`} fill="#a5421f" /></g>)}
+          {Array.from({ length: 16 }, (_, i) => <circle key={i} cx={100 + i * 118} cy={i % 2 ? 470 : 622} r={9} fill="#6a8a5a" />)}
+          <path d="M440 0L470 1080" stroke="#c9a971" strokeWidth={22} /><path d="M1100 0L1070 1080" stroke="#c9a971" strokeWidth={22} />
+          {/* bayangan jalur */}
+          <rect x={x0 + 8} y={576} width={1760} height={78} fill="#4a3822" opacity={0.28} />
+          {/* 31 bentang */}
+          {Array.from({ length: N }, (_, i) => {
+            const on = i < lit, pulse = i === lit - 1 ? 1 : 0;
+            return <g key={i}>
+              <rect x={x0 + i * w} y={510} width={w} height={64} fill={on ? "#e6d9bf" : "#c9bba0"} />
+              <rect x={x0 + i * w} y={510} width={w} height={8} fill="#fff6dc" opacity={0.9} />
+              <rect x={x0 + i * w} y={564} width={w} height={10} fill="#8f8576" />
+              <path d={`M${x0 + i * w} 510V574`} stroke={on ? "#ff9f43" : "#8f8576"} strokeWidth={on ? 5 : 2} />
+              {on && <rect x={x0 + i * w} y={510} width={w} height={64} fill="#ffd9a0" opacity={0.18 + 0.4 * pulse} />}
+            </g>;
+          })}
+          <path d={`M${x0} 530H${x0 + 1760}M${x0} 556H${x0 + 1760}`} stroke="#3a3f4a" strokeWidth={4} />
+          <path d={`M${x0 + 1760} 510V574`} stroke="#ff9f43" strokeWidth={lit >= N ? 5 : 2} />
+          {Array.from({ length: 3 }, (_, i) => { const bx = ((t * (90 + i * 30) + i * 700) % 2200) - 200; return <path key={i} d={`M${bx} ${300 + i * 90}q10 -10 20 0q10 -10 20 0`} stroke="#6b6050" strokeWidth={3} fill="none" />; })}
+        </g>
+      </Layer>
+    </Frame>
+  );
+};
+
+const CycleShot: React.FC = () => {
+  const { t, vertical } = useShot();
+  const P = 3.6, k = Math.floor(t / P), tt = t % P, xf = k * 32;
+  const arrive = seg(tt, 0, 1.2, Easing.inOut(Easing.cubic)), lift = seg(tt, 1.2, 1.6, Easing.inOut(Easing.cubic)), move = seg(tt, 1.6, 2.8, Easing.inOut(Easing.cubic)), drop = seg(tt, 2.8, 3.3, Easing.inOut(Easing.cubic));
+  const u = 12, zt = 9.4, scroll = xf + 32 * seg(tt, 3.2, 3.6, Easing.inOut(Easing.cubic));
+  const ox = 1000 - scroll * u, oy = 640;
+  const cx0 = xf + mix(-72, -34, arrive);
+  const trolleyX = xf + mix(-17, 16, move);
+  const gz = mix(mix(1.8, 3.2, lift), -3, drop), cable = zt + 0.1 - mix(mix(4.8, 6.2, lift), 3, drop);
+  const done = Array.from({ length: 4 }, (_, i) => xf - 32 * (i + 1)).filter((x) => x > xf - 140);
+  const piers = [xf - 96, xf - 64, xf - 32, xf, xf + 32];
+  const carried = tt < 1.2;
+  const cam = { x: 960, y: 560, z: vertical ? 1.0 : 1.0 };
+  return (
+    <Frame vignette={0.4}>
+      <Layer cam={cam} d={0}><Plain t={t} horizon={330} /></Layer>
+      <Layer cam={cam} d={1}>
+        <g transform={vertical ? "translate(900 560) rotate(-20) scale(0.62) translate(-1000 -560)" : undefined}>
+          <Shadow3 ox={ox} oy={oy} u={u} x0={xf - 110} x1={xf + 40} />
+          <Viaduct ox={ox} oy={oy} u={u} spans={done} piers={piers.filter((x) => x <= xf)} bare={[xf + 32]} endCap={xf} />
+          <Carrier ox={ox} oy={oy} u={u} x0={cx0} t={t * 1.6} run={1 - arrive} />
+          {drop >= 1 ? <Girder ox={ox + xf * u} oy={oy + 3 * u} u={u} rim={0.8} /> : tt < 1.2 ? <Girder ox={ox + (cx0 + 1) * u} oy={oy - 1.8 * u} u={u} rim={1} /> : <Girder ox={ox + (trolleyX - 16) * u} oy={oy - gz * u} u={u} rim={1} />}
+          <Launcher ox={ox} oy={oy} u={u} x0={xf - 46} x1={xf + 40} zb={7} trolleyX={trolleyX} cable={carried ? zt + 0.1 - 4.8 : cable} frontLeg={-3} t={t} />
+        </g>
+      </Layer>
+      <Layer cam={cam} d={1.0}><Motes t={t} n={20} seed={29} y0={80} y1={700} /></Layer>
+    </Frame>
+  );
+};
+
 export default defineShots({
+  s10: [
+    shot(FlyShot, { drift: false, focus: 900 }),
+    shot(YardShot, { labels: { "NOT FROM SCRATCH": [400, 90, "none"] }, labelBg: ["#c2501c"], drift: false, focus: 900 }),
+  ],
+  s13: [
+    shot(KmShot, { labels: { "31 BEAMS": [330, 90, "none"] }, labelBg: ["#2c2456"], drift: false, focus: 960 }),
+    shot(CycleShot, { labels: { "SAME MOVES": [330, 90, "none"] }, labelBg: ["#c2501c"], drift: false, focus: 900 }),
+  ],
   s12: [
     shot(CarrierShot, { labels: { "18 AXLES": [330, 90, "none"] }, labelBg: ["#c2501c"], drift: false, focus: 900 }),
     shot(LauncherShot, { labels: { LAUNCHER: [330, 90, "none"] }, labelBg: ["#2c2456"], drift: false, focus: 900 }),
