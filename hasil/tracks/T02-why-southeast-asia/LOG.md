@@ -126,3 +126,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 batch 1 putaran (scene peta s06, s17, s18): latar peta baru dan penanda pin; skor 3 pada kompleksitas, material, lingkungan. Batch berikut: B2 s03 s08 s09 s02 (viaduk dusk), B3 s19-s23 s41-s43 (kantor), B4 s24-s40 (peron, timbangan, ember), B5 s01 s04 s16 s48 (enggang).
 - 2026-12-08: 007 batch 2 (Slice viaduk): rel, bantalan, catenary, kepala pilar; material dan polesan 3 pada scene berviaduk; belum ada yang lulus gate.
 - 2026-12-08: 007 batch 3 (kantor): jendela, rak buku, jam, lukisan di latar office; map dokumen berkertas; pita celengan diperbaiki; lingkungan 4 pada s09 s19 s20 s28 s33 s41 s42 s43 (dimensi lain masih 3 atau kurang, belum lulus).
+- 2026-12-08: 007 batch 4 (peron): kanopi, tiang, garis keselamatan, bangku, papan jalur; lingkungan 4 pada scene berlatar peron; dimensi lain 3 atau kurang, belum lulus. Sisa: batch 5 enggang (s01 s04 s16 s48).
