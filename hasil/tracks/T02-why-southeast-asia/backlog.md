@@ -56,7 +56,7 @@ Ide memenuhi saringan bila ketiganya ada: pintu masuk berupa nama yang sudah dik
 
 | Skor | Ide (judul kerja) | Pilar | Bukti permintaan | Sumber | Status |
 | --- | --- | --- | --- | --- | --- |
-| - | China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia? | 1/4 | Groww Edge 530K; The Odd Decision 656K | [riset 007](siklus/007-bullet-train-third-price/01-riset-viral.md) | dipakai siklus 007 (judul menunggu keputusan) |
-| 11 | Why Whoosh Stops Outside Bandung | 1 | DPR 2023 mempertanyakan; Shorts mekanisme Whoosh 100-600K | [riset 007](siklus/007-bullet-train-third-price/01-riset-viral.md) | kandidat Short atau long-form 2 pilar 1; jarak dan waktu tempuh belum terverifikasi |
-| 11 | How Whoosh Lays a Bridge Without Touching the Ground | 1 | Cerita Teknik 108K; MetroMinds 136K | [riset 007](siklus/007-bullet-train-third-price/01-riset-viral.md) | kandidat Short mekanisme |
-| 10 | Malaysia Cut Its China Rail Bill. Could Indonesia Have? | 1/4 | Bisnis Miracle 30K (11x) | [riset 007](siklus/007-bullet-train-third-price/01-riset-viral.md) | baru, perlu riset fakta ECRL |
+| - | China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia? | 1/4 | Groww Edge 530K; The Odd Decision 656K | [riset 007](siklus/007-bullet-train-half-price/01-riset-viral.md) | dipakai siklus 007 (judul disetujui kreator 2026-12-08) |
+| 11 | Why Whoosh Stops Outside Bandung | 1 | DPR 2023 mempertanyakan; Shorts mekanisme Whoosh 100-600K | [riset 007](siklus/007-bullet-train-half-price/01-riset-viral.md) | kandidat Short atau long-form 2 pilar 1; jarak dan waktu tempuh belum terverifikasi |
+| 11 | How Whoosh Lays a Bridge Without Touching the Ground | 1 | Cerita Teknik 108K; MetroMinds 136K | [riset 007](siklus/007-bullet-train-half-price/01-riset-viral.md) | kandidat Short mekanisme |
+| 10 | Malaysia Cut Its China Rail Bill. Could Indonesia Have? | 1/4 | Bisnis Miracle 30K (11x) | [riset 007](siklus/007-bullet-train-half-price/01-riset-viral.md) | baru, perlu riset fakta ECRL |

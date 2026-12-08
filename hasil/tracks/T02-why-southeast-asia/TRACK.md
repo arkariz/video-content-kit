@@ -7,10 +7,10 @@ tahap: validasi
 channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
-siklus_aktif: "007-bullet-train-third-price"
-langkah_berikutnya: "siklus 007: setelah judul diputuskan, buka PDF World Bank 2014 untuk C04/C06/C07, lalu brief (instruksi/04-naskah.md) dengan aturan naskah di analitik/2026-12-08.md; cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
+siklus_aktif: "007-bullet-train-half-price"
+langkah_berikutnya: "siklus 007-bullet-train-half-price: brief (instruksi/04-naskah.md) dengan judul A1 terkunci dan aturan naskah di analitik/2026-12-08.md; sebelum naskah dikunci buka PDF World Bank 2014 untuk C04/C06/C07; cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
-menunggu_keputusan: "Siklus 007, judul: riset fakta tidak mendukung \"a third\" (Whoosh ~US$51 jt/km vs patokan China US$17-21 jt/km harga 2014: 2,4-3,0x nominal, 1,9-2,3x setelah inflasi). Opsi: A1 China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia? (rekomendasi agent); A tetap \"a Third\" dengan risiko dinilai menyesatkan; B Indonesia's Bullet Train Works. So Why Can't It Pay for Itself?. Rincian: siklus/007-bullet-train-third-price/01-riset-viral.md"
+menunggu_keputusan: null
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---
@@ -73,7 +73,7 @@ Catatan: 002 tayang sebelum jendela V2 (2026-12-07) dan menggantikan judul Jawa;
 | 003-why-half-lives-on-one-island | Why Half of Indonesia Lives on One Island | tayang | 2026-11-29 | uji-V2, variasi B; master 8:12 + 2 Shorts + thumbnail dirender 2026-11-26; QA manual belum; master dan 2 Shorts terjadwal di YouTube 28 Nov 01.00, 03.00, 06.30 WIB (dicatat dari platform); 05-qa.md tidak ada |
 | 004-karhutla-who-lit-the-match | Indonesia Is Burning. Who Lit the Match? | tayang | 2026-11-30 | di luar V2; permintaan kreator; topik sensitif, wajib cek fakta sebelum publish; 05-qa.md LULUS atas keputusan kreator 2026-11-27 tanpa pemeriksaan |
 | 005-who-pays-for-new-trains | Indonesia Rejected Japan's Old Trains. Who Pays for the New Ones? (judul kerja) | tayang | 2026-12-03 | di luar V2; brief versi 2 disetujui; naskah revisi 2 disetujui 2026-11-30; angka Rp193 miliar dipakai dengan dua sumber |
-| 007-bullet-train-third-price | Whoosh: kenapa biaya per km jauh di atas patokan China (judul menunggu keputusan) | riset | | di luar V2; long-form 1 dari 3 pilar 1; riset viral dan riset fakta 2026-12-08 |
+| 007-bullet-train-half-price | China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia? | brief | | di luar V2; long-form 1 dari 3 pilar 1; riset viral dan riset fakta 2026-12-08 |
 
 Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, `dianalisis`.
 
@@ -98,6 +98,7 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 | 2026-11-30 | Brief 005 versi 2 disetujui; judul kerja yang disarankan di brief dipakai sampai naskah dikunci | Persetujuan kreator | siklus/005-who-pays-for-new-trains/02-brief.md |
 | 2026-12-04 | Fokus 3 long-form berikutnya hanya pilar 1 (infrastruktur dan transportasi Indonesia); Shorts mengikuti topik yang sama; Short C1 setir kiri (branch T02-006) dan C2 bahasa ditunda; data 7 hari 005 dipakai memilih sudut long-form pertama; siklus baru memakai nomor 007 karena 006 sudah dipakai draf di branch | 5 long-form dengan 4 topik dalam 8 hari; 002 sampai 004 CTR 1,6 sampai 2,4% vs 001 5,2%; penilaian feedback luar di learnings.md | Kreator memilih opsi 1, sesi 2026-12-04 |
 | 2026-12-08 | Siklus 007: topik Whoosh, judul A "China Builds Bullet Trains for a Third of the Price. Why Couldn't Indonesia?"; dipakai hanya bila riset fakta membenarkan rasio biaya per km sekitar 1:3, bila tidak judul diganti lewat gate | Long-form hidup dari beranda (91-98%); topik kereta satu-satunya di atas 1.000 impresi; retensi 005 runtuh di bab aliran dana; permintaan Whoosh 90 hari (The Odd Decision 656K, Tempo 252K) dan momen restrukturisasi Desember 2026 | Kreator memilih judul A, analitik/2026-12-08.md |
+| 2026-12-08 | Judul siklus 007 diganti ke A1 "China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia?"; folder menjadi 007-bullet-train-half-price | Riset fakta: Whoosh ~US$51 jt/km vs patokan China US$17-21 jt/km (harga 2014), 2,4-3,0x nominal dan 1,9-2,3x setelah inflasi; "a third" tidak memenuhi syarat keputusan sebelumnya | Kreator memilih A1, siklus/007-bullet-train-half-price/01-riset-viral.md |
 
 
 ## Log

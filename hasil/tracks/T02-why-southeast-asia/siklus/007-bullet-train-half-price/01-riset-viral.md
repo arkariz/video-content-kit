@@ -47,7 +47,7 @@ Belum ada video Inggris yang membandingkan **biaya per km Whoosh dengan patokan 
 | A | China Builds Bullet Trains for a Third of the Price. Why Couldn't Indonesia? (pilihan kreator) | sama, "three times" | sama | **tinggi**: rasio 1:3 hanya benar memakai batas bawah patokan 2014 tanpa penyesuaian harga; dengan batas atas sudah 1:2,4; komentar penonton bisa menyebutnya menyesatkan |
 | B | Indonesia's Bullet Train Works. So Why Can't It Pay for Itself? | "You can cross 142 kilometres in about 45 minutes. The ticket you paid covers the ride, not the loan." | sama | sedang; condong ke bab keuangan yang membuat retensi 005 runtuh |
 
-**Rekomendasi:** A1. Struktur, paradoks, dan nama negara sama dengan A; angkanya tahan cek. "Half" bersifat `disederhanakan` (rasio 1,9 sampai 3,0x tergantung batas dan tahun harga) dan di narasi disebut "about twice to three times".
+**Keputusan kreator 2026-12-08: A1.** Rekomendasi agent: A1. Struktur, paradoks, dan nama negara sama dengan A; angkanya tahan cek. "Half" bersifat `disederhanakan` (rasio 1,9 sampai 3,0x tergantung batas dan tahun harga) dan di narasi disebut "about twice to three times".
 
 ## Riset fakta
 
