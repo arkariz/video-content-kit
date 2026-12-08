@@ -130,3 +130,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 batch 5 (enggang): halo, bayangan dua lapis, rumput; cahaya dan polesan 3. Semua 5 batch selesai; tidak ada scene baru yang lulus gate (skor maks 3-4 per dimensi). Menunggu keputusan kreator: pengecualian untuk scene baru atau putaran per scene.
 - 2026-12-08: 007 putaran dimensi cahaya: lapisan Finish (gradien arah, berkas, grain, vinyet) di semua scene baru; cahaya +1 (maks 4). Dimensi berikutnya: material, siluet, kompleksitas, kedalaman, akurasi, polesan.
 - 2026-12-08: 007 putaran dimensi material: tekstur beton (Slice), serat kayu meja, panel kereta; material +1 pada scene terkait (maks 4).
+- 2026-12-08: 007 putaran dimensi siluet: filter kontur dan bayangan jatuh pada lapisan utama scene baru (tpl.tsx Sc); siluet +1 (maks 4). Sisa dimensi: kompleksitas, kedalaman, akurasi, polesan. Render ulang semua still belum dilakukan setelah filter.

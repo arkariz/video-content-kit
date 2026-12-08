@@ -111,7 +111,10 @@ export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; chi
     <Frame vignette={0.4}>
       <Layer cam={cam} d={0}><Background bg={bg} t={t} /></Layer>
       <Layer cam={cam} d={1}>
-        <g transform={vertical ? "translate(960 540) scale(0.62) translate(-960 -540)" : undefined}>{children({ t, word, vertical, dur })}</g>
+        <g transform={vertical ? "translate(960 540) scale(0.62) translate(-960 -540)" : undefined}>
+          <defs><filter id="sil" x="-5%" y="-5%" width="110%" height="110%"><feMorphology in="SourceAlpha" operator="dilate" radius="3" result="d" /><feFlood floodColor="#1d1230" floodOpacity="0.55" /><feComposite in2="d" operator="in" result="o" /><feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b" /><feOffset in="b" dx="6" dy="10" result="bo" /><feFlood floodColor="#1d1230" floodOpacity="0.28" /><feComposite in2="bo" operator="in" result="sh" /><feMerge><feMergeNode in="sh" /><feMergeNode in="o" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs>
+          <g filter="url(#sil)">{children({ t, word, vertical, dur })}</g>
+        </g>
       </Layer>
       {!vertical && bg !== "city" && bg !== "room" && bg !== "office" && <Layer cam={cam} d={2.2}><Fore bg={bg} /></Layer>}
       <Layer cam={cam} d={0}><Finish bg={bg} /></Layer>
