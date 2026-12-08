@@ -226,7 +226,7 @@
             }
           ],
           "faces": {
-            "enggang": "confused"
+            "enggang": "neutral"
           },
           "mood": "day"
         },
@@ -432,7 +432,7 @@
             }
           ],
           "faces": {
-            "enggang": "confused"
+            "enggang": "neutral"
           }
         }
       ]
@@ -1264,7 +1264,7 @@
       "shots": [
         {
           "sentence": 1,
-          "show": "peresmian sederhana di peron: kereta putih pertama berangkat dengan penumpang, pita lepas di angin",
+          "show": "peresmian sederhana di peron: kereta cepat merah-perak (C22) pertama berangkat dengan penumpang, pita lepas di angin",
           "scale": "place",
           "motion": "kereta berangkat, pita melayang",
           "transition": "cut",
@@ -1482,7 +1482,7 @@
         },
         {
           "sentence": 2,
-          "show": "kereta cepat putih melesat di jalur layang senja melewati kamera",
+          "show": "kereta cepat merah-perak (livery Komodo, C22) melesat di jalur layang senja melewati kamera",
           "scale": "place",
           "motion": "kereta melintas, angin menggoyang padi di bawah",
           "transition": "cut",

@@ -8,7 +8,7 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "007-bullet-train-half-price"
-langkah_berikutnya: "siklus 007-bullet-train-half-price: narasi terkunci; tulis 03-visual.json versi 2 (2b', hero s11-s12 pabrik gelagar) dan riset visual Whoosh (bentuk dan livery rangkaian, pilar, terowongan), lalu gate kesiapan visual; cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
+langkah_berikutnya: "siklus 007-bullet-train-half-price: 03-visual.json v2 lulus gate kesiapan visual; sesi produksi berikutnya: baca EVALUASI.md P01b dan gambar target, tulis 04-shots.tsx mulai hero s11-s12 (pabrik gelagar), lalu putaran still lewat still.mjs dan persetujuan still kreator; cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 menunggu_keputusan: null
 dibuat: 2026-11-24
@@ -73,7 +73,7 @@ Catatan: 002 tayang sebelum jendela V2 (2026-12-07) dan menggantikan judul Jawa;
 | 003-why-half-lives-on-one-island | Why Half of Indonesia Lives on One Island | tayang | 2026-11-29 | uji-V2, variasi B; master 8:12 + 2 Shorts + thumbnail dirender 2026-11-26; QA manual belum; master dan 2 Shorts terjadwal di YouTube 28 Nov 01.00, 03.00, 06.30 WIB (dicatat dari platform); 05-qa.md tidak ada |
 | 004-karhutla-who-lit-the-match | Indonesia Is Burning. Who Lit the Match? | tayang | 2026-11-30 | di luar V2; permintaan kreator; topik sensitif, wajib cek fakta sebelum publish; 05-qa.md LULUS atas keputusan kreator 2026-11-27 tanpa pemeriksaan |
 | 005-who-pays-for-new-trains | Indonesia Rejected Japan's Old Trains. Who Pays for the New Ones? (judul kerja) | tayang | 2026-12-03 | di luar V2; brief versi 2 disetujui; naskah revisi 2 disetujui 2026-11-30; angka Rp193 miliar dipakai dengan dua sumber |
-| 007-bullet-train-half-price | China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia? | naskah | | di luar V2; long-form 1 dari 3 pilar 1; riset fakta diperbaiki dari PDF World Bank (patokan US$17-21 jt tanpa lahan, kereta, bunga; pembanding total-ke-total ~2x); brief ditulis 2026-12-08 |
+| 007-bullet-train-half-price | China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia? | visual | | di luar V2; long-form 1 dari 3 pilar 1; 03-visual.json v2 lulus gate 2026-12-08; riset fakta diperbaiki dari PDF World Bank (patokan US$17-21 jt tanpa lahan, kereta, bunga; pembanding total-ke-total ~2x); brief ditulis 2026-12-08 |
 
 Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, `dianalisis`.
 
