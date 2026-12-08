@@ -731,14 +731,14 @@
         "kompleksitas": 2,
         "hierarki": 2,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 2,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s10 (2 shot). Shot 1: jalur layang di dataran dengan pilar berjajar, terbaca tapi lengang dan datar, tanpa kejadian. Shot 2: halaman pabrik dengan empat gelagar berjajar diagonal, derek, dinding seng, tumpukan baja; atap gergaji tertutup derek, label tidak tampak pada frame uji, gelagar kecil.",
+      "catatan": "Putaran 1 s10 (2 shot). Shot 1: jalur layang di dataran dengan pilar berjajar, terbaca tapi lengang dan datar, tanpa kejadian. Shot 2: halaman pabrik dengan empat gelagar berjajar diagonal, derek, dinding seng, tumpukan baja; atap gergaji tertutup derek, label tidak tampak pada frame uji, gelagar kecil. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Shot 1 lengang",
@@ -845,14 +845,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 3,
         "komposisi": 3,
         "kedalaman": 2,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s13 (2 shot). Shot 1: tampak atas satu km, 31 bentang dengan sambungan oranye menyala berurutan, petak gandum, desa, pohon, jalan; terbaca jelas. Shot 2: siklus pengangkut dan peluncur berulang, jalur bergeser tiap bentang; terbaca, belum diuji gerak.",
+      "catatan": "Putaran 1 s13 (2 shot). Shot 1: tampak atas satu km, 31 bentang dengan sambungan oranye menyala berurutan, petak gandum, desa, pohon, jalan; terbaca jelas. Shot 2: siklus pengangkut dan peluncur berulang, jalur bergeser tiap bentang; terbaca, belum diuji gerak. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Shot 1 datar, petak seragam",
@@ -954,14 +954,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s01: Burung enggang di ruang gelap menghadap jendela senja: terbaca, pemeran konsisten, tapi meja datar dan latar kosong. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3.",
+      "catatan": "Putaran 1 s01: Burung enggang di ruang gelap menghadap jendela senja: terbaca, pemeran konsisten, tapi meja datar dan latar kosong. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1008,14 +1008,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s02: Dua viaduk bendera Tiongkok dan Indonesia: simetris dan terbaca, kota latar datar tanpa tekstur, lantai bawah kosong. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3.",
+      "catatan": "Putaran 1 s02: Dua viaduk bendera Tiongkok dan Indonesia: simetris dan terbaca, kota latar datar tanpa tekstur, lantai bawah kosong. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1062,14 +1062,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s03: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s03: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1116,14 +1116,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s04: Enggang dengan bohlam di dataran: terbaca, bohlam kecil, latar menyatu dengan karakter. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3.",
+      "catatan": "Putaran 1 s04: Enggang dengan bohlam di dataran: terbaca, bohlam kecil, latar menyatu dengan karakter. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1170,14 +1170,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s05: Bukit dengan deretan pintu hitam: konsep terbaca tapi bentuk generik dan datar. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s05: Bukit dengan deretan pintu hitam: konsep terbaca tapi bentuk generik dan datar. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1224,14 +1224,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 3,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s06: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 1 (peta): latar peta baru berisi laut, pulau berbukit, pohon, pulau kecil, bayangan; penanda berbentuk pin. Dimensi lain tetap 3 atau kurang.",
+      "catatan": "Putaran 1 s06: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 1 (peta): latar peta baru berisi laut, pulau berbukit, pohon, pulau kecil, bayangan; penanda berbentuk pin. Dimensi lain tetap 3 atau kurang. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1278,14 +1278,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s07: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s07: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1332,14 +1332,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s08: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3.",
+      "catatan": "Putaran 1 s08: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1386,14 +1386,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s09: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
+      "catatan": "Putaran 1 s09: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1440,14 +1440,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 2,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s14: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "catatan": "Putaran 1 s14: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1494,14 +1494,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 2,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s15: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "catatan": "Putaran 1 s15: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1548,14 +1548,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 3,
         "komposisi": 3,
         "kedalaman": 2,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s16: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3.",
+      "catatan": "Putaran 1 s16: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1602,14 +1602,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 3,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s17: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 1 (peta): latar peta baru berisi laut, pulau berbukit, pohon, pulau kecil, bayangan; penanda berbentuk pin. Dimensi lain tetap 3 atau kurang.",
+      "catatan": "Putaran 1 s17: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 1 (peta): latar peta baru berisi laut, pulau berbukit, pohon, pulau kecil, bayangan; penanda berbentuk pin. Dimensi lain tetap 3 atau kurang. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1656,14 +1656,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 3,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s18: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 1 (peta): latar peta baru berisi laut, pulau berbukit, pohon, pulau kecil, bayangan; penanda berbentuk pin. Dimensi lain tetap 3 atau kurang. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s18: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 1 (peta): latar peta baru berisi laut, pulau berbukit, pohon, pulau kecil, bayangan; penanda berbentuk pin. Dimensi lain tetap 3 atau kurang. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1710,14 +1710,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s19: Dua kotak karton berbendera Jepang dan Tiongkok: terlalu sederhana, tanpa isi atau detail kotak, lantai kosong. Putaran 2: map diberi kertas menyembul, tab, garis jilid; masih lengang di latar dan lantai. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
+      "catatan": "Putaran 1 s19: Dua kotak karton berbendera Jepang dan Tiongkok: terlalu sederhana, tanpa isi atau detail kotak, lantai kosong. Putaran 2: map diberi kertas menyembul, tab, garis jilid; masih lengang di latar dan lantai. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1764,14 +1764,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s20: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
+      "catatan": "Putaran 1 s20: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1818,14 +1818,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 3,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s21: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3.",
+      "catatan": "Putaran 1 s21: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1872,14 +1872,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s22: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3.",
+      "catatan": "Putaran 1 s22: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1926,14 +1926,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 2,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s23: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "catatan": "Putaran 1 s23: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -1980,14 +1980,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s24: Timbangan dengan koin lawan kotak tiket di dataran: terbaca, hierarki jelas, material datar. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3.",
+      "catatan": "Putaran 1 s24: Timbangan dengan koin lawan kotak tiket di dataran: terbaca, hierarki jelas, material datar. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2034,14 +2034,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s25: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s25: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2088,14 +2088,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s26: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3.",
+      "catatan": "Putaran 1 s26: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2142,14 +2142,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s27: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s27: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2196,14 +2196,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s28: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
+      "catatan": "Putaran 1 s28: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2250,14 +2250,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s29: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4.",
+      "catatan": "Putaran 1 s29: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2304,14 +2304,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 2,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s30: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3.",
+      "catatan": "Putaran 1 s30: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2358,14 +2358,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 2,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s31: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s31: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2412,14 +2412,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 2,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s32: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "catatan": "Putaran 1 s32: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2466,14 +2466,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s33: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
+      "catatan": "Putaran 1 s33: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2520,14 +2520,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s34: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s34: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2574,14 +2574,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s35: Kereta merah-perak di jalur dataran dengan deretan ikon di bawah: terbaca, sepertiga bawah kosong dan ikon kecil. Putaran 2: lantai peron diisi dan titik penumpang diperbesar; kereta masih kecil dan dekorasi tipis. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4.",
+      "catatan": "Putaran 1 s35: Kereta merah-perak di jalur dataran dengan deretan ikon di bawah: terbaca, sepertiga bawah kosong dan ikon kecil. Putaran 2: lantai peron diisi dan titik penumpang diperbesar; kereta masih kecil dan dekorasi tipis. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2628,14 +2628,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s36: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4.",
+      "catatan": "Putaran 1 s36: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2682,14 +2682,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s37: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4.",
+      "catatan": "Putaran 1 s37: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2736,14 +2736,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s38: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3.",
+      "catatan": "Putaran 1 s38: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2790,14 +2790,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s39: Lapisan tanah dengan pipa dan kabel: terbaca, tanah datar tanpa tekstur kuat, label bertumpuk di kiri atas. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4.",
+      "catatan": "Putaran 1 s39: Lapisan tanah dengan pipa dan kabel: terbaca, tanah datar tanpa tekstur kuat, label bertumpuk di kiri atas. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2844,14 +2844,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s40: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4.",
+      "catatan": "Putaran 1 s40: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2898,14 +2898,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s41: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
+      "catatan": "Putaran 1 s41: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -2952,14 +2952,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s42: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
+      "catatan": "Putaran 1 s42: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -3006,14 +3006,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s43: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4.",
+      "catatan": "Putaran 1 s43: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Batch 3: ruang kantor diberi jendela, rak buku, jam, lukisan; map dokumen berkertas; pita celengan diganti pita tegak. Lingkungan 4. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -3060,14 +3060,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s44: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s44: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -3114,14 +3114,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s45: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s45: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -3168,14 +3168,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s46: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3.",
+      "catatan": "Putaran 1 s46: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -3222,14 +3222,14 @@
         "kompleksitas": 2,
         "hierarki": 3,
         "material": 3,
-        "cahaya": 2,
+        "cahaya": 3,
         "lingkungan": 2,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s47: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3.",
+      "catatan": "Putaran 1 s47: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 2: Slice kini punya kepala pilar, dudukan, rel dan bantalan, tiang dan kabel catenary, bayangan bawah dek; material dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
@@ -3276,14 +3276,14 @@
         "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
-        "cahaya": 3,
+        "cahaya": 4,
         "lingkungan": 4,
         "komposisi": 3,
         "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 1 s48: Enggang gembira di samping kereta: karakter kuat, kereta kecil dan latar kosong. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3.",
+      "catatan": "Putaran 1 s48: Enggang gembira di samping kereta: karakter kuat, kereta kecil dan latar kosong. Putaran 2: lantai bertekstur perspektif (FloorTex) menaikkan lingkungan ke 3. Putaran 3: lapisan semak latar depan (Fore, paralaks) menaikkan kedalaman ke 3. Batch 4: peron diberi kanopi, tiang, garis kuning, bangku, papan jalur; lingkungan 4. Batch 5: enggang diberi halo hangat, bayangan dua lapis, rumput di kaki; cahaya dan polesan 3. Dimensi cahaya (putaran dimensi): lapisan Finish (gradien arah cahaya kiri-atas, berkas cahaya, grain, vinyet) naik 1; scene siang tampak agak kabur.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",

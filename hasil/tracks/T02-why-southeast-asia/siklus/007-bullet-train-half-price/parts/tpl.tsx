@@ -87,6 +87,23 @@ const Fore: React.FC<{ bg: Bg }> = ({ bg }) => {
     </g>
   );
 };
+const Finish: React.FC<{ bg: Bg }> = ({ bg }) => {
+  const warm = bg === "dusk" ? "#ff9a6a" : "#fff0c0";
+  return (
+    <g pointerEvents="none">
+      <defs>
+        <linearGradient id="lt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor={warm} stopOpacity={0.28} /><stop offset="0.5" stopColor={warm} stopOpacity={0} /><stop offset="1" stopColor="#1d1230" stopOpacity={0.3} /></linearGradient>
+        <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" /><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.5 0" /></filter>
+        <radialGradient id="rim"><stop offset="0.55" stopColor="#000" stopOpacity={0} /><stop offset="1" stopColor="#1d1230" stopOpacity={0.35} /></radialGradient>
+      </defs>
+      <rect x={-300} y={-300} width={2520} height={1680} fill="url(#lt)" />
+      <path d="M-100 -100L420 -100L1100 1180L-100 1180Z" fill={warm} opacity={0.07} />
+      <path d="M520 -100L760 -100L1500 1180L1180 1180Z" fill={warm} opacity={0.05} />
+      <rect x={-300} y={-300} width={2520} height={1680} filter="url(#grain)" opacity={0.12} />
+      <rect x={-300} y={-300} width={2520} height={1680} fill="url(#rim)" />
+    </g>
+  );
+};
 export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; children: (c: Ctx) => React.ReactNode; motes?: boolean }> = ({ bg, zoom = [1.0, 1.06], children, motes = true }) => {
   const { t, word, vertical, dur } = useShot();
   const cam = { x: 960, y: 540, z: mix(zoom[0], zoom[1], seg(t, 0, dur + 0.5, Easing.inOut(Easing.sin))) };
@@ -97,6 +114,7 @@ export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; chi
         <g transform={vertical ? "translate(960 540) scale(0.62) translate(-960 -540)" : undefined}>{children({ t, word, vertical, dur })}</g>
       </Layer>
       {!vertical && bg !== "city" && bg !== "room" && bg !== "office" && <Layer cam={cam} d={2.2}><Fore bg={bg} /></Layer>}
+      <Layer cam={cam} d={0}><Finish bg={bg} /></Layer>
       {motes && <Layer cam={cam} d={1}><Motes t={t} n={22} seed={5} y0={80} y1={760} /></Layer>}
     </Frame>
   );
