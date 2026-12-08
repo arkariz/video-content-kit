@@ -1,0 +1,199 @@
+{
+ "_catatan": "Musik baru untuk 007 (ElevenLabs Music), bukan salinan 005. Efek khusus siklus di sfx (urutan = prioritas); sisanya dari pustaka produksi/sfx/el; pop dan whoosh otomatis. Kata cue memakai caption EN; trek ID jatuh ke awal scene (perilaku mix.mjs).",
+ "target_lufs": -14,
+ "music": {
+  "prompt": "Forward-moving investigative underscore for an explainer about building a high-speed railway in Indonesia and China: muted metallic percussion like distant construction, soft angklung-like bamboo accents, pulsing low strings and warm synth bass, steady 104 bpm, curious and focused, no vocals",
+  "length_ms": 150000,
+  "volume": 0.15
+ },
+ "mood_music": [
+  {
+   "name": "pabrik",
+   "from": "s10",
+   "to": "s18",
+   "volume": 0.16,
+   "prompt": "Minimalist assembly-line ostinato: repeating wooden and metal mallets, light hand percussion locked in a precise loop, bright and quietly impressed, 112 bpm, no vocals",
+   "length_ms": 120000
+  },
+  {
+   "name": "tanah",
+   "from": "s22",
+   "to": "s28",
+   "volume": 0.15,
+   "prompt": "Restrained tension: low pulsing synth bass, sparse bamboo knocks and a soft clock-like tick, slowly thickening but never dramatic, 84 bpm, no vocals",
+   "length_ms": 90000
+  },
+  {
+   "name": "utang",
+   "from": "s39",
+   "to": "s43",
+   "volume": 0.14,
+   "prompt": "Sober and heavy underscore: slow solo cello over soft felt piano chords, long pauses, serious but not tragic, 70 bpm, no vocals",
+   "length_ms": 75000
+  },
+  {
+   "name": "penutup",
+   "from": "s44",
+   "to": "s47",
+   "volume": 0.16,
+   "prompt": "Reflective closing theme: warm felt piano and gentle bamboo accents over a soft distant rail rhythm, open and thoughtful, 88 bpm, no vocals",
+   "length_ms": 70000
+  }
+ ],
+ "sfx": {
+  "kereta-lewat": {
+   "prompt": "Modern high-speed electric train passing close by on an elevated viaduct, smooth rising and falling air rush, no horn",
+   "seconds": 3
+  },
+  "gelagar": {
+   "prompt": "Huge concrete bridge beam being lowered and settling onto bearings, deep heavy low thud with short metallic clank",
+   "seconds": 1.5
+  },
+  "hidrolik": {
+   "prompt": "Industrial hydraulic press hiss and steel formwork opening with a low mechanical groan",
+   "seconds": 2
+  },
+  "tetes": {
+   "prompt": "Water dripping inside a damp tunnel, a few slow drips echoing softly",
+   "seconds": 2
+  },
+  "peron": {
+   "prompt": "Quiet modern train station platform ambience, soft crowd murmur, distant rolling suitcase wheels, no announcements",
+   "seconds": 4
+  }
+ },
+ "cues": [
+  {
+   "scene": "s01",
+   "word": "riding",
+   "sfx": "kereta-lewat",
+   "vol": 0.3
+  },
+  {
+   "scene": "s02",
+   "word": "side",
+   "sfx": "thud",
+   "vol": 0.4
+  },
+  {
+   "scene": "s08",
+   "word": "bill",
+   "sfx": "register",
+   "vol": 0.4
+  },
+  {
+   "scene": "s11",
+   "word": "casts",
+   "sfx": "hidrolik",
+   "vol": 0.4
+  },
+  {
+   "scene": "s11",
+   "word": "tonnes",
+   "sfx": "gelagar",
+   "vol": 0.45
+  },
+  {
+   "scene": "s12",
+   "word": "rolls",
+   "sfx": "truck",
+   "vol": 0.3
+  },
+  {
+   "scene": "s12",
+   "word": "sets",
+   "sfx": "gelagar",
+   "vol": 0.5
+  },
+  {
+   "scene": "s13",
+   "word": "again",
+   "sfx": "tick",
+   "vol": 0.3
+  },
+  {
+   "scene": "s19",
+   "word": "guarantee",
+   "sfx": "stamp",
+   "vol": 0.5
+  },
+  {
+   "scene": "s20",
+   "word": "picked",
+   "sfx": "flip",
+   "vol": 0.4
+  },
+  {
+   "scene": "s23",
+   "word": "moved",
+   "sfx": "thud",
+   "vol": 0.35
+  },
+  {
+   "scene": "s26",
+   "word": "shale",
+   "sfx": "tetes",
+   "vol": 0.4
+  },
+  {
+   "scene": "s27",
+   "word": "tax",
+   "sfx": "coin",
+   "vol": 0.4
+  },
+  {
+   "scene": "s28",
+   "word": "interest",
+   "sfx": "coins",
+   "vol": 0.4
+  },
+  {
+   "scene": "s29",
+   "word": "opened",
+   "sfx": "chime",
+   "vol": 0.4
+  },
+  {
+   "scene": "s34",
+   "word": "running",
+   "sfx": "kereta-lewat",
+   "vol": 0.45
+  },
+  {
+   "scene": "s35",
+   "word": "weekday",
+   "sfx": "peron",
+   "vol": 0.25
+  },
+  {
+   "scene": "s36",
+   "word": "passengers",
+   "sfx": "counter",
+   "vol": 0.35
+  },
+  {
+   "scene": "s39",
+   "word": "lost",
+   "sfx": "thud",
+   "vol": 0.3
+  },
+  {
+   "scene": "s41",
+   "word": "handed",
+   "sfx": "paper",
+   "vol": 0.4
+  },
+  {
+   "scene": "s43",
+   "word": "year",
+   "sfx": "coin",
+   "vol": 0.4
+  },
+  {
+   "scene": "s48",
+   "word": "watch",
+   "sfx": "chime",
+   "vol": 0.3
+  }
+ ]
+}
