@@ -1,0 +1,183 @@
+// T02-007: primitif adegan umum untuk scene di luar hero (diagram biaya, ruang, peron, peta). Gaya sama: bidang datar bertingkat, cahaya kiri atas.
+import React from "react";
+import { Easing } from "remotion";
+import { Frame, Layer, R, mix, seg, useShot } from "@r3";
+import { Shade, Sky, FarCity, Tones, f1, rr } from "@r3/art";
+import { Enggang } from "@r3/cast/T02";
+import { LIGHT, Girder, Motes, Steam, Worker, poly } from "./pabrik";
+import { Plain } from "./via";
+
+export const tw = (x: number, fb: number) => (Number.isFinite(x) ? x : fb);
+export const GOLD: Tones = ["#7a5410", "#b98a1e", "#e9b949", "#fff0b0"];
+export const RED: Tones = ["#6a1410", "#a8231c", "#e2482f", "#f58a5a"];
+export const SILV: Tones = ["#4a5562", "#8d97a6", "#d6dee3", "#ffffff"];
+export const WOOD: Tones = ["#4a2a10", "#7a4a28", "#a8703c", "#d8a068"];
+export const PAPER: Tones = ["#b8a070", "#d8c490", "#f3e6c4", "#fffaf0"];
+export const TEAL_T: Tones = ["#0f3f3b", "#17544f", "#2c8c86", "#7fd0c8"];
+export const INDIGO: Tones = ["#1c1f4a", "#2c2456", "#3b2f7a", "#6a5fb8"];
+
+export type Bg = "dusk" | "day" | "room" | "office" | "map" | "soil" | "platform" | "city";
+export type Ctx = { t: number; word: (w: string, n?: number) => number; vertical: boolean; dur: number };
+
+const Room: React.FC<{ wall: string; floor: string; stripe?: string; split?: number }> = ({ wall, floor, stripe = "#00000012", split = 760 }) => (
+  <g>
+    <rect x={-300} y={-300} width={2600} height={1800} fill={wall} />
+    {Array.from({ length: 40 }, (_, i) => <rect key={i} x={-300 + i * 70} y={0} width={34} height={split} fill={stripe} />)}
+    <rect x={-300} y={split} width={2600} height={700} fill={floor} />
+    <rect x={-300} y={split} width={2600} height={16} fill="#00000022" />
+  </g>
+);
+
+export const Background: React.FC<{ bg: Bg; t: number }> = ({ bg, t }) => {
+  if (bg === "dusk") return <g><Sky t={t} /><FarCity x0={-500} x1={2500} base={800} seed={21} fill="#4c3a86" hi="#e0868a" t={t} gap={[930, 1180]} /><rect x={-300} y={800} width={2600} height={600} fill="#3b1f5e" /><rect x={-300} y={800} width={2600} height={10} fill="#f3a15f" opacity={0.6} /></g>;
+  if (bg === "day") return <Plain t={t} horizon={430} />;
+  if (bg === "room") return <Room wall="#f3d9a8" floor="#b9845a" stripe="#e8c88e88" />;
+  if (bg === "office") return <Room wall="#cfd8dc" floor="#8a7358" stripe="#b8c4ca88" split={780} />;
+  if (bg === "platform") return <g><Plain t={t} horizon={500} /><rect x={-300} y={720} width={2600} height={700} fill="#cdb488" /><rect x={-300} y={720} width={2600} height={26} fill="#fff6dc" /><rect x={-300} y={746} width={2600} height={10} fill="#a8895c" /></g>;
+  if (bg === "city") return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#e6edf0" /><rect x={-300} y={-300} width={2600} height={760} fill="#d6e3ea" />{Array.from({ length: 16 }, (_, i) => <rect key={i} x={i * 130 - 60} y={300 + R(i, 3) * 220} width={110} height={700} fill={i % 2 ? "#a9b6c0" : "#8d97a6"} opacity={0.8} />)}<rect x={-300} y={800} width={2600} height={600} fill="#b9b3a8" /></g>;
+  if (bg === "soil") return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#a8815a" />{Array.from({ length: 36 }, (_, i) => <ellipse key={i} cx={R(i, 1) * 2400 - 200} cy={R(i, 2) * 1400 - 200} rx={30 + R(i, 3) * 90} ry={10 + R(i, 4) * 30} fill={i % 2 ? "#946c46" : "#b8946a"} opacity={0.5} />)}</g>;
+  return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#f3e6c4" />{[[300, 260, 520, 180], [1300, 700, 480, 200], [900, 120, 400, 120]].map(([x, y, w, h], i) => <ellipse key={i} cx={x} cy={y} rx={w} ry={h} fill="#e8d3a8" opacity={0.7} />)}<path d="M-100 820C300 700 700 900 1100 780S1700 700 2100 820V1200H-100Z" fill="#bfe0d6" opacity={0.7} /></g>;
+};
+
+/** Pembungkus adegan: latar, kamera pelan, dan tata ulang untuk 9:16. */
+export const Sc: React.FC<{ bg: Bg; zoom?: [number, number]; focus?: number; children: (c: Ctx) => React.ReactNode; motes?: boolean }> = ({ bg, zoom = [1.0, 1.06], children, motes = true }) => {
+  const { t, word, vertical, dur } = useShot();
+  const cam = { x: 960, y: 540, z: mix(zoom[0], zoom[1], seg(t, 0, dur + 0.5, Easing.inOut(Easing.sin))) };
+  return (
+    <Frame vignette={0.4}>
+      <Layer cam={cam} d={0}><Background bg={bg} t={t} /></Layer>
+      <Layer cam={cam} d={1}>
+        <g transform={vertical ? "translate(960 540) scale(0.62) translate(-960 -540)" : undefined}>{children({ t, word, vertical, dur })}</g>
+      </Layer>
+      {motes && <Layer cam={cam} d={1}><Motes t={t} n={22} seed={5} y0={80} y1={760} /></Layer>}
+    </Frame>
+  );
+};
+
+/* ------------------------------ benda ------------------------------ */
+export const Flag: React.FC<{ x: number; y: number; kind: "cn" | "id" | "eu" | "jp"; s?: number; t?: number }> = ({ x, y, kind, s = 1, t = 0 }) => {
+  const w = 120, h = 80, wave = Math.sin(t * 3) * 4;
+  return (
+    <g transform={`translate(${f1(x)} ${f1(y)}) scale(${s})`}>
+      <rect x={-4} y={0} width={8} height={170} fill="#a9b6c0" />
+      <g transform={`translate(4 6) skewY(${wave * 0.5})`}>
+        {kind === "cn" && <g><rect width={w} height={h} fill="#d52b1e" /><path d="M24 14l5 14h15l-12 9 5 14-13-9-13 9 5-14-12-9h15z" fill="#ffd23f" /></g>}
+        {kind === "id" && <g><rect width={w} height={h / 2} fill="#d52b1e" /><rect y={h / 2} width={w} height={h / 2} fill="#fffaf0" /></g>}
+        {kind === "jp" && <g><rect width={w} height={h} fill="#fffaf0" /><circle cx={w / 2} cy={h / 2} r={20} fill="#d52b1e" /></g>}
+        {kind === "eu" && <g><rect width={w} height={h} fill="#2c4a9a" />{Array.from({ length: 12 }, (_, i) => <circle key={i} cx={w / 2 + Math.cos((i / 12) * 6.283) * 24} cy={h / 2 + Math.sin((i / 12) * 6.283) * 24} r={3.4} fill="#ffd23f" />)}</g>}
+      </g>
+    </g>
+  );
+};
+
+/** Potongan jalur 1 km di atas pilar. */
+export const Slice: React.FC<{ x: number; base: number; w?: number; flag?: "cn" | "id" | "eu" | "jp"; t?: number; glow?: number; load?: number }> = ({ x, base, w = 520, flag, t = 0, glow = 0, load = 0 }) => (
+  <g>
+    <ellipse cx={x + w / 2} cy={base + 6} rx={w * 0.62} ry={14} fill="#1d1230" opacity={0.35} />
+    {[0.12, 0.5, 0.88].map((k, i) => <Shade key={i} d={rr(x + w * k - 22, base - 200, 44, 200, 6, 2)} tones={["#3f382f", "#5e5446", "#8c8070", "#c9bba0"]} L={LIGHT} s={[2, 4, 3]} />)}
+    <Shade d={rr(x - 10, base - 262, w + 20, 62, 10, 6)} tones={["#5e5446", "#85796a", "#b9ab95", "#fff1d6"]} L={LIGHT} s={[4, 8, 6]} />
+    <path d={`M${x} ${base - 270}H${x + w}M${x} ${base - 280}H${x + w}`} stroke="#3a3f4a" strokeWidth={4} />
+    {Array.from({ length: 22 }, (_, i) => <path key={i} d={`M${x + 12 + i * (w / 22)} ${base - 280}V${base - 268}`} stroke="#5e5446" strokeWidth={5} />)}
+    {glow > 0 && <rect x={x - 10} y={base - 262} width={w + 20} height={62} rx={10} fill="#7fd0c8" opacity={0.35 * glow} />}
+    {flag && <Flag x={x + 6} y={base - 450} kind={flag} t={t} />}
+    {load > 0 && <rect x={x + 20} y={base - 262 - load} width={w - 40} height={load} fill="#e9b949" opacity={0.0} />}
+  </g>
+);
+
+/** Tumpukan kotak biaya; n = jumlah satuan, h per satuan dalam piksel. */
+export const Stack: React.FC<{ x: number; base: number; n: number; unit?: number; w?: number; tones?: Tones; shown?: number; glowFrom?: number; t?: number }> = ({ x, base, n, unit = 14, w = 110, tones = GOLD, shown = 1, glowFrom, t = 0 }) => {
+  const k = Math.max(0, Math.min(n, Math.round(n * shown)));
+  return (
+    <g>
+      {Array.from({ length: k }, (_, i) => {
+        const y = base - (i + 1) * unit, dx = ((i * 7) % 5) - 2, glow = glowFrom !== undefined && i >= glowFrom;
+        return <g key={i}><rect x={x + dx} y={y} width={w} height={unit - 1.5} rx={3} fill={i % 2 ? tones[2] : tones[1]} /><rect x={x + dx} y={y} width={w} height={3} fill={tones[3]} opacity={0.8} />{glow && <rect x={x + dx} y={y} width={w} height={unit - 1.5} rx={3} fill="#7fd0c8" opacity={0.35 + 0.25 * Math.sin(t * 4 + i)} />}</g>;
+      })}
+    </g>
+  );
+};
+
+export const Hornbill: React.FC<{ x: number; y: number; s?: number; t: number; expr?: "neutral" | "happy" | "shock" | "sad" | "confused" | "smug" | "calm" | "stern" | "idea"; flip?: boolean; pose?: "idle" | "cheer" | "walk" }> = ({ x, y, s = 1.2, t, expr = "neutral", flip, pose }) => (
+  <g><ellipse cx={x} cy={y + 8} rx={110 * s} ry={14 * s} fill="#1d1230" opacity={0.3} /><Enggang x={x} y={y} s={s} t={t} expr={expr} flip={flip} pose={pose} /></g>
+);
+
+export const Cake: React.FC<{ x: number; base: number; s?: number }> = ({ x, base, s = 1 }) => (
+  <g transform={`translate(${f1(x)} ${f1(base)}) scale(${s})`}>
+    <ellipse cx={0} cy={6} rx={170} ry={14} fill="#1d1230" opacity={0.25} />
+    {[[170, 70, 0], [124, 62, -70], [80, 56, -132]].map(([w, h, y], i) => <g key={i}><Shade d={rr(-w, y - h, w * 2, h, 14, 6)} tones={["#c9a28a", "#e8c8b0", "#fff1e0", "#ffffff"]} L={LIGHT} s={[3, 7, 5]} /><path d={`M${-w} ${y - h + 16}Q${-w / 2} ${y - h + 34} 0 ${y - h + 16}T${w} ${y - h + 16}`} stroke="#f2b8c6" strokeWidth={8} fill="none" /></g>)}
+    <circle cx={0} cy={-158} r={14} fill="#e2482f" /><circle cx={-5} cy={-163} r={4} fill="#fff" opacity={0.8} />
+  </g>
+);
+
+export const Coin: React.FC<{ x: number; y: number; r?: number; rot?: number; label?: string }> = ({ x, y, r = 30, rot = 0, label = "$" }) => (
+  <g transform={`translate(${f1(x)} ${f1(y)}) rotate(${rot})`}><circle r={r} fill="#b98a1e" /><circle r={r * 0.85} fill="#e9b949" /><circle r={r * 0.85} fill="none" stroke="#fff0b0" strokeWidth={3} opacity={0.7} /><text textAnchor="middle" y={r * 0.3} fontSize={r * 0.9} fontWeight={900} fill="#7a5410" fontFamily="Avenir Next, Arial">{label}</text></g>
+);
+
+export const Ledger: React.FC<{ x: number; y: number; s?: number; open?: number; tilt?: number; thick?: number }> = ({ x, y, s = 1, open = 1, tilt = 0, thick = 1 }) => (
+  <g transform={`translate(${f1(x)} ${f1(y)}) rotate(${tilt}) scale(${s})`}>
+    <ellipse cx={0} cy={30} rx={190} ry={14} fill="#1d1230" opacity={0.25} />
+    <Shade d={rr(-180, -20 - 30 * thick, 360, 50 + 30 * thick, 8, 8)} tones={["#2c1a10", "#4a2a18", "#7a4a28", "#b8803c"]} L={LIGHT} s={[3, 7, 5]} />
+    <path d={`M-170 ${-20 - 30 * thick}Q-85 ${-50 - 30 * thick * open} 0 ${-20 - 30 * thick}Q85 ${-50 - 30 * thick * open} 170 ${-20 - 30 * thick}V${-20 - 30 * thick + 8}H-170Z`} fill="#fffaf0" />
+    {Array.from({ length: 5 }, (_, i) => <path key={i} d={`M${-150 + i * 8} ${-26 - 30 * thick}h${120 - i * 6}M${30 + i * 8} ${-26 - 30 * thick}h${120 - i * 6}`} stroke="#a89a80" strokeWidth={2} opacity={0.6} />)}
+  </g>
+);
+
+export const Balance: React.FC<{ x: number; y: number; tilt: number; left?: React.ReactNode; right?: React.ReactNode; w?: number }> = ({ x, y, tilt, left, right, w = 300 }) => {
+  const a = (tilt * Math.PI) / 180, lx = -Math.cos(a) * w, ly = -Math.sin(a) * w, rx = Math.cos(a) * w, ry = Math.sin(a) * w;
+  return (
+    <g transform={`translate(${f1(x)} ${f1(y)})`}>
+      <ellipse cx={0} cy={330} rx={120} ry={16} fill="#1d1230" opacity={0.3} />
+      <Shade d="M-18 330V0H18V330Z" tones={["#3a3f4a", "#4a5562", "#8d97a6", "#d6dee3"]} L={LIGHT} s={[2, 4, 3]} />
+      <path d={`M${f1(lx)} ${f1(ly)}L${f1(rx)} ${f1(ry)}`} stroke="#d6dee3" strokeWidth={14} strokeLinecap="round" /><circle r={20} fill="#e9b949" />
+      {[[lx, ly, left], [rx, ry, right]].map(([px, py, ch], i) => <g key={i} transform={`translate(${f1(px as number)} ${f1(py as number)})`}><path d="M0 0L-70 150M0 0L70 150" stroke="#a9b6c0" strokeWidth={3} /><Shade d="M-90 150H90Q80 190 0 190Q-80 190 -90 150Z" tones={["#5e5446", "#8c8070", "#cdbfa5", "#fff1d6"]} L={LIGHT} s={[3, 6, 4]} /><g transform="translate(0 150)">{ch as React.ReactNode}</g></g>)}
+    </g>
+  );
+};
+
+export const Calendar: React.FC<{ x: number; y: number; text: string; s?: number; torn?: number }> = ({ x, y, text, s = 1, torn = 0 }) => (
+  <g transform={`translate(${f1(x)} ${f1(y)}) scale(${s})`}>
+    <Shade d={rr(-110, -130, 220, 260, 12, 12)} tones={["#8a1e1a", "#c2392c", "#fffaf0", "#ffffff"]} L={LIGHT} s={[3, 6, 4]} />
+    <rect x={-110} y={-130} width={220} height={56} rx={12} fill="#c2392c" /><text textAnchor="middle" y={30} fontSize={64} fontWeight={900} fill="#2c2456" fontFamily="Avenir Next, Arial">{text}</text>
+    {torn > 0 && <g transform={`translate(${torn * 130} ${-torn * 180}) rotate(${torn * 40})`} opacity={1 - torn}><rect x={-110} y={-130} width={220} height={260} fill="#fffaf0" stroke="#c9bba0" /></g>}
+  </g>
+);
+
+export const Station: React.FC<{ x: number; base: number; w?: number; h?: number; tones?: Tones }> = ({ x, base, w = 420, h = 200, tones = ["#5e5446", "#85796a", "#cdbfa5", "#fff1d6"] }) => (
+  <g>
+    <Shade d={rr(x, base - h, w, h, 10, 4)} tones={tones} L={LIGHT} s={[3, 7, 5]} />
+    <path d={`M${x - 20} ${base - h}Q${x + w / 2} ${base - h - h * 0.6} ${x + w + 20} ${base - h}Z`} fill="#6f7e8c" /><path d={`M${x - 20} ${base - h}Q${x + w / 2} ${base - h - h * 0.6} ${x + w + 20} ${base - h}`} fill="none" stroke="#d6dee3" strokeWidth={5} />
+    {Array.from({ length: Math.max(2, Math.floor(w / 90)) }, (_, i) => <rect key={i} x={x + 24 + i * 90} y={base - h * 0.78} width={52} height={h * 0.5} rx={4} fill="#fff1c9" opacity={0.95} />)}
+  </g>
+);
+
+/** Kereta cepat merah-perak (livery Komodo), tampak samping. */
+export const Train: React.FC<{ x: number; base: number; len?: number; s?: number }> = ({ x, base, len = 760, s = 1 }) => (
+  <g transform={`translate(${f1(x)} ${f1(base)}) scale(${s})`}>
+    <ellipse cx={len / 2} cy={6} rx={len * 0.56} ry={12} fill="#1d1230" opacity={0.3} />
+    <Shade d={`M0 0V-120Q0 -150 40 -154H${len - 180}Q${len - 40} -150 ${len} -70Q${len + 10} -30 ${len - 20} 0Z`} tones={SILV} L={LIGHT} s={[3, 8, 6]}>
+      <rect x={0} y={-80} width={len} height={24} fill="#e2482f" /><rect x={0} y={-56} width={len} height={8} fill="#a8231c" />
+      {Array.from({ length: Math.floor((len - 200) / 90) }, (_, i) => <rect key={i} x={50 + i * 90} y={-138} width={60} height={34} rx={8} fill="#2b3a52" />)}
+      <path d={`M${len - 150} -146Q${len - 40} -140 ${len - 10} -76L${len - 150} -90Z`} fill="#2b3a52" />
+    </Shade>
+    <path d={`M0 -154H${len - 180}`} stroke="#fff" strokeWidth={4} opacity={0.8} />
+    {[0.12, 0.3, 0.7, 0.88].map((k, i) => <circle key={i} cx={len * k} cy={-4} r={14} fill="#23232c" />)}
+  </g>
+);
+
+export const Dots: React.FC<{ x: number; y: number; n: number; shown: number; cols?: number; gap?: number; color?: string }> = ({ x, y, n, shown, cols = 10, gap = 34, color = "#ff9f43" }) => (
+  <g>{Array.from({ length: n }, (_, i) => { const p = seg(shown * n, i - 0.5, i + 0.5); const cx = x + (i % cols) * gap, cy = y + Math.floor(i / cols) * gap; return <g key={i} opacity={p} transform={`translate(${f1(cx)} ${f1(cy)}) scale(${0.4 + 0.6 * p})`}><circle cy={-12} r={7} fill="#d9a07a" /><rect x={-8} y={-4} width={16} height={22} rx={7} fill={color} /></g>; })}</g>
+);
+
+export const Pill2: React.FC<{ x: number; y: number; text: string; bg?: string; fg?: string; size?: number; p?: number }> = ({ x, y, text, bg = "#fffaf0", fg = "#2c2456", size = 34, p = 1 }) => (
+  <g transform={`translate(${f1(x)} ${f1(y)}) scale(${p})`} opacity={Math.min(1, p * 2)}><rect x={-text.length * size * 0.32 - 20} y={-size * 0.8} width={text.length * size * 0.64 + 40} height={size * 1.5} rx={size * 0.4} fill={bg} /><text textAnchor="middle" y={size * 0.25} fontSize={size} fontWeight={800} fill={fg} fontFamily="Avenir Next, Arial">{text}</text></g>
+);
+
+export const Tree: React.FC<{ x: number; base: number; s?: number }> = ({ x, base, s = 1 }) => (
+  <g transform={`translate(${f1(x)} ${f1(base)}) scale(${s})`}><rect x={-6} y={-40} width={12} height={40} fill="#5a4630" /><circle cy={-60} r={36} fill="#3f7a68" /><circle cx={-10} cy={-70} r={18} fill="#8fc496" opacity={0.7} /></g>
+);
+
+export const House: React.FC<{ x: number; base: number; s?: number; w?: number }> = ({ x, base, s = 1, w = 90 }) => (
+  <g transform={`translate(${f1(x)} ${f1(base)}) scale(${s})`}><rect x={0} y={-w * 0.55} width={w} height={w * 0.55} fill="#b08a62" /><polygon points={`${-8},${-w * 0.55} ${w / 2},${-w * 0.95} ${w + 8},${-w * 0.55}`} fill="#a5421f" /><rect x={w * 0.4} y={-w * 0.3} width={w * 0.2} height={w * 0.3} fill="#5a3a20" /></g>
+);
+
+export { Girder, Steam, Worker, poly, Frame };

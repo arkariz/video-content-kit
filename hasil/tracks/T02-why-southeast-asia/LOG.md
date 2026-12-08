@@ -119,3 +119,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 putaran still 7 (s11) dan 4 (s12) ditutup: skor 3 (s11 hierarki 4, s12 lingkungan 4), lulus false; menunggu arahan kreator setelah melihat still.
 - 2026-12-08: Kreator menyetujui still hero s11 dan s12 dengan pengecualian skor 3 (pengecualian_kreator di 04-still.json); sudut dinding 50 derajat diterima. Scene lain (s01-s10, s13-s48) belum punya 04-shots.tsx.
 - 2026-12-08: 007 s10 dan s13 ditulis (TTS EN s10, s13; FlyShot, YardShot, KmShot, CycleShot); putaran still pertama skor 2-3, lulus false. Scene s01-s09, s14-s48, thumbS1, thumbS2 belum.
+2026-12-08 | T02 siklus 007: 44 scene baru ditulis (pustaka tpl/lain, s14/s15), putaran still 9 skor 2-3, lulus=false; EN TTS dan caption selesai; menunggu putaran perbaikan dan persetujuan kreator

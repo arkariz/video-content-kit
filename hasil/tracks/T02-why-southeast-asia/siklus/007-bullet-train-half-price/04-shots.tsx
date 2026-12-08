@@ -2,11 +2,14 @@
 // Spesifikasi: 03-visual.json v2 (s11, s12), klaim C07 dan C23. Cahaya kunci: matahari pagi dari kiri atas.
 import React from "react";
 import { Easing } from "remotion";
-import { Frame, Layer, clamp, defineShots, mix, seg, shot, useShot } from "@r3";
-import { RoofCorner } from "@r3/art";
+import { Frame, Layer, R, clamp, defineShots, mix, seg, shot, useShot } from "@r3";
+import { RoofCorner, Shade, f1 } from "@r3/art";
+import { Enggang } from "@r3/cast/T02";
+import { LAIN } from "./parts/lain";
 import { Carrier, Launcher, Pier, Plain } from "./parts/via";
 import { Cone, Girder, HallBack, HallFar, Motes, MouldBack, MouldFront, OverheadCrane, RailBed, RebarStack, Steam, Vehicle, Worker, poly, proj } from "./parts/pabrik";
 
+const YELT: [string, string, string, string] = ["#6e4a10", "#a5741f", "#d9a33c", "#ffe29a"];
 const tw = (x: number, fb: number) => (Number.isFinite(x) ? x : fb);
 
 const Floor: React.FC<{ t: number }> = ({ t }) => (
@@ -331,7 +334,169 @@ const CycleShot: React.FC = () => {
   );
 };
 
+/* ---------------- s14: terowongan ---------------- */
+const Hill: React.FC<{ x: number; base: number; w: number; h: number; tones: [string, string, string]; seed: number }> = ({ x, base, w, h, tones, seed }) => {
+  const pts = Array.from({ length: 9 }, (_, i) => [x + (i / 8) * w, base - Math.sin((i / 8) * Math.PI) * h * (0.8 + R(seed + i, 1) * 0.25)] as [number, number]);
+  const d = "M" + x + " " + base + pts.map((q) => `L${f1(q[0])} ${f1(q[1])}`).join("") + `L${x + w} ${base}Z`;
+  return <g><path d={d} fill={tones[1]} /><path d={d} fill={tones[2]} transform="translate(-14 -10)" clipPath={undefined} opacity={0.0} /><path d={`M${x} ${base}` + pts.slice(0, 5).map((q) => `L${f1(q[0] + 12)} ${f1(q[1] + 18)}`).join("") + `L${x + w * 0.5} ${base}Z`} fill={tones[0]} opacity={0.55} /></g>;
+};
+
+const PortalShot: React.FC = () => {
+  const { t, dur, vertical } = useShot();
+  const cam = { x: 960, y: 560, z: mix(1.0, 1.12, seg(t, 0, dur + 0.5, Easing.inOut(Easing.sin))) };
+  const lit = Math.floor(t / 0.18);
+  return (
+    <Frame vignette={0.4}>
+      <Layer cam={cam} d={0}><Plain t={t} horizon={420} /></Layer>
+      <Layer cam={cam} d={0.4}>
+        <Hill x={-200} base={620} w={1100} h={330} tones={["#6aa090", "#a5c9b4", "#cfe3c4"]} seed={3} /><Hill x={900} base={640} w={1300} h={380} tones={["#5c9686", "#9bc3ac", "#c8dfbc"]} seed={8} />
+      </Layer>
+      <Layer cam={cam} d={0.8}>
+        <Hill x={300} base={880} w={1300} h={560} tones={["#3f7a68", "#6fa68a", "#a8cf9c"]} seed={14} />
+        {[[420, 600], [520, 660], [1500, 640], [1620, 700], [380, 760]].map(([x, y], i) => <g key={i}><rect x={x - 5} y={y} width={10} height={34} fill="#5a4630" /><circle cx={x} cy={y - 10} r={30 + (i % 2) * 8} fill={i % 2 ? "#3f7a68" : "#4f8f70"} /><circle cx={x - 8} cy={y - 18} r={14} fill="#8fc496" opacity={0.7} /></g>)}
+      </Layer>
+      <Layer cam={cam} d={1}>
+        <g transform={vertical ? "translate(960 540) scale(0.9) translate(-960 -540)" : undefined}>
+          <path d={poly([[640, 900], [1280, 900], [1260, 520], [660, 520]])} fill="#8f8576" />
+          <path d="M600 920V560Q600 340 960 340Q1320 340 1320 560V920Z" fill="#cdbfa5" /><path d="M600 920V560Q600 340 960 340Q1320 340 1320 560V920Z" fill="none" stroke="#fff6dc" strokeWidth={6} opacity={0.7} />
+          <path d="M690 920V570Q690 410 960 410Q1230 410 1230 570V920Z" fill="#1d1812" />
+          {Array.from({ length: 9 }, (_, i) => { const k = i / 9, w = mix(540, 70, k), top = mix(410, 560, k), bot = mix(920, 600, k); const on = i < lit; return <g key={i}><path d={`M${960 - w / 2} ${bot}V${top + 40}Q${960 - w / 2} ${top} 960 ${top}Q${960 + w / 2} ${top} ${960 + w / 2} ${top + 40}V${bot}Z`} fill="none" stroke="#3a2e22" strokeWidth={4} opacity={0.6} />{on && <circle cx={960} cy={top + 8} r={mix(16, 5, k)} fill="#fff1c9" opacity={0.95} />}{on && <ellipse cx={960} cy={top + 30} rx={mix(70, 14, k)} ry={mix(30, 6, k)} fill="#ffe29a" opacity={0.22} />}</g>; })}
+          {[0, 1].map((r) => <path key={r} d={`M${870 + r * 180} 920L${950 + r * 20} 600`} stroke="#a9b6c0" strokeWidth={6} />)}
+          {Array.from({ length: 10 }, (_, i) => { const k = i / 10, y = mix(910, 610, k), w = mix(200, 40, k); return <path key={i} d={`M${960 - w / 2} ${y}H${960 + w / 2}`} stroke="#5e5446" strokeWidth={mix(10, 3, k)} />; })}
+          <path d="M580 920L1340 920L1360 960L560 960Z" fill="#a8926c" />
+          <rect x={640} y={380} width={640} height={26} fill="#6f7e8c" opacity={0.0} />
+        </g>
+      </Layer>
+      <Layer cam={cam} d={1.0}><Motes t={t} n={22} seed={31} y0={80} y1={800} /></Layer>
+    </Frame>
+  );
+};
+
+const TbmShot: React.FC = () => {
+  const { t, word, vertical, dur } = useShot();
+  const tDay = tw(word("day"), 4.0);
+  const adv = seg(t, 0.2, dur + 0.5, Easing.linear);
+  const mx = mix(900, 1180, adv), step = Math.floor(adv * 14);
+  const g = vertical ? "translate(960 540) rotate(-30) scale(0.62) translate(-960 -540)" : undefined;
+  void tDay;
+  return (
+    <Frame vignette={0.35}>
+      <Layer cam={{ x: 960, y: 540, z: 1 }} d={1}>
+        <g transform={g}>
+          <rect x={-800} y={-400} width={3600} height={2000} fill="#a8815a" />
+          {Array.from({ length: 40 }, (_, i) => <ellipse key={i} cx={R(i, 1) * 2400 - 200} cy={R(i, 2) * 1400 - 200} rx={30 + R(i, 3) * 90} ry={10 + R(i, 4) * 30} fill={i % 2 ? "#946c46" : "#b8946a"} opacity={0.5} />)}
+          <path d="M-800 40H2800V250H-800Z" fill="#e0c27a" opacity={0.9} />
+          <path d="M-800 250H2800" stroke="#7a5a38" strokeWidth={6} />
+          {/* tabung terowongan */}
+          <rect x={-800} y={330} width={3600} height={300} fill="#1d1812" />
+          {Array.from({ length: 60 }, (_, i) => { const x = -300 + i * 56, done = x < mx - 230; return done ? <g key={i}><rect x={x} y={318} width={44} height={324} fill="#b9ab95" /><rect x={x} y={318} width={44} height={324} fill="none" stroke="#6b6050" strokeWidth={3} /><rect x={x} y={318} width={44} height={10} fill="#fff6dc" opacity={0.7} />{i % 4 === 0 && <rect x={x + 4} y={630} width={36} height={10} fill="#8f8576" />}</g> : null; })}
+          <path d="M-800 590H2800" stroke="#a9b6c0" strokeWidth={8} /><path d="M-800 604H2800" stroke="#5e5446" strokeWidth={5} />
+          {Array.from({ length: 7 }, (_, i) => { const x = 40 + i * 200; return <g key={i}><rect x={x} y={326} width={8} height={26} fill="#3a3f4a" /><circle cx={x + 4} cy={362} r={9} fill="#fff1c9" /><ellipse cx={x + 4} cy={420} rx={60} ry={36} fill="#ffe29a" opacity={0.12} /></g>; })}
+          {/* lori */}
+          <g transform={`translate(${mx - 640} 0)`}><Shade d="M0 540H150V586H0Z" tones={YELT} L={[-0.6, -0.8]} s={[2, 4, 3]} /><circle cx={30} cy={596} r={12} fill="#23232c" /><circle cx={120} cy={596} r={12} fill="#23232c" /></g>
+          {/* mesin gali */}
+          <g transform={`translate(${mx} 0)`}>
+            <Shade d="M-420 350H0V612H-420Z" tones={["#6e4a10", "#a5741f", "#d9a33c", "#ffe29a"]} L={[-0.6, -0.8]} s={[3, 7, 4]} />
+            <rect x={-420} y={350} width={420} height={30} fill="#3a3f4a" />
+            {[-330, -250, -170, -90].map((x) => <rect key={x} x={x} y={380} width={10} height={230} fill="#6e4a10" opacity={0.5} />)}
+            <rect x={-300} y={280} width={150} height={70} fill="#6f7e8c" /><rect x={-300} y={280} width={150} height={8} fill="#d6dee3" />
+            <Shade d="M0 330H70V630H0Z" tones={["#1d2129", "#2b303b", "#4a5562", "#a9b6c0"]} L={[-0.6, -0.8]} s={[2, 4, 3]} />
+            <g transform="translate(78 480)">
+              <ellipse rx={30} ry={158} fill="#3a3f4a" /><ellipse rx={24} ry={150} fill="#6f7e8c" />
+              {Array.from({ length: 8 }, (_, i) => { const a = t * 3 + (i * Math.PI) / 4; return <path key={i} d={`M0 0L${f1(Math.cos(a) * 6)} ${f1(Math.sin(a) * 142)}`} stroke="#d6dee3" strokeWidth={9} strokeLinecap="round" />; })}
+              <circle r={18} fill="#a5741f" />
+            </g>
+            {Array.from({ length: 6 }, (_, i) => <circle key={i} cx={150 + i * 28} cy={400 + ((i * 53 + t * 120) % 180)} r={5} fill="#b8946a" opacity={0.7} />)}
+          </g>
+          {/* penanda jarak harian */}
+          <path d="M-100 700H2100" stroke="#fff6dc" strokeWidth={4} />
+          {Array.from({ length: 15 }, (_, i) => { const x = 160 + i * 112, on = i <= step; return <g key={i} opacity={on ? 1 : 0.28}><path d={`M${x} 690V730`} stroke={on ? "#ff9f43" : "#fff6dc"} strokeWidth={6} />{i % 2 === 0 && <text x={x} y={780} fill="#fff6dc" fontSize={30} fontWeight={800} textAnchor="middle" fontFamily="Avenir Next, Arial">{i * 5} m</text>}</g>; })}
+        </g>
+      </Layer>
+    </Frame>
+  );
+};
+
+/* ---------------- s15: analogi toko roti ---------------- */
+const Loaf: React.FC<{ x: number; y: number; s?: number; p?: number }> = ({ x, y, s = 1, p = 1 }) => (
+  <g transform={`translate(${f1(x)} ${f1(y)}) scale(${s * (0.4 + 0.6 * p)})`} opacity={Math.min(1, p * 2)}>
+    <ellipse cx={0} cy={4} rx={70} ry={10} fill="#4a2a10" opacity={0.3} />
+    <Shade d="M-66 0C-74 -44 -40 -74 0 -74C40 -74 74 -44 66 0Z" tones={["#7a3a10", "#b2601f", "#e3924a", "#ffd9a0"]} L={[-0.6, -0.8]} s={[4, 9, 7]} />
+    <path d="M-30 -52L-14 -26M0 -58L12 -28M28 -50L40 -26" stroke="#7a3a10" strokeWidth={5} strokeLinecap="round" />
+  </g>
+);
+
+const BakeryShot: React.FC = () => {
+  const { t, vertical } = useShot();
+  const cam = { x: 960, y: 540, z: 1 + 0.04 * seg(t, 0, 6) };
+  const glow = 0.5 + 0.5 * Math.sin(t * 2);
+  return (
+    <Frame vignette={0.4}>
+      <Layer cam={cam} d={0}>
+        <rect x={-300} y={-300} width={2600} height={1800} fill="#f3d9a8" /><rect x={-300} y={760} width={2600} height={600} fill="#b9845a" />
+        {Array.from({ length: 40 }, (_, i) => <rect key={i} x={-300 + i * 70} y={0} width={34} height={760} fill="#e8c88e" opacity={0.5} />)}
+      </Layer>
+      <Layer cam={cam} d={0.7}>
+        <rect x={120} y={140} width={420} height={380} rx={12} fill="#fff1c9" stroke="#8a5a30" strokeWidth={18} /><path d="M330 140V520M120 330H540" stroke="#8a5a30" strokeWidth={10} />
+        {[220, 360].map((y) => <g key={y}><rect x={1000} y={y} width={560} height={14} fill="#8a5a30" />{[0, 1, 2, 3].map((i) => <Loaf key={i} x={1070 + i * 140} y={y} s={0.55} />)}</g>)}
+        <Shade d="M1280 760V440Q1280 360 1440 360Q1600 360 1600 440V760Z" tones={["#4a2a20", "#7a4a38", "#a5654a", "#d8997a"]} L={[-0.6, -0.8]} s={[4, 8, 5]} />
+        <path d="M1340 760V540Q1340 470 1440 470Q1540 470 1540 540V760Z" fill="#2a1410" /><path d="M1350 760V560Q1350 490 1440 490Q1530 490 1530 560V760Z" fill="#ff7a2a" opacity={0.55 + 0.25 * glow} /><ellipse cx={1440} cy={640} rx={90} ry={50} fill="#ffd9a0" opacity={0.25 * glow} />
+      </Layer>
+      <Layer cam={cam} d={1}>
+        <g transform={vertical ? "translate(960 540) scale(0.9) translate(-960 -540)" : undefined}>
+          <ellipse cx={780} cy={890} rx={170} ry={20} fill="#3b2a18" opacity={0.3} />
+          <Enggang x={760} y={880} s={1.5} t={t} expr="happy" />
+          <path d="M700 640H860L880 800H680Z" fill="#fff6dc" stroke="#e8d3a8" strokeWidth={4} opacity={0.0} />
+          <g transform={`translate(1000 ${690 - 26 * seg(t, 0.4, 1.3, Easing.out(Easing.back(1.4)))}) rotate(-8)`}>
+            <Shade d="M-90 0H90L72 56H-72Z" tones={["#2b303b", "#4a5562", "#7d8b97", "#d6dee3"]} L={[-0.6, -0.8]} s={[3, 6, 4]} /><Loaf x={0} y={4} s={1.1} />
+          </g>
+          <path d="M-100 1000H2000" stroke="#7a4a28" strokeWidth={6} opacity={0} />
+        </g>
+      </Layer>
+      <Layer cam={cam} d={1}><Motes t={t} n={34} seed={37} y0={100} y1={800} /></Layer>
+    </Frame>
+  );
+};
+
+const MouldShot: React.FC = () => {
+  const { t, word, vertical, dur } = useShot();
+  const tM = tw(word("mould"), 1.6), morph = (i: number) => seg(t, tM + 1.4 + i * 0.28, tM + 1.9 + i * 0.28);
+  const n = 6, slot = (i: number) => 520 + i * 205;
+  const appear = (i: number) => seg(t, 0.2 + i * 0.5 - i * i * 0.025, 0.7 + i * 0.5 - i * i * 0.025, Easing.out(Easing.back(1.3)));
+  const cam = { x: 960, y: 540, z: 1 };
+  void dur;
+  return (
+    <Frame vignette={0.4}>
+      <Layer cam={cam} d={0}><rect x={-300} y={-300} width={2600} height={1800} fill="#f3d9a8" /><rect x={-300} y={760} width={2600} height={600} fill="#b9845a" />{Array.from({ length: 40 }, (_, i) => <rect key={i} x={-300 + i * 70} y={0} width={34} height={760} fill="#e8c88e" opacity={0.5} />)}</Layer>
+      <Layer cam={cam} d={1}>
+        <g transform={vertical ? "translate(960 540) rotate(-60) scale(0.6) translate(-960 -540)" : undefined}>
+          <rect x={430} y={768} width={1450} height={22} fill="#8a5a30" /><rect x={430} y={790} width={1450} height={10} fill="#4a2a10" opacity={0.4} />
+          <ellipse cx={780} cy={890} rx={150} ry={18} fill="#3b2a18" opacity={0.3} />
+          <Enggang x={330} y={880} s={1.25} t={t} expr="happy" />
+          {Array.from({ length: n }, (_, i) => {
+            const m = morph(i), a = appear(i);
+            return <g key={i}>
+              {m < 1 && <g opacity={1 - m}><Loaf x={slot(i) + 120} y={768} s={1.1} p={a} /></g>}
+              {m > 0 && <g opacity={m} transform="translate(0 790) scale(1 2.3) translate(0 -790)"><ellipse cx={slot(i) + 130} cy={776} rx={130} ry={10} fill="#4a3822" opacity={0.35} /><Girder ox={slot(i)} oy={768 + 3 * 7} u={7} ends={true} rim={0.8} /></g>}
+            </g>;
+          })}
+        </g>
+      </Layer>
+      <Layer cam={cam} d={1}><Motes t={t} n={26} seed={41} y0={100} y1={800} /></Layer>
+    </Frame>
+  );
+};
+
 export default defineShots({
+  ...LAIN,
+  s14: [
+    shot(PortalShot, { drift: false, focus: 960 }),
+    shot(TbmShot, { labels: { "$10-15M PER KM": [400, 90, "none"], "5-10 M DAILY": [400, 180, "none"] }, labelBg: ["#c2501c", "#2c2456"], drift: false, focus: 900 }),
+  ],
+  s15: [
+    shot(BakeryShot, { drift: false, focus: 800 }),
+    shot(MouldShot, { labels: { "SAME MOULD": [330, 90, "none"] }, labelBg: ["#c2501c"], drift: false, focus: 900 }),
+  ],
   s10: [
     shot(FlyShot, { drift: false, focus: 900 }),
     shot(YardShot, { labels: { "NOT FROM SCRATCH": [400, 90, "none"] }, labelBg: ["#c2501c"], drift: false, focus: 900 }),

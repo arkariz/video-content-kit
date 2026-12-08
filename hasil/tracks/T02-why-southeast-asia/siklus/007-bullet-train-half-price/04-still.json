@@ -396,6 +396,42 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s11-Master16x9-shot1.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s11-Master16x9-t1.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s11-Master16x9-t3.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s11-Master16x9-t3.2.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s11-Master16x9-t3.6.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s11-Master16x9-t6.8.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s11-Master16x9-t7.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s11-Short9x16-t7.0.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 4,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 3,
+            "komposisi": 3,
+            "kedalaman": 3,
+            "akurasi": 3,
+            "polesan": 3
+          },
+          "catatan": "Putaran 7 s11: kabut krem menurunkan kontras latar sehingga gelagar lebih menonjol; garis oranye pada dasar cetakan sebagai aksen jenuh. Dimensi wajib masih 3.",
+          "kritik": [
+            {
+              "masalah": "Siluet gelagar, material, dan polesan masih datar dibanding target",
+              "penyebab": "bentuk geometris sederhana tanpa tekstur permukaan, tanpa bayangan kecil pada baut dan rusuk",
+              "perbaikan": "tambah tekstur bekisting, noda beton, kilap baja pada rusuk, dan tetes uap",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
         }
       ],
       "pengecualian_kreator": "Kreator menyetujui still hero s11 dengan skor di bawah ambang (siluet, material, cahaya, lingkungan, komposisi, akurasi, polesan di skor 3 (hierarki 4)); keputusan 2026-12-08 setelah melihat still, mengikuti preseden P01b. Sudut dinding cetakan 50 derajat (spesifikasi 35) diterima."
@@ -643,6 +679,42 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s12-Master16x9-t11.3.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s12-Master16x9-t12.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s12-Master16x9-t13.4.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s12-Master16x9-t3.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s12-Master16x9-t6.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s12-Master16x9-t7.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s12-Master16x9-t9.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s12-Short9x16-t7.5.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 3,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 4,
+            "komposisi": 3,
+            "kedalaman": 3,
+            "akurasi": 3,
+            "polesan": 3
+          },
+          "catatan": "Putaran 4 s12: gelagar cadangan kini bertumpu di tanah (bayangan dan balok kayu), dataran lebih pucat, shot 3 punya 4 sampai 7 bentang. Dimensi wajib masih 3.",
+          "kritik": [
+            {
+              "masalah": "Bentuk dan material gelagar dan peluncur datar; shot 3 masih lengang",
+              "penyebab": "detail permukaan terbatas dan komposisi shot 3 hanya satu garis jalur",
+              "perbaikan": "tekstur dan noda, derek kecil dan pekerja di shot 3, jalur dengan lengkung ringan",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
         }
       ],
       "pengecualian_kreator": "Kreator menyetujui still hero s12 dengan skor di bawah ambang (siluet, material, cahaya, komposisi, akurasi, polesan di skor 3 (lingkungan 4)); keputusan 2026-12-08 setelah melihat still, mengikuti preseden P01b. Sudut dinding cetakan 50 derajat (spesifikasi 35) diterima."
@@ -691,6 +763,44 @@
             "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-8/s10-Master16x9-t3.0.jpg",
             "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-8/s10-Master16x9-t5.0.jpg",
             "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-8/s10-Master16x9-t9.0.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 2,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s10 (2 shot). Shot 1: jalur layang di dataran dengan pilar berjajar, terbaca tapi lengang dan datar, tanpa kejadian. Shot 2: halaman pabrik dengan empat gelagar berjajar diagonal, derek, dinding seng, tumpukan baja; atap gergaji tertutup derek, label tidak tampak pada frame uji, gelagar kecil.",
+          "kritik": [
+            {
+              "masalah": "Shot 1 lengang",
+              "penyebab": "hanya satu baris pilar tanpa kendaraan atau pekerja",
+              "perbaikan": "tambah derek kecil, pagar proyek, truk, kamera terbang lebih rendah dengan paralaks latar depan",
+              "hasil": "belum"
+            },
+            {
+              "masalah": "Pabrik shot 2 tanpa atap gergaji yang terbaca dan gelagar kecil",
+              "penyebab": "derek menutup atap, skala u=11",
+              "perbaikan": "naikkan atap, perbesar gelagar dan geser satu keluar jelas",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        },
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s10-Master16x9-t1.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s10-Master16x9-t3.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s10-Master16x9-t5.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s10-Master16x9-t9.0.jpg"
           ],
           "skor": {
             "siluet": 3,
@@ -796,6 +906,2420 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s13-Master16x9-t1.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s13-Master16x9-t3.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s13-Master16x9-t5.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-9/s13-Master16x9-t9.0.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 3,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s13 (2 shot). Shot 1: tampak atas satu km, 31 bentang dengan sambungan oranye menyala berurutan, petak gandum, desa, pohon, jalan; terbaca jelas. Shot 2: siklus pengangkut dan peluncur berulang, jalur bergeser tiap bentang; terbaca, belum diuji gerak.",
+          "kritik": [
+            {
+              "masalah": "Shot 1 datar, petak seragam",
+              "penyebab": "petak bergaris tanpa bayangan dan kedalaman",
+              "perbaikan": "bayangan pohon dan rumah, variasi petak, sudut cahaya",
+              "hasil": "belum"
+            },
+            {
+              "masalah": "Shot 2 sama dengan s12 sehingga kurang tambahan",
+              "penyebab": "komponen dipakai ulang",
+              "perbaikan": "percepat irama dan tambah penghitung bentang di jalur",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s01": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s01: Burung enggang di ruang gelap menghadap jendela senja: terbaca, pemeran konsisten, tapi meja datar dan latar kosong.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s01: Burung enggang di ruang gelap menghadap jendela senja: terbaca, pemeran konsisten, tapi meja datar dan latar kosong.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s02": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s02: Dua viaduk bendera Tiongkok dan Indonesia: simetris dan terbaca, kota latar datar tanpa tekstur, lantai bawah kosong.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s02: Dua viaduk bendera Tiongkok dan Indonesia: simetris dan terbaca, kota latar datar tanpa tekstur, lantai bawah kosong.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s03": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s03: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s03: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s04": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s04: Enggang dengan bohlam di dataran: terbaca, bohlam kecil, latar menyatu dengan karakter.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s04: Enggang dengan bohlam di dataran: terbaca, bohlam kecil, latar menyatu dengan karakter.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s05": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s05: Bukit dengan deretan pintu hitam: konsep terbaca tapi bentuk generik dan datar.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s05: Bukit dengan deretan pintu hitam: konsep terbaca tapi bentuk generik dan datar.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s06": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s06: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s06: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s07": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s07: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s07: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s08": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s08: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s08: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s09": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s09: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s09: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s14": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s14: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s14: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s15": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s15: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s15: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s16": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s16: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s16: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s17": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s17: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s17: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s18": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s18: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s18: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s19": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s19: Dua kotak karton berbendera Jepang dan Tiongkok: terlalu sederhana, tanpa isi atau detail kotak, lantai kosong.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s19: Dua kotak karton berbendera Jepang dan Tiongkok: terlalu sederhana, tanpa isi atau detail kotak, lantai kosong.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s20": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s20: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s20: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s21": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s21: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s21: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s22": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s22: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s22: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s23": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s23: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s23: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s24": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s24: Timbangan dengan koin lawan kotak tiket di dataran: terbaca, hierarki jelas, material datar.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s24: Timbangan dengan koin lawan kotak tiket di dataran: terbaca, hierarki jelas, material datar.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s25": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s25: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s25: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s26": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s26: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s26: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s27": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s27: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s27: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s28": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s28: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s28: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s29": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s29: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s29: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s30": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s30: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s30: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s31": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s31: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s31: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s32": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s32: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s32: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s33": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s33: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s33: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s34": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s34: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s34: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s35": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s35: Kereta merah-perak di jalur dataran dengan deretan ikon di bawah: terbaca, sepertiga bawah kosong dan ikon kecil.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s35: Kereta merah-perak di jalur dataran dengan deretan ikon di bawah: terbaca, sepertiga bawah kosong dan ikon kecil.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s36": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s36: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s36: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s37": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s37: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s37: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s38": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s38: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s38: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s39": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s39: Lapisan tanah dengan pipa dan kabel: terbaca, tanah datar tanpa tekstur kuat, label bertumpuk di kiri atas.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s39: Lapisan tanah dengan pipa dan kabel: terbaca, tanah datar tanpa tekstur kuat, label bertumpuk di kiri atas.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s40": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s40: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s40: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s41": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s41: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s41: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s42": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s42: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s42: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s43": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s43: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s43: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s44": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s44: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s44: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s45": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s45: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s45: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s46": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s46: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s46: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s47": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s47: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s47: Draf pertama dari pustaka templat (tpl/lain): komposisi terbaca per kalimat, belum dilihat satu per satu pada putaran ini.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s48": {
+      "still": [],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 2,
+        "hierarki": 3,
+        "material": 2,
+        "cahaya": 2,
+        "lingkungan": 2,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran 1 s48: Enggang gembira di samping kereta: karakter kuat, kereta kecil dan latar kosong.",
+      "kritik": [
+        {
+          "masalah": "Material dan cahaya datar, kompleksitas rendah",
+          "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+          "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 9,
+          "tanggal": "2026-12-08",
+          "still": [],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 2,
+            "hierarki": 3,
+            "material": 2,
+            "cahaya": 2,
+            "lingkungan": 2,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran 1 s48: Enggang gembira di samping kereta: karakter kuat, kereta kecil dan latar kosong.",
+          "kritik": [
+            {
+              "masalah": "Material dan cahaya datar, kompleksitas rendah",
+              "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
+              "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
         }
       ]
     }
@@ -806,5 +3330,5 @@
     "catatan": "Disetujui dengan pengecualian untuk s11 dan s12 (hero). Scene lain belum digambar."
   },
   "dirender": "2026-12-08T02:30:25.921Z",
-  "putaran": 8
+  "putaran": 9
 }

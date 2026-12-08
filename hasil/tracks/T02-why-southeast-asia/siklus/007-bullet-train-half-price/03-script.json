@@ -121,6 +121,9 @@
       "tts": {
         "en": "[curious] You're riding Indonesia's bullet train, built with Chinese partners and mostly Chinese loans. [matter-of-fact] Every kilometre under you cost about twice what a similar line cost in China.",
         "id": "[curious] Kamu sedang naik kereta cepat Indonesia, dibangun bersama mitra China dan sebagian besar dengan pinjaman China. [matter-of-fact] Tiap kilometer di bawahmu harganya kira-kira dua kali jalur serupa di China."
+      },
+      "duration_ms": {
+        "en": 12240
       }
     },
     {
@@ -188,6 +191,9 @@
       "tts": {
         "en": "[calm] Here's one kilometre of each, side by side. [matter-of-fact] In today's money, China's cost about 26 million dollars. ... [emphatic] Indonesia's cost about 51.",
         "id": "[calm] Ini satu kilometer dari masing-masing, berdampingan. [matter-of-fact] Dalam nilai uang sekarang, punya China sekitar 26 juta dolar. ... [emphatic] Punya Indonesia sekitar 51 juta."
+      },
+      "duration_ms": {
+        "en": 10240
       }
     },
     {
@@ -231,6 +237,9 @@
       "tts": {
         "en": "[serious] That gap is about 25 million dollars for every kilometre, and Whoosh runs for 142 of them.",
         "id": "[serious] Selisihnya sekitar 25 juta dolar untuk tiap kilometer, dan Whoosh punya 142 kilometer."
+      },
+      "duration_ms": {
+        "en": 7200
       }
     },
     {
@@ -287,6 +296,9 @@
       "tts": {
         "en": "[thoughtful] The obvious guess is the mountains. [matter-of-fact] This line tunnels through hills and rides on bridges for most of its length.",
         "id": "[thoughtful] Tebakan paling gampang: gunungnya. [matter-of-fact] Jalur ini menembus bukit dan berjalan di atas jembatan hampir di sepanjang rutenya."
+      },
+      "duration_ms": {
+        "en": 8800
       }
     },
     {
@@ -338,6 +350,9 @@
       "tts": {
         "en": "[matter-of-fact] Whoosh digs 13 tunnels, about 17 kilometres in all. [matter-of-fact] Another 83 kilometres or so run up in the air on bridges.",
         "id": "[matter-of-fact] Whoosh menggali 13 terowongan, totalnya sekitar 17 kilometer. [matter-of-fact] Sekitar 83 kilometer lagi berjalan di udara, di atas jembatan."
+      },
+      "duration_ms": {
+        "en": 9600
       }
     },
     {
@@ -397,6 +412,9 @@
       "tts": {
         "en": "[surprised] But so does China's comparison line. [matter-of-fact] About 69 percent of it is bridges and tunnels. ... [dryly] Whoosh: about 70.",
         "id": "[surprised] Tapi jalur pembanding di China juga begitu. [matter-of-fact] Sekitar 69 persen jalurnya jembatan dan terowongan. ... [dryly] Whoosh: sekitar 70."
+      },
+      "duration_ms": {
+        "en": 8960
       }
     },
     {
@@ -445,6 +463,9 @@
       "tts": {
         "en": "[matter-of-fact] China built that comparison line between 2008 and 2012, mostly across flat farmland. [thoughtful] It still went up on bridges, to take less fertile land and move fewer people.",
         "id": "[matter-of-fact] China membangun jalur pembanding itu antara 2008 dan 2012, sebagian besar melintasi lahan pertanian yang datar. [thoughtful] Jalurnya tetap dinaikkan ke atas jembatan, supaya lahan subur yang terpakai lebih sedikit dan warga yang dipindah lebih sedikit."
+      },
+      "duration_ms": {
+        "en": 13440
       }
     },
     {
@@ -483,6 +504,9 @@
       "tts": {
         "en": "[dryly] Same kind of track, same kind of ground, twice the bill. ... [curious] So where did the other half go?",
         "id": "[dryly] Jenis rel sama, jenis medan sama, tagihannya dua kali. ... [curious] Lalu separuh sisanya ke mana?"
+      },
+      "duration_ms": {
+        "en": 6880
       }
     },
     {
@@ -538,6 +562,9 @@
       "tts": {
         "en": "[serious] China's prices aren't what everyone pays. [matter-of-fact] The World Bank put Europe's track alone, before land and trains, at 25 to 39 million dollars a kilometre. [emphatic] China's track alone: 17 to 21.",
         "id": "[serious] Harga China bukan harga yang dibayar semua negara. [matter-of-fact] Bank Dunia menaksir rel Eropa saja, belum termasuk lahan dan kereta, 25 sampai 39 juta dolar per kilometer. [emphatic] Rel China saja: 17 sampai 21."
+      },
+      "duration_ms": {
+        "en": 15840
       }
     },
     {
@@ -792,6 +819,9 @@
       "tts": {
         "en": "[matter-of-fact] Tunnels got the same treatment. [matter-of-fact] The World Bank puts China's tunnels at about 10 to 15 million dollars a kilometre, dug at 5 to 10 metres a day.",
         "id": "[matter-of-fact] Terowongan juga diperlakukan sama. [matter-of-fact] Menurut Bank Dunia, terowongan kereta cepat di China sekitar 10 sampai 15 juta dolar per kilometer, digali 5 sampai 10 meter per hari."
+      },
+      "duration_ms": {
+        "en": 9120
       }
     },
     {
@@ -831,6 +861,9 @@
       "tts": {
         "en": "[warmly] Think of a bakery. [warmly] The same mould, used thousands of times, makes every loaf cheap.",
         "id": "[warmly] Bayangkan toko roti. [warmly] Cetakan yang sama, dipakai ribuan kali, membuat tiap roti jadi murah."
+      },
+      "duration_ms": {
+        "en": 7120
       }
     },
     {
@@ -877,6 +910,9 @@
       "tts": {
         "en": "[playfully] Now picture baking one wedding cake. [wry] You'd pay for the whole mould, and the oven, for just one cake.",
         "id": "[playfully] Sekarang bayangkan memanggang satu kue pengantin. [wry] Kamu membayar seluruh cetakan, dan ovennya, hanya untuk satu kue."
+      },
+      "duration_ms": {
+        "en": 8080
       }
     },
     {
@@ -930,6 +966,9 @@
       "tts": {
         "en": "[matter-of-fact] By the end of 2013, China had about 10,000 kilometres of high-speed line to spread those moulds across. [matter-of-fact] The World Bank also points to lower wages.",
         "id": "[matter-of-fact] Sampai akhir 2013, China sudah punya sekitar 10.000 kilometer jalur kereta cepat untuk berbagi cetakan-cetakan itu. [matter-of-fact] Bank Dunia juga menyebut upah yang lebih rendah."
+      },
+      "duration_ms": {
+        "en": 12000
       }
     },
     {
@@ -983,6 +1022,9 @@
       "tts": {
         "en": "[serious] Indonesia had one line, 142 kilometres long. ... [emphatic] Whatever it cost to set up, one line had to carry it.",
         "id": "[serious] Indonesia hanya punya satu jalur, panjangnya 142 kilometer. ... [emphatic] Berapa pun biaya persiapannya, satu jalur itu yang menanggung."
+      },
+      "duration_ms": {
+        "en": 9680
       }
     },
     {
@@ -1025,6 +1067,9 @@
       "tts": {
         "en": "[intrigued] That line almost went to Japan. [matter-of-fact] In 2015, Japan's offer needed a guarantee from Indonesia's government.",
         "id": "[intrigued] Jalur itu nyaris dibangun Jepang. [matter-of-fact] Pada 2015, tawaran Jepang mensyaratkan jaminan dari pemerintah Indonesia."
+      },
+      "duration_ms": {
+        "en": 7200
       }
     },
     {
@@ -1079,6 +1124,9 @@
       "tts": {
         "en": "[matter-of-fact] China's offer didn't. [emphatic] No guarantee, and no money from the state budget. ... [serious] In September 2015, Indonesia picked China.",
         "id": "[matter-of-fact] Tawaran China tidak. [emphatic] Tanpa jaminan, dan tanpa uang dari APBN. ... [serious] Pada September 2015, Indonesia memilih China."
+      },
+      "duration_ms": {
+        "en": 10160
       }
     },
     {
@@ -1123,6 +1171,9 @@
       "tts": {
         "en": "[wry] A deal where the state pays nothing is easy to pick. [dryly] Indonesian reporting later called the first budget optimistic.",
         "id": "[wry] Kesepakatan yang tidak membebani negara memang mudah dipilih. [dryly] Belakangan, liputan media Indonesia menyebut anggaran awalnya terlalu optimistis."
+      },
+      "duration_ms": {
+        "en": 8800
       }
     },
     {
@@ -1145,6 +1196,9 @@
       "tts": {
         "en": "... [ominous] Then the line met the ground of West Java.",
         "id": "... [ominous] Lalu jalur itu bertemu tanah Jawa Barat."
+      },
+      "duration_ms": {
+        "en": 2640
       }
     },
     {
@@ -1183,6 +1237,9 @@
       "tts": {
         "en": "[matter-of-fact] The route cut through industrial and commercial land, and those businesses had to be moved.",
         "id": "[matter-of-fact] Rutenya memotong kawasan industri dan komersial, dan usaha-usaha itu harus dipindahkan."
+      },
+      "duration_ms": {
+        "en": 6720
       }
     },
     {
@@ -1221,6 +1278,9 @@
       "tts": {
         "en": "[matter-of-fact] Underground pipes and cables had to move too, along with public and social buildings.",
         "id": "[matter-of-fact] Pipa dan kabel bawah tanah juga harus dipindah, begitu juga bangunan fasilitas umum dan sosial."
+      },
+      "duration_ms": {
+        "en": 6480
       }
     },
     {
@@ -1268,6 +1328,9 @@
       "tts": {
         "en": "[matter-of-fact] Along the way, a link to Jakarta's LRT at Halim station was added to the plan. [dryly] That added cost too.",
         "id": "[matter-of-fact] Di tengah jalan, sambungan ke LRT Jakarta di stasiun Halim ditambahkan ke rencana. [dryly] Itu juga menambah biaya."
+      },
+      "duration_ms": {
+        "en": 7920
       }
     },
     {
@@ -1304,6 +1367,9 @@
       "tts": {
         "en": "[serious] In one tunnel, builders hit clay shale, a clay-rich rock layer that slowed the digging.",
         "id": "[serious] Di salah satu terowongan, pekerja bertemu lapisan clay shale, batuan kaya lempung yang memperlambat penggalian."
+      },
+      "duration_ms": {
+        "en": 7280
       }
     },
     {
@@ -1345,6 +1411,9 @@
       "tts": {
         "en": "[sighs] Then came the pandemic. [dryly] Then a tax rise, from 10 to 11 percent.",
         "id": "[sighs] Lalu datang pandemi, dan pajak naik dari 10 ke 11 persen."
+      },
+      "duration_ms": {
+        "en": 6560
       }
     },
     {
@@ -1392,6 +1461,9 @@
       "tts": {
         "en": "[serious] Every month of delay added interest on loans already taken. [emphatic] Delays alone added about 200 million dollars.",
         "id": "[serious] Tiap bulan terlambat menambah bunga dari pinjaman yang sudah diambil. [emphatic] Keterlambatan saja menambah sekitar 200 juta dolar."
+      },
+      "duration_ms": {
+        "en": 9280
       }
     },
     {
@@ -1450,6 +1522,9 @@
       "tts": {
         "en": "[warmly] The line finally opened to the public in October 2023. ... [serious] By then, the overrun alone was about 1.2 billion dollars.",
         "id": "[warmly] Jalur itu akhirnya dibuka untuk umum pada Oktober 2023. ... [serious] Saat itu, pembengkakannya saja sekitar 1,2 miliar dolar."
+      },
+      "duration_ms": {
+        "en": 10320
       }
     },
     {
@@ -1501,6 +1576,9 @@
       "tts": {
         "en": "[thoughtful] To be fair, China pays more on crowded ground too. [matter-of-fact] Its line from Shanghai to Hangzhou crosses dense, expensive land, and it cost about a third more than China's average.",
         "id": "[thoughtful] Supaya adil, China pun membayar lebih mahal di tanah yang padat. [matter-of-fact] Jalurnya dari Shanghai ke Hangzhou melewati lahan padat dan mahal, dan biayanya sekitar sepertiga lebih mahal dari rata-rata China."
+      },
+      "duration_ms": {
+        "en": 13040
       }
     },
     {
@@ -1535,6 +1613,9 @@
       "tts": {
         "en": "[matter-of-fact] Even the line from Beijing to Tianjin cost about 40 percent more than China's average, because it paid for two giant stations.",
         "id": "[matter-of-fact] Bahkan jalur Beijing ke Tianjin biayanya sekitar 40 persen di atas rata-rata China, karena ikut membiayai dua stasiun raksasa."
+      },
+      "duration_ms": {
+        "en": 8960
       }
     },
     {
@@ -1582,6 +1663,9 @@
       "tts": {
         "en": "[matter-of-fact] A small Chinese station cost about 40 million yuan. [impressed] The giant ones could run up to 13 billion.",
         "id": "[matter-of-fact] Stasiun kecil di China sekitar 40 juta yuan. [impressed] Yang raksasa bisa sampai 13 miliar."
+      },
+      "duration_ms": {
+        "en": 8080
       }
     },
     {
@@ -1623,6 +1707,9 @@
       "tts": {
         "en": "[reflective] And Indonesia was building its first high-speed line. [warmly] A first line anywhere pays for learning.",
         "id": "[reflective] Dan Indonesia sedang membangun jalur kereta cepat pertamanya. [warmly] Jalur pertama di negara mana pun ikut membayar ongkos belajar."
+      },
+      "duration_ms": {
+        "en": 7840
       }
     },
     {
@@ -1652,6 +1739,9 @@
       "tts": {
         "en": "[serious] So the kilometres cost twice as much. ... [hopeful] Then the trains started running.",
         "id": "[serious] Jadi tiap kilometernya dua kali lebih mahal. ... [hopeful] Lalu keretanya mulai jalan."
+      },
+      "duration_ms": {
+        "en": 5440
       }
     },
     {
@@ -1704,6 +1794,9 @@
       "tts": {
         "en": "[matter-of-fact] On a weekday, about 17 to 18 thousand people ride it. [reassuring] That's not an empty train.",
         "id": "[matter-of-fact] Di hari kerja, sekitar 17 sampai 18 ribu orang menaikinya. [reassuring] Itu bukan kereta kosong."
+      },
+      "duration_ms": {
+        "en": 6800
       }
     },
     {
@@ -1752,6 +1845,9 @@
       "tts": {
         "en": "[matter-of-fact] By April 2026, Whoosh had carried about 15 million passengers. [lightly] On weekends, it carries around 18 to 20 thousand a day.",
         "id": "[matter-of-fact] Sampai April 2026, Whoosh sudah mengangkut sekitar 15 juta penumpang. [lightly] Di akhir pekan, sekitar 18 sampai 20 ribu orang per hari."
+      },
+      "duration_ms": {
+        "en": 10240
       }
     },
     {
@@ -1803,6 +1899,9 @@
       "tts": {
         "en": "[serious] But the plan called for about 30 thousand a day. [dryly] That target has now been pushed to 2028.",
         "id": "[serious] Tapi rencananya sekitar 30 ribu per hari, dan target itu sekarang mundur ke 2028."
+      },
+      "duration_ms": {
+        "en": 8400
       }
     },
     {
@@ -1838,6 +1937,9 @@
       "tts": {
         "en": "[matter-of-fact] Getting there depends on access, including a planned road to Padalarang station.",
         "id": "[matter-of-fact] Untuk mencapainya, akses jadi kunci, termasuk rencana jalan menuju Stasiun Padalarang."
+      },
+      "duration_ms": {
+        "en": 5440
       }
     },
     {
@@ -1889,6 +1991,9 @@
       "tts": {
         "en": "[serious] Fewer tickets than planned, and a large loan to repay. ... [heavily] In 2024, the Indonesian side of the company lost about 4.2 trillion rupiah.",
         "id": "[serious] Tiket lebih sedikit dari rencana, dan pinjaman besar yang harus dibayar. ... [heavily] Pada 2024, pihak Indonesia di perusahaan itu rugi sekitar 4,2 triliun rupiah."
+      },
+      "duration_ms": {
+        "en": 12000
       }
     },
     {
@@ -1930,6 +2035,9 @@
       "tts": {
         "en": "[sighs] The losses kept coming. [deadpan] In the first half of 2025 alone, that side lost about 1.6 trillion rupiah more.",
         "id": "[sighs] Kerugiannya berlanjut. [deadpan] Pada paruh pertama 2025 saja, pihak itu rugi lagi sekitar 1,6 triliun rupiah."
+      },
+      "duration_ms": {
+        "en": 10160
       }
     },
     {
@@ -1982,6 +2090,9 @@
       "tts": {
         "en": "... [dryly] Remember the promise of no money from the state? [serious] The debt is now being handed to Indonesia's Ministry of Finance.",
         "id": "... [dryly] Ingat janji tanpa uang negara? [serious] Sekarang utangnya sedang diserahkan ke Kementerian Keuangan."
+      },
+      "duration_ms": {
+        "en": 8240
       }
     },
     {
@@ -2020,6 +2131,9 @@
       "tts": {
         "en": "[serious] A repayment plan stretching up to 80 years is being finalised.",
         "id": "[serious] Rencana cicilan yang panjangnya sampai 80 tahun sedang difinalkan."
+      },
+      "duration_ms": {
+        "en": 5280
       }
     },
     {
@@ -2054,6 +2168,9 @@
       "tts": {
         "en": "[heavily] That works out to roughly one trillion rupiah a year, for decades.",
         "id": "[heavily] Kira-kira satu triliun rupiah per tahun, selama puluhan tahun."
+      },
+      "duration_ms": {
+        "en": 4800
       }
     },
     {
@@ -2101,6 +2218,9 @@
       "tts": {
         "en": "[calm] Here are the two kilometres again. [thoughtful] China's got cheap because the next one was already planned, and the one after that.",
         "id": "[calm] Ini dua kilometer tadi sekali lagi. [thoughtful] Punya China jadi murah karena kilometer berikutnya sudah direncanakan, dan yang sesudahnya lagi."
+      },
+      "duration_ms": {
+        "en": 7360
       }
     },
     {
@@ -2158,6 +2278,9 @@
       "tts": {
         "en": "[reflective] China's 10,000 kilometres let each mould pay for itself again and again. [emphatic] Indonesia's 142 had to pay for theirs in one go.",
         "id": "[reflective] Sepuluh ribu kilometer milik China membuat tiap cetakan balik modal berulang kali. [emphatic] Seratus empat puluh dua kilometer milik Indonesia harus menanggungnya sekaligus."
+      },
+      "duration_ms": {
+        "en": 12560
       }
     },
     {
@@ -2205,6 +2328,9 @@
       "tts": {
         "en": "[thoughtful] So the honest answer has no single villain: land, delays, and one short line carrying everything alone.",
         "id": "[thoughtful] Jadi jawaban jujurnya tidak punya satu penjahat: lahan, keterlambatan, dan satu jalur pendek yang menanggung semuanya sendirian."
+      },
+      "duration_ms": {
+        "en": 8800
       }
     },
     {
@@ -2256,6 +2382,9 @@
       "tts": {
         "en": "[serious] Indonesia's next kilometre, toward Surabaya, is still being studied, and it waits on the debt. ... [reflective] The cheapest offer didn't buy the cheapest kilometre.",
         "id": "[serious] Kilometer berikutnya milik Indonesia, ke arah Surabaya, masih dikaji, dan menunggu urusan utangnya. ... [reflective] Tawaran termurah tidak membeli kilometer termurah."
+      },
+      "duration_ms": {
+        "en": 12720
       }
     },
     {
@@ -2281,6 +2410,9 @@
       "tts": {
         "en": "[warmly] To see what Jakarta's commuter trains cost, and who pays, watch our video on the new ones next.",
         "id": "[warmly] Untuk melihat berapa harga KRL Jakarta dan siapa yang membayar, tonton video kami tentang KRL baru berikutnya."
+      },
+      "duration_ms": {
+        "en": 7120
       }
     }
   ],

@@ -1,0 +1,614 @@
+{
+  "s03": [
+    {
+      "text": "That",
+      "startMs": 100,
+      "endMs": 220
+    },
+    {
+      "text": "gap",
+      "startMs": 300,
+      "endMs": 520
+    },
+    {
+      "text": "is",
+      "startMs": 560,
+      "endMs": 640
+    },
+    {
+      "text": "about",
+      "startMs": 700,
+      "endMs": 920
+    },
+    {
+      "text": "25",
+      "startMs": 1000,
+      "endMs": 1540
+    },
+    {
+      "text": "million",
+      "startMs": 1600,
+      "endMs": 1860
+    },
+    {
+      "text": "dollars",
+      "startMs": 1940,
+      "endMs": 2260
+    },
+    {
+      "text": "for",
+      "startMs": 2320,
+      "endMs": 2420
+    },
+    {
+      "text": "every",
+      "startMs": 2480,
+      "endMs": 2680
+    },
+    {
+      "text": "kilometer,",
+      "startMs": 2740,
+      "endMs": 3260
+    },
+    {
+      "text": "and",
+      "startMs": 3980,
+      "endMs": 4100
+    },
+    {
+      "text": "Whoosh",
+      "startMs": 4160,
+      "endMs": 4460
+    },
+    {
+      "text": "runs",
+      "startMs": 4980,
+      "endMs": 5320
+    },
+    {
+      "text": "for",
+      "startMs": 5360,
+      "endMs": 5480
+    },
+    {
+      "text": "142",
+      "startMs": 5540,
+      "endMs": 6760
+    },
+    {
+      "text": "of",
+      "startMs": 6800,
+      "endMs": 6880
+    },
+    {
+      "text": "them.",
+      "startMs": 6940,
+      "endMs": 7140
+    }
+  ],
+  "s05": [
+    {
+      "text": "Whoosh",
+      "startMs": 120,
+      "endMs": 440
+    },
+    {
+      "text": "digs",
+      "startMs": 720,
+      "endMs": 1020
+    },
+    {
+      "text": "13",
+      "startMs": 1080,
+      "endMs": 1620
+    },
+    {
+      "text": "tunnels,",
+      "startMs": 1720,
+      "endMs": 2180
+    },
+    {
+      "text": "about",
+      "startMs": 2680,
+      "endMs": 2940
+    },
+    {
+      "text": "17",
+      "startMs": 3000,
+      "endMs": 3480
+    },
+    {
+      "text": "kilometers",
+      "startMs": 3540,
+      "endMs": 3980
+    },
+    {
+      "text": "in",
+      "startMs": 4019,
+      "endMs": 4120
+    },
+    {
+      "text": "all.",
+      "startMs": 4200,
+      "endMs": 4440
+    },
+    {
+      "text": "Another",
+      "startMs": 5440,
+      "endMs": 5720
+    },
+    {
+      "text": "83",
+      "startMs": 5780,
+      "endMs": 6240
+    },
+    {
+      "text": "kilometers",
+      "startMs": 6320,
+      "endMs": 6760
+    },
+    {
+      "text": "or",
+      "startMs": 6800,
+      "endMs": 6900
+    },
+    {
+      "text": "so",
+      "startMs": 6960,
+      "endMs": 7160
+    },
+    {
+      "text": "run",
+      "startMs": 7560,
+      "endMs": 7700
+    },
+    {
+      "text": "up",
+      "startMs": 7760,
+      "endMs": 7840
+    },
+    {
+      "text": "in",
+      "startMs": 7860,
+      "endMs": 7920
+    },
+    {
+      "text": "the",
+      "startMs": 7960,
+      "endMs": 8060
+    },
+    {
+      "text": "air",
+      "startMs": 8160,
+      "endMs": 8340
+    },
+    {
+      "text": "on",
+      "startMs": 8380,
+      "endMs": 8500
+    },
+    {
+      "text": "bridges.",
+      "startMs": 8560,
+      "endMs": 9080
+    }
+  ],
+  "s06": [
+    {
+      "text": "But",
+      "startMs": 120,
+      "endMs": 240
+    },
+    {
+      "text": "so",
+      "startMs": 280,
+      "endMs": 400
+    },
+    {
+      "text": "does",
+      "startMs": 440,
+      "endMs": 600
+    },
+    {
+      "text": "China's",
+      "startMs": 640,
+      "endMs": 1020
+    },
+    {
+      "text": "comparison",
+      "startMs": 1060,
+      "endMs": 1660
+    },
+    {
+      "text": "line.",
+      "startMs": 1720,
+      "endMs": 2140
+    },
+    {
+      "text": "About",
+      "startMs": 3200,
+      "endMs": 3420
+    },
+    {
+      "text": "69%",
+      "startMs": 3460,
+      "endMs": 4240
+    },
+    {
+      "text": "of",
+      "startMs": 4280,
+      "endMs": 4320
+    },
+    {
+      "text": "it",
+      "startMs": 4360,
+      "endMs": 4420
+    },
+    {
+      "text": "is",
+      "startMs": 4480,
+      "endMs": 4580
+    },
+    {
+      "text": "bridges",
+      "startMs": 4640,
+      "endMs": 4960
+    },
+    {
+      "text": "and",
+      "startMs": 4980,
+      "endMs": 5100
+    },
+    {
+      "text": "tunnels.",
+      "startMs": 5160,
+      "endMs": 5620
+    },
+    {
+      "text": "Whoosh,",
+      "startMs": 7080,
+      "endMs": 7560
+    },
+    {
+      "text": "about",
+      "startMs": 8080,
+      "endMs": 8340
+    },
+    {
+      "text": "70.",
+      "startMs": 8420,
+      "endMs": 8900
+    }
+  ],
+  "s26": [
+    {
+      "text": "In",
+      "startMs": 100,
+      "endMs": 200
+    },
+    {
+      "text": "one",
+      "startMs": 280,
+      "endMs": 420
+    },
+    {
+      "text": "tunnel,",
+      "startMs": 480,
+      "endMs": 740
+    },
+    {
+      "text": "builders",
+      "startMs": 1260,
+      "endMs": 1740
+    },
+    {
+      "text": "hit",
+      "startMs": 2140,
+      "endMs": 2360
+    },
+    {
+      "text": "clay",
+      "startMs": 2460,
+      "endMs": 2860
+    },
+    {
+      "text": "shale,",
+      "startMs": 2940,
+      "endMs": 3400
+    },
+    {
+      "text": "a",
+      "startMs": 4080,
+      "endMs": 4160
+    },
+    {
+      "text": "clay-rich",
+      "startMs": 4240,
+      "endMs": 4900
+    },
+    {
+      "text": "rock",
+      "startMs": 4980,
+      "endMs": 5180
+    },
+    {
+      "text": "layer",
+      "startMs": 5260,
+      "endMs": 5520
+    },
+    {
+      "text": "that",
+      "startMs": 5980,
+      "endMs": 6140
+    },
+    {
+      "text": "slowed",
+      "startMs": 6260,
+      "endMs": 6620
+    },
+    {
+      "text": "the",
+      "startMs": 6660,
+      "endMs": 6760
+    },
+    {
+      "text": "digging.",
+      "startMs": 6800,
+      "endMs": 7220
+    }
+  ],
+  "s30": [
+    {
+      "text": "To",
+      "startMs": 100,
+      "endMs": 180
+    },
+    {
+      "text": "be",
+      "startMs": 220,
+      "endMs": 320
+    },
+    {
+      "text": "fair,",
+      "startMs": 380,
+      "endMs": 660
+    },
+    {
+      "text": "China",
+      "startMs": 1360,
+      "endMs": 1680
+    },
+    {
+      "text": "pays",
+      "startMs": 1740,
+      "endMs": 1980
+    },
+    {
+      "text": "more",
+      "startMs": 2040,
+      "endMs": 2200
+    },
+    {
+      "text": "on",
+      "startMs": 2240,
+      "endMs": 2380
+    },
+    {
+      "text": "crowded",
+      "startMs": 2440,
+      "endMs": 2800
+    },
+    {
+      "text": "ground",
+      "startMs": 2860,
+      "endMs": 3200
+    },
+    {
+      "text": "too.",
+      "startMs": 3280,
+      "endMs": 3620
+    },
+    {
+      "text": "Its",
+      "startMs": 4640,
+      "endMs": 4800
+    },
+    {
+      "text": "line",
+      "startMs": 4860,
+      "endMs": 5160
+    },
+    {
+      "text": "from",
+      "startMs": 5220,
+      "endMs": 5400
+    },
+    {
+      "text": "Shanghai",
+      "startMs": 5460,
+      "endMs": 5980
+    },
+    {
+      "text": "to",
+      "startMs": 6040,
+      "endMs": 6120
+    },
+    {
+      "text": "Hangzhou",
+      "startMs": 6180,
+      "endMs": 6780
+    },
+    {
+      "text": "crosses",
+      "startMs": 7200,
+      "endMs": 7580
+    },
+    {
+      "text": "dense,",
+      "startMs": 7740,
+      "endMs": 8119
+    },
+    {
+      "text": "expensive",
+      "startMs": 8340,
+      "endMs": 9080
+    },
+    {
+      "text": "land,",
+      "startMs": 9160,
+      "endMs": 9560
+    },
+    {
+      "text": "and",
+      "startMs": 10040,
+      "endMs": 10120
+    },
+    {
+      "text": "it",
+      "startMs": 10160,
+      "endMs": 10220
+    },
+    {
+      "text": "cost",
+      "startMs": 10280,
+      "endMs": 10480
+    },
+    {
+      "text": "about",
+      "startMs": 10540,
+      "endMs": 10700
+    },
+    {
+      "text": "a",
+      "startMs": 10740,
+      "endMs": 10820
+    },
+    {
+      "text": "third",
+      "startMs": 10900,
+      "endMs": 11240
+    },
+    {
+      "text": "more",
+      "startMs": 11300,
+      "endMs": 11560
+    },
+    {
+      "text": "than",
+      "startMs": 11600,
+      "endMs": 11780
+    },
+    {
+      "text": "China's",
+      "startMs": 11840,
+      "endMs": 12260
+    },
+    {
+      "text": "average.",
+      "startMs": 12360,
+      "endMs": 12820
+    }
+  ],
+  "s36": [
+    {
+      "text": "By",
+      "startMs": 100,
+      "endMs": 240
+    },
+    {
+      "text": "April",
+      "startMs": 300,
+      "endMs": 560
+    },
+    {
+      "text": "2026,",
+      "startMs": 660,
+      "endMs": 1500
+    },
+    {
+      "text": "Whoosh",
+      "startMs": 2080,
+      "endMs": 2380
+    },
+    {
+      "text": "had",
+      "startMs": 2680,
+      "endMs": 2820
+    },
+    {
+      "text": "carried",
+      "startMs": 2880,
+      "endMs": 3120
+    },
+    {
+      "text": "about",
+      "startMs": 3160,
+      "endMs": 3420
+    },
+    {
+      "text": "15",
+      "startMs": 3480,
+      "endMs": 4080
+    },
+    {
+      "text": "million",
+      "startMs": 4180,
+      "endMs": 4540
+    },
+    {
+      "text": "passengers.",
+      "startMs": 4640,
+      "endMs": 5280
+    },
+    {
+      "text": "On",
+      "startMs": 6220,
+      "endMs": 6320
+    },
+    {
+      "text": "weekends,",
+      "startMs": 6380,
+      "endMs": 6900
+    },
+    {
+      "text": "it",
+      "startMs": 7340,
+      "endMs": 7440
+    },
+    {
+      "text": "carries",
+      "startMs": 7500,
+      "endMs": 7760
+    },
+    {
+      "text": "around",
+      "startMs": 7840,
+      "endMs": 8160
+    },
+    {
+      "text": "18",
+      "startMs": 8220,
+      "endMs": 8740
+    },
+    {
+      "text": "to",
+      "startMs": 8820,
+      "endMs": 8900
+    },
+    {
+      "text": "20,000",
+      "startMs": 8960,
+      "endMs": 9740
+    },
+    {
+      "text": "a",
+      "startMs": 9760,
+      "endMs": 9820
+    },
+    {
+      "text": "day.",
+      "startMs": 9920,
+      "endMs": 10200
+    }
+  ]
+}
