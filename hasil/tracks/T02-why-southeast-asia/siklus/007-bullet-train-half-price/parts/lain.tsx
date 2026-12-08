@@ -27,8 +27,12 @@ const Pair: React.FC<{ t: number; a?: number; glow?: number }> = ({ t, a = 1, gl
 const Folder: React.FC<{ x: number; y: number; flag: "cn" | "jp"; open?: number; stamp?: boolean; s?: number }> = ({ x, y, flag, open = 0, stamp, s = 1 }) => (
   <g transform={`translate(${f1(x)} ${f1(y)}) scale(${s})`}>
     <ellipse cx={0} cy={20} rx={230} ry={16} fill="#1d1230" opacity={0.25} />
+    {[0,1,2].map((i) => <rect key={i} x={-190 + i * 14} y={-206 - i * 8} width={380} height={40} rx={4} fill={i % 2 ? "#f1e6cf" : "#fffaf0"} stroke="#c9bba0" strokeWidth={2} />)}
+    <path d="M-210 -180h120l16 -34h110l16 34" fill="#a8783a" />
     <Shade d={rr(-210, -180, 420, 190, 10, 6)} tones={["#6a4a20", "#a8783a", "#d8a860", "#fff0c0"]} L={LIGHT} s={[3, 7, 5]} />
     {open > 0 && <g opacity={open}><rect x={-190} y={-170} width={380} height={170} rx={6} fill="#fffaf0" />{Array.from({ length: 6 }, (_, i) => <path key={i} d={`M-160 ${-140 + i * 22}h${240 - (i % 3) * 30}`} stroke="#c9bba0" strokeWidth={4} />)}{stamp && <g transform="rotate(-14) translate(90 -60)"><circle r={54} fill="none" stroke="#d52b1e" strokeWidth={8} /><text textAnchor="middle" y={10} fontSize={26} fontWeight={900} fill="#d52b1e" fontFamily="Avenir Next, Arial">GUARANTEE</text></g>}</g>}
+    <rect x={-210} y={-120} width={420} height={18} fill="#6a4a20" opacity={0.35} />
+    {[-130, -40, 50, 140].map((px) => <rect key={px} x={px} y={-90} width={60} height={8} rx={4} fill="#fff0c0" opacity={0.55} />)}
     <Flag x={-150} y={-300} kind={flag} s={0.55} />
   </g>
 );
@@ -162,7 +166,7 @@ export const LAIN: ShotsModule = {
     mk("dusk", ({ t }) => <g><path d={`M-100 640H2100`} stroke="#6a5fb8" strokeWidth={12} /><Train x={mix(-900, 2100, seg(t, 0, 4))} base={640} s={1} /></g>),
   ],
   s35: [
-    mk("platform", ({ t }) => <g><Train x={780} base={720} s={0.8} /><Dots x={160} y={860} n={18} shown={up(t, 0.3, 2)} cols={9} gap={44} /></g>, ["17-18K A DAY"]),
+    mk("platform", ({ t }) => <g><Train x={780} base={720} s={0.8} /><rect x={0} y={760} width={1920} height={320} fill="#b9a07a" /><rect x={0} y={760} width={1920} height={14} fill="#e8d3a8" /><Dots x={300} y={860} n={18} shown={up(t, 0.3, 2)} cols={9} gap={70} /></g>, ["17-18K A DAY"]),
     mk("room", ({ t }) => <g>{Array.from({ length: 8 }, (_, i) => <g key={i}><rect x={160 + i * 220} y={520} width={150} height={220} rx={20} fill="#6a5fb8" /><rect x={170 + i * 220} y={470} width={130} height={60} rx={14} fill="#8a7fe0" />{i % 4 !== 3 && <g transform={`translate(${235 + i * 220} 500)`}><circle cy={-30} r={22} fill="#d9a07a" /><rect x={-24} y={-8} width={48} height={70} rx={16} fill="#ff9f43" /></g>}</g>)}</g>, ["NOT EMPTY"]),
   ],
   s36: [

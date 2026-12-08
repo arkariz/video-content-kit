@@ -1707,7 +1707,7 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
         "cahaya": 2,
@@ -1717,13 +1717,13 @@
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s19: Dua kotak karton berbendera Jepang dan Tiongkok: terlalu sederhana, tanpa isi atau detail kotak, lantai kosong.",
+      "catatan": "Putaran 1 s19: Dua kotak karton berbendera Jepang dan Tiongkok: terlalu sederhana, tanpa isi atau detail kotak, lantai kosong. Putaran 2: map diberi kertas menyembul, tab, garis jilid; masih lengang di latar dan lantai.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
           "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
           "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
-          "hasil": "belum"
+          "hasil": "sebagian"
         }
       ],
       "lulus": false,
@@ -2571,7 +2571,7 @@
       "still": [],
       "skor": {
         "siluet": 3,
-        "kompleksitas": 2,
+        "kompleksitas": 3,
         "hierarki": 3,
         "material": 2,
         "cahaya": 2,
@@ -2581,13 +2581,13 @@
         "akurasi": 3,
         "polesan": 2
       },
-      "catatan": "Putaran 1 s35: Kereta merah-perak di jalur dataran dengan deretan ikon di bawah: terbaca, sepertiga bawah kosong dan ikon kecil.",
+      "catatan": "Putaran 1 s35: Kereta merah-perak di jalur dataran dengan deretan ikon di bawah: terbaca, sepertiga bawah kosong dan ikon kecil. Putaran 2: lantai peron diisi dan titik penumpang diperbesar; kereta masih kecil dan dekorasi tipis.",
       "kritik": [
         {
           "masalah": "Material dan cahaya datar, kompleksitas rendah",
           "penyebab": "templat umum tanpa shading bertingkat dan detail permukaan khas scene",
           "perbaikan": "tambah tier bayangan, tekstur dan elemen latar spesifik scene, pemeran enggang atau kereta lebih besar",
-          "hasil": "belum"
+          "hasil": "sebagian"
         }
       ],
       "lulus": false,
