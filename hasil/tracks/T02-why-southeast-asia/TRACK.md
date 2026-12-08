@@ -8,7 +8,7 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "005-who-pays-for-new-trains"
-langkah_berikutnya: "siklus 007 (long-form 1 dari 3, pilar 1): riset viral dan riset fakta untuk topik Whoosh (biaya per km, mekanisme fisik), judul kerja A di analitik/2026-12-08.md; cek data 7 hari 005 sekitar 2026-12-10 tetap dicatat. 006 (Short setir kiri, branch T02-006) ditunda"
+langkah_berikutnya: "siklus 007-bullet-train-third-price (long-form 1 dari 3, pilar 1): buat folder, riset viral dan riset fakta (tabel klaim C01…, wajib verifikasi biaya per km yang mendukung \"a third of the price\"); judul terkunci A, aturan naskah di analitik/2026-12-08.md; cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 menunggu_keputusan: null
 dibuat: 2026-11-24
@@ -96,6 +96,7 @@ Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, 
 
 | 2026-11-30 | Brief 005 versi 2 disetujui; judul kerja yang disarankan di brief dipakai sampai naskah dikunci | Persetujuan kreator | siklus/005-who-pays-for-new-trains/02-brief.md |
 | 2026-12-04 | Fokus 3 long-form berikutnya hanya pilar 1 (infrastruktur dan transportasi Indonesia); Shorts mengikuti topik yang sama; Short C1 setir kiri (branch T02-006) dan C2 bahasa ditunda; data 7 hari 005 dipakai memilih sudut long-form pertama; siklus baru memakai nomor 007 karena 006 sudah dipakai draf di branch | 5 long-form dengan 4 topik dalam 8 hari; 002 sampai 004 CTR 1,6 sampai 2,4% vs 001 5,2%; penilaian feedback luar di learnings.md | Kreator memilih opsi 1, sesi 2026-12-04 |
+| 2026-12-08 | Siklus 007: topik Whoosh, judul A "China Builds Bullet Trains for a Third of the Price. Why Couldn't Indonesia?"; dipakai hanya bila riset fakta membenarkan rasio biaya per km sekitar 1:3, bila tidak judul diganti lewat gate | Long-form hidup dari beranda (91-98%); topik kereta satu-satunya di atas 1.000 impresi; retensi 005 runtuh di bab aliran dana; permintaan Whoosh 90 hari (The Odd Decision 656K, Tempo 252K) dan momen restrukturisasi Desember 2026 | Kreator memilih judul A, analitik/2026-12-08.md |
 
 
 ## Log
