@@ -84,7 +84,7 @@ export const MouldFront: React.FC<{ ox: number; oy: number; u: number; open: num
       <Shade d={poly([B0, B1, T1, T0])} tones={STEEL} L={LIGHT} s={[3, 7, 4]}>
         {/* pengaku rusuk vertikal dan dua pengaku datar */}
         {Array.from({ length: nRib }, (_, i) => { const s = (i + 0.5) / nRib; const a = lerp2(B0, B1, s), b = lerp2(T0, T1, s);
-          return <g key={i}><path d={`M${f1(a[0] + 5)} ${f1(a[1])}L${f1(b[0] + 5)} ${f1(b[1])}`} stroke="#2b303b" strokeWidth={u * 0.2} opacity={0.7} /><path d={`M${f1(a[0])} ${f1(a[1])}L${f1(b[0])} ${f1(b[1])}`} stroke="#a9b6c0" strokeWidth={u * 0.16} /></g>; })}
+          return <g key={i}><path d={`M${f1(a[0] + 5)} ${f1(a[1])}L${f1(b[0] + 5)} ${f1(b[1])}`} stroke="#2b303b" strokeWidth={u * 0.2} opacity={0.7} /><path d={`M${f1(a[0])} ${f1(a[1])}L${f1(b[0])} ${f1(b[1])}`} stroke="#eef3f5" strokeWidth={u * 0.22} /></g>; })}
         {[0.33, 0.68].map((s, i) => { const a = lerp2(B0, T0, s), b = lerp2(B1, T1, s); return <path key={i} d={`M${f1(a[0])} ${f1(a[1])}L${f1(b[0])} ${f1(b[1])}`} stroke="#3a3f4a" strokeWidth={u * 0.14} />; })}
         {/* baut sepanjang tepi atas dan bawah */}
         {Array.from({ length: 56 }, (_, i) => { const s = (i + 0.5) / 56; const a = lerp2(lerp2(B0, T0, 0.07), lerp2(B1, T1, 0.07), s), b = lerp2(lerp2(B0, T0, 0.93), lerp2(B1, T1, 0.93), s);

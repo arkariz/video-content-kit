@@ -49,6 +49,8 @@ const FactoryShot: React.FC = () => {
         <g transform={vertical ? "translate(900 560) rotate(-58) scale(0.6) translate(-1000 -560)" : undefined}>
         <RailBed ox={ox} oy={oy} u={u} />
         <MouldBack ox={ox} oy={oy} u={u} open={open} />
+        <path d={poly([[380, 120], [520, 120], [900, 760], [560, 760]])} fill="#fff6dc" opacity={0.22 + 0.04 * Math.sin(t * 0.7)} />
+        <path d={poly([[700, 120], [780, 120], [1180, 760], [1000, 760]])} fill="#fff6dc" opacity={0.15} />
         <Steam t={t} x0={200} x1={900} y={600} n={14} op={steamOp} seed={3} />
         <Girder ox={ox + gx * u} oy={oy - 0.9 * u} u={u} />
         <MouldFront ox={ox} oy={oy} u={u} open={open} t={t} />
@@ -80,7 +82,14 @@ const Viaduct: React.FC<{ ox: number; oy: number; u: number; spans: number[]; pi
   </g>
 );
 
-const KreperShadow: React.FC = () => null;
+const Crew: React.FC<{ ox: number; oy: number; u: number; t: number; list: [number, number, number][] }> = ({ ox, oy, u, t, list }) => {
+  const p = proj(ox, oy, u);
+  return <g>{list.map(([x, y, z], i) => { const q = p(x, y, z); return <Worker key={i} x={q[0]} base={q[1]} h={u * 2.4} t={t} seed={i + 2} wave={i === 0} />; })}</g>;
+};
+const Shadow3: React.FC<{ ox: number; oy: number; u: number; x0: number; x1: number }> = ({ ox, oy, u, x0, x1 }) => {
+  const p = proj(ox, oy, u);
+  return <path d={poly([p(x0, 1, -12), p(x1, 1, -12), p(x1 + 7, 12, -12), p(x0 + 7, 12, -12)])} fill="#3b4a56" opacity={0.28} />;
+};
 
 const CarrierShot: React.FC = () => {
   const { t, word, vertical, dur } = useShot();
@@ -89,23 +98,25 @@ const CarrierShot: React.FC = () => {
   const u = 17, ox = 1188, oy = 640;
   const cam = { x: mix(vertical ? 900 : 780, vertical ? 900 : 940, p), y: 560, z: vertical ? 1.0 : mix(1.4, 1.2, p) };
   const sway = Math.sin(t * 3.2) * 0.12;
-  const g = vertical ? "translate(900 600) rotate(-30) scale(0.62) translate(-1100 -600)" : undefined;
+  const g = vertical ? "translate(900 520) rotate(-30) scale(0.62) translate(-1100 -600)" : undefined;
   return (
     <Frame vignette={0.4}>
       <Layer cam={cam} d={0}><Plain t={t} horizon={330} /></Layer>
       <Layer cam={cam} d={1}>
         <g transform={g}>
+          <Shadow3 ox={ox} oy={oy} u={u} x0={-70} x1={40} />
           <Viaduct ox={ox} oy={oy} u={u} spans={[-64, -32]} piers={[-64, -32, 0]} bare={[32]} endCap={0} />
+          <Crew ox={ox} oy={oy} u={u} t={t} list={[[-6, 3, 0], [-2, 9, 0], [34, 4, -3]]} />
           <ellipse cx={ox + (x0 + 17) * u} cy={oy + 18} rx={17 * u} ry={14} fill="#4a3822" opacity={0.3} />
           <Carrier ox={ox} oy={oy} u={u} x0={x0} t={t} run={1 - seg(t, dur - 1, dur + 0.5)} />
           <Girder ox={ox + (x0 + 1) * u} oy={oy - (1.8 + sway * 0.2) * u} u={u} rim={1} />
-          <Steam t={t} x0={ox + (x0 - 2) * u} x1={ox + (x0 + 6) * u} y={oy + 20} n={6} op={0.25} seed={5} scale={0.5} />
+          <Steam t={t} x0={ox + (x0 - 2) * u} x1={ox + (x0 + 34) * u} y={oy + 14} n={14} op={0.3} seed={5} scale={0.45} />
         </g>
       </Layer>
       <Layer cam={cam} d={1.0}><Motes t={t} n={30} seed={11} y0={80} y1={700} /></Layer>
       <Layer cam={cam} d={1.4} blur={8}>
-        {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${-100 + i * 70} 1100V${930 + (i % 2) * 14}`} stroke="#6b6050" strokeWidth={12} opacity={0.8} />)}
-        <path d="M-140 960H560M-140 1010H560" stroke="#6b6050" strokeWidth={12} opacity={0.8} />
+        {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${-100 + i * 70} 1100V${930 + (i % 2) * 14}`} stroke="#4a4036" strokeWidth={18} opacity={0.85} />)}
+        <path d="M-140 940H700M-140 1000H700" stroke="#4a4036" strokeWidth={18} opacity={0.85} />
       </Layer>
     </Frame>
   );
@@ -121,14 +132,16 @@ const LauncherShot: React.FC = () => {
   const cableLen = zt + 0.1 - mix(mix(4.8, 6.2, lift), 3, drop);
   const gz = mix(mix(1.8, 3.2, lift), -3, drop); // z dasar gelagar
   const cam = { x: mix(vertical ? 900 : 940, vertical ? 900 : 1040, move), y: 560, z: vertical ? 1.0 : 1.2 };
-  const g = vertical ? "translate(900 600) rotate(-30) scale(0.62) translate(-1100 -600)" : undefined;
+  const g = vertical ? "translate(900 520) rotate(-30) scale(0.62) translate(-1100 -600)" : undefined;
   void gTop;
   return (
     <Frame vignette={0.4}>
       <Layer cam={cam} d={0}><Plain t={t} horizon={330} /></Layer>
       <Layer cam={cam} d={1}>
         <g transform={g}>
+          <Shadow3 ox={ox} oy={oy} u={u} x0={-70} x1={40} />
           <Viaduct ox={ox} oy={oy} u={u} spans={[-64, -32]} piers={[-64, -32, 0]} bare={[32]} endCap={0} />
+          <Crew ox={ox} oy={oy} u={u} t={t} list={[[-2, 3, 0], [1.5, 10, 0], [-45, 3, 0]]} />
           <Carrier ox={ox} oy={oy} u={u} x0={-34} t={t} run={0} />
           {drop >= 1 ? <Girder ox={ox} oy={oy + 3 * u} u={u} rim={0.8} /> : <Girder ox={ox + (trolleyX - 16) * u} oy={oy - gz * u} u={u} rim={1} />}
           <Launcher ox={ox} oy={oy} u={u} x0={-46} x1={40} zb={7} trolleyX={trolleyX} cable={cableLen} frontLeg={-3} t={t} />
@@ -146,19 +159,20 @@ const LauncherShot: React.FC = () => {
 const RhythmShot: React.FC = () => {
   const { t, word, vertical, dur } = useShot();
   const tB = tw(word("beam"), 0.5);
-  const u = 7, ox = 90, oy = 590;
+  const u = 9, ox = 60, oy = 600;
   const nSp = 2 + (t > tB ? 1 : 0) + Math.floor(Math.max(0, t - tB) / 0.8);
-  const n = Math.min(8, nSp);
+  const n = Math.min(6, nSp);
   const spans = Array.from({ length: n }, (_, i) => i * 32), piers = Array.from({ length: n + 1 }, (_, i) => i * 32);
   const xf = n * 32;
   const land = (i: number) => seg(t, tB + (i - 2) * 0.8 - 0.4, tB + (i - 2) * 0.8, Easing.out(Easing.back(1.3)));
-  const cam = { x: mix(650, 1000, seg(t, 0, dur + 0.4, Easing.inOut(Easing.sin))), y: 540, z: vertical ? 1.0 : mix(1.5, 1.0, seg(t, 0, dur + 0.4, Easing.inOut(Easing.sin))) };
+  const cam = { x: mix(700, 1100, seg(t, 0, dur + 0.4, Easing.inOut(Easing.sin))), y: 540, z: vertical ? 1.0 : mix(1.5, 1.0, seg(t, 0, dur + 0.4, Easing.inOut(Easing.sin))) };
   const g = vertical ? "translate(900 600) rotate(-30) scale(0.7) translate(-900 -600)" : undefined;
   return (
     <Frame vignette={0.4}>
       <Layer cam={cam} d={0}><Plain t={t} horizon={330} /></Layer>
       <Layer cam={cam} d={1}>
         <g transform={g}>
+          <Shadow3 ox={ox} oy={oy} u={u} x0={-8} x1={xf + 8} />
           {piers.map((x) => <Pier key={x} ox={ox} oy={oy} u={u} x={x} gh={12} />)}
           {spans.map((x0, i) => <g key={x0} transform={i >= 2 ? `translate(0 ${-(1 - land(i)) * 90})` : undefined} opacity={i >= 2 ? Math.min(1, land(i) * 2) : 1}><Girder ox={ox + x0 * u} oy={oy + 3 * u} u={u} ends={false} rim={0.8} /></g>)}
           <Launcher ox={ox} oy={oy} u={u} x0={xf - 46} x1={xf + 40} zb={7} trolleyX={xf + 16} cable={9.5} frontLeg={-3} t={t} />

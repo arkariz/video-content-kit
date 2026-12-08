@@ -93,6 +93,8 @@ export const Plain: React.FC<{ t: number; horizon: number }> = ({ t, horizon }) 
     <rect x={-800} y={horizon} width={3600} height={1200} fill="url(#gnd12)" />
     {Array.from({ length: 26 }, (_, i) => { const x = -1600 + i * 190; return <path key={i} d={`M${x} ${horizon + 900}L${960 + (x - 960) * 0.06} ${horizon}`} stroke={i % 2 ? "#b88a44" : "#f3e2ae"} strokeWidth={26 - (i % 3) * 4} opacity={0.35} />; })}
     {[60, 150, 270, 420].map((d, i) => <path key={i} d={`M-800 ${horizon + d}H2800`} stroke="#b88a44" strokeWidth={2 + i} opacity={0.22} />)}
+    <rect x={-800} y={horizon - 6} width={3600} height={70} fill="#bfe0d6" opacity={0.45} />
+    <rect x={-800} y={horizon + 64} width={3600} height={90} fill="#bfe0d6" opacity={0.18} />
     {/* deret pilar jauh */}
     {Array.from({ length: 16 }, (_, i) => <g key={i} opacity={0.75 - i * 0.02}><rect x={760 + i * 70} y={horizon - 40 + i * 0.5} width={6} height={38} fill="#d9c294" /><rect x={745 + i * 70} y={horizon - 44 + i * 0.5} width={36} height={6} fill="#cdb488" /></g>)}
     {[0, 1, 2].map((i) => { const x = ((t * (14 + i * 6) + i * 520) % 2600) - 300; return <path key={i} d={`M${f1(x)} ${120 + i * 50}q10 -10 20 0q10 -10 20 0`} stroke="#6b6050" strokeWidth={3} fill="none" />; })}
