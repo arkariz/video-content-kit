@@ -4,6 +4,7 @@ import React from "react";
 import { Easing } from "remotion";
 import { Frame, Layer, clamp, defineShots, mix, seg, shot, useShot } from "@r3";
 import { RoofCorner } from "@r3/art";
+import { Carrier, Launcher, Pier, Plain } from "./parts/via";
 import { Cone, Girder, HallBack, HallFar, Motes, MouldBack, MouldFront, OverheadCrane, RailBed, RebarStack, Steam, Vehicle, Worker, poly, proj } from "./parts/pabrik";
 
 const tw = (x: number, fb: number) => (Number.isFinite(x) ? x : fb);
@@ -44,7 +45,7 @@ const FactoryShot: React.FC = () => {
         <Worker x={1130} base={790} h={66} t={t + 1} seed={6} wave={slide > 0.9} />
         <Cone x={1030} base={830} s={1.1} /><Cone x={1075} base={846} s={1.1} />
         <path d={poly([[ox - 40, oy + 26], [ox + 35 * u, oy + 26], [ox + 36 * u, oy + 54], [ox - 60, oy + 54]])} fill="#5a4630" opacity={0.28} />
-        <path d={poly([[ox + (gx - 1) * u, oy + 22], [ox + (gx + 33) * u, oy + 22], [ox + (gx + 34) * u, oy + 52], [ox + (gx) * u, oy + 52]])} fill="#5a4630" opacity={0.3 * seg(t, tSlide, tSlide + 0.4)} />
+        <path d={poly([[ox + (gx - 1) * u, oy + 22], [ox + (gx + 33) * u, oy + 22], [ox + (gx + 34) * u, oy + 52], [ox + (gx) * u, oy + 52]])} fill="#4a3822" opacity={0.45 * seg(t, tSlide, tSlide + 0.4)} />
         <g transform={vertical ? "translate(900 560) rotate(-58) scale(0.6) translate(-1000 -560)" : undefined}>
         <RailBed ox={ox} oy={oy} u={u} />
         <MouldBack ox={ox} oy={oy} u={u} open={open} />
@@ -54,10 +55,14 @@ const FactoryShot: React.FC = () => {
         </g>
         <Steam t={t + 4} x0={160} x1={860} y={700} n={8} op={steamOp * 0.7} seed={9} scale={0.8} />
         {dust > 0 && <ellipse cx={ox + (gx + 30) * u - 60} cy={oy + 18} rx={160} ry={14} fill="#fff6dc" opacity={0.3 * dust} />}
-        <g opacity={0.88} transform={vertical ? "translate(560 150) scale(0.62)" : undefined}><Vehicle x={1070} base={850} len={190} hgt={88} kind="truk" />
+        <g opacity={0.88} transform={vertical ? "translate(200 165) scale(0.62)" : undefined}><Vehicle x={1070} base={850} len={190} hgt={88} kind="truk" />
         <Vehicle x={1300} base={850} len={380} hgt={112} kind="bus" /></g>
       </Layer>
       <Layer cam={cam} d={1.0}><Motes t={t} /></Layer>
+      <Layer cam={cam} d={1.4} blur={8}>
+        <path d={poly([[-120, 1100], [-120, 840], [380, 990], [520, 1120]])} fill="#3a3f4a" opacity={0.85} />
+        <path d={poly([[-120, 840], [380, 990]])} stroke="#fff6dc" strokeWidth={5} opacity={0.6} />
+      </Layer>
       <Layer cam={cam} d={1.45} blur={7}>
         <g opacity={0.92}>
           {Array.from({ length: 9 }, (_, i) => <g key={i} transform={`translate(${1880 + Math.sin(t * 0.5) * 6} ${-90 + i * 56}) scale(0.75) rotate(${i % 2 ? 90 : 0})`}><rect x={-26} y={-18} width={52} height={92} rx={26} fill="none" stroke="#5a4a3a" strokeWidth={14} /></g>)}
@@ -67,6 +72,108 @@ const FactoryShot: React.FC = () => {
   );
 };
 
+const Viaduct: React.FC<{ ox: number; oy: number; u: number; spans: number[]; piers: number[]; bare?: number[]; endCap?: number }> = ({ ox, oy, u, spans, piers, bare = [], endCap }) => (
+  <g>
+    {[...bare, ...piers].map((x) => <Pier key={x} ox={ox} oy={oy} u={u} x={x} head={!bare.includes(x)} />)}
+    {bare.map((x) => <Pier key={"b" + x} ox={ox} oy={oy} u={u} x={x} head={true} />)}
+    {spans.map((x0) => <Girder key={x0} ox={ox + x0 * u} oy={oy + 3 * u} u={u} ends={x0 + 32 === endCap} rim={0.8} />)}
+  </g>
+);
+
+const KreperShadow: React.FC = () => null;
+
+const CarrierShot: React.FC = () => {
+  const { t, word, vertical, dur } = useShot();
+  const tA = tw(word("axles"), 2.5), p = seg(t, 0, dur + 0.5, Easing.inOut(Easing.sin));
+  const x0 = mix(-72, -34, p);
+  const u = 17, ox = 1188, oy = 640;
+  const cam = { x: mix(vertical ? 900 : 780, vertical ? 900 : 940, p), y: 560, z: vertical ? 1.0 : mix(1.4, 1.2, p) };
+  const sway = Math.sin(t * 3.2) * 0.12;
+  const g = vertical ? "translate(900 600) rotate(-30) scale(0.62) translate(-1100 -600)" : undefined;
+  return (
+    <Frame vignette={0.4}>
+      <Layer cam={cam} d={0}><Plain t={t} horizon={330} /></Layer>
+      <Layer cam={cam} d={1}>
+        <g transform={g}>
+          <Viaduct ox={ox} oy={oy} u={u} spans={[-64, -32]} piers={[-64, -32, 0]} bare={[32]} endCap={0} />
+          <ellipse cx={ox + (x0 + 17) * u} cy={oy + 18} rx={17 * u} ry={14} fill="#4a3822" opacity={0.3} />
+          <Carrier ox={ox} oy={oy} u={u} x0={x0} t={t} run={1 - seg(t, dur - 1, dur + 0.5)} />
+          <Girder ox={ox + (x0 + 1) * u} oy={oy - (1.8 + sway * 0.2) * u} u={u} rim={1} />
+          <Steam t={t} x0={ox + (x0 - 2) * u} x1={ox + (x0 + 6) * u} y={oy + 20} n={6} op={0.25} seed={5} scale={0.5} />
+        </g>
+      </Layer>
+      <Layer cam={cam} d={1.0}><Motes t={t} n={30} seed={11} y0={80} y1={700} /></Layer>
+      <Layer cam={cam} d={1.4} blur={8}>
+        {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${-100 + i * 70} 1100V${930 + (i % 2) * 14}`} stroke="#6b6050" strokeWidth={12} opacity={0.8} />)}
+        <path d="M-140 960H560M-140 1010H560" stroke="#6b6050" strokeWidth={12} opacity={0.8} />
+      </Layer>
+    </Frame>
+  );
+};
+
+const LauncherShot: React.FC = () => {
+  const { t, word, vertical, dur } = useShot();
+  const tL = tw(word("launching"), 0.3);
+  const lift = seg(t, tL + 0.2, tL + 1.0, Easing.inOut(Easing.cubic)), move = seg(t, tL + 1.0, tL + 2.8, Easing.inOut(Easing.cubic)), drop = seg(t, tL + 2.8, tL + 3.9, Easing.inOut(Easing.cubic));
+  const u = 17, ox = 1188, oy = 640, zt = 9.4;
+  const trolleyX = mix(-17, 16, move);
+  const gTop = mix(1.8 + 3, 1.8 + 3 + 1.4, lift); // z atas gelagar
+  const cableLen = zt + 0.1 - mix(mix(4.8, 6.2, lift), 3, drop);
+  const gz = mix(mix(1.8, 3.2, lift), -3, drop); // z dasar gelagar
+  const cam = { x: mix(vertical ? 900 : 940, vertical ? 900 : 1040, move), y: 560, z: vertical ? 1.0 : 1.2 };
+  const g = vertical ? "translate(900 600) rotate(-30) scale(0.62) translate(-1100 -600)" : undefined;
+  void gTop;
+  return (
+    <Frame vignette={0.4}>
+      <Layer cam={cam} d={0}><Plain t={t} horizon={330} /></Layer>
+      <Layer cam={cam} d={1}>
+        <g transform={g}>
+          <Viaduct ox={ox} oy={oy} u={u} spans={[-64, -32]} piers={[-64, -32, 0]} bare={[32]} endCap={0} />
+          <Carrier ox={ox} oy={oy} u={u} x0={-34} t={t} run={0} />
+          {drop >= 1 ? <Girder ox={ox} oy={oy + 3 * u} u={u} rim={0.8} /> : <Girder ox={ox + (trolleyX - 16) * u} oy={oy - gz * u} u={u} rim={1} />}
+          <Launcher ox={ox} oy={oy} u={u} x0={-46} x1={40} zb={7} trolleyX={trolleyX} cable={cableLen} frontLeg={-3} t={t} />
+          {drop > 0 && drop < 1 && <ellipse cx={ox + 16 * u + 60} cy={oy + 8 * u} rx={14} ry={6} fill="#fff6dc" opacity={0.0} />}
+        </g>
+      </Layer>
+      <Layer cam={cam} d={1.0}><Motes t={t} n={30} seed={13} y0={80} y1={700} /></Layer>
+      <Layer cam={cam} d={1.4} blur={8}>
+        <path d={poly([[1500, 1100], [1500, 960], [2100, 900], [2100, 1100]])} fill="#6b6050" opacity={0.8} />
+      </Layer>
+    </Frame>
+  );
+};
+
+const RhythmShot: React.FC = () => {
+  const { t, word, vertical, dur } = useShot();
+  const tB = tw(word("beam"), 0.5);
+  const u = 7, ox = 90, oy = 590;
+  const nSp = 2 + (t > tB ? 1 : 0) + Math.floor(Math.max(0, t - tB) / 0.8);
+  const n = Math.min(8, nSp);
+  const spans = Array.from({ length: n }, (_, i) => i * 32), piers = Array.from({ length: n + 1 }, (_, i) => i * 32);
+  const xf = n * 32;
+  const land = (i: number) => seg(t, tB + (i - 2) * 0.8 - 0.4, tB + (i - 2) * 0.8, Easing.out(Easing.back(1.3)));
+  const cam = { x: mix(650, 1000, seg(t, 0, dur + 0.4, Easing.inOut(Easing.sin))), y: 540, z: vertical ? 1.0 : mix(1.5, 1.0, seg(t, 0, dur + 0.4, Easing.inOut(Easing.sin))) };
+  const g = vertical ? "translate(900 600) rotate(-30) scale(0.7) translate(-900 -600)" : undefined;
+  return (
+    <Frame vignette={0.4}>
+      <Layer cam={cam} d={0}><Plain t={t} horizon={330} /></Layer>
+      <Layer cam={cam} d={1}>
+        <g transform={g}>
+          {piers.map((x) => <Pier key={x} ox={ox} oy={oy} u={u} x={x} gh={12} />)}
+          {spans.map((x0, i) => <g key={x0} transform={i >= 2 ? `translate(0 ${-(1 - land(i)) * 90})` : undefined} opacity={i >= 2 ? Math.min(1, land(i) * 2) : 1}><Girder ox={ox + x0 * u} oy={oy + 3 * u} u={u} ends={false} rim={0.8} /></g>)}
+          <Launcher ox={ox} oy={oy} u={u} x0={xf - 46} x1={xf + 40} zb={7} trolleyX={xf + 16} cable={9.5} frontLeg={-3} t={t} />
+        </g>
+      </Layer>
+      <Layer cam={cam} d={1.0}><Motes t={t} n={24} seed={17} y0={80} y1={700} /></Layer>
+    </Frame>
+  );
+};
+
 export default defineShots({
+  s12: [
+    shot(CarrierShot, { labels: { "18 AXLES": [330, 90, "none"] }, labelBg: ["#c2501c"], drift: false, focus: 900 }),
+    shot(LauncherShot, { labels: { LAUNCHER: [330, 90, "none"] }, labelBg: ["#2c2456"], drift: false, focus: 900 }),
+    shot(RhythmShot, { labels: { "ONE BEAM": [330, 90, "none"] }, labelBg: ["#c2501c"], drift: false, focus: 900 }),
+  ],
   s11: [shot(FactoryShot, { labels: { "32 METRES": [330, 90, "none"], "750-800 TONNES": [330, 180, "none"] }, labelBg: ["#2c2456", "#c2501c"], drift: false, focus: 900 })],
 });

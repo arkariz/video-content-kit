@@ -20,41 +20,23 @@
         "cahaya": 3,
         "lingkungan": 3,
         "komposisi": 3,
-        "kedalaman": 2,
+        "kedalaman": 3,
         "akurasi": 3,
         "polesan": 3
       },
-      "catatan": "Putaran 2. 16:9 sekarang terbaca balok kotak di atas plinth dengan dek, badan miring, dan ujung berongga; 9:16 diagonal tapi kendaraan hilang dan caption menutup tengah. Gambar target 16:9 P01b tetap tidak terbuka lewat Read.",
+      "catatan": "Putaran 4 (kode putaran 3 dari sesi ini). Bayangan lantai gelagar lebih tegas, benda gelap buram di kiri bawah menambah kedalaman, 9:16 kini memuat bus dan truk; caption masih menutup lantai 9:16 dan kendaraan 9:16 kecil. Masih di bawah ambang 4.",
       "kritik": [
         {
-          "masalah": "Gelagar terbaca papan datar",
-          "penyebab": "proyeksi kedalaman 0,42/0,24 dan skala kecil",
-          "perbaikan": "kedalaman 0,5/0,3, kamera z 1,35, gelagar diangkat 0,9 m di atas plinth",
-          "hasil": "gelagar kini terbaca balok kotak; masih datar tanpa cahaya miring berkas di permukaan"
+          "masalah": "Kedalaman lemah dan lantai kosong",
+          "penyebab": "bayangan terlalu pucat, tanpa latar depan besar",
+          "perbaikan": "bayangan gelap 0,45 dan balok baja buram kiri bawah",
+          "hasil": "membaik, belum cukup: berkas cahaya di uap belum ada, dinding depan cetakan masih tanpa rusuk terbaca"
         },
         {
-          "masalah": "Dinding cetakan rebah menutupi badan gelagar",
-          "penyebab": "sudut 72 derajat dan hinge sama tinggi dengan dasar gelagar",
-          "perbaikan": "sudut 50 derajat, gelagar di atas plinth",
-          "hasil": "badan gelagar terlihat; dinding depan masih pita biru-baja tanpa rusuk yang jelas"
-        },
-        {
-          "masalah": "Hierarki dan lantai kosong",
-          "penyebab": "kendaraan jenuh sama, subjek terlalu tinggi",
-          "perbaikan": "kendaraan dipucatkan 0,88, kamera diturunkan",
-          "hasil": "membaik sebagian; separuh bawah lantai masih kosong dan kendaraan masih kecil"
-        },
-        {
-          "masalah": "9:16 salah komposisi",
-          "penyebab": "hanya kamera",
-          "perbaikan": "grup gelagar diputar -58 derajat skala 0,6",
-          "hasil": "diagonal terbaca, tetapi bus dan truk keluar dari crop dan caption menutup separuh bawah; perlu putaran berikut"
-        },
-        {
-          "masalah": "Kedalaman lemah",
-          "penyebab": "berkas cahaya hanya transparan datar, tanpa bayangan gelagar di lantai yang tegas, latar depan hanya rantai",
-          "perbaikan": "putaran 3: bayangan jatuh tegas searah cahaya, berkas di uap, benda latar depan besar buram kedua",
-          "hasil": "belum"
+          "masalah": "9:16 kehilangan kendaraan",
+          "penyebab": "transform kendaraan salah",
+          "perbaikan": "translate(200 165) scale 0,62",
+          "hasil": "bus dan truk terlihat di kanan tengah; kecil dan dekat caption"
         }
       ],
       "lulus": false,
@@ -234,6 +216,156 @@
             }
           ],
           "lulus": false
+        },
+        {
+          "putaran": 4,
+          "tanggal": "2026-12-08",
+          "still": [
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s11-Master16x9-shot1.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s11-Master16x9-t1.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s11-Master16x9-t3.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s11-Master16x9-t3.2.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s11-Master16x9-t3.6.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s11-Master16x9-t6.8.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s11-Master16x9-t7.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s11-Short9x16-t7.0.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 3,
+            "material": 3,
+            "cahaya": 3,
+            "lingkungan": 3,
+            "komposisi": 3,
+            "kedalaman": 3,
+            "akurasi": 3,
+            "polesan": 3
+          },
+          "catatan": "Putaran 4 (kode putaran 3 dari sesi ini). Bayangan lantai gelagar lebih tegas, benda gelap buram di kiri bawah menambah kedalaman, 9:16 kini memuat bus dan truk; caption masih menutup lantai 9:16 dan kendaraan 9:16 kecil. Masih di bawah ambang 4.",
+          "kritik": [
+            {
+              "masalah": "Kedalaman lemah dan lantai kosong",
+              "penyebab": "bayangan terlalu pucat, tanpa latar depan besar",
+              "perbaikan": "bayangan gelap 0,45 dan balok baja buram kiri bawah",
+              "hasil": "membaik, belum cukup: berkas cahaya di uap belum ada, dinding depan cetakan masih tanpa rusuk terbaca"
+            },
+            {
+              "masalah": "9:16 kehilangan kendaraan",
+              "penyebab": "transform kendaraan salah",
+              "perbaikan": "translate(200 165) scale 0,62",
+              "hasil": "bus dan truk terlihat di kanan tengah; kecil dan dekat caption"
+            }
+          ],
+          "lulus": false
+        }
+      ]
+    },
+    "s12": {
+      "still": [
+        "produksi/render/T02/007/stills/s12-Master16x9-t11.3.png",
+        "produksi/render/T02/007/stills/s12-Master16x9-t12.5.png",
+        "produksi/render/T02/007/stills/s12-Master16x9-t13.4.png",
+        "produksi/render/T02/007/stills/s12-Master16x9-t3.0.png",
+        "produksi/render/T02/007/stills/s12-Master16x9-t6.0.png",
+        "produksi/render/T02/007/stills/s12-Master16x9-t7.5.png",
+        "produksi/render/T02/007/stills/s12-Master16x9-t9.5.png",
+        "produksi/render/T02/007/stills/s12-Short9x16-t7.5.png"
+      ],
+      "skor": {
+        "siluet": 3,
+        "kompleksitas": 3,
+        "hierarki": 3,
+        "material": 3,
+        "cahaya": 2,
+        "lingkungan": 3,
+        "komposisi": 3,
+        "kedalaman": 2,
+        "akurasi": 3,
+        "polesan": 2
+      },
+      "catatan": "Putaran pertama s12 (3 shot). 16:9: pengangkut kuning dengan 18 roda membawa gelagar di dek, peluncur rangka kisi, pilar, dataran gandum, dan deret pilar jauh terbaca; shot 3 menambah bentang ke cakrawala. Kelemahan: tanpa bayangan jatuh tegas, tanpa latar depan besar, dataran sangat monokrom, shot 3 kecil dan kosong, dek tidak berpagar, pekerja kecil, bendera, dan debu dari spec belum ada.",
+      "kritik": [
+        {
+          "masalah": "Dataran dan langit satu keluarga warna kuning sehingga gelagar abu hangat kurang terpisah",
+          "penyebab": "palet dataran emas dan beton hangat berdekatan",
+          "perbaikan": "tambah satu keluarga warna sejuk (teal pucat) pada jauh dan bayangan, gelapkan sisi bayangan beton",
+          "hasil": "belum"
+        },
+        {
+          "masalah": "Pekerja, bendera, debu roda, bayangan kontak pengangkut, dan pagar proyek dari 03-visual belum digambar",
+          "penyebab": "putaran pertama fokus pada mekanisme",
+          "perbaikan": "tambah Worker di rangka peluncur dan dek, debu di bawah roda, pagar buram kiri bawah yang lebih besar",
+          "hasil": "belum"
+        },
+        {
+          "masalah": "Shot 3 kosong di bawah dan bentang kecil",
+          "penyebab": "u=7 dengan kamera terlalu jauh",
+          "perbaikan": "u=9 dan kamera menjaga bentang di tengah",
+          "hasil": "belum"
+        },
+        {
+          "masalah": "9:16 s12 terbaca diagonal, caption menutup bawah",
+          "penyebab": "rotasi -30 derajat dan skala 0,62",
+          "perbaikan": "geser grup ke atas 80 px",
+          "hasil": "belum"
+        }
+      ],
+      "lulus": false,
+      "riwayat": [
+        {
+          "putaran": 4,
+          "tanggal": "2026-12-08",
+          "still": [
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s12-Master16x9-t11.3.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s12-Master16x9-t12.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s12-Master16x9-t13.4.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s12-Master16x9-t3.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s12-Master16x9-t6.0.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s12-Master16x9-t7.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s12-Master16x9-t9.5.jpg",
+            "hasil/tracks/T02-why-southeast-asia/siklus/007-bullet-train-half-price/04-still/putaran-4/s12-Short9x16-t7.5.jpg"
+          ],
+          "skor": {
+            "siluet": 3,
+            "kompleksitas": 3,
+            "hierarki": 3,
+            "material": 3,
+            "cahaya": 2,
+            "lingkungan": 3,
+            "komposisi": 3,
+            "kedalaman": 2,
+            "akurasi": 3,
+            "polesan": 2
+          },
+          "catatan": "Putaran pertama s12 (3 shot). 16:9: pengangkut kuning dengan 18 roda membawa gelagar di dek, peluncur rangka kisi, pilar, dataran gandum, dan deret pilar jauh terbaca; shot 3 menambah bentang ke cakrawala. Kelemahan: tanpa bayangan jatuh tegas, tanpa latar depan besar, dataran sangat monokrom, shot 3 kecil dan kosong, dek tidak berpagar, pekerja kecil, bendera, dan debu dari spec belum ada.",
+          "kritik": [
+            {
+              "masalah": "Dataran dan langit satu keluarga warna kuning sehingga gelagar abu hangat kurang terpisah",
+              "penyebab": "palet dataran emas dan beton hangat berdekatan",
+              "perbaikan": "tambah satu keluarga warna sejuk (teal pucat) pada jauh dan bayangan, gelapkan sisi bayangan beton",
+              "hasil": "belum"
+            },
+            {
+              "masalah": "Pekerja, bendera, debu roda, bayangan kontak pengangkut, dan pagar proyek dari 03-visual belum digambar",
+              "penyebab": "putaran pertama fokus pada mekanisme",
+              "perbaikan": "tambah Worker di rangka peluncur dan dek, debu di bawah roda, pagar buram kiri bawah yang lebih besar",
+              "hasil": "belum"
+            },
+            {
+              "masalah": "Shot 3 kosong di bawah dan bentang kecil",
+              "penyebab": "u=7 dengan kamera terlalu jauh",
+              "perbaikan": "u=9 dan kamera menjaga bentang di tengah",
+              "hasil": "belum"
+            },
+            {
+              "masalah": "9:16 s12 terbaca diagonal, caption menutup bawah",
+              "penyebab": "rotasi -30 derajat dan skala 0,62",
+              "perbaikan": "geser grup ke atas 80 px",
+              "hasil": "belum"
+            }
+          ],
+          "lulus": false
         }
       ]
     }
@@ -242,5 +374,5 @@
     "disetujui": false
   },
   "dirender": "2026-12-08T02:30:25.921Z",
-  "putaran": 3
+  "putaran": 4
 }

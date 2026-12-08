@@ -8,7 +8,7 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "007-bullet-train-half-price"
-langkah_berikutnya: "siklus 007-bullet-train-half-price: s11 putaran still 2 selesai (skor 2-3, lulus false; 16:9 terbaca balok kotak, sisa: kedalaman, bayangan dan berkas cahaya, lantai kosong, 9:16 kendaraan hilang dan caption menutup). Sesi berikutnya: baca EVALUASI.md P01b dan gambar target, putaran 3 s11, lalu tulis s12 (pengangkut 18 gandar, peluncur) di 04-shots.tsx; TTS EN baru untuk s11-s12, jalankan tts penuh (EN+ID) sebelum render; cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
+langkah_berikutnya: "siklus 007-bullet-train-half-price: s11 dan s12 sudah punya kode dan still (skor 2-3, lulus false di 04-still.json; kritik tertulis). Sesi berikutnya: baca EVALUASI.md P01b dan gambar target, putaran lanjutan s11 (berkas cahaya di uap, rusuk dinding) dan s12 (keluarga warna sejuk, pekerja dan debu, shot 3 lebih besar, 9:16), sampai skor 4 pada dimensi wajib, lalu minta kreator menyetujui still hero; TTS EN baru untuk s11-s12 (jalankan penuh EN+ID sebelum render); cek data 7 hari 005 sekitar 2026-12-10. 006 (Short setir kiri, branch T02-006) ditunda"
 pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
 menunggu_keputusan: null
 dibuat: 2026-11-24
