@@ -51,3 +51,12 @@ Ide memenuhi saringan bila ketiganya ada: pintu masuk berupa nama yang sudah dik
 | Why Thailand Was Never Colonised | Tetangganya dijajah | permintaan belum dicek; premis dicek di riset siklus |
 | Why Indonesia Drives on the Left When the Dutch Drove on the Right | Beda arah dengan penjajahnya | ada di paket V2 (variasi C), paket tidak diubah; ditunda 2026-12-04 (fokus pilar 1) |
 | Why Malaysia and Indonesia Speak Almost the Same Language | Beda negara, bahasa hampir sama | permintaan belum dicek |
+
+## Ide baru dari riset siklus 007 (2026-12-08)
+
+| Skor | Ide (judul kerja) | Pilar | Bukti permintaan | Sumber | Status |
+| --- | --- | --- | --- | --- | --- |
+| - | China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia? | 1/4 | Groww Edge 530K; The Odd Decision 656K | [riset 007](siklus/007-bullet-train-third-price/01-riset-viral.md) | dipakai siklus 007 (judul menunggu keputusan) |
+| 11 | Why Whoosh Stops Outside Bandung | 1 | DPR 2023 mempertanyakan; Shorts mekanisme Whoosh 100-600K | [riset 007](siklus/007-bullet-train-third-price/01-riset-viral.md) | kandidat Short atau long-form 2 pilar 1; jarak dan waktu tempuh belum terverifikasi |
+| 11 | How Whoosh Lays a Bridge Without Touching the Ground | 1 | Cerita Teknik 108K; MetroMinds 136K | [riset 007](siklus/007-bullet-train-third-price/01-riset-viral.md) | kandidat Short mekanisme |
+| 10 | Malaysia Cut Its China Rail Bill. Could Indonesia Have? | 1/4 | Bisnis Miracle 30K (11x) | [riset 007](siklus/007-bullet-train-third-price/01-riset-viral.md) | baru, perlu riset fakta ECRL |
