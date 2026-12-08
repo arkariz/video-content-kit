@@ -133,3 +133,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 putaran dimensi siluet: filter kontur dan bayangan jatuh pada lapisan utama scene baru (tpl.tsx Sc); siluet +1 (maks 4). Sisa dimensi: kompleksitas, kedalaman, akurasi, polesan. Render ulang semua still belum dilakukan setelah filter.
 - 2026-12-08: 007 putaran dimensi kompleksitas: lapisan Extras per latar; kompleksitas +1 (maks 4). Sisa: kedalaman, akurasi, polesan.
 - 2026-12-08: 007 putaran dimensi kedalaman: kabut horizon, blur kedalaman latar depan, paralaks lapisan; kedalaman +1 (maks 4). Sisa: akurasi, polesan.
+- 2026-12-08: 007 putaran dimensi akurasi: label dan jumlah shot semua scene baru dicek mekanis terhadap skrip (cocok); jumlah objek s37 dan s42 diperbaiki (30 titik, 80 tanda tahun); akurasi +1 hanya pada 6 scene berhitung. Audit klaim per subjek terhadap 03-visual.json belum dilakukan. Sisa: polesan.
