@@ -19,21 +19,30 @@ export const INDIGO: Tones = ["#1c1f4a", "#2c2456", "#3b2f7a", "#6a5fb8"];
 export type Bg = "dusk" | "day" | "room" | "office" | "map" | "soil" | "platform" | "city";
 export type Ctx = { t: number; word: (w: string, n?: number) => number; vertical: boolean; dur: number };
 
+const FloorTex: React.FC<{ y0: number; dark?: string }> = ({ y0, dark = "#000" }) => (
+  <g>
+    <defs><linearGradient id={`ft${y0}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={dark} stopOpacity={0} /><stop offset="1" stopColor={dark} stopOpacity={0.38} /></linearGradient></defs>
+    <rect x={-300} y={y0} width={2600} height={700} fill={`url(#ft${y0})`} />
+    {Array.from({ length: 28 }, (_, i) => <path key={i} d={`M${960 + (i - 14) * 60} ${y0 + 4}L${960 + (i - 14) * 260} ${y0 + 700}`} stroke={dark} strokeWidth={3} opacity={0.1} />)}
+    {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={-300} y={y0 + 30 + i * i * 14 + i * 20} width={2600} height={3 + i} fill={dark} opacity={0.1} />)}
+  </g>
+);
 const Room: React.FC<{ wall: string; floor: string; stripe?: string; split?: number }> = ({ wall, floor, stripe = "#00000012", split = 760 }) => (
   <g>
     <rect x={-300} y={-300} width={2600} height={1800} fill={wall} />
     {Array.from({ length: 40 }, (_, i) => <rect key={i} x={-300 + i * 70} y={0} width={34} height={split} fill={stripe} />)}
     <rect x={-300} y={split} width={2600} height={700} fill={floor} />
     <rect x={-300} y={split} width={2600} height={16} fill="#00000022" />
+    <FloorTex y0={split} />
   </g>
 );
 
 export const Background: React.FC<{ bg: Bg; t: number }> = ({ bg, t }) => {
-  if (bg === "dusk") return <g><Sky t={t} /><FarCity x0={-500} x1={2500} base={800} seed={21} fill="#4c3a86" hi="#e0868a" t={t} gap={[930, 1180]} /><rect x={-300} y={800} width={2600} height={600} fill="#3b1f5e" /><rect x={-300} y={800} width={2600} height={10} fill="#f3a15f" opacity={0.6} /></g>;
+  if (bg === "dusk") return <g><Sky t={t} /><FarCity x0={-500} x1={2500} base={800} seed={21} fill="#4c3a86" hi="#e0868a" t={t} gap={[930, 1180]} /><rect x={-300} y={800} width={2600} height={600} fill="#3b1f5e" /><rect x={-300} y={800} width={2600} height={10} fill="#f3a15f" opacity={0.6} /><FloorTex y0={800} dark="#1a0a30" /></g>;
   if (bg === "day") return <Plain t={t} horizon={430} />;
   if (bg === "room") return <Room wall="#f3d9a8" floor="#b9845a" stripe="#e8c88e88" />;
   if (bg === "office") return <Room wall="#cfd8dc" floor="#8a7358" stripe="#b8c4ca88" split={780} />;
-  if (bg === "platform") return <g><Plain t={t} horizon={500} /><rect x={-300} y={720} width={2600} height={700} fill="#cdb488" /><rect x={-300} y={720} width={2600} height={26} fill="#fff6dc" /><rect x={-300} y={746} width={2600} height={10} fill="#a8895c" /></g>;
+  if (bg === "platform") return <g><Plain t={t} horizon={500} /><rect x={-300} y={720} width={2600} height={700} fill="#cdb488" /><rect x={-300} y={720} width={2600} height={26} fill="#fff6dc" /><rect x={-300} y={746} width={2600} height={10} fill="#a8895c" /><FloorTex y0={756} dark="#6a4a20" /></g>;
   if (bg === "city") return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#e6edf0" /><rect x={-300} y={-300} width={2600} height={760} fill="#d6e3ea" />{Array.from({ length: 16 }, (_, i) => <rect key={i} x={i * 130 - 60} y={300 + R(i, 3) * 220} width={110} height={700} fill={i % 2 ? "#a9b6c0" : "#8d97a6"} opacity={0.8} />)}<rect x={-300} y={800} width={2600} height={600} fill="#b9b3a8" /></g>;
   if (bg === "soil") return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#a8815a" />{Array.from({ length: 36 }, (_, i) => <ellipse key={i} cx={R(i, 1) * 2400 - 200} cy={R(i, 2) * 1400 - 200} rx={30 + R(i, 3) * 90} ry={10 + R(i, 4) * 30} fill={i % 2 ? "#946c46" : "#b8946a"} opacity={0.5} />)}</g>;
   return <g><rect x={-300} y={-300} width={2600} height={1800} fill="#f3e6c4" />{[[300, 260, 520, 180], [1300, 700, 480, 200], [900, 120, 400, 120]].map(([x, y, w, h], i) => <ellipse key={i} cx={x} cy={y} rx={w} ry={h} fill="#e8d3a8" opacity={0.7} />)}<path d="M-100 820C300 700 700 900 1100 780S1700 700 2100 820V1200H-100Z" fill="#bfe0d6" opacity={0.7} /></g>;

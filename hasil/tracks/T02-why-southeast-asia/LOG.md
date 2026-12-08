@@ -121,3 +121,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 s10 dan s13 ditulis (TTS EN s10, s13; FlyShot, YardShot, KmShot, CycleShot); putaran still pertama skor 2-3, lulus false. Scene s01-s09, s14-s48, thumbS1, thumbS2 belum.
 2026-12-08 | T02 siklus 007: 44 scene baru ditulis (pustaka tpl/lain, s14/s15), putaran still 9 skor 2-3, lulus=false; EN TTS dan caption selesai; menunggu putaran perbaikan dan persetujuan kreator
 - 2026-12-08: 007 putaran perbaikan s19 dan s35 (kompleksitas 3); scene lain masih draf skor 2-3, perlu putaran per scene atau pengecualian kreator.
+- 2026-12-08: 007 putaran 2 massal: FloorTex (gradien dan garis perspektif) di lantai room/office/platform/dusk; lingkungan 3 pada scene terkait, lainnya tetap 2-3, belum ada yang lulus gate.
