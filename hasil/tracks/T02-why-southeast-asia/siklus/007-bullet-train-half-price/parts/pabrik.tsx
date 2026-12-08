@@ -6,7 +6,7 @@ import { Shade, Tones, f1, rr } from "@r3/art";
 
 export type P3 = (x: number, y: number, z: number) => [number, number];
 /** Proyeksi kabinet: x ke kanan, y (kedalaman) naik ke kanan, z ke atas. (ox, oy) = titik x=0,y=0,z=0 di layar; u = piksel per meter. */
-export const proj = (ox: number, oy: number, u: number): P3 => (x, y, z) => [ox + u * (x + 0.42 * y), oy - u * (z + 0.24 * y)];
+export const proj = (ox: number, oy: number, u: number): P3 => (x, y, z) => [ox + u * (x + 0.5 * y), oy - u * (z + 0.3 * y)];
 export const poly = (pts: [number, number][]) => "M" + pts.map((p) => `${f1(p[0])} ${f1(p[1])}`).join("L") + "Z";
 export const lerp2 = (a: [number, number], b: [number, number], s: number): [number, number] => [mix(a[0], b[0], s), mix(a[1], b[1], s)];
 
@@ -60,7 +60,7 @@ export const Girder: React.FC<{ ox: number; oy: number; u: number; len?: number;
 
 /** Cetakan baja: dinding depan dan belakang berengsel di dasar, membuka sampai 35 derajat (open 0..1). */
 export const MouldBack: React.FC<{ ox: number; oy: number; u: number; open: number; len?: number }> = ({ ox, oy, u, open, len = 33.6 }) => {
-  const p = proj(ox, oy, u), x0 = -0.8, x1 = x0 + len, th = (open * 72 * Math.PI) / 180, yh = W_DECK + 0.6, hh = 3.5;
+  const p = proj(ox, oy, u), x0 = -0.8, x1 = x0 + len, th = (open * 50 * Math.PI) / 180, yh = W_DECK + 0.6, hh = 3.5;
   const B0 = p(x0, yh, 0), B1 = p(x1, yh, 0), T0 = p(x0, yh + hh * Math.sin(th), hh * Math.cos(th)), T1 = p(x1, yh + hh * Math.sin(th), hh * Math.cos(th));
   return (
     <g>
@@ -72,7 +72,7 @@ export const MouldBack: React.FC<{ ox: number; oy: number; u: number; open: numb
 };
 
 export const MouldFront: React.FC<{ ox: number; oy: number; u: number; open: number; len?: number; t: number }> = ({ ox, oy, u, open, len = 33.6, t }) => {
-  const p = proj(ox, oy, u), x0 = -0.8, x1 = x0 + len, th = (open * 72 * Math.PI) / 180, yh = -0.7, hh = 3.6;
+  const p = proj(ox, oy, u), x0 = -0.8, x1 = x0 + len, th = (open * 50 * Math.PI) / 180, yh = -0.7, hh = 3.6;
   const yt = yh - hh * Math.sin(th), zt = hh * Math.cos(th);
   const B0 = p(x0, yh, 0), B1 = p(x1, yh, 0), T0 = p(x0, yt, zt), T1 = p(x1, yt, zt);
   const nRib = 10;
@@ -105,7 +105,7 @@ export const RailBed: React.FC<{ ox: number; oy: number; u: number; xe?: number;
     <g>
       {Array.from({ length: Math.ceil(xe / 2.2) }, (_, i) => { const x = i * 2.2 + 0.4; const a = p(x, 0.5, z), b = p(x, 11.5, z); return <path key={i} d={`M${f1(a[0])} ${f1(a[1])}L${f1(b[0])} ${f1(b[1])}`} stroke="#5e5446" strokeWidth={u * 0.34} opacity={0.9} />; })}
       {[3, 9].map((y, i) => { const a = p(-6, y, z), b = p(xe, y, z); return <g key={i}><path d={`M${f1(a[0])} ${f1(a[1] + 3)}L${f1(b[0])} ${f1(b[1] + 3)}`} stroke="#1d2129" strokeWidth={u * 0.2} /><path d={`M${f1(a[0])} ${f1(a[1])}L${f1(b[0])} ${f1(b[1])}`} stroke="#a9b6c0" strokeWidth={u * 0.13} /></g>; })}
-      {plate && <Shade d={poly([p(x0, -1, 0), p(x1, -1, 0), p(x1, 13.6, 0), p(x0, 13.6, 0)])} tones={STEEL_DK} L={LIGHT} s={[2, 4, 2]} />}
+      {plate && <g><Shade d={poly([p(x0, -1, -0.5), p(x1, -1, -0.5), p(x1, -1, 0.9), p(x0, -1, 0.9)])} tones={STEEL_DK} L={LIGHT} s={[2, 4, 3]} /><Shade d={poly([p(x0, -1, 0.9), p(x1, -1, 0.9), p(x1, 13.6, 0.9), p(x0, 13.6, 0.9)])} tones={STEEL} L={LIGHT} s={[2, 4, 2]} /></g>}
     </g>
   );
 };

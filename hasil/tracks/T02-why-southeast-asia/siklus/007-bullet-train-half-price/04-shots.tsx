@@ -26,7 +26,7 @@ const FactoryShot: React.FC = () => {
   const tOpen = tw(word("casts"), 2.2) - 0.35, tSlide = tOpen + 1.1, tEnd = tSlide + 2.8;
   const open = seg(t, tOpen, tOpen + 1.1, Easing.out(Easing.back(1.2)));
   const slide = seg(t, tSlide, tEnd, Easing.inOut(Easing.cubic));
-  const cam = { x: mix(vertical ? 560 : 760, vertical ? 1000 : 960, slide), y: mix(580, 540, slide), z: mix(vertical ? 1.5 : 1.2, vertical ? 1.12 : 1.0, seg(t, 0.2, tEnd + 0.6, Easing.inOut(Easing.sin))) };
+  const cam = { x: vertical ? 900 : mix(760, 1000, slide), y: mix(600, 560, slide), z: mix(vertical ? 1.0 : 1.35, vertical ? 1.0 : 1.0, seg(t, 0.2, tEnd + 0.6, Easing.inOut(Easing.sin))) };
   const u = 26, ox = 60, oy = 700, gx = slide * 33;
   const trolley = 520 + t * 22 + Math.sin(t * 0.6) * 20;
   const steamOp = mix(0.5, 0.2, seg(t, tOpen, tOpen + 1.5));
@@ -45,20 +45,22 @@ const FactoryShot: React.FC = () => {
         <Cone x={1030} base={830} s={1.1} /><Cone x={1075} base={846} s={1.1} />
         <path d={poly([[ox - 40, oy + 26], [ox + 35 * u, oy + 26], [ox + 36 * u, oy + 54], [ox - 60, oy + 54]])} fill="#5a4630" opacity={0.28} />
         <path d={poly([[ox + (gx - 1) * u, oy + 22], [ox + (gx + 33) * u, oy + 22], [ox + (gx + 34) * u, oy + 52], [ox + (gx) * u, oy + 52]])} fill="#5a4630" opacity={0.3 * seg(t, tSlide, tSlide + 0.4)} />
+        <g transform={vertical ? "translate(900 560) rotate(-58) scale(0.6) translate(-1000 -560)" : undefined}>
         <RailBed ox={ox} oy={oy} u={u} />
         <MouldBack ox={ox} oy={oy} u={u} open={open} />
         <Steam t={t} x0={200} x1={900} y={600} n={14} op={steamOp} seed={3} />
-        <Girder ox={ox + gx * u} oy={oy} u={u} />
+        <Girder ox={ox + gx * u} oy={oy - 0.9 * u} u={u} />
         <MouldFront ox={ox} oy={oy} u={u} open={open} t={t} />
+        </g>
         <Steam t={t + 4} x0={160} x1={860} y={700} n={8} op={steamOp * 0.7} seed={9} scale={0.8} />
         {dust > 0 && <ellipse cx={ox + (gx + 30) * u - 60} cy={oy + 18} rx={160} ry={14} fill="#fff6dc" opacity={0.3 * dust} />}
-        <Vehicle x={1090} base={880} len={210} hgt={96} kind="truk" />
-        <Vehicle x={1340} base={880} len={420} hgt={122} kind="bus" />
+        <g opacity={0.88} transform={vertical ? "translate(560 150) scale(0.62)" : undefined}><Vehicle x={1070} base={850} len={190} hgt={88} kind="truk" />
+        <Vehicle x={1300} base={850} len={380} hgt={112} kind="bus" /></g>
       </Layer>
       <Layer cam={cam} d={1.0}><Motes t={t} /></Layer>
       <Layer cam={cam} d={1.45} blur={7}>
         <g opacity={0.92}>
-          {Array.from({ length: 9 }, (_, i) => <g key={i} transform={`translate(${1850 + Math.sin(t * 0.5) * 6} ${-60 + i * 70}) rotate(${i % 2 ? 90 : 0})`}><rect x={-26} y={-18} width={52} height={92} rx={26} fill="none" stroke="#5a4a3a" strokeWidth={14} /></g>)}
+          {Array.from({ length: 9 }, (_, i) => <g key={i} transform={`translate(${1880 + Math.sin(t * 0.5) * 6} ${-90 + i * 56}) scale(0.75) rotate(${i % 2 ? 90 : 0})`}><rect x={-26} y={-18} width={52} height={92} rx={26} fill="none" stroke="#5a4a3a" strokeWidth={14} /></g>)}
         </g>
       </Layer>
     </Frame>
