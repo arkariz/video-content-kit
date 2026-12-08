@@ -74,6 +74,11 @@ export const Launcher: React.FC<{ ox: number; oy: number; u: number; x0: number;
   return (
     <g>
       {beam(10, true)}
+      {/* pagar atas, tangga, lampu putar */}
+      <path d={`M${f1(p(x0, 2, zt + 1.2)[0])} ${f1(p(x0, 2, zt + 1.2)[1])}L${f1(p(x1, 2, zt + 1.2)[0])} ${f1(p(x1, 2, zt + 1.2)[1])}`} stroke="#ffe29a" strokeWidth={2.5} />
+      {Array.from({ length: 14 }, (_, i) => { const x = x0 + 2 + (i * (x1 - x0 - 4)) / 13; const a = p(x, 2, zt), b = p(x, 2, zt + 1.2); return <path key={i} d={`M${f1(a[0])} ${f1(a[1])}L${f1(b[0])} ${f1(b[1])}`} stroke="#d9a33c" strokeWidth={2} />; })}
+      {(() => { const a = p(x0 + 8, 2, zb - 0.2), b = p(x0 + 8, 2, 0.2); return <g>{[0, 1].map((k) => <path key={k} d={`M${f1(a[0] + k * 10)} ${f1(a[1])}L${f1(b[0] + k * 10)} ${f1(b[1])}`} stroke="#6f7e8c" strokeWidth={2.4} />)}{Array.from({ length: 12 }, (_, i) => <path key={i} d={`M${f1(mix(a[0], b[0], i / 11))} ${f1(mix(a[1], b[1], i / 11))}h10`} stroke="#6f7e8c" strokeWidth={2} />)}</g>; })()}
+      {(() => { const q = p(x0 + 3, 2, zt + 1.5); return <circle cx={q[0]} cy={q[1]} r={u * 0.35} fill="#ff9f43" opacity={0.55 + 0.45 * Math.sin(t * 7)} />; })()}
       {leg(x1 - 3, frontLeg, 10)}{leg(x0 + 4, 0, 10)}
       {beam(2, false)}
       {leg(x1 - 3, frontLeg, 2)}{leg((x0 + x1) / 2 - 10, 0, 2)}{leg(x0 + 4, 0, 2)}

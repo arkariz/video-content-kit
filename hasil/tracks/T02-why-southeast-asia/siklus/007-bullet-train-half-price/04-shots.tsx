@@ -48,6 +48,7 @@ const FactoryShot: React.FC = () => {
         <path d={poly([[ox + (gx - 1) * u, oy + 22], [ox + (gx + 33) * u, oy + 22], [ox + (gx + 34) * u, oy + 52], [ox + (gx) * u, oy + 52]])} fill="#4a3822" opacity={0.45 * seg(t, tSlide, tSlide + 0.4)} />
         <g transform={vertical ? "translate(900 560) rotate(-58) scale(0.6) translate(-1000 -560)" : undefined}>
         <RailBed ox={ox} oy={oy} u={u} />
+        {Array.from({ length: 10 }, (_, i) => <path key={i} d={poly([[ox + (i * 3.3 + 1) * u, oy + 60], [ox + (i * 3.3 + 1.6) * u, oy + 60], [ox + (i * 3.3 + 3.2) * u, oy + 128], [ox + (i * 3.3 + 2.2) * u, oy + 128]])} fill="#5a4630" opacity={0.16 * open} />)}
         <MouldBack ox={ox} oy={oy} u={u} open={open} />
         <path d={poly([[380, 120], [520, 120], [900, 760], [560, 760]])} fill="#fff6dc" opacity={0.22 + 0.04 * Math.sin(t * 0.7)} />
         <path d={poly([[700, 120], [780, 120], [1180, 760], [1000, 760]])} fill="#fff6dc" opacity={0.15} />
@@ -86,6 +87,17 @@ const Crew: React.FC<{ ox: number; oy: number; u: number; t: number; list: [numb
   const p = proj(ox, oy, u);
   return <g>{list.map(([x, y, z], i) => { const q = p(x, y, z); return <Worker key={i} x={q[0]} base={q[1]} h={u * 2.4} t={t} seed={i + 2} wave={i === 0} />; })}</g>;
 };
+const Ground: React.FC<{ ox: number; oy: number; u: number }> = ({ ox, oy, u }) => (
+  <g>
+    <path d={poly([[-100, 800], [2100, 740], [2100, 790], [-100, 860]])} fill="#a8815a" opacity={0.55} />
+    <path d={poly([[-100, 826], [2100, 764]])} stroke="#f3e2ae" strokeWidth={3} strokeDasharray="40 36" opacity={0.7} />
+    <Girder ox={ox + (-60 + 10) * u} oy={oy + 6 * u} u={u} ends={false} rim={0.6} />
+    <Girder ox={ox + (-60 + 10) * u} oy={oy + 6 * u - 3.4 * u} u={u} ends={false} rim={0.6} />
+    <Vehicle x={1560} base={810} len={150} hgt={64} kind="truk" />
+    {[0, 1, 2, 3].map((i) => <Cone key={i} x={1150 + i * 60} base={826 + i * -6} s={0.55} />)}
+  </g>
+);
+
 const Shadow3: React.FC<{ ox: number; oy: number; u: number; x0: number; x1: number }> = ({ ox, oy, u, x0, x1 }) => {
   const p = proj(ox, oy, u);
   return <path d={poly([p(x0, 1, -12), p(x1, 1, -12), p(x1 + 7, 12, -12), p(x0 + 7, 12, -12)])} fill="#3b4a56" opacity={0.28} />;
@@ -104,6 +116,7 @@ const CarrierShot: React.FC = () => {
       <Layer cam={cam} d={0}><Plain t={t} horizon={330} /></Layer>
       <Layer cam={cam} d={1}>
         <g transform={g}>
+          <Ground ox={ox} oy={oy} u={u} />
           <Shadow3 ox={ox} oy={oy} u={u} x0={-70} x1={40} />
           <Viaduct ox={ox} oy={oy} u={u} spans={[-64, -32]} piers={[-64, -32, 0]} bare={[32]} endCap={0} />
           <Crew ox={ox} oy={oy} u={u} t={t} list={[[-6, 3, 0], [-2, 9, 0], [34, 4, -3]]} />
@@ -139,6 +152,7 @@ const LauncherShot: React.FC = () => {
       <Layer cam={cam} d={0}><Plain t={t} horizon={330} /></Layer>
       <Layer cam={cam} d={1}>
         <g transform={g}>
+          <Ground ox={ox} oy={oy} u={u} />
           <Shadow3 ox={ox} oy={oy} u={u} x0={-70} x1={40} />
           <Viaduct ox={ox} oy={oy} u={u} spans={[-64, -32]} piers={[-64, -32, 0]} bare={[32]} endCap={0} />
           <Crew ox={ox} oy={oy} u={u} t={t} list={[[-2, 3, 0], [1.5, 10, 0], [-45, 3, 0]]} />

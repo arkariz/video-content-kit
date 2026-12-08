@@ -42,6 +42,8 @@ export const Girder: React.FC<{ ox: number; oy: number; u: number; len?: number;
         {joints.map((x, i) => <path key={i} d={`M${f1(p(x, 0, H_G)[0])} ${f1(p(x, 0, H_G)[1])}L${f1(p(x, W_DECK, H_G)[0])} ${f1(p(x, W_DECK, H_G)[1])}`} stroke="#8f8576" strokeWidth={1.8} opacity={0.55} />)}
         {[3, 6, 9].map((y, i) => <path key={i} d={`M${f1(p(0, y, H_G)[0])} ${f1(p(0, y, H_G)[1])}L${f1(p(L, y, H_G)[0])} ${f1(p(L, y, H_G)[1])}`} stroke="#a99d86" strokeWidth={1.2} opacity={0.45} />)}
       </Shade>
+      <path d={deck} fill="#ffd9a0" opacity={0.2} />
+      <path d={flange} fill="#ffd9a0" opacity={0.15} />
       {ends && (
         <g>
           <Shade d={end} tones={CONC_END} L={LIGHT} s={[2, 4, 0]}>
