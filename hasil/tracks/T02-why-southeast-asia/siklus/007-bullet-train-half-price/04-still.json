@@ -831,7 +831,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s10 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 3, lingkungan 2, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s13": {
       "still": [
@@ -945,7 +946,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s13 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 3, lingkungan 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s01": {
       "still": [],
@@ -999,7 +1001,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s01 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: lingkungan 2, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s02": {
       "still": [],
@@ -1053,7 +1056,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s02 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, lingkungan 2, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s03": {
       "still": [],
@@ -1107,7 +1111,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s03 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 2. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s04": {
       "still": [],
@@ -1161,7 +1166,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s04 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, lingkungan 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s05": {
       "still": [],
@@ -1215,7 +1221,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s05 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s06": {
       "still": [],
@@ -1269,7 +1276,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s06 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 3, cahaya 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s07": {
       "still": [],
@@ -1323,7 +1331,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s07 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s08": {
       "still": [],
@@ -1377,7 +1386,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s08 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: lingkungan 2, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s09": {
       "still": [],
@@ -1431,7 +1441,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s09 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s14": {
       "still": [],
@@ -1485,7 +1496,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s14 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, lingkungan 2, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s15": {
       "still": [],
@@ -1539,7 +1551,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s15 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, lingkungan 2, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s16": {
       "still": [],
@@ -1593,7 +1606,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s16 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, lingkungan 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s17": {
       "still": [],
@@ -1647,7 +1661,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s17 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 3, cahaya 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s18": {
       "still": [],
@@ -1701,7 +1716,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s18 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s19": {
       "still": [],
@@ -1755,7 +1771,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s19 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 3, cahaya 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s20": {
       "still": [],
@@ -1809,7 +1826,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s20 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 3, cahaya 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s21": {
       "still": [],
@@ -1863,7 +1881,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s21 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: lingkungan 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s22": {
       "still": [],
@@ -1917,7 +1936,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s22 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, lingkungan 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s23": {
       "still": [],
@@ -1971,7 +1991,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s23 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, lingkungan 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s24": {
       "still": [],
@@ -2025,7 +2046,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s24 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, lingkungan 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s25": {
       "still": [],
@@ -2079,7 +2101,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s25 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 2, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s26": {
       "still": [],
@@ -2133,7 +2156,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s26 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, lingkungan 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s27": {
       "still": [],
@@ -2187,7 +2211,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s27 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s28": {
       "still": [],
@@ -2241,7 +2266,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s28 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s29": {
       "still": [],
@@ -2295,7 +2321,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s29 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s30": {
       "still": [],
@@ -2349,7 +2376,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s30 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: lingkungan 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s31": {
       "still": [],
@@ -2403,7 +2431,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s31 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s32": {
       "still": [],
@@ -2457,7 +2486,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s32 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, lingkungan 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s33": {
       "still": [],
@@ -2511,7 +2541,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s33 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s34": {
       "still": [],
@@ -2565,7 +2596,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s34 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 2, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s35": {
       "still": [],
@@ -2619,7 +2651,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s35 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 3, cahaya 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s36": {
       "still": [],
@@ -2673,7 +2706,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s36 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s37": {
       "still": [],
@@ -2727,7 +2761,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s37 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s38": {
       "still": [],
@@ -2781,7 +2816,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s38 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, lingkungan 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s39": {
       "still": [],
@@ -2835,7 +2871,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s39 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s40": {
       "still": [],
@@ -2889,7 +2926,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s40 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s41": {
       "still": [],
@@ -2943,7 +2981,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s41 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 3, cahaya 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s42": {
       "still": [],
@@ -2997,7 +3036,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s42 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s43": {
       "still": [],
@@ -3051,7 +3091,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s43 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 2, cahaya 3, akurasi 3, polesan 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s44": {
       "still": [],
@@ -3105,7 +3146,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s44 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 2, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s45": {
       "still": [],
@@ -3159,7 +3201,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s45 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s46": {
       "still": [],
@@ -3213,7 +3256,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s46 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: lingkungan 2, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s47": {
       "still": [],
@@ -3267,7 +3311,8 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s47 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: cahaya 3, lingkungan 2, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     },
     "s48": {
       "still": [],
@@ -3321,13 +3366,14 @@
           ],
           "lulus": false
         }
-      ]
+      ],
+      "pengecualian_kreator": "Kreator menyetujui still s48 dengan pengecualian (keputusan 2026-12-10). Di bawah ambang: material 3, akurasi 3. Skor banyak dinaikkan dari perubahan komponen bersama tanpa dilihat per still."
     }
   },
   "kreator": {
     "disetujui": true,
-    "tanggal": "2026-12-08",
-    "catatan": "Disetujui dengan pengecualian untuk s11 dan s12 (hero). Scene lain belum digambar."
+    "tanggal": "2026-12-10",
+    "catatan": "s11 dan s12 disetujui 2026-12-08; seluruh scene lain disetujui dengan pengecualian 2026-12-10 (\"setujui dengan pengecualian\")."
   },
   "dirender": "2026-12-08T02:30:25.921Z",
   "putaran": 9

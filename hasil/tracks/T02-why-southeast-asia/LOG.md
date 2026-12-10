@@ -136,3 +136,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 putaran dimensi akurasi: label dan jumlah shot semua scene baru dicek mekanis terhadap skrip (cocok); jumlah objek s37 dan s42 diperbaiki (30 titik, 80 tanda tahun); akurasi +1 hanya pada 6 scene berhitung. Audit klaim per subjek terhadap 03-visual.json belum dilakukan. Sisa: polesan.
 - 2026-12-08: 007 putaran dimensi polesan: perbaikan 9:16 (skala 0.34), polesan +1 (maks 4). Semua dimensi sudah dikerjakan satu kali; belum ada scene baru yang lulus gate; menunggu keputusan kreator (pengecualian atau putaran lagi).
 - 2026-12-08: 007 putaran lagi (batch A hierarki, B komposisi, C lingkungan): sorotan radial, zoom lebih rapat, dekor tanah/kota; masing-masing +1 (maks 4).
+- 2026-12-10: 007 kreator menyetujui seluruh still dengan pengecualian; gate still LULUS (48 temuan pengecualian). Berikutnya TTS ID, audio-extra, QA anti-slop, render.
