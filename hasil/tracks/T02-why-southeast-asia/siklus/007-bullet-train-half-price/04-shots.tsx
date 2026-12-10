@@ -443,7 +443,7 @@ const BakeryShot: React.FC = () => {
         <path d="M1340 760V540Q1340 470 1440 470Q1540 470 1540 540V760Z" fill="#2a1410" /><path d="M1350 760V560Q1350 490 1440 490Q1530 490 1530 560V760Z" fill="#ff7a2a" opacity={0.55 + 0.25 * glow} /><ellipse cx={1440} cy={640} rx={90} ry={50} fill="#ffd9a0" opacity={0.25 * glow} />
       </Layer>
       <Layer cam={cam} d={1}>
-        <g transform={vertical ? "translate(960 540) scale(0.9) translate(-960 -540)" : undefined}>
+        <g transform={vertical ? "translate(960 530) scale(0.55) translate(-960 -690)" : undefined}>
           <ellipse cx={780} cy={890} rx={170} ry={20} fill="#3b2a18" opacity={0.3} />
           <Enggang x={760} y={880} s={1.5} t={t} expr="happy" />
           <path d="M700 640H860L880 800H680Z" fill="#fff6dc" stroke="#e8d3a8" strokeWidth={4} opacity={0.0} />
@@ -469,13 +469,16 @@ const MouldShot: React.FC = () => {
     <Frame vignette={0.4}>
       <Layer cam={cam} d={0}><rect x={-300} y={-300} width={2600} height={1800} fill="#f3d9a8" /><rect x={-300} y={760} width={2600} height={600} fill="#b9845a" />{Array.from({ length: 40 }, (_, i) => <rect key={i} x={-300 + i * 70} y={0} width={34} height={760} fill="#e8c88e" opacity={0.5} />)}</Layer>
       <Layer cam={cam} d={1}>
-        <g transform={vertical ? "translate(960 540) rotate(-60) scale(0.6) translate(-960 -540)" : undefined}>
-          <rect x={430} y={768} width={1450} height={22} fill="#8a5a30" /><rect x={430} y={790} width={1450} height={10} fill="#4a2a10" opacity={0.4} />
-          <ellipse cx={780} cy={890} rx={150} ry={18} fill="#3b2a18" opacity={0.3} />
-          <Enggang x={330} y={880} s={1.25} t={t} expr="happy" />
+        <g>
+          {!vertical && <><rect x={430} y={768} width={1450} height={22} fill="#8a5a30" /><rect x={430} y={790} width={1450} height={10} fill="#4a2a10" opacity={0.4} /></>}
+          {vertical && [390, 540, 690].map((y) => <g key={y}><rect x={675} y={y} width={570} height={16} fill="#8a5a30" /><rect x={675} y={y + 16} width={570} height={7} fill="#4a2a10" opacity={0.4} /></g>)}
+          <ellipse cx={vertical ? 960 : 330} cy={vertical ? 250 : 890} rx={vertical ? 80 : 150} ry={vertical ? 10 : 18} fill="#3b2a18" opacity={0.3} />
+          <Enggang x={vertical ? 960 : 330} y={vertical ? 245 : 880} s={vertical ? 0.7 : 1.25} t={t} expr="happy" />
           {Array.from({ length: n }, (_, i) => {
             const m = morph(i), a = appear(i);
-            return <g key={i}>
+            // 9:16: kisi 2 kolom x 3 baris supaya enam cetakan masuk bingkai tegak
+            const pindah = vertical ? `translate(${(i % 2 ? 1100 : 820) - (slot(i) + 130)} ${390 + Math.floor(i / 2) * 150 - 768})` : undefined;
+            return <g key={i} transform={pindah}>
               {m < 1 && <g opacity={1 - m}><Loaf x={slot(i) + 120} y={768} s={1.1} p={a} /></g>}
               {m > 0 && <g opacity={m} transform="translate(0 790) scale(1 2.3) translate(0 -790)"><ellipse cx={slot(i) + 130} cy={776} rx={130} ry={10} fill="#4a3822" opacity={0.35} /><Girder ox={slot(i)} oy={768 + 3 * 7} u={7} ends={true} rim={0.8} /></g>}
             </g>;
@@ -531,6 +534,8 @@ export default defineShots({
   s46: LAIN.s46,
   s47: LAIN.s47,
   s48: LAIN.s48,
+  thumbA: LAIN.thumbA,
+  thumbB: LAIN.thumbB,
   thumbS1: LAIN.thumbS1,
   thumbS2: LAIN.thumbS2,
   s14: [

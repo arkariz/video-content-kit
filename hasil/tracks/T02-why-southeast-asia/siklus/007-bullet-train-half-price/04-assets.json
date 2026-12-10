@@ -1,0 +1,20 @@
+{
+  "renders": [
+    {
+      "file": "render/T02/007/Thumbnail-A.png",
+      "comp": "Thumbnail"
+    },
+    {
+      "file": "render/T02/007/Thumbnail-B.png",
+      "comp": "Thumbnail"
+    },
+    {
+      "file": "render/T02/007/Thumbnail-Short-S1-twice-the-price.png",
+      "comp": "ThumbnailShort"
+    },
+    {
+      "file": "render/T02/007/Thumbnail-Short-S2-bridges-like-bread.png",
+      "comp": "ThumbnailShort"
+    }
+  ]
+}

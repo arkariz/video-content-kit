@@ -8,9 +8,9 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "007-bullet-train-half-price"
-langkah_berikutnya: "siklus 007: QA anti-slop GAGAL 2026-12-10 (05-qa.md). Perbaiki: narasi s47 (butuh persetujuan kreator), tata ulang s15 9:16, gambar thumbA dan thumbB; usulan s28 dan s33; cek status s41. Lalu TTS EN scene yang berubah, QA ulang, render. TTS Indonesia tidak dibuat."
+langkah_berikutnya: "siklus 007: gambar diperbaiki (s15 9:16, thumbA, thumbB). QA anti-slop masih GAGAL hanya karena narasi s47 (klaim tawaran termurah). Setelah kreator memutuskan s47: ubah, TTS EN s47, QA ulang, render. TTS Indonesia tidak dibuat."
 pengecualian_qa: ["bukti-kreator", "S1"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator; S1 (durasi < 8:00) hanya untuk siklus 007, keputusan kreator 2026-12-10, hapus setelah 007 dirender
-menunggu_keputusan: "007 QA GAGAL: setujui perbaikan narasi s47, s28, s33 (usulan di 05-qa.md) plus perbaikan visual?"
+menunggu_keputusan: "007: ganti kalimat penutup s47 (usulan di 05-qa.md), atau render dengan QA dilewati?"
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---
