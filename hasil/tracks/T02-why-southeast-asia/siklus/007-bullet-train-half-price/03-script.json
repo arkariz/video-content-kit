@@ -2562,5 +2562,87 @@
     "Southeast Asia",
     "cost per kilometre",
     "World Bank"
+  ],
+  "sources": [
+    {
+      "scene": "s01",
+      "url": "https://indonesiaatmelbourne.unimelb.edu.au/the-whoosh-debt-debacle-what-the-need-for-speed-will-cost-indonesia/",
+      "claim": "C03: Biaya per km Whoosh sekitar US$51 juta (7,26 miliar / 142,3 km)"
+    },
+    {
+      "scene": "s03",
+      "url": "https://www.railjournal.com/financial/china-and-indonesia-agree-to-meet-us-1-2bn-jakarta-bandung-overspend/",
+      "claim": "C01: Whoosh menghubungkan Jakarta dan Bandung sepanjang sekitar 142,3 km; dibuka untuk publik 2 Oktober 2023"
+    },
+    {
+      "scene": "s05",
+      "url": "https://ekonomi.bisnis.com/read/20201215/98/1331388/kereta-cepat-jakarta-bandung-sudah-64-persen-tembus-tol-jakarta-cikampek",
+      "claim": "C08: Jalur Whoosh: 13 terowongan sepanjang total sekitar 16,8 km (11,8%); jalur layang sekitar 82,7 km (58,1%); sisanya galian dan timbunan"
+    },
+    {
+      "scene": "s06",
+      "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+      "claim": "C06: Tabel 1 World Bank (proyek yang didukung World Bank): Shijiazhuang–Zhengzhou 350 km/jam, 355 km, total RMB 43,9 miliar, RMB 123 juta/km, 69% jembatan+layang+terowongan (2008-2012); Guiyang–Guangzhou *"
+    },
+    {
+      "scene": "s09",
+      "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+      "claim": "C04: Patokan World Bank (2014): jalur 350 km/jam di China punya biaya **infrastruktur** tipikal US$17-21 juta per km (RMB 100-125 juta), dengan porsi jembatan layang dan terowongan tinggi; angka ini **tida"
+    },
+    {
+      "scene": "s11",
+      "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+      "claim": "C07: Cara China menekan biaya: bentang gelagar jembatan layang distandarkan 24 dan 32 m (sekitar 750-800 ton), dicetak di pabrik sementara di samping jalur, diangkut sampai 8 km oleh kendaraan pengangkut g"
+    },
+    {
+      "scene": "s14",
+      "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+      "claim": "C21: Biaya terowongan kereta cepat di China sekitar US$10-15 juta per km, dengan kecepatan gali 5-10 m per hari; biaya terowongan sangat dipengaruhi geologi dan upah"
+    },
+    {
+      "scene": "s17",
+      "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+      "claim": "C19: Sampai akhir 2013 China sudah membangun sekitar 10.000 km rute kereta cepat; rencana jangka menengah memuat pembangunan 10.000 km lagi"
+    },
+    {
+      "scene": "s19",
+      "url": "https://www.japantimes.co.jp/news/2015/09/30/business/indonesia-rewards-chinas-courage-high-profile-rail-contract/",
+      "claim": "C11: Tawaran 2015: Jepang meminta jaminan pemerintah Indonesia dengan bunga sekitar 0,1%; China tanpa jaminan pemerintah dan tanpa APBN (skema B2B); China menang September 2015"
+    },
+    {
+      "scene": "s28",
+      "url": "https://www.inews.id/finance/bisnis/kai-ungkap-penyebab-bengkaknya-biaya-proyek-kereta-cepat-jakarta-bandung",
+      "claim": "C10: Keterlambatan menaikkan biaya bunga masa konstruksi sekitar US$200 juta"
+    },
+    {
+      "scene": "s23",
+      "url": "https://www.inews.id/finance/bisnis/kai-ungkap-penyebab-bengkaknya-biaya-proyek-kereta-cepat-jakarta-bandung",
+      "claim": "C09: Penyebab pembengkakan biaya: kenaikan harga dan pemindahan utilitas, fasilitas umum dan sosial (EPC naik US$0,6-1,2 miliar); pembebasan lahan di kawasan industri dan komersial; kendala geologi claysha"
+    },
+    {
+      "scene": "s30",
+      "url": "https://documents1.worldbank.org/curated/en/695111468024545450/pdf/892000BRI0Box3000china0transport09.pdf",
+      "claim": "C18: Rata-rata tertimbang biaya total jalur 350 km/jam China RMB 129 juta/km (rentang RMB 94-183 juta), termasuk persiapan, lahan, konstruksi, stasiun biasa, depo, kereta, dan bunga masa konstruksi; biaya "
+    },
+    {
+      "scene": "s35",
+      "url": "https://ekonomi.bisnis.com/read/20260428/98/1969951/dirut-kcic-whoosh-angkut-15-juta-penumpang-dalam-3-tahun",
+      "claim": "C14: Penumpang harian sekitar 17-18 ribu hari kerja (target bergantung pada aksesibilitas, termasuk rencana akses jalan ke Stasiun Padalarang), 18-20 ribu akhir pekan (2026); target kajian sekitar 30 ribu "
+    },
+    {
+      "scene": "s39",
+      "url": "https://money.kompas.com/read/2025/08/15/114437726/konsorsium-bumn-ri-rugi-rp-162-triliun-gara-gara-kereta-cepat-di-2025",
+      "claim": "C15: Konsorsium BUMN (PSBI) rugi Rp4,195 triliun pada 2024 dan Rp1,625 triliun pada semester I 2025"
+    },
+    {
+      "scene": "s41",
+      "url": "https://en.tempo.co/read/2118501/finance-ministry-to-take-over-whoosh-debt-management-on-september-15",
+      "claim": "C12: Pengelolaan utang dipindah dari Danantara ke Kementerian Keuangan (dijadwalkan 15 September 2026); skema cicilan sekitar Rp1 triliun per tahun dengan tenor sampai 80 tahun; restrukturisasi ditargetkan"
+    },
+    {
+      "scene": "s47",
+      "url": "https://en.tempo.co/read/2056741/indonesia-pushes-whoosh-high-speed-rail-extension-to-surabaya-amid-kcic-debt-challenges",
+      "claim": "C20: Perpanjangan Whoosh ke Surabaya masih dikaji dan, menurut sebagian pejabat, menunggu penyelesaian utang"
+    }
   ]
 }

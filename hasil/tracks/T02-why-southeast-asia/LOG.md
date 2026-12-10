@@ -138,3 +138,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-08: 007 putaran lagi (batch A hierarki, B komposisi, C lingkungan): sorotan radial, zoom lebih rapat, dekor tanah/kota; masing-masing +1 (maks 4).
 - 2026-12-10: 007 kreator menyetujui seluruh still dengan pengecualian; gate still LULUS (48 temuan pengecualian). Berikutnya TTS ID, audio-extra, QA anti-slop, render.
 - 2026-12-10: 007 audio-extra dibuat; TTS ID dihentikan atas permintaan kreator (19 file scene sempat dibuat, tidak dipakai). QA pra: G6 diperbaiki; tersisa kritis S1 durasi 7:49. Menunggu keputusan.
+- 2026-12-10: 007 QA anti-slop GAGAL: klaim s47 tanpa dukungan, s15 9:16 rusak, thumbA/thumbB belum ada. S1 durasi 7:49 diterima kreator (pengecualian). sources[] ditambahkan ke naskah. Render belum dijalankan.

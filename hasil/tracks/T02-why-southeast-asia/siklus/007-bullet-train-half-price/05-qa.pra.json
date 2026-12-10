@@ -3,13 +3,13 @@
   "siklus": "007",
   "tanggal": "2026-12-10",
   "durasi": "7:49",
-  "verdict": "GAGAL",
+  "verdict": "LULUS-OTOMATIS (menunggu pemeriksaan manual)",
   "temuan": [
     {
       "layer": "Struktur",
-      "level": "kritis",
+      "level": "sedang",
       "id": "S1",
-      "msg": "durasi 7:49 < 8:00 (syarat mid-roll)",
+      "msg": "durasi 7:49 < 8:00 (syarat mid-roll) [pengecualian kreator]",
       "fix": "tambah scene isi, bukan jeda"
     },
     {
@@ -18,13 +18,6 @@
       "id": "S2",
       "msg": "jarak re-hook terpanjang 111 dtk mulai 1:15 (target 60-90)",
       "fix": "ubah satu scene di rentang itu jadi re-hook"
-    },
-    {
-      "layer": "Teks",
-      "level": "sedang",
-      "id": "T-src",
-      "msg": "sumber di 03-script.json 0, perlu minimal 5 (satu klaim fakta = satu tautan)",
-      "fix": "tambah `sources:[{scene,url,claim}]`"
     },
     {
       "layer": "Audio",
