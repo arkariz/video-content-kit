@@ -1,0 +1,40 @@
+{
+  "log": [
+    {
+      "tahap": "render",
+      "kode": 1,
+      "detik": 3217,
+      "waktu": "2026-12-10T10:33:19.491Z"
+    },
+    {
+      "tahap": "render",
+      "kode": 0,
+      "detik": 3566,
+      "waktu": "2026-12-10T11:33:55.860Z"
+    },
+    {
+      "tahap": "campur-audio",
+      "kode": 0,
+      "detik": 9,
+      "waktu": "2026-12-10T11:34:05.483Z"
+    },
+    {
+      "tahap": "thumbnail",
+      "kode": 0,
+      "detik": 12,
+      "waktu": "2026-12-10T11:34:17.739Z"
+    },
+    {
+      "tahap": "qa",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-10T11:34:18.336Z"
+    },
+    {
+      "tahap": "paket-review",
+      "kode": 0,
+      "detik": 0,
+      "waktu": "2026-12-10T11:34:18.575Z"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "track": "T02",
+  "siklus": "007",
+  "tanggal": "2026-12-10",
+  "durasi": "7:49",
+  "verdict": "LULUS-OTOMATIS (menunggu pemeriksaan manual)",
+  "temuan": [
+    {
+      "layer": "Struktur",
+      "level": "sedang",
+      "id": "S1",
+      "msg": "durasi 7:49 < 8:00 (syarat mid-roll) [pengecualian kreator]",
+      "fix": "tambah scene isi, bukan jeda"
+    },
+    {
+      "layer": "Struktur",
+      "level": "sedang",
+      "id": "S2",
+      "msg": "jarak re-hook terpanjang 111 dtk mulai 1:15 (target 60-90)",
+      "fix": "ubah satu scene di rentang itu jadi re-hook"
+    },
+    {
+      "layer": "Audio",
+      "level": "sedang",
+      "id": "A3",
+      "msg": "jenis/lisensi suara belum dicatat (assets.voice.type)",
+      "fix": "catat: clone milik kreator atau voice berlisensi komersial, paket berbayar"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "sedang",
+      "id": "P1",
+      "msg": "pasangan terbaik 66/100: \"China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia?\" + \"SAME TRAIN. 2× COST\" (length, mobile, no-number)",
+      "fix": "pakai pasangan ini atau perbaiki temuannya; skor adalah saran, bukan gate"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P2",
+      "msg": "judul \"China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia?\": length (70 characters - desktop search cuts near 60); mobile (a mobile feed shows about \"China Builds Bullet Trains for Half the...\" - check the subject survives)",
+      "fix": "subjek harus terbaca di 40 karakter pertama (feed mobile)"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P2",
+      "msg": "judul \"Indonesia Paid Twice What China Pays for a Bullet Train. Here's Where It Went\": length (77 characters - desktop search cuts near 60); mobile (a mobile feed shows about \"Indonesia Paid Twice What China Pays...\" - check the subject survives)",
+      "fix": "subjek harus terbaca di 40 karakter pertama (feed mobile)"
+    },
+    {
+      "layer": "Kemasan",
+      "level": "kecil",
+      "id": "P2",
+      "msg": "judul \"Same Chinese Train. Twice the Price. Why Indonesia's Bullet Train Cost So Much\": length (78 characters - desktop search cuts near 60); mobile (a mobile feed shows about \"Same Chinese Train. Twice the Price....\" - check the subject survives)",
+      "fix": "subjek harus terbaca di 40 karakter pertama (feed mobile)"
+    }
+  ],
+  "manual": [
+    "Dengarkan audio: nada, artefak TTS, pengucapan istilah (kemunculan pertama)",
+    "Tonton master dan Shorts: irama, kecepatan animasi, bubble tidak menutup isi",
+    "Periksa fakta tiap klaim terhadap sumber",
+    "Setujui thumbnail dan judul"
+  ]
+}

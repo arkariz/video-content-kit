@@ -8,9 +8,9 @@ channel: "Equator Logic (channel Asia Tenggara; TikTok @equator.logic)"
 bahasa_konten: "master-en + audio-id"
 jam_per_minggu: 6
 siklus_aktif: "007-bullet-train-half-price"
-langkah_berikutnya: "siklus 007: gambar diperbaiki (s15 9:16, thumbA, thumbB). QA anti-slop masih GAGAL hanya karena narasi s47 (klaim tawaran termurah). Setelah kreator memutuskan s47: ubah, TTS EN s47, QA ulang, render. TTS Indonesia tidak dibuat."
-pengecualian_qa: ["bukti-kreator", "S1"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator; S1 (durasi < 8:00) hanya untuk siklus 007, keputusan kreator 2026-12-10, hapus setelah 007 dirender
-menunggu_keputusan: "007: ganti kalimat penutup s47 (usulan di 05-qa.md), atau render dengan QA dilewati?"
+langkah_berikutnya: "siklus 007 sudah dirender 2026-12-10 (master 7:51 + 2 Shorts + thumbnail; QA anti-slop dilewati kreator, S1 durasi diterima). Menunggu kreator menonton dan mendengarkan, lalu keputusan rilis. TTS Indonesia tidak dibuat. Cek data 7 hari video 005."
+pengecualian_qa: ["bukti-kreator"]   # keputusan kreator 2026-11-25: klip CC BY (credits.md) menggantikan rekaman sendiri; QA tetap mencatat sebagai temuan sedang. Risiko kebijakan konten AI/inauthentic ditanggung kreator
+menunggu_keputusan: "007: tonton video di paket review, lalu setujui lanjut ke persiapan rilis?"
 dibuat: 2026-11-24
 asal: "analisa-niche"         # usulan U1-A di 00-riset-niche/analisa-niche-nontech.md
 ---
@@ -73,7 +73,7 @@ Catatan: 002 tayang sebelum jendela V2 (2026-12-07) dan menggantikan judul Jawa;
 | 003-why-half-lives-on-one-island | Why Half of Indonesia Lives on One Island | tayang | 2026-11-29 | uji-V2, variasi B; master 8:12 + 2 Shorts + thumbnail dirender 2026-11-26; QA manual belum; master dan 2 Shorts terjadwal di YouTube 28 Nov 01.00, 03.00, 06.30 WIB (dicatat dari platform); 05-qa.md tidak ada |
 | 004-karhutla-who-lit-the-match | Indonesia Is Burning. Who Lit the Match? | tayang | 2026-11-30 | di luar V2; permintaan kreator; topik sensitif, wajib cek fakta sebelum publish; 05-qa.md LULUS atas keputusan kreator 2026-11-27 tanpa pemeriksaan |
 | 005-who-pays-for-new-trains | Indonesia Rejected Japan's Old Trains. Who Pays for the New Ones? (judul kerja) | tayang | 2026-12-03 | di luar V2; brief versi 2 disetujui; naskah revisi 2 disetujui 2026-11-30; angka Rp193 miliar dipakai dengan dua sumber |
-| 007-bullet-train-half-price | China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia? | visual | | di luar V2; long-form 1 dari 3 pilar 1; 03-visual.json v2 lulus gate 2026-12-08; riset fakta diperbaiki dari PDF World Bank (patokan US$17-21 jt tanpa lahan, kereta, bunga; pembanding total-ke-total ~2x); brief ditulis 2026-12-08 |
+| 007-bullet-train-half-price | China Builds Bullet Trains for Half the Price. Why Couldn't Indonesia? | qa | | di luar V2; long-form 1 dari 3 pilar 1; 03-visual.json v2 lulus gate 2026-12-08; riset fakta diperbaiki dari PDF World Bank (patokan US$17-21 jt tanpa lahan, kereta, bunga; pembanding total-ke-total ~2x); brief ditulis 2026-12-08 |
 
 Status: `riset`, `brief`, `naskah`, `produksi`, `qa`, `siap-publish`, `tayang`, `dianalisis`.
 

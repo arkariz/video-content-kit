@@ -1,6 +1,24 @@
 {
   "renders": [
     {
+      "file": "render/T02/007/Master16x9-en.mp4",
+      "comp": "Master16x9",
+      "lang": "en",
+      "cut": null
+    },
+    {
+      "file": "render/T02/007/Short9x16-S1-twice-the-price-en.mp4",
+      "comp": "Short9x16",
+      "lang": "en",
+      "cut": "S1-twice-the-price"
+    },
+    {
+      "file": "render/T02/007/Short9x16-S2-bridges-like-bread-en.mp4",
+      "comp": "Short9x16",
+      "lang": "en",
+      "cut": "S2-bridges-like-bread"
+    },
+    {
       "file": "render/T02/007/Thumbnail-A.png",
       "comp": "Thumbnail"
     },
@@ -16,5 +34,63 @@
       "file": "render/T02/007/Thumbnail-Short-S2-bridges-like-bread.png",
       "comp": "ThumbnailShort"
     }
-  ]
+  ],
+  "audio_extra": {
+    "sumber": "ElevenLabs (Music API, Sound Generation)",
+    "musik": "Forward-moving investigative underscore for an explainer about building a high-speed railway in Indonesia and China: muted metallic percussion like distant construction, soft angklung-like bamboo accents, pulsing low strings and warm synth bass, steady 104 bpm, curious and focused, no vocals",
+    "musik_mood": [
+      {
+        "name": "pabrik",
+        "from": "s10",
+        "to": "s18",
+        "prompt": "Minimalist assembly-line ostinato: repeating wooden and metal mallets, light hand percussion locked in a precise loop, bright and quietly impressed, 112 bpm, no vocals"
+      },
+      {
+        "name": "tanah",
+        "from": "s22",
+        "to": "s28",
+        "prompt": "Restrained tension: low pulsing synth bass, sparse bamboo knocks and a soft clock-like tick, slowly thickening but never dramatic, 84 bpm, no vocals"
+      },
+      {
+        "name": "utang",
+        "from": "s39",
+        "to": "s43",
+        "prompt": "Sober and heavy underscore: slow solo cello over soft felt piano chords, long pauses, serious but not tragic, 70 bpm, no vocals"
+      },
+      {
+        "name": "penutup",
+        "from": "s44",
+        "to": "s47",
+        "prompt": "Reflective closing theme: warm felt piano and gentle bamboo accents over a soft distant rail rhythm, open and thoughtful, 88 bpm, no vocals"
+      }
+    ],
+    "tercampur": [
+      {
+        "file": "Master16x9-en.mp4",
+        "sfx": 22,
+        "mood": [
+          "pabrik 100-197",
+          "tanah 226-279",
+          "utang 371-416",
+          "penutup 416-463"
+        ],
+        "lufs": -14.3
+      },
+      {
+        "file": "Short9x16-S1-twice-the-price-en.mp4",
+        "sfx": 2,
+        "mood": [],
+        "lufs": -14.2
+      },
+      {
+        "file": "Short9x16-S2-bridges-like-bread-en.mp4",
+        "sfx": 5,
+        "mood": [
+          "pabrik 0-47"
+        ],
+        "lufs": -14.1
+      }
+    ],
+    "sfx_belum_ada": []
+  }
 }

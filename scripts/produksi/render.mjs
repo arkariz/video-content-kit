@@ -67,7 +67,7 @@ if (o.still) {
   logProses(path.dirname(scriptPath), { jenis: "still", comp, scenes: ids, at: o.at ?? null, still: dibuat.map((f) => ({ file: path.relative(ROOT, f), hash: fileHash(f) })), perintah: process.argv.slice(2).join(" ") });
   process.exit(0);
 }
-execFileSync("npx", ["remotion", "render", "src/index.ts", comp, path.join(ROOT, "produksi", outRel), `--props=${tmp}`, `--public-dir=${path.join(ROOT, "produksi")}`, "--concurrency=50%", "--timeout=120000", ...gl, ...(o.dub ? ["--codec=aac"] : [])], { cwd: path.join(ROOT, "produksi/remotion"), stdio: "inherit" });
+execFileSync("npx", ["remotion", "render", "src/index.ts", comp, path.join(ROOT, "produksi", outRel), `--props=${tmp}`, `--public-dir=${path.join(ROOT, "produksi")}`, `--concurrency=${process.env.RENDER_CONCURRENCY || "50%"}`, `--timeout=${process.env.RENDER_TIMEOUT || 120000}`, ...gl, ...(o.dub ? ["--codec=aac"] : [])], { cwd: path.join(ROOT, "produksi/remotion"), stdio: "inherit" });
 if (!contoh && !o.scenes) { assets.renders = [...assets.renders.filter((r) => r.file !== outRel), { file: outRel, comp, lang: o.dub || lang, cut: cut || null, ...(o.dub ? { dub: true, dipercepat: Object.fromEntries(dubbed) } : {}) }]; writeJson(assetsPath, assets); }
 logProses(path.dirname(scriptPath), { jenis: "video", comp, lang: o.dub || lang, cut: cut || null, scenes: o.scenes ? ids : null, file: `produksi/${outRel}`, hash: fileHash(path.join(ROOT, "produksi", outRel)), perintah: process.argv.slice(2).join(" ") });
 console.log("render", outRel);
