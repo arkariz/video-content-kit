@@ -142,3 +142,4 @@ Satu baris per kejadian, yang terbaru di akhir. Tidak dibaca saat boot; buka bil
 - 2026-12-10: 007 gambar diperbaiki: s15 9:16, thumbA, thumbB. QA tetap GAGAL (s47). Menunggu keputusan.
 - 2026-12-10: 007 QA anti-slop dilewati atas keputusan kreator (temuan kritis s47 tetap ada). Render dimulai.
 - 2026-12-10: 007 dirender (master 470,9 dtk + 2 Shorts + 4 thumbnail), audio dicampur sekitar -14 LUFS, QA otomatis lulus. Render pertama terputus karena laptop sleep. Menunggu review kreator.
+- 2026-12-10: 007 paket rilis disiapkan (subtitle, 06-rilis.json, 06-teks-rilis.json); belum disetujui, tidak ada yang diunggah.
