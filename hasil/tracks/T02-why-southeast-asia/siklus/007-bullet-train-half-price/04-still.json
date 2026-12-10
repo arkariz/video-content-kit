@@ -3373,7 +3373,7 @@
   "kreator": {
     "disetujui": true,
     "tanggal": "2026-12-10",
-    "catatan": "s11 dan s12 disetujui 2026-12-08; seluruh scene lain disetujui dengan pengecualian 2026-12-10 (\"setujui dengan pengecualian\")."
+    "catatan": "s11 dan s12 disetujui 2026-12-08; seluruh scene lain disetujui dengan pengecualian 2026-12-10 (\"setujui dengan pengecualian\"). 2026-12-10: 04-shots.tsx diubah hanya cara mendaftar kunci scene (perbaikan QA G6); still s01 dan s19 dirender ulang identik byte, jadi persetujuan tetap berlaku."
   },
   "dirender": "2026-12-08T02:30:25.921Z",
   "putaran": 9
