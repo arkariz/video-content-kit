@@ -13,7 +13,7 @@
   "items": [
     {
       "nama": "master",
-      "jadwal": "",
+      "jadwal": "2026-12-07T20:12",
       "subtitle": [
         {
           "bahasa": "en",
@@ -58,7 +58,7 @@
     },
     {
       "nama": "S1-bomb-dated",
-      "jadwal": "",
+      "jadwal": "2026-12-09T12:09",
       "subtitle": [
         {
           "bahasa": "en",
@@ -92,7 +92,7 @@
     },
     {
       "nama": "S2-eat-between-beats",
-      "jadwal": "",
+      "jadwal": "2026-12-09T18:09",
       "subtitle": [
         {
           "bahasa": "en",
@@ -125,8 +125,87 @@
       }
     }
   ],
-  "persetujuan": null,
-  "hasil": {},
+  "persetujuan": {
+    "sidik": "72a62aa157f4c1b4ec01de91a50a2414a1ea6bdb017c34a861183c3f424954a3",
+    "waktu": "2026-12-07T13:09:59.229Z",
+    "via": "dashboard",
+    "qa_manual": "Keputusan: LULUS"
+  },
+  "hasil": {
+    "master": {
+      "youtube": {
+        "sumber": "alat",
+        "videoId": "CwXzRdcp8hM",
+        "url": "https://www.youtube.com/watch?v=CwXzRdcp8hM",
+        "privasi": "public",
+        "publishAt": null,
+        "diunggah": "2026-12-07T13:11:30.620Z",
+        "selesai": {
+          "subtitle-en": "2026-12-07T13:11:35.627Z",
+          "subtitle-id": "2026-12-07T13:11:37.616Z",
+          "thumbnail": "2026-12-07T13:11:45.188Z"
+        },
+        "galat": [],
+        "dilihat": {
+          "judul": "It Took Nuclear Bombs to Learn How Old Your Heart Cells Are",
+          "deskripsi": "Most of the muscle cells in your heart are about as old as you are. We know this because nuclear bomb tests in the late 1950s and early 1960s put extra carbon-14 into the air, and every cell that was built in those years carries a date stamp in its DNA. This video follows one heart muscle cell, shows how that stamp is read, and covers three ways a cell that almost never gets replaced keeps going: it holds on to its neighbors, it pauses so it can't lock up, and it eats between beats.\n\n0:00 Old cells\n0:18 The bomb calendar\n2:57 A crew for life\n3:33 Three problems\n6:18 The honest part\n6:47 The same crew\n\nNarration uses a synthetic voice.\n\nSources:\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2991140/\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity\nhttps://pubmed.ncbi.nlm.nih.gov/26073943/\n\n#heartcell #cardiomyocyte #heartmuscle"
+        },
+        "komentar": {
+          "id": "UgwPYGpzSIJY2BzkV1R4AaABAg",
+          "url": "https://www.youtube.com/watch?v=CwXzRdcp8hM&lc=UgwPYGpzSIJY2BzkV1R4AaABAg",
+          "sudahAda": false,
+          "waktu": "2026-12-07T13:13:37.447Z"
+        }
+      }
+    },
+    "S1-bomb-dated": {
+      "youtube": {
+        "sumber": "alat",
+        "videoId": "U6mUHiOiwZ8",
+        "url": "https://www.youtube.com/watch?v=U6mUHiOiwZ8",
+        "privasi": "public",
+        "publishAt": "2026-12-09T05:09:00.000Z",
+        "diunggah": "2026-12-07T13:11:51.776Z",
+        "selesai": {
+          "subtitle-en": "2026-12-07T13:11:54.115Z",
+          "subtitle-id": "2026-12-07T13:11:55.886Z",
+          "thumbnail": "2026-12-07T13:12:32.000Z"
+        },
+        "galat": [],
+        "dilihat": {
+          "judul": "Nuclear bomb tests left a date stamp inside your heart cells.",
+          "deskripsi": "Nuclear bomb tests left a date stamp inside your heart cells.\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#heartcell #cardiomyocyte #heartmuscle #Shorts"
+        },
+        "komentar": {
+          "id": "Ugx2GnCHxZ80oOiLC1p4AaABAg",
+          "url": "https://www.youtube.com/watch?v=U6mUHiOiwZ8&lc=Ugx2GnCHxZ80oOiLC1p4AaABAg",
+          "sudahAda": false,
+          "waktu": "2026-12-09T05:16:44.873Z"
+        }
+      }
+    },
+    "S2-eat-between-beats": {
+      "youtube": {
+        "sumber": "alat",
+        "videoId": "FOQCRvniR2k",
+        "url": "https://www.youtube.com/watch?v=FOQCRvniR2k",
+        "privasi": "public",
+        "publishAt": "2026-12-09T11:09:00.000Z",
+        "diunggah": "2026-12-07T13:12:04.201Z",
+        "selesai": {
+          "subtitle-en": "2026-12-07T13:12:06.440Z",
+          "subtitle-id": "2026-12-07T13:12:08.561Z",
+          "thumbnail": "2026-12-07T13:12:55.974Z"
+        },
+        "galat": [],
+        "dilihat": {
+          "judul": "Your heart muscle gets most of its blood between beats.",
+          "deskripsi": "Your heart muscle gets most of its blood between beats.\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#heartcell #cardiomyocyte #heartmuscle #Shorts"
+        },
+        "terlewatDiberitahu": "2026-12-09T12:30:39.428Z"
+      }
+    }
+  },
   "checklist": {},
   "teks_sidik": "45455d70d21d864d9838f625de8deb75033fc8c8979414a66429ae134ca2ee0f"
 }

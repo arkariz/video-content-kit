@@ -179,7 +179,7 @@
         "sumber": "alat",
         "videoId": "rkmFeZ_-IgE",
         "url": "https://www.youtube.com/watch?v=rkmFeZ_-IgE",
-        "privasi": "private",
+        "privasi": "public",
         "publishAt": "2026-12-07T17:43:00.000Z",
         "diunggah": "2026-12-04T17:46:51.625Z",
         "selesai": {
@@ -191,7 +191,8 @@
         "dilihat": {
           "judul": "That white dot by your splinter is mostly you.",
           "deskripsi": "That white dot by your splinter is mostly you.\n\nFull video on the channel.\nNarration uses a synthetic voice.\n\n#splinter #neutrophil #whitebloodcells #Shorts"
-        }
+        },
+        "terlewatDiberitahu": "2026-12-08T00:52:39.495Z"
       }
     }
   },
