@@ -2,12 +2,12 @@
 mode_gate: otomatis              # tanya | otomatis; gate yang tetap berhenti: AGENTS.md bagian "Mode gate"
 kapasitas_jam_per_minggu: 19     # dinaikkan untuk T07 (2026-12-03, keputusan kreator; angka perkiraan agent)
 batas_track_aktif: 2             # maksimal track di tahap "aktif" sekaligus
-batas_track_validasi: 3          # maksimal track di tahap "validasi" sekaligus
+batas_track_validasi: 4          # maksimal track di tahap "validasi" sekaligus
 track_fokus: T01                # track yang dikerjakan bila kreator hanya bilang "mulai", contoh T01
 langkah_berikutnya: "lanjut per track: baca langkah_berikutnya di TRACK.md"
 menunggu_keputusan: null
 review_portfolio_berikutnya: null   # tanggal ISO
-terakhir_diperbarui: 2026-12-03
+terakhir_diperbarui: 2026-12-25
 ---
 
 # STATE portfolio
